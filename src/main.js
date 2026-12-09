@@ -33,7 +33,7 @@ let state = {
   expanded: null,
 };
 let libraryObserver = null;
-let libraryRects = new Map();
+let libraryResizeTimer;
 let libraryMotion = 0;
 let editor = null,
   activeSlide = 0,
@@ -110,7 +110,7 @@ function accountStatus() {
 }
 function shell() {
   libraryObserver?.disconnect();
-  libraryRects = new Map();
+  clearTimeout(libraryResizeTimer);
   $("#app").innerHTML =
     `${header()}<main id="main">${state.page === "library" ? `<section class="hero"><div><div class="eyebrow"><span class="red-rule"></span>A LIBRARY OF POSSIBILITIES</div><h1>Stories worth telling<span class="title-dot">.</span></h1></div><div class="hero-aside"><span class="edition">A new chapter in digital storytelling</span><p>Find your narrative. Make it your own.<br>Turn a presentation into an experience.</p><button class="demo-link" data-action="demo"><span class="play-circle">${icons.play}</span> Take the live demo <span class="small-label">No sign-up needed</span></button></div></section><section aria-label="Story library" class="library"><div class="library-heading"><h2>The story library <span>${state.stories.length.toString().padStart(2, "0")}</span></h2><p>A starting point for your next great story.</p></div><div class="type-filters" aria-label="Story types"></div><div class="tools"><label class="search">${icons.search}<input id="search" type="search" placeholder="Find a story, idea, or keyword…" aria-label="Filter by keyword"></label><div class="select-wrap"><select id="category" aria-label="Filter by category"><option value="">All categories</option>${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></div><div class="select-wrap sort"><select id="sort" aria-label="Sort stories"><option value="featured">Featured first</option><option value="az">Title: A–Z</option><option value="short">Shortest first</option></select></div><div class="view-toggle" aria-label="Display style"><button data-view="grid" class="icon-button" aria-label="Grid view">${icons.grid}</button><button data-view="list" class="icon-button" aria-label="List view">${icons.list}</button></div></div><div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><button id="clear" class="text-button" hidden>Clear filters</button><span class="colour-note"><i></i> Colour coded by story type</span></div><div id="story-grid" class="story-grid"></div></section><section class="closing"><span class="eyebrow">FROM IDEA TO AUDIENCE</span><h2>Your story.<br>Your stage.</h2><div><p>Build with intention. Present with confidence.<br>Beautiful, interactive stories, ready for the web.</p><button data-action="create" class="button primary">Create your first story</button><span class="small-label">Start with a free draft. Publish with Studio.</span></div></section>` : `<section class="my-stories"><div class="eyebrow">YOUR CREATIVE SPACE</div><div class="page-title"><h1>My stories<span class="title-dot">.</span></h1><button data-action="create" class="button primary">${icons.plus} New story</button></div><p>From a first thought to a finished presentation.</p><div id="my-content"></div></section>`}</main><footer><a class="footer-brand" href="/">POLYGRAPHIC <span>/ emgrafica</span></a><p>A little structure. A lot of possibility.</p><a href="mailto:studio@emgrafica.com">Let’s talk</a><span>© ${new Date().getFullYear()} emgrafica</span></footer>`;
   $("#app")
@@ -187,7 +187,16 @@ function shell() {
       const width = entries[0].contentRect.width;
       if (Math.abs(width - lastWidth) < 1) return;
       lastWidth = width;
-      renderLibrary(libraryRects);
+      clearTimeout(libraryResizeTimer);
+      libraryResizeTimer = setTimeout(() => {
+        const grid = $("#story-grid");
+        if (!grid) return;
+        // Retarget from the visible positions, including any unfinished motion.
+        const previous = librarySnapshot(grid);
+        cancelLibraryMotion(grid);
+        sizeLibrary(grid);
+        animateLibrary(grid, previous, false);
+      }, 150);
     });
     libraryObserver.observe($("#story-grid"));
   } else renderMine();
@@ -201,21 +210,49 @@ function navigate(page) {
 function motif(index) {
   return `<span class="motif motif-${index % 6}" aria-hidden="true">${Array.from({ length: 6 }, () => "<i></i>").join("")}</span>`;
 }
-function renderLibrary(snapshot) {
-  const grid = $("#story-grid");
-  const previous =
-    snapshot ||
-    new Map(
-      [...grid.querySelectorAll("[data-library-id]")].map((el) => [
-        el.dataset.libraryId,
-        el.getBoundingClientRect(),
-      ]),
-    );
+function librarySnapshot(grid) {
+  return new Map(
+    [...grid.querySelectorAll("[data-library-id]")].map((card) => [
+      card.dataset.libraryId,
+      card.getBoundingClientRect(),
+    ]),
+  );
+}
+function cancelLibraryMotion(grid) {
   grid
     .querySelectorAll("[data-library-id]")
-    .forEach((el) =>
-      el.getAnimations().forEach((animation) => animation.cancel()),
+    .forEach((card) =>
+      card.getAnimations().forEach((animation) => animation.cancel()),
     );
+}
+function sizeLibrary(grid) {
+  // Hold the last layout while resizing. Responsive CSS chooses the next layout
+  // only when the resize settles, so cards do not snap before their animation.
+  const properties = ["grid-template-columns", "grid-auto-rows", "gap"];
+  const expanded = grid.querySelector(".expanded-story");
+  properties.forEach((property) => grid.style.removeProperty(property));
+  expanded?.style.removeProperty("grid-column");
+  expanded?.style.removeProperty("grid-row");
+  const computed = getComputedStyle(grid);
+  const values = properties.map((property) =>
+    computed.getPropertyValue(property),
+  );
+  const detail = expanded && getComputedStyle(expanded);
+  const column = detail?.gridColumn,
+    row = detail?.gridRow;
+  properties.forEach((property, index) =>
+    grid.style.setProperty(property, values[index]),
+  );
+  if (expanded) {
+    expanded.style.gridColumn = column;
+    expanded.style.gridRow = row;
+  }
+}
+function renderLibrary() {
+  clearTimeout(libraryResizeTimer);
+  const grid = $("#story-grid");
+  const previous = librarySnapshot(grid);
+  cancelLibraryMotion(grid);
   const types = ["All stories", ...Object.keys(TYPES)];
   $(".type-filters").innerHTML = types
     .map(
@@ -326,6 +363,7 @@ function renderLibrary(snapshot) {
   if (state.search) params.set("q", state.search);
   if (state.expanded) params.set("story", state.expanded);
   history.replaceState(null, "", `/${params.size ? "?" + params : ""}`);
+  sizeLibrary(grid);
   animateLibrary(grid, previous);
 }
 function inlineStory(story, index, filtered) {
@@ -344,16 +382,13 @@ function expandStory(id) {
     : document.querySelector(`[data-story="${previous}"]`);
   target?.focus({ preventScroll: true });
 }
-function animateLibrary(grid, previous) {
+function animateLibrary(grid, previous, revealDetails = true) {
   const cards = [...grid.querySelectorAll("[data-library-id]")];
   const frames = cards.map((card) => ({
     card,
     before: previous.get(card.dataset.libraryId),
     after: card.getBoundingClientRect(),
   }));
-  libraryRects = new Map(
-    frames.map(({ card, after }) => [card.dataset.libraryId, after]),
-  );
   const motion = ++libraryMotion;
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
     grid.dataset.layoutState = "settled";
@@ -391,7 +426,7 @@ function animateLibrary(grid, previous) {
           { duration: 1100, easing: "cubic-bezier(0.45,0,0.2,1)" },
         ),
       );
-      if (card.classList.contains("expanded-story")) {
+      if (revealDetails && card.classList.contains("expanded-story")) {
         card
           .querySelectorAll(".inline-summary,.inline-controls")
           .forEach((el) =>
