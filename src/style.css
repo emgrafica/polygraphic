@@ -2257,3 +2257,52 @@ form > .button {
     transition: none !important;
   }
 }
+
+.account-sync {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  margin: 28px 0 36px;
+  background: #fff9;
+}
+.account-sync strong {
+  font-size: 21px;
+  letter-spacing: -0.03em;
+  font-weight: 550;
+}
+.account-sync p {
+  font-size: 14px;
+  color: #62625b;
+  margin: 8px 0 0;
+}
+.account-sync .button {
+  flex-shrink: 0;
+}
+@media (max-width: 600px) {
+  .account-sync {
+    display: block;
+    padding: 22px;
+  }
+  .account-sync .button {
+    margin-top: 20px;
+  }
+  .account-sync strong {
+    font-size: 21px;
+  }
+}
+
+.header-signin {
+  font-size: 14px;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+@media (max-width: 600px) {
+  .header-signin {
+    display: none;
+  }
+}
