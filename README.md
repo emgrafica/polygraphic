@@ -6,7 +6,7 @@ A public story library and reveal.js presentation studio by emgrafica. Intended 
 
 Customers can create an email/password account without ChatGPT. Signing in links unclaimed drafts in the current browser and makes them available across devices. Existing ChatGPT users can choose **Add email sign-in** from their account panel to keep their existing stories. Accounts are never merged by matching email alone.
 
-Passwords use salted scrypt (N=16384, r=8, p=5). Only hashes of seven-day session tokens are stored. Sessions use HttpOnly, SameSite cookies; writes require the same origin. Persistent sign-in throttles apply per email and IP. Email verification and password-recovery delivery are not configured during testing; do not treat an email identifier as verified ownership. Before paid launch, configure verified email delivery and recovery. Stripe remains hard disabled in the hosted service.
+Passwords use salted scrypt (N=16384, r=8, p=5). Only hashes of seven-day session tokens are stored. Sessions use HttpOnly, SameSite cookies; writes require the same origin. Persistent sign-in throttles apply per email and IP. Resend delivers email verification and password reset when the hosting secrets below are configured. Unverified accounts can keep editing their own drafts; an email address is not proof of ownership until verified. Stripe remains hard disabled in the hosted service.
 
 When moving to the custom domain, first sign in on the existing site to link browser drafts, then sign in with the same email account at polygraphic.app. Browser cookies do not transfer between domains.
 
@@ -96,3 +96,17 @@ Draft operations check ownership on the server. Writes require a same-origin req
 `npm run build:preview` remains an optional read-only static build. It is not the active deployment. The live manifest now describes the Worker, not a static output directory.
 
 Library cards expand in place with animated grid reflow. Filtering and sorting animate card positions. Expanded stories have previous/next/close controls, keyboard navigation, and direct story links. The grid uses four square columns on larger screens, then adapts to three, two, or one column. Reduced-motion preferences disable animations.
+
+## Verification and password recovery
+
+Configure `RESEND_API_KEY` (secret, send-only scope) and `AUTH_EMAIL_FROM` (a sender on your Resend-verified domain) through hosting environment settings. Suggested sender: `POLYGRAPHIC <accounts@polygraphic.app>`. Never commit the key. Add the exact DNS records supplied by Resend; preserve existing website and mail records.
+
+Signup sends a 24-hour verification link. Existing accounts can send or resend one in **Your account**. **Forgot your password?** sends a 30-minute reset link and returns the same message for registered and unknown addresses. Both flows use random 256-bit bearer tokens stored only as SHA-256 hashes. Canonical links use URL fragments, cleared before showing a confirmation form. GET requests do not consume links, protecting against email scanners.
+
+Tokens are single-use, purpose-bound and expiring. Atomic credential versions invalidate every existing session and outstanding reset/verification token after a password reset; simultaneous reset attempts cannot both succeed. Verification never signs a browser into an account or merges accounts. Recovery proves ownership of the email and marks it verified. Rate limits persist in D1. Provider errors never expose keys, tokens or recipient addresses in logs or responses. A delivery failure leaves signup usable with an explicit resend path. If delivery is not configured, recovery and resend return an honest temporary-unavailable message.
+
+Private drafts, their IDs and existing published links are preserved by the additive migrations. Public library/demo access stays anonymous and hosted Stripe endpoints stay disabled.
+
+## Library motion
+
+Expansion, collapse and neighboring cards use 1100ms transitions with the same `cubic-bezier(0.45,0,0.2,1)` timing as the anti-pattern.ai reference. Cards animate actual width/height and position, preserving text proportions and 24px corners. Filter, sort, display-mode and responsive-width changes reflow with motion. Reduced-motion preferences remain respected.
