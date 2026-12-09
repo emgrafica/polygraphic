@@ -36,7 +36,7 @@ async function init() {
     const response = await fetch(endpoint),
       story = await response.json();
     if (!response.ok) throw new Error(story.error);
-    document.title = `${story.title} — Digital Stories`;
+    document.title = `${story.title} — POLYGRAPHIC`;
     $("#deck-name").textContent = story.title;
     if (import.meta.env.VITE_HOSTED_TEST === "true" && params.has("preview")) {
       const back = $(".present-bar a");

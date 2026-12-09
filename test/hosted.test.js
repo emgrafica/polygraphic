@@ -500,3 +500,133 @@ test("optional display names are decoded safely and do not determine identity", 
     null,
   );
 });
+
+test("email accounts preserve drafts across devices, isolate owners and revoke sessions", async (t) => {
+  const db = new DatabaseSync(":memory:");
+  t.after(() => db.close());
+  for (const name of (
+    await readdir(new URL("../drizzle/", import.meta.url))
+  ).sort())
+    db.exec(
+      await readFile(new URL(`../drizzle/${name}`, import.meta.url), "utf8"),
+    );
+  const env = { DB: d1Adapter(db) };
+  const handler = createService();
+  const call = (
+    path,
+    { method = "GET", cookie = "", body, headers = {} } = {},
+  ) =>
+    handler(
+      new Request(`https://stories.example${path}`, {
+        method,
+        headers: {
+          Cookie: cookie,
+          Origin: "https://stories.example",
+          ...headers,
+        },
+        ...(body ? { body: JSON.stringify(body) } : {}),
+      }),
+      env,
+    );
+  const credentials = {
+    email: "owner@example.test",
+    password: "a secure test password 2026",
+  };
+  const guest = (await call("/api/me")).headers.get("set-cookie").split(";")[0];
+  const library = await (await call("/api/library")).json();
+  const draft = await (
+    await call("/api/stories", {
+      method: "POST",
+      cookie: guest,
+      body: { templateId: library.stories[0].id },
+    })
+  ).json();
+  const signup = await call("/api/auth/signup", {
+    method: "POST",
+    cookie: guest,
+    body: credentials,
+  });
+  assert.equal(signup.status, 200);
+  const session = signup.headers.get("set-cookie").split(";")[0];
+  assert.match(
+    signup.headers.get("set-cookie"),
+    /HttpOnly; SameSite=Lax; Max-Age=604800; Secure/,
+  );
+  const me = await (
+    await call("/api/me", { cookie: `${guest}; ${session}` })
+  ).json();
+  assert.equal(me.user.provider, "email");
+  assert.equal(me.linkedDrafts, 1);
+  assert.equal(
+    (await call(`/api/stories/${draft.id}`, { cookie: guest })).status,
+    401,
+  );
+  const login = await call("/api/auth/login", {
+    method: "POST",
+    body: { ...credentials, email: "OWNER@EXAMPLE.TEST" },
+  });
+  assert.equal(login.status, 200);
+  const secondSession = login.headers.get("set-cookie").split(";")[0];
+  assert.notEqual(session, secondSession);
+  assert.equal(
+    (await call(`/api/stories/${draft.id}`, { cookie: secondSession })).status,
+    200,
+  );
+  assert.equal(
+    (
+      await call("/api/auth/login", {
+        method: "POST",
+        body: { ...credentials, password: "wrong password here" },
+      })
+    ).status,
+    401,
+  );
+  assert.equal(
+    (await call("/api/auth/signup", { method: "POST", body: credentials }))
+      .status,
+    409,
+  );
+  assert.equal(
+    (
+      await call("/api/auth/signup", {
+        method: "POST",
+        body: { email: "short@example.test", password: "short" },
+      })
+    ).status,
+    400,
+  );
+  const other = await call("/api/auth/signup", {
+    method: "POST",
+    body: { ...credentials, email: "other@example.test" },
+  });
+  const otherCookie = other.headers.get("set-cookie").split(";")[0];
+  await call("/api/me", { cookie: otherCookie });
+  assert.equal(
+    (await call(`/api/stories/${draft.id}`, { cookie: otherCookie })).status,
+    404,
+  );
+  const stored = db
+    .prepare("SELECT * FROM email_accounts WHERE email=?")
+    .get(credentials.email);
+  assert.notEqual(stored.password_hash, credentials.password);
+  assert.equal(
+    db
+      .prepare("SELECT * FROM email_sessions WHERE token_hash=?")
+      .get(session.split("=")[1]),
+    undefined,
+  );
+  await call("/api/auth/logout", { method: "POST", cookie: session });
+  assert.equal(
+    (await call(`/api/stories/${draft.id}`, { cookie: session })).status,
+    401,
+  );
+  assert.equal(
+    (await call(`/api/stories/${draft.id}`, { cookie: secondSession })).status,
+    200,
+  );
+  db.prepare("UPDATE email_sessions SET expires=0").run();
+  assert.equal(
+    (await call(`/api/stories/${draft.id}`, { cookie: secondSession })).status,
+    401,
+  );
+});

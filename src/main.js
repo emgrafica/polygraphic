@@ -95,10 +95,10 @@ window.addEventListener("beforeunload", (event) => {
 });
 
 function header() {
-  return `<header class="header"><a class="wordmark" href="/" aria-label="Digital Stories home"><span class="brand-symbol">d<span>s</span></span><span>Digital Stories<small>by emgrafica</small></span></a><nav aria-label="Main navigation"><button data-page="library" class="nav-link ${state.page === "library" ? "active" : ""}">Library</button><button data-action="how" class="nav-link">How it works</button><button data-action="membership" class="nav-link">Membership</button><button data-page="mine" class="nav-link ${state.page === "mine" ? "active" : ""}">My stories</button></nav>${HOSTED_TEST && !state.user?.account ? accountSignInLink("Sign in").replace("button primary", "header-signin") : ""}<button data-action="create" class="button primary">${icons.plus} Create a story</button><button data-action="account" class="account-button" aria-label="${state.user ? "Your account" : "Sign in"}"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></button></header>`;
+  return `<header class="header"><a class="wordmark" href="/" aria-label="POLYGRAPHIC home"><span class="brand-symbol">p<span>g</span></span><span>POLYGRAPHIC<small>by emgrafica</small></span></a><nav aria-label="Main navigation"><button data-page="library" class="nav-link ${state.page === "library" ? "active" : ""}">Library</button><button data-action="how" class="nav-link">How it works</button><button data-action="membership" class="nav-link">Membership</button><button data-page="mine" class="nav-link ${state.page === "mine" ? "active" : ""}">My stories</button></nav>${HOSTED_TEST && !state.user?.account ? accountSignInLink("Sign in").replace("button primary", "header-signin") : ""}<button data-action="create" class="button primary">${icons.plus} Create a story</button><button data-action="account" class="account-button" aria-label="${state.user ? "Your account" : "Sign in"}"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></button></header>`;
 }
-function accountSignInLink(label = "Continue with ChatGPT") {
-  return `<a class="button primary" href="/signin-with-chatgpt?return_to=${encodeURIComponent("/?view=mine")}" target="_top">${label}</a>`;
+function accountSignInLink(label = "Sign in with email") {
+  return `<button class="button primary" data-action="account">${label}</button>`;
 }
 function accountStatus() {
   if (state.user?.account)
@@ -107,7 +107,7 @@ function accountStatus() {
 }
 function shell() {
   $("#app").innerHTML =
-    `${header()}<main id="main">${state.page === "library" ? `<section class="hero"><div><div class="eyebrow"><span class="red-rule"></span>A LIBRARY OF POSSIBILITIES</div><h1>Stories worth telling<span class="title-dot">.</span></h1></div><div class="hero-aside"><span class="edition">A new chapter in digital storytelling</span><p>Find your narrative. Make it your own.<br>Turn a presentation into an experience.</p><button class="demo-link" data-action="demo"><span class="play-circle">${icons.play}</span> Take the live demo <span class="small-label">No sign-up needed</span></button></div></section><section aria-label="Story library" class="library"><div class="library-heading"><h2>The story library <span>${state.stories.length.toString().padStart(2, "0")}</span></h2><p>A starting point for your next great story.</p></div><div class="type-filters" aria-label="Story types"></div><div class="tools"><label class="search">${icons.search}<input id="search" type="search" placeholder="Find a story, idea, or keyword…" aria-label="Filter by keyword"></label><div class="select-wrap"><select id="category" aria-label="Filter by category"><option value="">All categories</option>${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></div><div class="select-wrap sort"><select id="sort" aria-label="Sort stories"><option value="featured">Featured first</option><option value="az">Title: A–Z</option><option value="short">Shortest first</option></select></div><div class="view-toggle" aria-label="Display style"><button data-view="grid" class="icon-button" aria-label="Grid view">${icons.grid}</button><button data-view="list" class="icon-button" aria-label="List view">${icons.list}</button></div></div><div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><button id="clear" class="text-button" hidden>Clear filters</button><span class="colour-note"><i></i> Colour coded by story type</span></div><div id="story-grid" class="story-grid"></div></section><section class="closing"><span class="eyebrow">FROM IDEA TO AUDIENCE</span><h2>Your story.<br>Your stage.</h2><div><p>Build with intention. Present with confidence.<br>Beautiful, interactive stories, ready for the web.</p><button data-action="create" class="button primary">Create your first story</button><span class="small-label">Start with a free draft. Publish with Studio.</span></div></section>` : `<section class="my-stories"><div class="eyebrow">YOUR CREATIVE SPACE</div><div class="page-title"><h1>My stories<span class="title-dot">.</span></h1><button data-action="create" class="button primary">${icons.plus} New story</button></div><p>From a first thought to a finished presentation.</p><div id="my-content"></div></section>`}</main><footer><a class="footer-brand" href="/">Digital Stories <span>/ emgrafica</span></a><p>A little structure. A lot of possibility.</p><a href="mailto:studio@emgrafica.com">Let’s talk</a><span>© ${new Date().getFullYear()} emgrafica</span></footer>`;
+    `${header()}<main id="main">${state.page === "library" ? `<section class="hero"><div><div class="eyebrow"><span class="red-rule"></span>A LIBRARY OF POSSIBILITIES</div><h1>Stories worth telling<span class="title-dot">.</span></h1></div><div class="hero-aside"><span class="edition">A new chapter in digital storytelling</span><p>Find your narrative. Make it your own.<br>Turn a presentation into an experience.</p><button class="demo-link" data-action="demo"><span class="play-circle">${icons.play}</span> Take the live demo <span class="small-label">No sign-up needed</span></button></div></section><section aria-label="Story library" class="library"><div class="library-heading"><h2>The story library <span>${state.stories.length.toString().padStart(2, "0")}</span></h2><p>A starting point for your next great story.</p></div><div class="type-filters" aria-label="Story types"></div><div class="tools"><label class="search">${icons.search}<input id="search" type="search" placeholder="Find a story, idea, or keyword…" aria-label="Filter by keyword"></label><div class="select-wrap"><select id="category" aria-label="Filter by category"><option value="">All categories</option>${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></div><div class="select-wrap sort"><select id="sort" aria-label="Sort stories"><option value="featured">Featured first</option><option value="az">Title: A–Z</option><option value="short">Shortest first</option></select></div><div class="view-toggle" aria-label="Display style"><button data-view="grid" class="icon-button" aria-label="Grid view">${icons.grid}</button><button data-view="list" class="icon-button" aria-label="List view">${icons.list}</button></div></div><div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><button id="clear" class="text-button" hidden>Clear filters</button><span class="colour-note"><i></i> Colour coded by story type</span></div><div id="story-grid" class="story-grid"></div></section><section class="closing"><span class="eyebrow">FROM IDEA TO AUDIENCE</span><h2>Your story.<br>Your stage.</h2><div><p>Build with intention. Present with confidence.<br>Beautiful, interactive stories, ready for the web.</p><button data-action="create" class="button primary">Create your first story</button><span class="small-label">Start with a free draft. Publish with Studio.</span></div></section>` : `<section class="my-stories"><div class="eyebrow">YOUR CREATIVE SPACE</div><div class="page-title"><h1>My stories<span class="title-dot">.</span></h1><button data-action="create" class="button primary">${icons.plus} New story</button></div><p>From a first thought to a finished presentation.</p><div id="my-content"></div></section>`}</main><footer><a class="footer-brand" href="/">POLYGRAPHIC <span>/ emgrafica</span></a><p>A little structure. A lot of possibility.</p><a href="mailto:studio@emgrafica.com">Let’s talk</a><span>© ${new Date().getFullYear()} emgrafica</span></footer>`;
   $("#app")
     .querySelectorAll("[data-page]")
     .forEach((b) => (b.onclick = () => navigate(b.dataset.page)));
@@ -397,7 +397,7 @@ function showDemo(templateId) {
       : null;
   const presentationURL = `/present.html?demo=1${story ? `&template=${encodeURIComponent(story.id)}` : ""}`;
   modal(
-    `<div class="modal-eyebrow">THE PUBLIC DEMO / DIGITAL STORIES</div><div class="modal-title"><h2>${story ? esc(story.title) : "A story, in motion."}</h2><a class="button" href="${presentationURL}" target="_blank" rel="noopener">Open presentation</a></div><iframe title="Live Digital Stories presentation demo" src="${presentationURL}&embed=1" allow="fullscreen" class="demo-frame"></iframe><p class="muted">Click the slides, then use your arrow keys. Esc opens the overview. ${PREVIEW_ONLY ? "This is a read-only preview. Accounts, editing, and payments are disabled." : "Your own story starts with a template."}</p>${PREVIEW_ONLY ? "" : '<button data-action="create" class="button primary">Make it your own</button>'}`,
+    `<div class="modal-eyebrow">THE PUBLIC DEMO / POLYGRAPHIC</div><div class="modal-title"><h2>${story ? esc(story.title) : "A story, in motion."}</h2><a class="button" href="${presentationURL}" target="_blank" rel="noopener">Open presentation</a></div><iframe title="Live POLYGRAPHIC presentation demo" src="${presentationURL}&embed=1" allow="fullscreen" class="demo-frame"></iframe><p class="muted">Click the slides, then use your arrow keys. Esc opens the overview. ${PREVIEW_ONLY ? "This is a read-only preview. Accounts, editing, and payments are disabled." : "Your own story starts with a template."}</p>${PREVIEW_ONLY ? "" : '<button data-action="create" class="button primary">Make it your own</button>'}`,
     true,
   );
   wireActions($("#modal"));
@@ -422,7 +422,7 @@ function storyDetail(id) {
 function showHow() {
   if (HOSTED_TEST) {
     modal(
-      '<div class="modal-eyebrow">FROM IDEA TO AUDIENCE</div><h2>Make the story yours.</h2><div class="steps"><article><span>Choose your starting point</span><p>Use a library template or create a blank story.</p></article><article><span>Edit and save</span><p>Add slides, change the text and colour type, and write speaker notes. Save changes to keep your draft online. Sign in with ChatGPT to access your stories across devices.</p></article><article><span>Launch your presentation</span><p>Launch a full reveal.js presentation, download an independent project, or choose Publish public link to share with others. Everything is free during testing.</p></article></div><button data-action="create" class="button primary">Create a story</button>',
+      '<div class="modal-eyebrow">FROM IDEA TO AUDIENCE</div><h2>Make the story yours.</h2><div class="steps"><article><span>Choose your starting point</span><p>Use a library template or create a blank story.</p></article><article><span>Edit and save</span><p>Add slides, change the text and colour type, and write speaker notes. Save changes to keep your draft online. Sign in with email to access your stories across devices.</p></article><article><span>Launch your presentation</span><p>Launch a full reveal.js presentation, download an independent project, or choose Publish public link to share with others. Everything is free during testing.</p></article></div><button data-action="create" class="button primary">Create a story</button>',
     );
     wireActions($("#modal"));
     return;
@@ -435,7 +435,7 @@ function showHow() {
 function showMembership() {
   if (HOSTED_TEST) {
     modal(
-      '<div class="modal-eyebrow">TEST ACCESS</div><h2>Create. Save. Present.</h2><p class="muted">Story creation, editing, full presentations and project downloads are free while we test. Stripe is disabled.</p><p>Sign in with ChatGPT to sync your private stories across browsers and devices. You can also try editing in a browser workspace without signing in. The library and demo remain public.</p><button class="button primary" data-action="create">Create a story</button>',
+      '<div class="modal-eyebrow">TEST ACCESS</div><h2>Create. Save. Present.</h2><p class="muted">Story creation, editing, full presentations and project downloads are free while we test. Stripe is disabled.</p><p>Sign in with email to sync your private stories across browsers and devices. You can also try editing in a browser workspace without signing in. The library and demo remain public.</p><button class="button primary" data-action="create">Create a story</button>',
     );
     wireActions($("#modal"));
     return;
@@ -480,12 +480,13 @@ function showAuth(
   after = () => {
     shell();
   },
+  link = false,
 ) {
   modal(
-    `<div class="modal-eyebrow">YOUR STORY STARTS HERE</div><h2>${mode === "signup" ? "A space for your stories." : "Welcome back."}</h2><p class="muted">${mode === "signup" ? "Create a free account to build and save your stories." : "Sign in to pick up where you left off."}</p><form id="auth-form"><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@yourstudio.com" required maxlength="254"></label><label>Password<input name="password" type="password" autocomplete="${mode === "signup" ? "new-password" : "current-password"}" placeholder="At least 12 characters" minlength="12" maxlength="128" required></label><p class="form-error" role="alert"></p><button class="button primary" type="submit">${mode === "signup" ? "Create free account" : "Sign in"}</button></form><p class="auth-switch">${mode === "signup" ? "Already have an account?" : "New to Digital Stories?"} <button id="switch-auth" class="text-button">${mode === "signup" ? "Sign in" : "Create an account"}</button></p><p class="small-label">Your email and stories are stored privately for this service. Contact studio@emgrafica.com for account support.</p>`,
+    `<div class="modal-eyebrow">YOUR STORY STARTS HERE</div><h2>${mode === "signup" ? "A space for your stories." : "Welcome back."}</h2><p class="muted">${mode === "signup" ? "Create a free account to build and save your stories." : "Sign in with email to pick up where you left off. No ChatGPT account needed."}</p><form id="auth-form"><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@yourstudio.com" required maxlength="254"></label><label>Password<input name="password" type="password" autocomplete="${mode === "signup" ? "new-password" : "current-password"}" placeholder="At least 12 characters" minlength="12" maxlength="128" required></label><p class="form-error" role="alert"></p><button class="button primary" type="submit">${mode === "signup" ? "Create free account" : "Sign in"}</button></form><p class="auth-switch">${mode === "signup" ? "Already have an account?" : "New to POLYGRAPHIC?"} <button id="switch-auth" class="text-button">${mode === "signup" ? "Sign in" : "Create an account"}</button></p><p class="small-label">Your email and stories are stored privately for this service. Password recovery by email is not enabled during testing. Keep your password safe. Contact studio@emgrafica.com for account support.</p>`,
   );
   $("#switch-auth").onclick = () =>
-    showAuth(mode === "signup" ? "login" : "signup", after);
+    showAuth(mode === "signup" ? "login" : "signup", after, link);
   $("#auth-form").onsubmit = async (e) => {
     e.preventDefault();
     const form = e.currentTarget,
@@ -494,9 +495,12 @@ function showAuth(
     try {
       const data = await api(`/api/auth/${mode}`, {
         method: "POST",
-        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        body: JSON.stringify({
+          ...Object.fromEntries(new FormData(form)),
+          ...(link ? { link: true } : {}),
+        }),
       });
-      state.user = data.user;
+      state.user = HOSTED_TEST ? (await api("/api/me")).user : data.user;
       closeModal();
       shell();
       after();
@@ -511,16 +515,32 @@ function showAuth(
 }
 function showAccount() {
   if (HOSTED_TEST) {
+    if (!state.user?.account) return showAuth("login");
+    const emailAccount = state.user.provider === "email";
     modal(
-      state.user?.account
-        ? `<div class="modal-eyebrow">YOUR ACCOUNT</div><h2>Your stories travel with you.</h2><p class="muted">${esc(state.user.name)}</p><p>${esc(state.user.email)}</p><p>Sign in with the same ChatGPT account on another browser or device to access your saved stories. Your drafts stay private unless you publish a public link.</p><div class="button-row"><button id="open-workspace" class="button primary">My stories</button><a class="button" href="/signout-with-chatgpt?return_to=%2F%3Fview%3Dmine" target="_top">Sign out</a></div><p class="small-label">All story tools are free during testing. Stripe is disabled.</p>`
-        : `<div class="modal-eyebrow">YOUR ACCOUNT</div><h2>Your stories, everywhere.</h2><p class="muted">Sign in with ChatGPT to save to your account and access your stories across browsers and devices.</p><p>Existing drafts in this browser will be linked to your account when you sign in. The library and demo stay public.</p><div class="button-row">${accountSignInLink()}<button id="open-workspace" class="button">Continue in this browser</button></div><p class="small-label">No payment is required. Stripe remains disabled.</p>`,
+      `<div class="modal-eyebrow">YOUR POLYGRAPHIC ACCOUNT</div><h2>Your stories travel with you.</h2><p>${esc(state.user.email)}</p><p>Sign in on another device to access your saved stories. Drafts stay private unless you publish a public link.</p><div class="button-row"><button id="open-workspace" class="button primary">My stories</button>${emailAccount ? "" : '<button id="add-email" class="button">Add email sign-in</button>'}<button id="email-signout" class="button">Sign out</button></div><p class="small-label">All story tools are free during testing. Stripe is disabled.</p>`,
     );
     $("#open-workspace").onclick = () => {
       closeModal();
       navigate("mine");
     };
-    wireActions($("#modal"));
+    if ($("#add-email"))
+      $("#add-email").onclick = () => showAuth("signup", undefined, true);
+    $("#email-signout").onclick = async () => {
+      try {
+        await api("/api/auth/logout", { method: "POST" });
+        if (!emailAccount) {
+          location.href = "/signout-with-chatgpt?return_to=%2F%3Fview%3Dmine";
+          return;
+        }
+        state.user = (await api("/api/me")).user;
+        closeModal();
+        shell();
+        toast("You’ve signed out.");
+      } catch (e) {
+        toast(e.message);
+      }
+    };
     return;
   }
   if (!state.user) return showAuth();

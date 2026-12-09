@@ -1,5 +1,5 @@
 {
-  "name": "emgrafica-storytelling",
+  "name": "polygraphic",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -17,6 +17,7 @@
     "format": "prettier --write ."
   },
   "dependencies": {
+    "@noble/hashes": "^2.5.0",
     "fflate": "^0.8.2",
     "reveal.js": "^5.2.1",
     "stripe": "^20.0.0"
