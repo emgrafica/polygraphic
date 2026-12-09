@@ -20,6 +20,6 @@ Tested on the live https://polygraphic.app deployment on 9 December 2026 using a
 | Launch presentation      | Saved heading and body render in the reveal.js player.                        |
 | Navigate slides          | Advances from 1 / 2 to 2 / 2.                                                 |
 
-The test found that a verification/reset URL changing only the fragment of an already-open library tab did not open the email form. The hash-change handler now processes these links using the existing initialization and fragment-clearing flow. New-tab email navigation already passed. The same-tab path is rechecked after publication.
+The test found that a verification/reset URL changing only the fragment of an already-open library tab did not open the email form. The hash-change handler now processes these links using the existing initialization and fragment-clearing flow. New-tab email navigation already passed. After publication, both verification and reset forms opened correctly in the existing tab, and the bearer fragments were cleared. Reusing the already-consumed links was rejected.
 
-The test story remains private and was never published. Stripe remains disabled; public access and billing configuration are checked again after the fix.
+The test story remains private and was never published. Final anonymous checks passed: the homepage, library and demo returned 200; private story listing returned 401; billing checkout returned 403 with “Stripe is disabled during testing.” Email readiness was true and billing readiness false. After sign-out, reopening the private presentation displayed “Story not found.” The synthetic customer was signed out at the end of testing.
