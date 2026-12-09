@@ -4,6 +4,7 @@
 
 - Established POLYGRAPHIC at polygraphic.app and moved the complete product/history to emgrafica/polygraphic.
 - Built the public, filterable story library with 12 starter templates, animated expansion/reflow, consistent story-type colours and 24px corners.
+- Replaced custom FLIP transitions with the reference’s Muuri 0.9.5 engine: persistent 300px tiles, synchronous gap filling, matching layout/fade timing, stationary expanded controls, live reduced-motion handling and wrapping previous/next navigation.
 - Corrected continuous window resizing: retain card elements and the current layout until a 150ms pause, then animate from visible positions over 1100ms without repeatedly rebuilding the library or fading open-story controls.
 - Modernised presentation playback and standalone exports with reveal.js 5.
 - Added durable private drafts, editing/reordering, notes, presentation launches and explicit public links.
