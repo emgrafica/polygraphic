@@ -1,6 +1,7 @@
 import { stories } from "../src/content.js";
 import { validateStory, slideMarkup, escape } from "../shared/story.js";
 import { zipSync, strToU8 } from "fflate";
+import { accountIdentity } from "./identity.js";
 
 const cookieName = "story_workspace";
 const year = 365 * 24 * 60 * 60;
@@ -75,6 +76,7 @@ export function createService(projectAssets = {}) {
           billingReady: false,
           testing: true,
           browserWorkspace: true,
+          accounts: true,
         });
       if (path === "/api/library" && method === "GET")
         return json({
@@ -104,16 +106,63 @@ export function createService(projectAssets = {}) {
         .map((s) => s.trim())
         .find((s) => s.startsWith(`${cookieName}=`))
         ?.slice(cookieName.length + 1);
-      let workspace =
+      const account = accountIdentity(request);
+      const browserWorkspace =
         token && /^[a-f0-9]{64}$/.test(token)
           ? await env.DB.prepare(
-              "SELECT id FROM story_workspaces WHERE token_hash=?",
+              "SELECT id,account_id FROM story_workspaces WHERE token_hash=?",
             )
               .bind(await hash(token))
               .first()
           : null;
+      const findAccountWorkspace = () =>
+        env.DB.prepare(
+          "SELECT id FROM story_workspaces WHERE account_id=? ORDER BY created,id LIMIT 1",
+        )
+          .bind(account.id)
+          .first();
+      let workspace = account
+        ? await findAccountWorkspace()
+        : browserWorkspace && browserWorkspace.account_id === null
+          ? browserWorkspace
+          : null;
       if (path === "/api/me" && method === "GET") {
         const headers = {};
+        if (account) {
+          let linkedDrafts = 0;
+          if (browserWorkspace && browserWorkspace.account_id === null) {
+            const count = await env.DB.prepare(
+              "SELECT COUNT(*) AS count FROM story_drafts WHERE workspace_id=?",
+            )
+              .bind(browserWorkspace.id)
+              .first();
+            const claimed = await env.DB.prepare(
+              "UPDATE story_workspaces SET account_id=? WHERE id=? AND account_id IS NULL",
+            )
+              .bind(account.id, browserWorkspace.id)
+              .run();
+            if (claimed.meta.changes) linkedDrafts = count.count;
+          }
+          workspace = await findAccountWorkspace();
+          if (!workspace) {
+            const id = crypto.randomUUID();
+            await env.DB.prepare(
+              "INSERT INTO story_workspaces(id,token_hash,created,account_id) VALUES(?,?,?,?)",
+            )
+              .bind(
+                id,
+                `account:${crypto.randomUUID()}`,
+                Date.now(),
+                account.id,
+              )
+              .run();
+            workspace = await findAccountWorkspace();
+          }
+          return json({
+            user: { ...account, account: true, plan: "test", testing: true },
+            linkedDrafts,
+          });
+        }
         if (!workspace) {
           const ip = request.headers.get("CF-Connecting-IP") || "local";
           const now = Date.now();
@@ -146,6 +195,7 @@ export function createService(projectAssets = {}) {
               name: "Your browser workspace",
               plan: "test",
               testing: true,
+              account: false,
             },
           },
           200,
@@ -154,11 +204,15 @@ export function createService(projectAssets = {}) {
       }
       if (!workspace)
         fail(401, "Open the library in this browser to access your workspace.");
+      const scope = account
+        ? "workspace_id IN (SELECT id FROM story_workspaces WHERE account_id=?)"
+        : "workspace_id IN (SELECT id FROM story_workspaces WHERE id=? AND account_id IS NULL)";
+      const scopeKey = account?.id || workspace.id;
       if (path === "/api/stories" && method === "GET") {
         const rows = await env.DB.prepare(
-          "SELECT * FROM story_drafts WHERE workspace_id=? ORDER BY updated DESC",
+          `SELECT * FROM story_drafts WHERE ${scope} ORDER BY updated DESC`,
         )
-          .bind(workspace.id)
+          .bind(scopeKey)
           .all();
         return json({
           stories: rows.results.map((row) => ({
@@ -175,9 +229,9 @@ export function createService(projectAssets = {}) {
           template = stories.find((s) => s.id === input?.templateId),
           content = validateStory(template || input);
         const count = await env.DB.prepare(
-          "SELECT COUNT(*) AS count FROM story_drafts WHERE workspace_id=?",
+          `SELECT COUNT(*) AS count FROM story_drafts WHERE ${scope}`,
         )
-          .bind(workspace.id)
+          .bind(scopeKey)
           .first();
         if (count.count >= 100)
           fail(
@@ -186,11 +240,22 @@ export function createService(projectAssets = {}) {
           );
         const id = crypto.randomUUID(),
           updated = Date.now();
-        await env.DB.prepare(
-          "INSERT INTO story_drafts(id,workspace_id,content,published,revision,updated) VALUES(?,?,?,0,1,?)",
+        const inserted = await env.DB.prepare(
+          `INSERT INTO story_drafts(id,workspace_id,content,published,revision,updated) SELECT ?,id,?,0,1,? FROM story_workspaces WHERE id=? AND ${account ? "account_id=?" : "account_id IS NULL"}`,
         )
-          .bind(id, workspace.id, JSON.stringify(content), updated)
+          .bind(
+            id,
+            JSON.stringify(content),
+            updated,
+            workspace.id,
+            ...(account ? [account.id] : []),
+          )
           .run();
+        if (!inserted.meta.changes)
+          fail(
+            401,
+            "Your workspace changed. Reload the library before creating a story.",
+          );
         return json(
           { ...content, id, published: false, revision: 1, updated },
           201,
@@ -201,9 +266,9 @@ export function createService(projectAssets = {}) {
       );
       if (match) {
         const row = await env.DB.prepare(
-          "SELECT * FROM story_drafts WHERE id=? AND workspace_id=?",
+          `SELECT * FROM story_drafts WHERE id=? AND ${scope}`,
         )
-          .bind(match[2], workspace.id)
+          .bind(match[2], scopeKey)
           .first();
         if (!row) fail(404, "Story not found.");
         const content = JSON.parse(row.content),
@@ -225,13 +290,13 @@ export function createService(projectAssets = {}) {
           if (!Number.isInteger(input.revision))
             fail(400, "Reload the latest version of this story before saving.");
           const result = await env.DB.prepare(
-            "UPDATE story_drafts SET content=?,revision=revision+1,updated=? WHERE id=? AND workspace_id=? AND revision=?",
+            `UPDATE story_drafts SET content=?,revision=revision+1,updated=? WHERE id=? AND ${scope} AND revision=?`,
           )
             .bind(
               JSON.stringify(next),
               Date.now(),
               row.id,
-              workspace.id,
+              scopeKey,
               input.revision,
             )
             .run();
@@ -249,17 +314,17 @@ export function createService(projectAssets = {}) {
         }
         if (!action && method === "DELETE") {
           await env.DB.prepare(
-            "DELETE FROM story_drafts WHERE id=? AND workspace_id=?",
+            `DELETE FROM story_drafts WHERE id=? AND ${scope}`,
           )
-            .bind(row.id, workspace.id)
+            .bind(row.id, scopeKey)
             .run();
           return json({ ok: true });
         }
         if (action === "publish" && method === "POST") {
           await env.DB.prepare(
-            "UPDATE story_drafts SET published=1 WHERE id=? AND workspace_id=?",
+            `UPDATE story_drafts SET published=1 WHERE id=? AND ${scope}`,
           )
-            .bind(row.id, workspace.id)
+            .bind(row.id, scopeKey)
             .run();
           return json({ url: `${url.origin}/present.html?share=${row.id}` });
         }

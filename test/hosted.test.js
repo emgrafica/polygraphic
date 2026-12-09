@@ -4,6 +4,7 @@ import { DatabaseSync } from "node:sqlite";
 import { readFile, readdir } from "node:fs/promises";
 import { unzipSync, strFromU8 } from "fflate";
 import { createService } from "../worker/service.js";
+import { accountIdentity } from "../worker/identity.js";
 
 export function d1Adapter(db) {
   return {
@@ -230,5 +231,272 @@ test("hosted drafts are durable, browser-private, editable and free during testi
       );
       assert.equal((await call(`/api/public/${id}`)).status, 404);
     },
+  );
+});
+
+test("accounts sync across devices and safely claim existing browser drafts", async (t) => {
+  const db = new DatabaseSync(":memory:");
+  t.after(() => db.close());
+  for (const name of (
+    await readdir(new URL("../drizzle/", import.meta.url))
+  ).sort())
+    db.exec(
+      await readFile(new URL(`../drizzle/${name}`, import.meta.url), "utf8"),
+    );
+  const env = { DB: d1Adapter(db) };
+  let handler = createService();
+  const call = (
+    path,
+    { method = "GET", cookie, body, account, headers = {} } = {},
+  ) =>
+    handler(
+      new Request(`https://stories.example${path}`, {
+        method,
+        headers: {
+          ...(cookie ? { Cookie: cookie } : {}),
+          ...(account
+            ? {
+                "oai-authenticated-user-id": account,
+                "oai-authenticated-user-email": `${account}@example.test`,
+                "oai-authenticated-user-full-name": "Studio%20Owner",
+                "oai-authenticated-user-full-name-encoding":
+                  "percent-encoded-utf-8",
+              }
+            : {}),
+          ...(!["GET", "HEAD"].includes(method)
+            ? {
+                Origin: "https://stories.example",
+                "Content-Type": "application/json",
+              }
+            : {}),
+          ...headers,
+        },
+        ...(body !== undefined ? { body: JSON.stringify(body) } : {}),
+      }),
+      env,
+    );
+  const guestA = await call("/api/me"),
+    guestB = await call("/api/me");
+  const cookieA = guestA.headers.get("set-cookie").split(";")[0],
+    cookieB = guestB.headers.get("set-cookie").split(";")[0];
+  const library = await (await call("/api/library")).json();
+  const draftA = await (
+    await call("/api/stories", {
+      method: "POST",
+      cookie: cookieA,
+      body: { templateId: library.stories[0].id },
+    })
+  ).json();
+  const draftB = await (
+    await call("/api/stories", {
+      method: "POST",
+      cookie: cookieB,
+      body: { templateId: library.stories[1].id },
+    })
+  ).json();
+  await call(`/api/stories/${draftA.id}/publish`, {
+    method: "POST",
+    cookie: cookieA,
+  });
+
+  await t.test(
+    "signing in links existing drafts without changing story IDs or public links",
+    async () => {
+      const me = await (
+        await call("/api/me", { cookie: cookieA, account: "account-a" })
+      ).json();
+      assert.equal(me.user.account, true);
+      assert.equal(me.user.email, "account-a@example.test");
+      assert.equal(me.user.name, "Studio Owner");
+      assert.equal(me.linkedDrafts, 1);
+      assert.equal((await call(`/api/public/${draftA.id}`)).status, 200);
+      const again = await (
+        await call("/api/me", { cookie: cookieA, account: "account-a" })
+      ).json();
+      assert.equal(again.linkedDrafts, 0);
+    },
+  );
+  await t.test(
+    "the same account can open, edit and present a draft without the original browser cookie",
+    async () => {
+      handler = createService();
+      assert.equal(
+        (await call("/api/me", { account: "account-a" })).status,
+        200,
+      );
+      const list = await (
+        await call("/api/stories", { account: "account-a" })
+      ).json();
+      assert.equal(list.stories.length, 1);
+      assert.equal(list.stories[0].id, draftA.id);
+      const update = { ...list.stories[0], title: "Edited on another device" };
+      assert.equal(
+        (
+          await call(`/api/stories/${draftA.id}`, {
+            method: "PUT",
+            account: "account-a",
+            body: update,
+          })
+        ).status,
+        200,
+      );
+      const original = await (
+        await call(`/api/stories/${draftA.id}`, {
+          cookie: cookieA,
+          account: "account-a",
+        })
+      ).json();
+      assert.equal(original.title, "Edited on another device");
+      assert.equal(
+        (await call(`/api/preview/${draftA.id}`, { account: "account-a" }))
+          .status,
+        200,
+      );
+      assert.equal(
+        (
+          await call(`/api/stories/${draftA.id}`, {
+            method: "PUT",
+            account: "account-a",
+            body: update,
+          })
+        ).status,
+        409,
+      );
+    },
+  );
+  await t.test(
+    "other accounts cannot read, change, export or claim a signed-in user’s stories",
+    async () => {
+      await call("/api/me", { cookie: cookieB, account: "account-b" });
+      await call("/api/me", { cookie: cookieA, account: "account-b" });
+      const list = await (
+        await call("/api/stories", { account: "account-b" })
+      ).json();
+      assert.deepEqual(
+        list.stories.map((s) => s.id),
+        [draftB.id],
+      );
+      for (const [path, method] of [
+        [`/api/stories/${draftA.id}`, "GET"],
+        [`/api/stories/${draftA.id}`, "PUT"],
+        [`/api/stories/${draftA.id}`, "DELETE"],
+        [`/api/stories/${draftA.id}/publish`, "POST"],
+        [`/api/stories/${draftA.id}/download`, "GET"],
+        [`/api/preview/${draftA.id}`, "GET"],
+      ])
+        assert.equal(
+          (
+            await call(path, {
+              method,
+              account: "account-b",
+              cookie: cookieA,
+              body: ["PUT", "POST"].includes(method) ? draftA : undefined,
+            })
+          ).status,
+          404,
+        );
+    },
+  );
+  await t.test(
+    "signing out revokes the old browser key’s access to claimed account drafts",
+    async () => {
+      assert.equal(
+        (await call(`/api/stories/${draftA.id}`, { cookie: cookieA })).status,
+        401,
+      );
+      assert.equal(
+        (
+          await call("/api/stories", {
+            method: "POST",
+            cookie: cookieA,
+            body: draftA,
+          })
+        ).status,
+        401,
+      );
+      const guest = await call("/api/me", { cookie: cookieA });
+      const data = await guest.json();
+      assert.equal(data.user.account, false);
+      const newCookie = guest.headers.get("set-cookie").split(";")[0];
+      assert.notEqual(newCookie, cookieA);
+      assert.equal(
+        (await (await call("/api/stories", { cookie: newCookie })).json())
+          .stories.length,
+        0,
+      );
+    },
+  );
+  await t.test(
+    "a second browser’s existing drafts merge into the same account without duplication",
+    async () => {
+      const guest = await call("/api/me"),
+        cookieC = guest.headers.get("set-cookie").split(";")[0];
+      const draftC = await (
+        await call("/api/stories", {
+          method: "POST",
+          cookie: cookieC,
+          body: { templateId: library.stories[2].id },
+        })
+      ).json();
+      const linked = await (
+        await call("/api/me", { account: "account-a", cookie: cookieC })
+      ).json();
+      assert.equal(linked.linkedDrafts, 1);
+      await call("/api/me", { account: "account-a", cookie: cookieC });
+      const list = await (
+        await call("/api/stories", { account: "account-a" })
+      ).json();
+      assert.equal(list.stories.length, 2);
+      assert.ok(list.stories.some((s) => s.id === draftA.id));
+      assert.ok(list.stories.some((s) => s.id === draftC.id));
+    },
+  );
+  await t.test(
+    "public content remains anonymous and account sign-in never enables billing",
+    async () => {
+      assert.equal((await call("/api/demo")).status, 200);
+      assert.equal((await call("/api/library")).status, 200);
+      assert.equal(
+        (await (await call("/api/config")).json()).billingReady,
+        false,
+      );
+      assert.equal(
+        (
+          await call("/api/billing/checkout", {
+            method: "POST",
+            account: "account-a",
+          })
+        ).status,
+        403,
+      );
+      assert.equal(
+        (
+          await call(`/api/stories/${draftA.id}`, {
+            headers: { "oai-authenticated-user-id": "account-a" },
+          })
+        ).status,
+        401,
+      );
+    },
+  );
+});
+
+test("optional display names are decoded safely and do not determine identity", () => {
+  const request = new Request("https://stories.example/api/me", {
+    headers: {
+      "oai-authenticated-user-id": "stable-id",
+      "oai-authenticated-user-email": "owner@example.test",
+      "oai-authenticated-user-full-name": "%invalid",
+      "oai-authenticated-user-full-name-encoding": "percent-encoded-utf-8",
+    },
+  });
+  assert.deepEqual(accountIdentity(request), {
+    id: "stable-id",
+    email: "owner@example.test",
+    name: "owner@example.test",
+  });
+  assert.equal(
+    accountIdentity(new Request("https://stories.example/?account=stable-id")),
+    null,
   );
 });

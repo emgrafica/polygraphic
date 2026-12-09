@@ -38,3 +38,9 @@ The public read-only preview has been upgraded to a Worker and durable D1 storag
 Draft revisions prevent stale edits from overwriting newer saves. The editor retains edits typed during an in-flight save, and its slide editing bindings are refreshed after saving. Tests verify persistence across service instances, ownership checks on every draft route, same-origin writes, exports and unpaid launching. Browser testing covers creation, save/edit/save, slide reordering, reload, presentation launching and return to editing.
 
 This test mode uses a browser-held workspace key rather than cross-device accounts. Clearing site cookies loses access to that workspace. This limitation appears in the workspace UI; downloaded projects remain independent backups.
+
+## Cross-device accounts
+
+The hosted service now uses Sites-managed ChatGPT sign-in, while retaining public library and demo access. Account ownership is attached to existing workspace records through appended schema migrations. Linking is conditional on an unclaimed workspace and proof of its browser key, so another account cannot take an already claimed workspace. All account reads and writes authorize against the platform-verified stable user ID.
+
+No stories are copied during linking: IDs, revisions and public links are preserved. Multiple browser workspaces can belong to one account and are queried together. Anonymous queries exclude claimed workspaces, including in the SQL used for writes, so a stale browser key does not retain access after sign-out. Tests cover new browser access, editing, launching, account separation, repeated linking, merging an additional browser’s drafts, sign-out privacy, and continued anonymous library/demo access. Billing remains disabled.

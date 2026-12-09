@@ -95,7 +95,15 @@ window.addEventListener("beforeunload", (event) => {
 });
 
 function header() {
-  return `<header class="header"><a class="wordmark" href="/" aria-label="Digital Stories home"><span class="brand-symbol">d<span>s</span></span><span>Digital Stories<small>by emgrafica</small></span></a><nav aria-label="Main navigation"><button data-page="library" class="nav-link ${state.page === "library" ? "active" : ""}">Library</button><button data-action="how" class="nav-link">How it works</button><button data-action="membership" class="nav-link">Membership</button><button data-page="mine" class="nav-link ${state.page === "mine" ? "active" : ""}">My stories</button></nav><button data-action="create" class="button primary">${icons.plus} Create a story</button><button data-action="account" class="account-button" aria-label="${state.user ? "Your account" : "Sign in"}"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></button></header>`;
+  return `<header class="header"><a class="wordmark" href="/" aria-label="Digital Stories home"><span class="brand-symbol">d<span>s</span></span><span>Digital Stories<small>by emgrafica</small></span></a><nav aria-label="Main navigation"><button data-page="library" class="nav-link ${state.page === "library" ? "active" : ""}">Library</button><button data-action="how" class="nav-link">How it works</button><button data-action="membership" class="nav-link">Membership</button><button data-page="mine" class="nav-link ${state.page === "mine" ? "active" : ""}">My stories</button></nav>${HOSTED_TEST && !state.user?.account ? accountSignInLink("Sign in").replace("button primary", "header-signin") : ""}<button data-action="create" class="button primary">${icons.plus} Create a story</button><button data-action="account" class="account-button" aria-label="${state.user ? "Your account" : "Sign in"}"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></button></header>`;
+}
+function accountSignInLink(label = "Continue with ChatGPT") {
+  return `<a class="button primary" href="/signin-with-chatgpt?return_to=${encodeURIComponent("/?view=mine")}" target="_top">${label}</a>`;
+}
+function accountStatus() {
+  if (state.user?.account)
+    return `<section class="account-sync" aria-label="Account sync"><div><strong>Your stories, on every device.</strong><p>Signed in as ${esc(state.user.email)}. Your saved stories are available wherever you sign in.</p></div><button class="button" data-action="account">Your account</button></section>`;
+  return `<section class="account-sync" aria-label="Account sync"><div><strong>Take your stories with you.</strong><p>Sign in to link this browser’s drafts to your account and access them on any device.</p></div>${accountSignInLink()}</section>`;
 }
 function shell() {
   $("#app").innerHTML =
@@ -112,10 +120,18 @@ function shell() {
     const membership = document.querySelector('nav [data-action="membership"]');
     if (membership) membership.textContent = "Test access";
     const workspace = document.querySelector(".account-button");
-    if (workspace) workspace.setAttribute("aria-label", "Your workspace");
-    if (state.page === "mine")
-      document.querySelector(".my-stories>p").textContent =
-        "Saved online, private to this browser. Download a project to keep an independent copy.";
+    if (workspace)
+      workspace.setAttribute(
+        "aria-label",
+        state.user?.account ? "Your account" : "Sign in to sync",
+      );
+    if (state.page === "mine") {
+      document.querySelector(".my-stories>p").textContent = state.user?.account
+        ? "Saved to your account. Pick up your stories on any browser or device."
+        : "Saved online in this browser’s workspace. Sign in to sync your stories across devices.";
+      $("#my-content").insertAdjacentHTML("beforebegin", accountStatus());
+      wireActions($(".account-sync"));
+    }
   }
   if (PREVIEW_ONLY) {
     document
@@ -406,7 +422,7 @@ function storyDetail(id) {
 function showHow() {
   if (HOSTED_TEST) {
     modal(
-      '<div class="modal-eyebrow">FROM IDEA TO AUDIENCE</div><h2>Make the story yours.</h2><div class="steps"><article><span>Choose your starting point</span><p>Use a library template or create a blank story.</p></article><article><span>Edit and save</span><p>Add slides, change the text and colour type, and write speaker notes. Save changes to keep your draft online in this browser’s private workspace.</p></article><article><span>Launch your presentation</span><p>Launch a full reveal.js presentation, download an independent project, or choose Publish public link to share with others. Everything is free during testing.</p></article></div><button data-action="create" class="button primary">Create a story</button>',
+      '<div class="modal-eyebrow">FROM IDEA TO AUDIENCE</div><h2>Make the story yours.</h2><div class="steps"><article><span>Choose your starting point</span><p>Use a library template or create a blank story.</p></article><article><span>Edit and save</span><p>Add slides, change the text and colour type, and write speaker notes. Save changes to keep your draft online. Sign in with ChatGPT to access your stories across devices.</p></article><article><span>Launch your presentation</span><p>Launch a full reveal.js presentation, download an independent project, or choose Publish public link to share with others. Everything is free during testing.</p></article></div><button data-action="create" class="button primary">Create a story</button>',
     );
     wireActions($("#modal"));
     return;
@@ -419,7 +435,7 @@ function showHow() {
 function showMembership() {
   if (HOSTED_TEST) {
     modal(
-      '<div class="modal-eyebrow">TEST ACCESS</div><h2>Create. Save. Present.</h2><p class="muted">Story creation, editing, full presentations and project downloads are free while we test. Stripe is disabled.</p><p>Your drafts are saved online and private to this browser. This browser keeps the workspace key; clearing site cookies or using a different browser opens a different workspace. Download projects to keep independent copies.</p><button class="button primary" data-action="create">Create a story</button>',
+      '<div class="modal-eyebrow">TEST ACCESS</div><h2>Create. Save. Present.</h2><p class="muted">Story creation, editing, full presentations and project downloads are free while we test. Stripe is disabled.</p><p>Sign in with ChatGPT to sync your private stories across browsers and devices. You can also try editing in a browser workspace without signing in. The library and demo remain public.</p><button class="button primary" data-action="create">Create a story</button>',
     );
     wireActions($("#modal"));
     return;
@@ -496,7 +512,9 @@ function showAuth(
 function showAccount() {
   if (HOSTED_TEST) {
     modal(
-      '<div class="modal-eyebrow">YOUR WORKSPACE</div><h2>A home for your stories.</h2><p class="muted">Drafts are stored online and private to this browser. Return here in the same browser to keep working.</p><p>This browser holds your workspace key. Clearing its site cookies removes access to these drafts. Download your projects to keep independent copies.</p><div class="button-row"><button id="open-workspace" class="button primary">My stories</button><button data-action="create" class="button">Create a story</button></div><p class="small-label">No sign-in or payment is required during testing.</p>',
+      state.user?.account
+        ? `<div class="modal-eyebrow">YOUR ACCOUNT</div><h2>Your stories travel with you.</h2><p class="muted">${esc(state.user.name)}</p><p>${esc(state.user.email)}</p><p>Sign in with the same ChatGPT account on another browser or device to access your saved stories. Your drafts stay private unless you publish a public link.</p><div class="button-row"><button id="open-workspace" class="button primary">My stories</button><a class="button" href="/signout-with-chatgpt?return_to=%2F%3Fview%3Dmine" target="_top">Sign out</a></div><p class="small-label">All story tools are free during testing. Stripe is disabled.</p>`
+        : `<div class="modal-eyebrow">YOUR ACCOUNT</div><h2>Your stories, everywhere.</h2><p class="muted">Sign in with ChatGPT to save to your account and access your stories across browsers and devices.</p><p>Existing drafts in this browser will be linked to your account when you sign in. The library and demo stay public.</p><div class="button-row">${accountSignInLink()}<button id="open-workspace" class="button">Continue in this browser</button></div><p class="small-label">No payment is required. Stripe remains disabled.</p>`,
     );
     $("#open-workspace").onclick = () => {
       closeModal();
@@ -877,6 +895,10 @@ async function init() {
         : null,
     };
     shell();
+    if (HOSTED_TEST && account.linkedDrafts > 0)
+      toast(
+        `${account.linkedDrafts} ${account.linkedDrafts === 1 ? "draft linked" : "drafts linked"} to your account. Your stories now work across devices.`,
+      );
     if (HOSTED_TEST && params.has("edit")) {
       try {
         openEditor(
