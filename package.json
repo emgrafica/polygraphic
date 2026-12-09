@@ -1,0 +1,27 @@
+{
+  "name": "emgrafica-storytelling",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node server/index.js --dev",
+    "build": "vite build",
+    "build:preview": "node scripts/build-preview.mjs",
+    "start": "node server/index.js",
+    "test": "node --test test/*.test.js",
+    "check": "node --check server/index.js && node --check src/main.js && node --check src/present.js",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "fflate": "^0.8.2",
+    "reveal.js": "^5.2.1",
+    "stripe": "^20.0.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2",
+    "vite": "^7.3.0"
+  }
+}

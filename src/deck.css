@@ -1,0 +1,148 @@
+:root {
+  font-family:
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  color: #141414;
+  background: #f6f6f3;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+body {
+  margin: 0;
+}
+.present-bar {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  border-bottom: 1px solid #ccc;
+  font-size: 14px;
+  background: #f6f6f3;
+}
+.present-bar a {
+  font-weight: 700;
+  color: inherit;
+  text-decoration: none;
+}
+.present-bar a span {
+  font-weight: 400;
+}
+.present-bar button {
+  font: inherit;
+  border: 1px solid #aaa;
+  background: transparent;
+  padding: 9px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+body > .reveal {
+  height: calc(100dvh - 64px);
+}
+body.embedded > .reveal {
+  height: 100dvh;
+}
+.embedded .present-bar {
+  display: none;
+}
+.reveal {
+  font-family:
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+.reveal .slides {
+  text-align: left;
+}
+.reveal .slides section {
+  height: 100%;
+  padding: 35px 45px;
+}
+.reveal h1 {
+  font-size: 92px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.055em;
+  max-width: 1000px;
+  margin: 105px 0 36px;
+  text-transform: none;
+  overflow-wrap: anywhere;
+}
+.reveal p {
+  font-size: 31px;
+  line-height: 1.4;
+  max-width: 950px;
+  white-space: pre-wrap;
+}
+.slide-kicker {
+  font-size: 18px;
+  border-top: 2px solid currentColor;
+  padding-top: 16px;
+  letter-spacing: 0.025em;
+}
+.reveal .controls {
+  color: #141414;
+  background: #f6f6f3;
+  border-radius: 8px;
+}
+.reveal .progress {
+  color: #141414;
+  height: 4px;
+}
+.reveal .slide-number {
+  font:
+    15px Helvetica,
+    Arial,
+    sans-serif;
+  background: #141414;
+  color: white;
+  padding: 8px;
+  border-radius: 3px;
+}
+#presentation-error:empty {
+  display: none;
+}
+#presentation-error {
+  max-width: 760px;
+  padding: 12vh 32px;
+  margin: auto;
+}
+#presentation-error h1 {
+  font-size: 60px;
+  letter-spacing: -0.05em;
+}
+#presentation-error a {
+  color: inherit;
+}
+@media (max-width: 600px) {
+  #deck-name {
+    display: none;
+  }
+  .present-bar {
+    padding: 0 16px;
+  }
+  .present-bar a span {
+    display: none;
+  }
+}
+@media print {
+  .present-bar {
+    display: none !important;
+  }
+  .reveal h1 {
+    font-size: 80px;
+  }
+  .reveal .slides section {
+    height: auto;
+    break-after: page;
+  }
+}

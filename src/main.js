@@ -1,0 +1,702 @@
+import "./style.css";
+import { TYPES, CATEGORIES } from "./theme.js";
+const PREVIEW_ONLY = import.meta.env.VITE_PREVIEW_ONLY === "true";
+const $ = (s) => document.querySelector(s);
+const esc = (v) =>
+  String(v ?? "").replace(
+    /[&<>"']/g,
+    (c) =>
+      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
+        c
+      ],
+  );
+const icons = {
+  search:
+    '<svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>',
+  grid: '<svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg>',
+  list: '<svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16M4 12h16M4 19h16"/></svg>',
+  play: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="m9 5 11 7-11 7z"/></svg>',
+  plus: '<svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14"/></svg>',
+};
+let state = {
+  stories: [],
+  user: null,
+  billingReady: false,
+  type: "All stories",
+  category: "",
+  search: "",
+  sort: "featured",
+  view: "grid",
+  page: "library",
+};
+let editor = null,
+  activeSlide = 0,
+  dirty = false,
+  modalCleanup = null;
+async function api(path, options = {}) {
+  if (PREVIEW_ONLY) {
+    if (path === "/api/me") return { user: null };
+    if (path === "/api/config") return { billingReady: false };
+    if (path === "/api/library") path = "/preview/library.json";
+    else
+      throw new Error(
+        "This preview includes the library and live presentations. Accounts and payments are disabled.",
+      );
+  }
+  const res = await fetch(path, {
+    ...options,
+    headers: { "Content-Type": "application/json", ...options.headers },
+  });
+  const data = await res.json();
+  if (!res.ok) {
+    const e = new Error(data.error || "Please try again.");
+    e.status = res.status;
+    throw e;
+  }
+  return data;
+}
+const toast = (message) => {
+  $("#toast").textContent = message;
+  $("#toast").classList.add("visible");
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => $("#toast").classList.remove("visible"), 4500);
+};
+function closeModal() {
+  if (dirty && !confirm("Close this story and discard unsaved changes?"))
+    return;
+  dirty = false;
+  $("#modal").close();
+  modalCleanup?.();
+  modalCleanup = null;
+}
+function modal(html, wide = false) {
+  modalCleanup?.();
+  modalCleanup = null;
+  const el = $("#modal");
+  el.className = wide ? "wide" : "";
+  el.innerHTML = `<button class="close-modal icon-button" aria-label="Close dialog">×</button>${html}`;
+  el.querySelector(".close-modal").onclick = closeModal;
+  if (!el.open) el.showModal();
+  el.scrollTop = 0;
+}
+$("#modal").addEventListener("cancel", (e) => {
+  e.preventDefault();
+  closeModal();
+});
+window.addEventListener("beforeunload", (event) => {
+  if (dirty) {
+    event.preventDefault();
+    event.returnValue = "";
+  }
+});
+
+function header() {
+  return `<header class="header"><a class="wordmark" href="/" aria-label="Digital Stories home"><span class="brand-symbol">d<span>s</span></span><span>Digital Stories<small>by emgrafica</small></span></a><nav aria-label="Main navigation"><button data-page="library" class="nav-link ${state.page === "library" ? "active" : ""}">Library</button><button data-action="how" class="nav-link">How it works</button><button data-action="membership" class="nav-link">Membership</button><button data-page="mine" class="nav-link ${state.page === "mine" ? "active" : ""}">My stories</button></nav><button data-action="create" class="button primary">${icons.plus} Create a story</button><button data-action="account" class="account-button" aria-label="${state.user ? "Your account" : "Sign in"}"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></button></header>`;
+}
+function shell() {
+  $("#app").innerHTML =
+    `${header()}<main id="main">${state.page === "library" ? `<section class="hero"><div><div class="eyebrow"><span class="red-rule"></span>A LIBRARY OF POSSIBILITIES</div><h1>Stories worth<br>telling<span class="title-dot">.</span></h1></div><div class="hero-aside"><span class="edition">A new chapter in digital storytelling</span><p>Find your narrative. Make it your own.<br>Turn a presentation into an experience.</p><button class="demo-link" data-action="demo"><span class="play-circle">${icons.play}</span> Take the live demo <span class="small-label">No sign-up needed</span></button></div></section><section aria-label="Story library" class="library"><div class="library-heading"><h2>The story library <span>${state.stories.length.toString().padStart(2, "0")}</span></h2><p>A starting point for your next great story.</p></div><div class="type-filters" aria-label="Story types"></div><div class="tools"><label class="search">${icons.search}<input id="search" type="search" placeholder="Find a story, idea, or keyword…" aria-label="Filter by keyword"></label><div class="select-wrap"><select id="category" aria-label="Filter by category"><option value="">All categories</option>${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></div><div class="select-wrap sort"><select id="sort" aria-label="Sort stories"><option value="featured">Featured first</option><option value="az">Title: A–Z</option><option value="short">Shortest first</option></select></div><div class="view-toggle" aria-label="Display style"><button data-view="grid" class="icon-button" aria-label="Grid view">${icons.grid}</button><button data-view="list" class="icon-button" aria-label="List view">${icons.list}</button></div></div><div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><button id="clear" class="text-button" hidden>Clear filters</button><span class="colour-note"><i></i> Colour coded by story type</span></div><div id="story-grid" class="story-grid"></div></section><section class="closing"><span class="eyebrow">FROM IDEA TO AUDIENCE</span><h2>Your story.<br>Your stage.</h2><div><p>Build with intention. Present with confidence.<br>Beautiful, interactive stories, ready for the web.</p><button data-action="create" class="button primary">Create your first story</button><span class="small-label">Start with a free draft. Publish with Studio.</span></div></section>` : `<section class="my-stories"><div class="eyebrow">YOUR CREATIVE SPACE</div><div class="page-title"><h1>My stories<span class="title-dot">.</span></h1><button data-action="create" class="button primary">${icons.plus} New story</button></div><p>From a first thought to a finished presentation.</p><div id="my-content"></div></section>`}</main><footer><a class="footer-brand" href="/">Digital Stories <span>/ emgrafica</span></a><p>A little structure. A lot of possibility.</p><a href="mailto:studio@emgrafica.com">Let’s talk</a><span>© ${new Date().getFullYear()} emgrafica</span></footer>`;
+  $("#app")
+    .querySelectorAll("[data-page]")
+    .forEach((b) => (b.onclick = () => navigate(b.dataset.page)));
+  wireActions($("#app"));
+  if (PREVIEW_ONLY) {
+    document
+      .querySelectorAll('[data-page="mine"],.account-button')
+      .forEach((el) => (el.hidden = true));
+    document.querySelectorAll('[data-action="create"]').forEach((el) => {
+      el.textContent = "Try the live demo";
+    });
+    const note = document.querySelector(".closing .small-label");
+    if (note)
+      note.textContent =
+        "Preview the library and presentations. Payments are disabled.";
+  }
+  if (state.page === "library") {
+    $("#search").value = state.search;
+    $("#category").value = state.category;
+    $("#sort").value = state.sort;
+    $("#search").oninput = (e) => {
+      state.search = e.target.value;
+      renderLibrary();
+    };
+    $("#category").onchange = (e) => {
+      state.category = e.target.value;
+      renderLibrary();
+    };
+    $("#sort").onchange = (e) => {
+      state.sort = e.target.value;
+      renderLibrary();
+    };
+    $("#clear").onclick = () => {
+      state.type = "All stories";
+      state.category = "";
+      state.search = "";
+      $("#search").value = "";
+      $("#category").value = "";
+      renderLibrary();
+    };
+    document.querySelectorAll("[data-view]").forEach(
+      (b) =>
+        (b.onclick = () => {
+          state.view = b.dataset.view;
+          renderLibrary();
+        }),
+    );
+    renderLibrary();
+  } else renderMine();
+}
+function navigate(page) {
+  state.page = page;
+  history.replaceState(null, "", page === "mine" ? "/?view=mine" : "/");
+  shell();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+function motif(index) {
+  return `<span class="motif motif-${index % 6}" aria-hidden="true">${Array.from({ length: 6 }, () => "<i></i>").join("")}</span>`;
+}
+function renderLibrary() {
+  const types = ["All stories", ...Object.keys(TYPES)];
+  $(".type-filters").innerHTML = types
+    .map(
+      (t) =>
+        `<button class="filter ${state.type === t ? "selected" : ""}" data-type="${t}" aria-pressed="${state.type === t}">${t !== "All stories" ? `<i style="background:${TYPES[t].color}"></i>` : ""}${t}<span>${t === "All stories" ? state.stories.length : state.stories.filter((s) => s.type === t).length}</span></button>`,
+    )
+    .join("");
+  document.querySelectorAll("[data-type]").forEach(
+    (b) =>
+      (b.onclick = () => {
+        state.type = b.dataset.type;
+        renderLibrary();
+      }),
+  );
+  const query = state.search.toLowerCase().trim();
+  let filtered = state.stories.filter(
+    (s) =>
+      (state.type === "All stories" || s.type === state.type) &&
+      (!state.category || s.category === state.category) &&
+      (!query ||
+        `${s.title} ${s.description} ${s.category} ${s.type}`
+          .toLowerCase()
+          .includes(query)),
+  );
+  filtered.sort(
+    state.sort === "az"
+      ? (a, b) => a.title.localeCompare(b.title)
+      : state.sort === "short"
+        ? (a, b) => parseInt(a.duration) - parseInt(b.duration)
+        : (a, b) => Number(b.featured) - Number(a.featured),
+  );
+  $("#result-count").textContent =
+    `${filtered.length} ${filtered.length === 1 ? "story" : "stories"}${query ? ` matching “${state.search}”` : " to explore"}`;
+  $("#clear").hidden = !(
+    state.type !== "All stories" ||
+    state.category ||
+    state.search
+  );
+  document.querySelectorAll("[data-view]").forEach((b) => {
+    b.classList.toggle("selected", b.dataset.view === state.view);
+    b.setAttribute("aria-pressed", String(b.dataset.view === state.view));
+  });
+  $("#story-grid").className =
+    `story-grid ${state.view === "list" ? "list-view" : ""}`;
+  $("#story-grid").innerHTML = filtered.length
+    ? filtered
+        .map((s) => {
+          const theme = TYPES[s.type],
+            index = state.stories.indexOf(s);
+          return `<button class="story-card" data-story="${s.id}" style="--card:${theme.color};--ink:${theme.ink}" aria-label="Explore ${esc(s.title)}"><span class="card-top"><span>${String(index + 1).padStart(2, "0")} / ${esc(s.category)}</span><span class="card-badge">${s.access === "demo" ? "Live demo" : "Story template"}</span></span>${motif(index)}<span class="card-title">${esc(s.title)}</span><span class="card-description">${esc(s.description)}</span><span class="card-bottom"><span>${esc(s.type)}</span><span>${s.slideCount} slides <span class="divider">/</span> ${esc(s.duration)}</span></span><span class="card-hover">Explore story ${icons.plus}</span></button>`;
+        })
+        .join("")
+    : `<div class="empty"><h3>No stories found.</h3><p>Try a different keyword, story type, or category.</p><button class="button" id="reset-empty">Reset filters</button></div>`;
+  document
+    .querySelectorAll("[data-story]")
+    .forEach((b) => (b.onclick = () => storyDetail(b.dataset.story)));
+  if ($("#reset-empty")) $("#reset-empty").onclick = () => $("#clear").click();
+  const params = new URLSearchParams();
+  if (state.type !== "All stories") params.set("type", state.type);
+  if (state.category) params.set("category", state.category);
+  if (state.search) params.set("q", state.search);
+  history.replaceState(null, "", `/${params.size ? "?" + params : ""}`);
+}
+function wireActions(root) {
+  root.querySelectorAll("[data-action]").forEach(
+    (b) =>
+      (b.onclick = () =>
+        ({
+          demo: showDemo,
+          create: () => createStory(),
+          how: showHow,
+          membership: showMembership,
+          account: showAccount,
+        })[b.dataset.action]?.()),
+  );
+}
+function showDemo(templateId) {
+  const story =
+    PREVIEW_ONLY && templateId
+      ? state.stories.find((s) => s.id === templateId)
+      : null;
+  const presentationURL = `/present.html?demo=1${story ? `&template=${encodeURIComponent(story.id)}` : ""}`;
+  modal(
+    `<div class="modal-eyebrow">THE PUBLIC DEMO / DIGITAL STORIES</div><div class="modal-title"><h2>${story ? esc(story.title) : "A story, in motion."}</h2><a class="button" href="${presentationURL}" target="_blank" rel="noopener">Open presentation</a></div><iframe title="Live Digital Stories presentation demo" src="${presentationURL}&embed=1" allow="fullscreen" class="demo-frame"></iframe><p class="muted">Click the slides, then use your arrow keys. Esc opens the overview. ${PREVIEW_ONLY ? "This is a read-only preview. Accounts, editing, and payments are disabled." : "Your own story starts with a template."}</p>${PREVIEW_ONLY ? "" : '<button data-action="create" class="button primary">Make it your own</button>'}`,
+    true,
+  );
+  wireActions($("#modal"));
+}
+function storyDetail(id) {
+  const s = state.stories.find((s) => s.id === id),
+    theme = TYPES[s.type];
+  modal(
+    `<div class="story-detail"><div class="detail-art" style="--card:${theme.color};--ink:${theme.ink}"><span class="eyebrow">${esc(s.type)}</span>${motif(state.stories.indexOf(s))}<h2>${esc(s.title)}</h2><span>${s.slideCount} slides / ${s.duration}</span></div><div class="detail-copy"><div class="eyebrow">A STARTING POINT, MADE YOURS</div><h2>Every great story starts somewhere.</h2><p>${esc(s.description)}</p><dl><div><dt>Story type</dt><dd>${esc(s.type)}</dd></div><div><dt>Category</dt><dd>${esc(s.category)}</dd></div><div><dt>Format</dt><dd>Interactive web presentation</dd></div></dl><button id="use-template" class="button primary">Use this template</button>${s.access === "demo" ? '<button data-action="demo" class="button">Play the live demo</button>' : ""}<p class="small-label">Free to draft. Studio membership to publish and download.</p></div></div>`,
+    true,
+  );
+  $("#use-template").onclick = () => createStory(id);
+  if (PREVIEW_ONLY) {
+    $("#use-template").textContent = "Play this story";
+    $(".detail-copy .small-label").textContent =
+      "Read-only preview. Accounts and payments are disabled.";
+  }
+  wireActions($("#modal"));
+}
+function showHow() {
+  modal(
+    `<div class="modal-eyebrow">THE PROCESS</div><h2>From idea to audience.</h2><div class="steps"><article><span>Find a starting point</span><p>Explore the library by story type, subject, or keyword. Choose a structure that fits what you want to say.</p></article><article><span>Make it your own</span><p>Create a free account. Edit your slides, add your voice, and save your work as a private draft.</p></article><article><span>Take the stage</span><p>With Studio membership, publish a shareable web presentation or download an independent reveal.js project.</p></article></div><button data-action="create" class="button primary">Start your story</button>`,
+  );
+  wireActions($("#modal"));
+}
+function showMembership() {
+  if (PREVIEW_ONLY) {
+    modal(
+      '<div class="modal-eyebrow">PREVIEW ACCESS</div><h2>Explore freely.</h2><p class="muted">The story library and live presentations are ready to try. Payments, accounts, and editing are disabled in this preview.</p><button class="button primary" data-action="demo">Play the live demo</button>',
+    );
+    wireActions($("#modal"));
+    return;
+  }
+  modal(
+    `<div class="modal-eyebrow">MEMBERSHIP</div><h2>Your next chapter.</h2><p class="muted">A free space to find your story.<br>A professional stage when you’re ready to share it.</p><div class="plans"><article><span class="eyebrow">EXPLORER</span><h3>Start with an idea.</h3><strong>Free</strong><ul><li>Explore every story template</li><li>Watch the public live demo</li><li>Create and edit private drafts</li><li>Save up to 100 stories</li></ul><button data-action="create" class="button">Create a free draft</button></article><article class="studio-plan"><span class="eyebrow">STUDIO</span><h3>Make it a live story.</h3><strong>${state.billingReady ? "Subscription" : "Opening soon"}</strong><ul><li>Everything in Explorer</li><li>Full-screen presentations</li><li>Publish stories with a shareable link</li><li>Download a reveal.js 5 project</li><li>Speaker notes and PDF print layout</li></ul><button id="subscribe" class="button primary">${state.user?.plan === "studio" ? "Manage subscription" : state.billingReady ? "Continue to secure checkout" : "Enquire about Studio"}</button><span class="small-label">${state.billingReady ? "Price and billing terms are shown at checkout." : "Speak to the studio about membership."}</span></article></div><p class="small-label">Published links remain available while your Studio subscription is active. Downloaded projects remain yours.</p>`,
+    true,
+  );
+  wireActions($("#modal"));
+  $("#subscribe").onclick = async () => {
+    if (!state.billingReady) {
+      window.location.href =
+        "mailto:studio@emgrafica.com?subject=Digital%20Stories%20Studio%20membership";
+      return;
+    }
+    if (!state.user) return showAuth("signup", showMembership);
+    const btn = $("#subscribe");
+    btn.disabled = true;
+    try {
+      const d = await api(
+        state.user.plan === "studio"
+          ? "/api/billing/portal"
+          : "/api/billing/checkout",
+        { method: "POST" },
+      );
+      window.location.href = d.url;
+    } catch (e) {
+      toast(e.message);
+      btn.disabled = false;
+    }
+  };
+}
+function showAuth(
+  mode = "login",
+  after = () => {
+    shell();
+  },
+) {
+  modal(
+    `<div class="modal-eyebrow">YOUR STORY STARTS HERE</div><h2>${mode === "signup" ? "A space for your stories." : "Welcome back."}</h2><p class="muted">${mode === "signup" ? "Create a free account to build and save your stories." : "Sign in to pick up where you left off."}</p><form id="auth-form"><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@yourstudio.com" required maxlength="254"></label><label>Password<input name="password" type="password" autocomplete="${mode === "signup" ? "new-password" : "current-password"}" placeholder="At least 12 characters" minlength="12" maxlength="128" required></label><p class="form-error" role="alert"></p><button class="button primary" type="submit">${mode === "signup" ? "Create free account" : "Sign in"}</button></form><p class="auth-switch">${mode === "signup" ? "Already have an account?" : "New to Digital Stories?"} <button id="switch-auth" class="text-button">${mode === "signup" ? "Sign in" : "Create an account"}</button></p><p class="small-label">Your email and stories are stored privately for this service. Contact studio@emgrafica.com for account support.</p>`,
+  );
+  $("#switch-auth").onclick = () =>
+    showAuth(mode === "signup" ? "login" : "signup", after);
+  $("#auth-form").onsubmit = async (e) => {
+    e.preventDefault();
+    const form = e.currentTarget,
+      button = form.querySelector("button");
+    button.disabled = true;
+    try {
+      const data = await api(`/api/auth/${mode}`, {
+        method: "POST",
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
+      state.user = data.user;
+      closeModal();
+      shell();
+      after();
+      toast(
+        mode === "signup" ? "Your creative space is ready." : "Welcome back.",
+      );
+    } catch (error) {
+      form.querySelector(".form-error").textContent = error.message;
+      button.disabled = false;
+    }
+  };
+}
+function showAccount() {
+  if (!state.user) return showAuth();
+  modal(
+    `<div class="modal-eyebrow">YOUR ACCOUNT</div><h2>${state.user.plan === "studio" ? "Studio member." : "Room to create."}</h2><p>${esc(state.user.email)}</p><p class="muted">${state.user.plan === "studio" ? "Your stories are ready for their audience." : "You’re on Explorer. Build freely, then join Studio to publish."}</p><div class="button-row"><button data-action="membership" class="button primary">${state.user.plan === "studio" ? "Manage membership" : "Explore Studio"}</button><button id="account-stories" class="button">My stories</button><button id="signout" class="button">Sign out</button></div>`,
+  );
+  wireActions($("#modal"));
+  $("#account-stories").onclick = () => {
+    closeModal();
+    navigate("mine");
+  };
+  $("#signout").onclick = async () => {
+    try {
+      await api("/api/auth/logout", { method: "POST" });
+      state.user = null;
+      closeModal();
+      shell();
+      toast("You’ve signed out.");
+    } catch (e) {
+      toast(e.message);
+    }
+  };
+}
+async function createStory(templateId) {
+  if (PREVIEW_ONLY) return showDemo(templateId);
+  if (!state.user) return showAuth("signup", () => createStory(templateId));
+  if (!templateId) {
+    modal(
+      `<div class="modal-eyebrow">A BLANK PAGE. A NEW POSSIBILITY.</div><h2>What’s your story?</h2><form id="new-story"><label>Story title<input name="title" placeholder="Give your idea a name" maxlength="120" required></label><label>Story type<select name="type">${Object.keys(
+        TYPES,
+      )
+        .map((t) => `<option>${t}</option>`)
+        .join(
+          "",
+        )}</select></label><label>Category<select name="category">${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></label><label>A short description<textarea name="description" placeholder="What will your audience discover?" required maxlength="500"></textarea></label><p class="form-error" role="alert"></p><button class="button primary">Create story</button></form>`,
+    );
+    $("#new-story").onsubmit = async (e) => {
+      e.preventDefault();
+      const form = e.currentTarget;
+      form.querySelector("button").disabled = true;
+      try {
+        const input = {
+          ...Object.fromEntries(new FormData(form)),
+          slides: [
+            {
+              title: form.elements.title.value,
+              body: "Set the scene. Why does this story matter?",
+              notes: "",
+            },
+            {
+              title: "A new possibility.",
+              body: "Make your central idea clear.",
+              notes: "",
+            },
+          ],
+        };
+        const story = await api("/api/stories", {
+          method: "POST",
+          body: JSON.stringify(input),
+        });
+        openEditor(story);
+      } catch (error) {
+        form.querySelector(".form-error").textContent = error.message;
+        form.querySelector("button").disabled = false;
+      }
+    };
+    return;
+  }
+  try {
+    const story = await api("/api/stories", {
+      method: "POST",
+      body: JSON.stringify({ templateId }),
+    });
+    openEditor(story);
+  } catch (e) {
+    toast(e.message);
+  }
+}
+async function renderMine() {
+  const container = $("#my-content");
+  if (!state.user) {
+    container.innerHTML = `<div class="empty"><h2>A home for your ideas.</h2><p>Sign in to build, edit, and share your digital stories.</p><button class="button primary" id="mine-signin">Sign in</button></div>`;
+    $("#mine-signin").onclick = () => showAuth("login", renderMine);
+    return;
+  }
+  container.innerHTML = '<p class="muted">Opening your library…</p>';
+  try {
+    const data = await api("/api/stories");
+    if (!data.stories.length) {
+      container.innerHTML = `<div class="empty"><h2>Your first story is waiting.</h2><p>Start from a template or give a new idea a blank page.</p><button data-action="create" class="button primary">Create a story</button></div>`;
+      wireActions(container);
+      return;
+    }
+    container.innerHTML = data.stories
+      .map(
+        (s) =>
+          `<article class="draft-row"><span class="draft-swatch" style="background:${TYPES[s.type].color}"></span><div><h3>${esc(s.title)}</h3><p>${esc(s.type)} · ${s.slides.length} slides · ${s.published ? "Published" : "Private draft"}</p></div><button class="button edit-draft" data-id="${s.id}">Edit story</button><button class="text-button delete-draft" data-id="${s.id}" aria-label="Delete ${esc(s.title)}">Delete</button></article>`,
+      )
+      .join("");
+    container.querySelectorAll(".edit-draft").forEach(
+      (b) =>
+        (b.onclick = async () => {
+          try {
+            openEditor(await api(`/api/stories/${b.dataset.id}`));
+          } catch (e) {
+            toast(e.message);
+          }
+        }),
+    );
+    container.querySelectorAll(".delete-draft").forEach(
+      (b) =>
+        (b.onclick = async () => {
+          if (
+            !confirm("Delete this story? Its published link will stop working.")
+          )
+            return;
+          try {
+            await api(`/api/stories/${b.dataset.id}`, { method: "DELETE" });
+            renderMine();
+          } catch (e) {
+            toast(e.message);
+          }
+        }),
+    );
+  } catch (e) {
+    container.innerHTML = `<p role="alert">${esc(e.message)}</p>`;
+  }
+}
+function openEditor(story) {
+  editor = structuredClone(story);
+  activeSlide = 0;
+  dirty = false;
+  drawEditor();
+}
+function drawEditor() {
+  modal(
+    `<div class="editor-header"><div><div class="eyebrow">${editor.published ? "PUBLISHED STORY" : "PRIVATE DRAFT"}</div><h2>${esc(editor.title)}</h2></div><button id="save-story" class="button primary">Save changes</button></div><div class="editor-meta"><label>Title<input id="edit-title" value="${esc(editor.title)}" maxlength="120" required></label><label>Type<select id="edit-type">${Object.keys(
+      TYPES,
+    )
+      .map(
+        (t) => `<option ${t === editor.type ? "selected" : ""}>${t}</option>`,
+      )
+      .join(
+        "",
+      )}</select></label><label>Category<select id="edit-category">${CATEGORIES.map((c) => `<option ${c === editor.category ? "selected" : ""}>${c}</option>`).join("")}</select></label><label class="description-field">Description<textarea id="edit-description" maxlength="500">${esc(editor.description)}</textarea></label></div><div class="editor-body"><aside class="slide-list" aria-label="Slides"></aside><div class="slide-editor"></div></div><div class="editor-footer"><p id="save-status" role="status">Changes are saved only when you choose Save.</p><div class="button-row"><button id="preview-story" class="button">Preview draft</button><button id="publish-story" class="button primary">Publish story</button><button id="download-story" class="button">Download project</button></div></div><p class="form-error" id="editor-error" role="alert"></p>`,
+    true,
+  );
+  const updateMeta = () => {
+    editor.title = $("#edit-title").value;
+    editor.type = $("#edit-type").value;
+    editor.category = $("#edit-category").value;
+    editor.description = $("#edit-description").value;
+    markDirty();
+    renderSlideEditor();
+  };
+  ["#edit-title", "#edit-type", "#edit-category", "#edit-description"].forEach(
+    (sel) => ($(sel).oninput = updateMeta),
+  );
+  $("#save-story").onclick = () => saveEditor();
+  $("#preview-story").onclick = async () => {
+    if (await saveEditor()) {
+      modalCleanup = null;
+      modal(
+        `<div class="modal-eyebrow">PRIVATE DRAFT PREVIEW</div><h2>${esc(editor.title)}</h2><iframe class="demo-frame" title="Your draft preview" src="/present.html?preview=${editor.id}&embed=1" allow="fullscreen"></iframe><p class="muted">This private preview shows the first two slides on Explorer. Studio membership unlocks full presentations, publishing and project downloads.</p><button id="return-editor" class="button primary">Back to editing</button>`,
+        true,
+      );
+      $("#return-editor").onclick = () => drawEditor();
+    }
+  };
+  const requirePaid = () => {
+    if (state.user.plan === "studio") return true;
+    if (dirty) {
+      toast("Save your changes before exploring membership.");
+      return false;
+    }
+    showMembership();
+    return false;
+  };
+  $("#publish-story").onclick = async () => {
+    if (!requirePaid()) return;
+    if (!(await saveEditor())) return;
+    try {
+      const data = await api(`/api/stories/${editor.id}/publish`, {
+        method: "POST",
+      });
+      editor.published = true;
+      modal(
+        `<div class="modal-eyebrow">READY FOR YOUR AUDIENCE</div><h2>Your story is live.</h2><p>Share this link or launch your presentation.</p><label>Presentation link<input id="share-url" readonly value="${esc(data.url)}"></label><div class="button-row"><button id="copy-link" class="button">Copy link</button><a class="button primary" href="${esc(data.url)}" target="_blank" rel="noopener">Launch presentation</a><button id="edit-again" class="button">Keep editing</button></div>`,
+      );
+      $("#copy-link").onclick = async () => {
+        try {
+          await navigator.clipboard.writeText(data.url);
+          toast("Link copied.");
+        } catch {
+          $("#share-url").select();
+          toast("Select and copy your presentation link.");
+        }
+      };
+      $("#edit-again").onclick = drawEditor;
+    } catch (e) {
+      toast(e.message);
+    }
+  };
+  $("#download-story").onclick = async () => {
+    if (!requirePaid()) return;
+    if (!(await saveEditor())) return;
+    try {
+      const res = await fetch(`/api/stories/${editor.id}/download`);
+      if (!res.ok) throw new Error((await res.json()).error);
+      const url = URL.createObjectURL(await res.blob()),
+        a = document.createElement("a");
+      a.href = url;
+      a.download = "digital-story.zip";
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    } catch (e) {
+      toast(e.message);
+    }
+  };
+  renderSlideList();
+  renderSlideEditor();
+}
+function markDirty() {
+  dirty = true;
+  if ($("#save-status"))
+    $("#save-status").textContent = "You have unsaved changes.";
+}
+function renderSlideList() {
+  const list = $(".slide-list");
+  list.innerHTML =
+    editor.slides
+      .map(
+        (s, i) =>
+          `<button class="slide-item ${i === activeSlide ? "selected" : ""}" data-slide="${i}" aria-current="${i === activeSlide ? "step" : "false"}"><span>${String(i + 1).padStart(2, "0")}</span>${esc(s.title)}</button>`,
+      )
+      .join("") + '<button id="add-slide" class="button">+ Add slide</button>';
+  list.querySelectorAll("[data-slide]").forEach(
+    (b) =>
+      (b.onclick = () => {
+        activeSlide = Number(b.dataset.slide);
+        renderSlideList();
+        renderSlideEditor();
+      }),
+  );
+  $("#add-slide").disabled = editor.slides.length >= 40;
+  $("#add-slide").onclick = () => {
+    editor.slides.push({
+      title: "A new chapter.",
+      body: "Your next idea goes here.",
+      notes: "",
+    });
+    activeSlide = editor.slides.length - 1;
+    markDirty();
+    renderSlideList();
+    renderSlideEditor();
+  };
+}
+function renderSlideEditor() {
+  const s = editor.slides[activeSlide],
+    theme = TYPES[editor.type];
+  $(".slide-editor").innerHTML =
+    `<div class="slide-preview" style="background:${activeSlide % 2 ? "#f6f6f3" : theme.color};color:${activeSlide % 2 ? "#141414" : theme.ink}"><span>${esc(editor.type)} / emgrafica</span><h3>${esc(s.title)}</h3><p>${esc(s.body)}</p></div><label>Slide heading<input id="slide-title" value="${esc(s.title)}" maxlength="180" required></label><label>Slide text<textarea id="slide-body" maxlength="3000">${esc(s.body)}</textarea></label><label>Speaker notes<textarea id="slide-notes" maxlength="5000" placeholder="Only you see these in speaker view.">${esc(s.notes)}</textarea></label><div class="button-row"><button id="move-up" class="button" ${activeSlide === 0 ? "disabled" : ""}>Move earlier</button><button id="move-down" class="button" ${activeSlide === editor.slides.length - 1 ? "disabled" : ""}>Move later</button><button id="remove-slide" class="text-button" ${editor.slides.length <= 2 ? "disabled" : ""}>Remove slide</button></div>`;
+  for (const [id, key] of [
+    ["slide-title", "title"],
+    ["slide-body", "body"],
+    ["slide-notes", "notes"],
+  ])
+    $("#" + id).oninput = (e) => {
+      s[key] = e.target.value;
+      markDirty();
+      const preview = $(".slide-preview");
+      preview.querySelector("h3").textContent = s.title;
+      preview.querySelector("p").textContent = s.body;
+      renderSlideList();
+    };
+  const move = (delta) => {
+    const target = activeSlide + delta;
+    [editor.slides[activeSlide], editor.slides[target]] = [
+      editor.slides[target],
+      editor.slides[activeSlide],
+    ];
+    activeSlide = target;
+    markDirty();
+    renderSlideList();
+    renderSlideEditor();
+  };
+  $("#move-up").onclick = () => move(-1);
+  $("#move-down").onclick = () => move(1);
+  $("#remove-slide").onclick = () => {
+    editor.slides.splice(activeSlide, 1);
+    activeSlide = Math.min(activeSlide, editor.slides.length - 1);
+    markDirty();
+    renderSlideList();
+    renderSlideEditor();
+  };
+}
+async function saveEditor() {
+  const button = $("#save-story");
+  if (button) button.disabled = true;
+  try {
+    editor = await api(`/api/stories/${editor.id}`, {
+      method: "PUT",
+      body: JSON.stringify(editor),
+    });
+    dirty = false;
+    if ($("#save-status")) $("#save-status").textContent = "All changes saved.";
+    if ($("#editor-error")) $("#editor-error").textContent = "";
+    if (state.page === "mine") renderMine();
+    return true;
+  } catch (e) {
+    if ($("#editor-error")) $("#editor-error").textContent = e.message;
+    else toast(e.message);
+    return false;
+  } finally {
+    if (button) button.disabled = false;
+  }
+}
+
+async function init() {
+  try {
+    const [library, account, config] = await Promise.all([
+      api("/api/library"),
+      api("/api/me"),
+      api("/api/config"),
+    ]);
+    const params = new URLSearchParams(location.search);
+    state = {
+      ...state,
+      stories: library.stories,
+      user: account.user,
+      billingReady: config.billingReady,
+      type: TYPES[params.get("type")] ? params.get("type") : "All stories",
+      category: CATEGORIES.includes(params.get("category"))
+        ? params.get("category")
+        : "",
+      search: params.get("q") || "",
+      page: !PREVIEW_ONLY && params.get("view") === "mine" ? "mine" : "library",
+    };
+    shell();
+    if (params.get("checkout") === "success") {
+      toast(
+        "Checking your membership. Access updates after payment confirmation.",
+      );
+      let attempts = 0;
+      const timer = setInterval(async () => {
+        try {
+          state.user = (await api("/api/me")).user;
+          if (state.user?.plan === "studio") {
+            clearInterval(timer);
+            toast("Studio is ready. Your next chapter starts here.");
+            shell();
+          } else if (++attempts >= 15) clearInterval(timer);
+        } catch {
+          clearInterval(timer);
+        }
+      }, 2000);
+    }
+    if (params.get("checkout") === "cancelled")
+      toast("Checkout cancelled. Your drafts are still here.");
+  } catch (e) {
+    $("#app").innerHTML =
+      `<main class="startup-error"><h1>Let’s try that again.</h1><p>${esc(e.message)}</p><button class="button primary" id="retry">Reload library</button></main>`;
+    $("#retry").onclick = init;
+  }
+}
+init();
