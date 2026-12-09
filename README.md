@@ -67,8 +67,10 @@ Contact: studio@emgrafica.com
 
 ## Hosted preview
 
-`npm run build:preview` creates a read-only static edition of the same library and reveal.js player. It includes all 12 sample presentations, filtering, search, list/grid views and fullscreen presentation links. Accounts, story editing, Stripe, and paid publishing are not part of this preview deployment. The full Node service remains available through the normal build/start commands. The `.openai/hosting.json` manifest identifies the private hosted preview.
+`npm run build:preview` creates a read-only static edition of the same library and reveal.js player. It includes all 12 sample presentations, filtering, search, list/grid views and fullscreen presentation links. Accounts, story editing, Stripe, and paid publishing are not part of this preview deployment. The full Node service remains available through the normal build/start commands. The `.openai/hosting.json` manifest identifies the hosted preview.
 
-Private preview: https://emgrafica-digital-stories.emgrafica-0364.chatgpt.site
+Public preview: https://emgrafica-digital-stories.emgrafica-0364.chatgpt.site
 
-Open it with the owner’s ChatGPT account. The hosted preview is intentionally private. No Stripe environment values are configured or included in its build.
+The library and live presentation demo are public and require no ChatGPT sign-in. No Stripe environment values are configured or included in its build.
+
+Library cards expand in place with animated grid reflow. Filtering and sorting animate card positions. Expanded stories have previous/next/close controls, keyboard navigation, and direct story links. The grid uses four square columns on larger screens, then adapts to three, two, or one column. Reduced-motion preferences disable animations.
