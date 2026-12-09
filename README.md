@@ -20,7 +20,7 @@ npm run build
 npm start
 ```
 
-## What works
+## Full Node service features
 
 - Public library: type and category filtering, live keyword search, featured/alphabetical/duration sorting, grid/list views, result counts, clear filters and URL-persisted search.
 - Public reveal.js 5 live demo with keyboard navigation, overview, speaker notes, fullscreen and print layouts.
@@ -38,7 +38,7 @@ The initial 12 stories are original example templates, not customer case studies
 
 `src/deck.css` controls presentations and exported projects. Content is rendered as escaped plain text, so user input cannot inject HTML or scripts. New accounts start on Explorer and can make private drafts with a two-slide presentation preview. Studio membership is required to publish links or download the presentation project.
 
-## Activate billing
+## Billing for a future Node deployment
 
 Copy `.env.example` to `.env`. Configure these values with your own Stripe account:
 
@@ -51,7 +51,7 @@ Subscribe the webhook to `checkout.session.completed`, `customer.subscription.cr
 
 With no billing configuration, the site deliberately displays “Opening soon” and links to studio@emgrafica.com. It does not collect card details or grant fake paid access. Do not mix test and live credentials.
 
-## Deploy
+## Deploy the separate Node service
 
 This is a full Node service, not a static-only GitHub Pages site. Use an HTTPS Node host with Node 24+, a persistent disk for SQLite, and the environment values above. One application instance per database is the initial deployment model. Do not place SQLite on an ephemeral filesystem or share it across unrelated instances. Terminate HTTPS at your hosting proxy. The production server listens on `0.0.0.0`; set `HOST` or `PORT` as needed.
 
@@ -65,12 +65,18 @@ See `docs/ASSESSMENT.md` for source findings, migration decisions and the remain
 
 Contact: studio@emgrafica.com
 
-## Hosted preview
+## Hosted site: free testing mode
 
-`npm run build:preview` creates a read-only static edition of the same library and reveal.js player. It includes all 12 sample presentations, filtering, search, list/grid views and fullscreen presentation links. Accounts, story editing, Stripe, and paid publishing are not part of this preview deployment. The full Node service remains available through the normal build/start commands. The `.openai/hosting.json` manifest identifies the hosted preview.
+Public site: https://emgrafica-digital-stories.emgrafica-0364.chatgpt.site
 
-Public preview: https://emgrafica-digital-stories.emgrafica-0364.chatgpt.site
+`npm run build:hosted` builds the complete public library, animated cards, editor, presentation player and server API as a Cloudflare Worker. `.openai/hosting.json` binds durable D1 storage as `DB`. The ordered SQL files in `drizzle/` are applied by the hosting workflow. Do not edit applied migrations; append new ones.
 
-The library and live presentation demo are public and require no ChatGPT sign-in. No Stripe environment values are configured or included in its build.
+The hosted test edition supports blank stories and template duplication, private saved drafts, slide editing/reordering, speaker notes, full presentation launches, project downloads and optional public share links. Stripe endpoints always reject requests and no payment credentials are included. The Node service described above remains a separate future subscription deployment; its account/billing rules do not control the hosted test edition.
+
+Drafts are stored online, with a private workspace scoped to the current browser. An opaque HttpOnly cookie contains the workspace key; only its hash is stored in the database. Clearing site cookies or changing browsers loses access to that workspace. Download projects to retain independent copies. Cross-device account recovery and workspace syncing are not included in this testing mode. Public library and demo access need no cookie or sign-in. Publishing a public link is an explicit author action.
+
+Draft operations check ownership on the server. Writes require a same-origin request and a workspace key. Saves include a revision to reject stale overwrites from another tab, and edits made while a save is in flight remain unsaved rather than being discarded. Launch presentation saves the current draft before opening the full player; Back to editing restores the editor.
+
+`npm run build:preview` remains an optional read-only static build. It is not the active deployment. The live manifest now describes the Worker, not a static output directory.
 
 Library cards expand in place with animated grid reflow. Filtering and sorting animate card positions. Expanded stories have previous/next/close controls, keyboard navigation, and direct story links. The grid uses four square columns on larger screens, then adapts to three, two, or one column. Reduced-motion preferences disable animations.
