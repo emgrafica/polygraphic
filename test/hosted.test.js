@@ -630,3 +630,205 @@ test("email accounts preserve drafts across devices, isolate owners and revoke s
     401,
   );
 });
+
+test("verification and password recovery use private, expiring, single-use links", async (t) => {
+  const db = new DatabaseSync(":memory:");
+  t.after(() => db.close());
+  for (const name of (
+    await readdir(new URL("../drizzle/", import.meta.url))
+  ).sort())
+    db.exec(
+      await readFile(new URL(`../drizzle/${name}`, import.meta.url), "utf8"),
+    );
+  const messages = [],
+    env = {
+      DB: d1Adapter(db),
+      RESEND_API_KEY: "test-not-a-real-key",
+      AUTH_EMAIL_FROM: "POLYGRAPHIC <accounts@polygraphic.app>",
+    };
+  const handler = createService(
+    {},
+    {
+      sendEmail: async (_env, message) => {
+        messages.push(message);
+      },
+    },
+  );
+  const call = (
+    action,
+    body = {},
+    cookie = "",
+    origin = "https://polygraphic.app",
+  ) =>
+    handler(
+      new Request(`https://polygraphic.app/api/${action}`, {
+        method: "POST",
+        headers: { Origin: origin, Cookie: cookie },
+        body: JSON.stringify(body),
+      }),
+      env,
+    );
+  const get = (path, cookie) =>
+    handler(
+      new Request(`https://polygraphic.app/api/${path}`, {
+        headers: { Cookie: cookie },
+      }),
+      env,
+    );
+  const credentials = {
+    email: "verify@example.test",
+    password: "a first secure password 2026",
+  };
+  const signed = await call("auth/signup", credentials);
+  const cookie = signed.headers.get("set-cookie").split(";")[0];
+  assert.equal((await signed.json()).verificationSent, true);
+  assert.equal(messages.length, 1);
+  assert.equal(messages[0].kind, "verify");
+  assert.equal(
+    (await (await get("me", cookie)).json()).user.emailVerified,
+    false,
+  );
+  assert.equal(
+    db
+      .prepare("SELECT * FROM account_email_tokens WHERE token_hash=?")
+      .get(messages[0].token),
+    undefined,
+  );
+  assert.equal(
+    (
+      await call(
+        "auth/verify",
+        { token: messages[0].token },
+        "",
+        "https://evil.example",
+      )
+    ).status,
+    403,
+  );
+  assert.equal(
+    (
+      await call("auth/reset", {
+        token: messages[0].token,
+        password: credentials.password,
+        confirmPassword: credentials.password,
+      })
+    ).status,
+    400,
+  );
+  assert.equal(
+    (await call("auth/verify", { token: messages[0].token })).status,
+    200,
+  );
+  assert.equal(
+    (await (await get("me", cookie)).json()).user.emailVerified,
+    true,
+  );
+  assert.equal(
+    (await call("auth/verify", { token: messages[0].token })).status,
+    400,
+  );
+  assert.equal(
+    (await call("auth/resend-verification", {}, cookie)).status,
+    200,
+  );
+  assert.equal(messages.length, 1);
+  const other = await call("auth/signup", {
+    ...credentials,
+    email: "second@example.test",
+  });
+  const otherCookie = other.headers.get("set-cookie").split(";")[0];
+  await get("me", otherCookie);
+  const expiredVerify = messages.at(-1).token;
+  db.prepare(
+    "UPDATE account_email_tokens SET expires=0 WHERE kind='verify'",
+  ).run();
+  assert.equal(
+    (await call("auth/verify", { token: expiredVerify })).status,
+    400,
+  );
+  assert.equal(
+    (await call("auth/resend-verification", {}, otherCookie)).status,
+    200,
+  );
+  assert.equal(
+    (await call("auth/verify", { token: messages.at(-1).token })).status,
+    200,
+  );
+  const known = await (
+    await call("auth/forgot-password", { email: credentials.email })
+  ).json();
+  const reset = messages.at(-1);
+  assert.equal(reset.kind, "reset");
+  const unknown = await (
+    await call("auth/forgot-password", { email: "unknown@example.test" })
+  ).json();
+  assert.deepEqual(known, unknown);
+  assert.equal(messages.at(-1), reset);
+  const newPassword = "a different secure password 2026";
+  assert.equal(
+    (
+      await call("auth/reset", {
+        token: reset.token,
+        password: newPassword,
+        confirmPassword: "a mismatching password",
+      })
+    ).status,
+    400,
+  );
+  assert.equal(
+    (
+      await call("auth/reset", {
+        token: reset.token,
+        password: newPassword,
+        confirmPassword: newPassword,
+      })
+    ).status,
+    200,
+  );
+  assert.equal(
+    (
+      await call("auth/reset", {
+        token: reset.token,
+        password: newPassword,
+        confirmPassword: newPassword,
+      })
+    ).status,
+    400,
+  );
+  assert.equal((await get("stories", cookie)).status, 401);
+  assert.equal((await call("auth/login", credentials)).status, 401);
+  assert.equal(
+    (await call("auth/login", { ...credentials, password: newPassword }))
+      .status,
+    200,
+  );
+  assert.equal((await get("stories", otherCookie)).status, 200);
+  await call("auth/forgot-password", { email: credentials.email });
+  const expiredReset = messages.at(-1).token;
+  db.prepare(
+    "UPDATE account_email_tokens SET expires=0 WHERE kind='reset'",
+  ).run();
+  assert.equal(
+    (
+      await call("auth/reset", {
+        token: expiredReset,
+        password: newPassword,
+        confirmPassword: newPassword,
+      })
+    ).status,
+    400,
+  );
+  for (let i = 0; i < 3; i++)
+    await call("auth/forgot-password", { email: credentials.email });
+  assert.equal(
+    (await call("auth/forgot-password", { email: credentials.email })).status,
+    429,
+  );
+  delete env.RESEND_API_KEY;
+  assert.equal(
+    (await call("auth/forgot-password", { email: "new@example.test" })).status,
+    503,
+  );
+  assert.equal((await get("demo", "")).status, 200);
+  assert.equal((await call("billing/checkout")).status, 403);
+});

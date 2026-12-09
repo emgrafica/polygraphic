@@ -3,6 +3,7 @@ import { validateStory, slideMarkup, escape } from "../shared/story.js";
 import { zipSync, strToU8 } from "fflate";
 import { accountIdentity } from "./identity.js";
 import { emailAuth, emailIdentity } from "./email-auth.js";
+import { mailReady } from "./mail.js";
 
 const cookieName = "story_workspace";
 const year = 365 * 24 * 60 * 60;
@@ -56,11 +57,11 @@ async function body(request) {
     fail(400, "The story data could not be read.");
   }
 }
-export function createService(projectAssets = {}) {
+export function createService(projectAssets = {}, authOptions = {}) {
   // Only short-lived throttling lives in memory. All draft and workspace records
   // live in D1; a new Worker instance keeps access to the same saved stories.
   const sessionRates = new Map();
-  return async function api(request, env) {
+  return async function api(request, env, context) {
     try {
       const url = new URL(request.url),
         path = url.pathname,
@@ -78,6 +79,7 @@ export function createService(projectAssets = {}) {
           testing: true,
           browserWorkspace: true,
           accounts: true,
+          emailReady: mailReady(env),
         });
       if (path === "/api/library" && method === "GET")
         return json({
@@ -106,7 +108,12 @@ export function createService(projectAssets = {}) {
         const result = await emailAuth(
           request,
           env,
-          path.endsWith("/logout") ? {} : await body(request),
+          ["/logout", "/resend-verification"].some((suffix) =>
+            path.endsWith(suffix),
+          )
+            ? {}
+            : await body(request),
+          { ...authOptions, context },
         );
         return json(result.data, 200, result.headers);
       }

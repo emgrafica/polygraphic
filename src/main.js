@@ -32,6 +32,9 @@ let state = {
   page: "library",
   expanded: null,
 };
+let libraryObserver = null;
+let libraryRects = new Map();
+let libraryMotion = 0;
 let editor = null,
   activeSlide = 0,
   dirty = false,
@@ -106,6 +109,8 @@ function accountStatus() {
   return `<section class="account-sync" aria-label="Account sync"><div><strong>Take your stories with you.</strong><p>Sign in to link this browser’s drafts to your account and access them on any device.</p></div>${accountSignInLink()}</section>`;
 }
 function shell() {
+  libraryObserver?.disconnect();
+  libraryRects = new Map();
   $("#app").innerHTML =
     `${header()}<main id="main">${state.page === "library" ? `<section class="hero"><div><div class="eyebrow"><span class="red-rule"></span>A LIBRARY OF POSSIBILITIES</div><h1>Stories worth telling<span class="title-dot">.</span></h1></div><div class="hero-aside"><span class="edition">A new chapter in digital storytelling</span><p>Find your narrative. Make it your own.<br>Turn a presentation into an experience.</p><button class="demo-link" data-action="demo"><span class="play-circle">${icons.play}</span> Take the live demo <span class="small-label">No sign-up needed</span></button></div></section><section aria-label="Story library" class="library"><div class="library-heading"><h2>The story library <span>${state.stories.length.toString().padStart(2, "0")}</span></h2><p>A starting point for your next great story.</p></div><div class="type-filters" aria-label="Story types"></div><div class="tools"><label class="search">${icons.search}<input id="search" type="search" placeholder="Find a story, idea, or keyword…" aria-label="Filter by keyword"></label><div class="select-wrap"><select id="category" aria-label="Filter by category"><option value="">All categories</option>${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></div><div class="select-wrap sort"><select id="sort" aria-label="Sort stories"><option value="featured">Featured first</option><option value="az">Title: A–Z</option><option value="short">Shortest first</option></select></div><div class="view-toggle" aria-label="Display style"><button data-view="grid" class="icon-button" aria-label="Grid view">${icons.grid}</button><button data-view="list" class="icon-button" aria-label="List view">${icons.list}</button></div></div><div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><button id="clear" class="text-button" hidden>Clear filters</button><span class="colour-note"><i></i> Colour coded by story type</span></div><div id="story-grid" class="story-grid"></div></section><section class="closing"><span class="eyebrow">FROM IDEA TO AUDIENCE</span><h2>Your story.<br>Your stage.</h2><div><p>Build with intention. Present with confidence.<br>Beautiful, interactive stories, ready for the web.</p><button data-action="create" class="button primary">Create your first story</button><span class="small-label">Start with a free draft. Publish with Studio.</span></div></section>` : `<section class="my-stories"><div class="eyebrow">YOUR CREATIVE SPACE</div><div class="page-title"><h1>My stories<span class="title-dot">.</span></h1><button data-action="create" class="button primary">${icons.plus} New story</button></div><p>From a first thought to a finished presentation.</p><div id="my-content"></div></section>`}</main><footer><a class="footer-brand" href="/">POLYGRAPHIC <span>/ emgrafica</span></a><p>A little structure. A lot of possibility.</p><a href="mailto:studio@emgrafica.com">Let’s talk</a><span>© ${new Date().getFullYear()} emgrafica</span></footer>`;
   $("#app")
@@ -177,6 +182,14 @@ function shell() {
         }),
     );
     renderLibrary();
+    let lastWidth = $("#story-grid").getBoundingClientRect().width;
+    libraryObserver = new ResizeObserver((entries) => {
+      const width = entries[0].contentRect.width;
+      if (Math.abs(width - lastWidth) < 1) return;
+      lastWidth = width;
+      renderLibrary(libraryRects);
+    });
+    libraryObserver.observe($("#story-grid"));
   } else renderMine();
 }
 function navigate(page) {
@@ -188,14 +201,16 @@ function navigate(page) {
 function motif(index) {
   return `<span class="motif motif-${index % 6}" aria-hidden="true">${Array.from({ length: 6 }, () => "<i></i>").join("")}</span>`;
 }
-function renderLibrary() {
+function renderLibrary(snapshot) {
   const grid = $("#story-grid");
-  const previous = new Map(
-    [...grid.querySelectorAll("[data-library-id]")].map((el) => [
-      el.dataset.libraryId,
-      el.getBoundingClientRect(),
-    ]),
-  );
+  const previous =
+    snapshot ||
+    new Map(
+      [...grid.querySelectorAll("[data-library-id]")].map((el) => [
+        el.dataset.libraryId,
+        el.getBoundingClientRect(),
+      ]),
+    );
   grid
     .querySelectorAll("[data-library-id]")
     .forEach((el) =>
@@ -328,55 +343,91 @@ function expandStory(id) {
     ? document.querySelector(".expanded-story")
     : document.querySelector(`[data-story="${previous}"]`);
   target?.focus({ preventScroll: true });
-  if (id)
-    target?.scrollIntoView({
-      block: "nearest",
-      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-        ? "instant"
-        : "smooth",
-    });
 }
 function animateLibrary(grid, previous) {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const cards = [...grid.querySelectorAll("[data-library-id]")];
   const frames = cards.map((card) => ({
     card,
     before: previous.get(card.dataset.libraryId),
     after: card.getBoundingClientRect(),
   }));
+  libraryRects = new Map(
+    frames.map(({ card, after }) => [card.dataset.libraryId, after]),
+  );
+  const motion = ++libraryMotion;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    grid.dataset.layoutState = "settled";
+    return;
+  }
+  const animations = [];
+  grid.dataset.layoutState = "moving";
   for (const { card, before, after } of frames) {
     if (before) {
       const dx = before.left - after.left,
-        dy = before.top - after.top,
-        sx = before.width / after.width,
-        sy = before.height / after.height;
+        dy = before.top - after.top;
       if (
-        Math.abs(dx) + Math.abs(dy) + Math.abs(sx - 1) + Math.abs(sy - 1) <
+        Math.abs(dx) +
+          Math.abs(dy) +
+          Math.abs(before.width - after.width) +
+          Math.abs(before.height - after.height) <
         0.5
       )
         continue;
-      card.animate(
-        [
-          { transform: `translate(${dx}px,${dy}px) scale(${sx},${sy})` },
-          { transform: "translate(0,0) scale(1,1)" },
-        ],
-        { duration: 560, easing: "cubic-bezier(.22,1,.36,1)" },
+      // Animate the actual surface: text and the 24px corners retain their shape.
+      animations.push(
+        card.animate(
+          [
+            {
+              transform: `translate(${dx}px,${dy}px)`,
+              width: `${before.width}px`,
+              height: `${before.height}px`,
+            },
+            {
+              transform: "translate(0,0)",
+              width: `${after.width}px`,
+              height: `${after.height}px`,
+            },
+          ],
+          { duration: 1100, easing: "cubic-bezier(0.45,0,0.2,1)" },
+        ),
       );
+      if (card.classList.contains("expanded-story")) {
+        card
+          .querySelectorAll(".inline-summary,.inline-controls")
+          .forEach((el) =>
+            animations.push(
+              el.animate([{ opacity: 0 }, { opacity: 1 }], {
+                duration: 500,
+                delay: 250,
+                fill: "backwards",
+                easing: "ease-in-out",
+              }),
+            ),
+          );
+      }
     } else
-      card.animate(
-        [
-          { opacity: 0, transform: "translateY(22px) scale(.97)" },
-          { opacity: 1, transform: "none" },
-        ],
-        {
-          duration: 400,
-          delay: Math.min(cards.indexOf(card) * 28, 140),
-          easing: "cubic-bezier(.22,1,.36,1)",
-          fill: "backwards",
-        },
+      animations.push(
+        card.animate(
+          [
+            { opacity: 0, transform: "translateY(16px)" },
+            { opacity: 1, transform: "none" },
+          ],
+          {
+            duration: 500,
+            delay: Math.min(cards.indexOf(card) * 28, 140),
+            easing: "ease-in-out",
+            fill: "backwards",
+          },
+        ),
       );
   }
+  Promise.allSettled(animations.map((animation) => animation.finished)).then(
+    () => {
+      if (motion === libraryMotion) grid.dataset.layoutState = "settled";
+    },
+  );
 }
+
 function wireActions(root) {
   root.querySelectorAll("[data-action]").forEach(
     (b) =>
@@ -483,8 +534,9 @@ function showAuth(
   link = false,
 ) {
   modal(
-    `<div class="modal-eyebrow">YOUR STORY STARTS HERE</div><h2>${mode === "signup" ? "A space for your stories." : "Welcome back."}</h2><p class="muted">${mode === "signup" ? "Create a free account to build and save your stories." : "Sign in with email to pick up where you left off. No ChatGPT account needed."}</p><form id="auth-form"><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@yourstudio.com" required maxlength="254"></label><label>Password<input name="password" type="password" autocomplete="${mode === "signup" ? "new-password" : "current-password"}" placeholder="At least 12 characters" minlength="12" maxlength="128" required></label><p class="form-error" role="alert"></p><button class="button primary" type="submit">${mode === "signup" ? "Create free account" : "Sign in"}</button></form><p class="auth-switch">${mode === "signup" ? "Already have an account?" : "New to POLYGRAPHIC?"} <button id="switch-auth" class="text-button">${mode === "signup" ? "Sign in" : "Create an account"}</button></p><p class="small-label">Your email and stories are stored privately for this service. Password recovery by email is not enabled during testing. Keep your password safe. Contact studio@emgrafica.com for account support.</p>`,
+    `<div class="modal-eyebrow">YOUR STORY STARTS HERE</div><h2>${mode === "signup" ? "A space for your stories." : "Welcome back."}</h2><p class="muted">${mode === "signup" ? "Create a free account to build and save your stories." : "Sign in with email to pick up where you left off. No ChatGPT account needed."}</p><form id="auth-form"><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@yourstudio.com" required maxlength="254"></label><label>Password<input name="password" type="password" autocomplete="${mode === "signup" ? "new-password" : "current-password"}" placeholder="At least 12 characters" minlength="12" maxlength="128" required></label><p class="form-error" role="alert"></p><button class="button primary" type="submit">${mode === "signup" ? "Create free account" : "Sign in"}</button></form>${mode === "login" && HOSTED_TEST ? '<button type="button" id="forgot-password" class="text-button">Forgot your password?</button>' : ""}<p class="auth-switch">${mode === "signup" ? "Already have an account?" : "New to POLYGRAPHIC?"} <button id="switch-auth" class="text-button">${mode === "signup" ? "Sign in" : "Create an account"}</button></p><p class="small-label">Your email and stories are stored privately for this service. Verification and password-reset links expire and can be used once. Contact studio@emgrafica.com for account support.</p>`,
   );
+  if ($("#forgot-password")) $("#forgot-password").onclick = showForgotPassword;
   $("#switch-auth").onclick = () =>
     showAuth(mode === "signup" ? "login" : "signup", after, link);
   $("#auth-form").onsubmit = async (e) => {
@@ -504,6 +556,10 @@ function showAuth(
       closeModal();
       shell();
       after();
+      if (HOSTED_TEST && mode === "signup") {
+        showVerificationNotice(data.verificationSent);
+        return;
+      }
       toast(
         mode === "signup" ? "Your creative space is ready." : "Welcome back.",
       );
@@ -513,13 +569,119 @@ function showAuth(
     }
   };
 }
+function showVerificationNotice(sent) {
+  modal(
+    `<div class="modal-eyebrow">YOUR EMAIL</div><h2>${sent ? "Check your inbox." : "Verify your email."}</h2><p>${sent ? "We sent a verification link to your email address. It expires in 24 hours." : "Your account is ready. Request a verification link to confirm your email address."}</p><p>You can keep editing your private drafts while you verify.</p><p class="form-error" role="alert"></p><button id="send-verification" class="button primary">${sent ? "Resend verification email" : "Send verification email"}</button>`,
+  );
+  $("#send-verification").onclick = resendVerification;
+}
+async function resendVerification(event) {
+  const button = event?.currentTarget;
+  if (button) button.disabled = true;
+  try {
+    await api("/api/auth/resend-verification", { method: "POST" });
+    toast("Verification email sent. Check your inbox and spam folder.");
+    if (button) button.textContent = "Verification email sent";
+  } catch (e) {
+    if ($("#modal .form-error"))
+      $("#modal .form-error").textContent = e.message;
+    else toast(e.message);
+    if (button) button.disabled = false;
+  }
+}
+function showForgotPassword(email = "") {
+  if (typeof email !== "string") email = "";
+  modal(
+    `<div class="modal-eyebrow">ACCOUNT RECOVERY</div><h2>Find your way back.</h2><p>Enter your account email. If it is registered, we’ll send a password-reset link valid for 30 minutes.</p><form id="recovery-form"><label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" value="${esc(email)}"></label><p class="form-error" role="alert"></p><button class="button primary" type="submit">Send reset link</button></form><button id="back-to-signin" class="text-button">Back to sign in</button>`,
+  );
+  $("#back-to-signin").onclick = () => showAuth("login");
+  $("#recovery-form").onsubmit = async (event) => {
+    event.preventDefault();
+    const form = event.currentTarget,
+      button = form.querySelector("button");
+    button.disabled = true;
+    try {
+      const result = await api("/api/auth/forgot-password", {
+        method: "POST",
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
+      modal(
+        `<div class="modal-eyebrow">CHECK YOUR INBOX</div><h2>A link back to your stories.</h2><p>${esc(result.message)}</p><p>Check your spam folder too. You can close this window and keep browsing the public library.</p>`,
+      );
+    } catch (e) {
+      form.querySelector(".form-error").textContent = e.message;
+      button.disabled = false;
+    }
+  };
+}
+function showEmailLink(kind, token) {
+  if (kind === "verify") {
+    modal(
+      `<div class="modal-eyebrow">YOUR EMAIL</div><h2>Confirm your email.</h2><p>Confirm this address for your POLYGRAPHIC account.</p><p class="form-error" role="alert"></p><button id="confirm-email" class="button primary">Verify email address</button>`,
+    );
+    $("#confirm-email").onclick = async (event) => {
+      const button = event.currentTarget;
+      button.disabled = true;
+      try {
+        await api("/api/auth/verify", {
+          method: "POST",
+          body: JSON.stringify({ token }),
+        });
+        state.user = (await api("/api/me")).user;
+        shell();
+        modal(
+          `<div class="modal-eyebrow">EMAIL VERIFIED</div><h2>You’re all set.</h2><p>Your email address is verified. Sign in to access your saved stories.</p><button id="verified-signin" class="button primary">Continue</button>`,
+        );
+        $("#verified-signin").onclick = () =>
+          state.user?.account
+            ? (closeModal(), navigate("mine"))
+            : showAuth("login");
+      } catch (e) {
+        $("#modal .form-error").textContent = e.message;
+        button.disabled = false;
+      }
+    };
+    return;
+  }
+  modal(
+    `<div class="modal-eyebrow">RESET YOUR PASSWORD</div><h2>A fresh start.</h2><form id="reset-password-form"><label>New password<input type="password" name="password" autocomplete="new-password" minlength="12" maxlength="128" required></label><label>Confirm new password<input type="password" name="confirmPassword" autocomplete="new-password" minlength="12" maxlength="128" required></label><p class="form-error" role="alert"></p><button class="button primary" type="submit">Save new password</button></form><p class="small-label">Use 12 to 128 characters. This will sign out all existing sessions.</p><button id="fresh-reset" class="text-button">Request a new reset link</button>`,
+  );
+  $("#fresh-reset").onclick = () => showForgotPassword();
+  $("#reset-password-form").onsubmit = async (event) => {
+    event.preventDefault();
+    const form = event.currentTarget,
+      button = form.querySelector("button");
+    button.disabled = true;
+    try {
+      await api("/api/auth/reset", {
+        method: "POST",
+        body: JSON.stringify({
+          ...Object.fromEntries(new FormData(form)),
+          token,
+        }),
+      });
+      state.user = (await api("/api/me")).user;
+      shell();
+      showAuth("login");
+      toast("Password updated. Sign in with your new password.");
+    } catch (e) {
+      form.querySelector(".form-error").textContent = e.message;
+      button.disabled = false;
+    }
+  };
+}
 function showAccount() {
   if (HOSTED_TEST) {
     if (!state.user?.account) return showAuth("login");
     const emailAccount = state.user.provider === "email";
     modal(
-      `<div class="modal-eyebrow">YOUR POLYGRAPHIC ACCOUNT</div><h2>Your stories travel with you.</h2><p>${esc(state.user.email)}</p><p>Sign in on another device to access your saved stories. Drafts stay private unless you publish a public link.</p><div class="button-row"><button id="open-workspace" class="button primary">My stories</button>${emailAccount ? "" : '<button id="add-email" class="button">Add email sign-in</button>'}<button id="email-signout" class="button">Sign out</button></div><p class="small-label">All story tools are free during testing. Stripe is disabled.</p>`,
+      `<div class="modal-eyebrow">YOUR POLYGRAPHIC ACCOUNT</div><h2>Your stories travel with you.</h2><p>${esc(state.user.email)}</p>${emailAccount ? `<p>${state.user.emailVerified ? "Email verified." : "Your email is not verified yet."}</p>${!state.user.emailVerified ? '<button id="resend-verification" class="button">Send verification email</button>' : ""}<button id="request-password-reset" class="text-button">Reset password</button>` : ""}<p>Sign in on another device to access your saved stories. Drafts stay private unless you publish a public link.</p><div class="button-row"><button id="open-workspace" class="button primary">My stories</button>${emailAccount ? "" : '<button id="add-email" class="button">Add email sign-in</button>'}<button id="email-signout" class="button">Sign out</button></div><p class="small-label">All story tools are free during testing. Stripe is disabled.</p>`,
     );
+    if ($("#resend-verification"))
+      $("#resend-verification").onclick = resendVerification;
+    if ($("#request-password-reset"))
+      $("#request-password-reset").onclick = () =>
+        showForgotPassword(state.user.email);
     $("#open-workspace").onclick = () => {
       closeModal();
       navigate("mine");
@@ -889,6 +1051,15 @@ async function saveEditor() {
 }
 
 async function init() {
+  const authLink = new URLSearchParams(location.hash.slice(1));
+  const authKind = authLink.has("verify")
+    ? "verify"
+    : authLink.has("reset")
+      ? "reset"
+      : null;
+  const authToken = authKind ? authLink.get(authKind) : null;
+  if (authKind)
+    history.replaceState(null, "", location.pathname + location.search);
   try {
     const [library, account, config] = await Promise.all([
       api("/api/library"),
@@ -902,6 +1073,7 @@ async function init() {
       user: account.user,
       billingReady: config.billingReady,
       testing: config.testing === true,
+      emailReady: config.emailReady === true,
       type: TYPES[params.get("type")] ? params.get("type") : "All stories",
       category: CATEGORIES.includes(params.get("category"))
         ? params.get("category")
@@ -915,6 +1087,7 @@ async function init() {
         : null,
     };
     shell();
+    if (HOSTED_TEST && authKind) showEmailLink(authKind, authToken);
     if (HOSTED_TEST && account.linkedDrafts > 0)
       toast(
         `${account.linkedDrafts} ${account.linkedDrafts === 1 ? "draft linked" : "drafts linked"} to your account. Your stories now work across devices.`,

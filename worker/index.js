@@ -2,10 +2,11 @@ import { assets, projectAssets, speakerHashes } from "site-assets";
 import { createService } from "./service.js";
 const api = createService(projectAssets);
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, context) {
     const url = new URL(request.url);
     let response;
-    if (url.pathname.startsWith("/api/")) response = await api(request, env);
+    if (url.pathname.startsWith("/api/"))
+      response = await api(request, env, context);
     else {
       const path =
         url.pathname === "/"
@@ -27,7 +28,7 @@ export default {
           : new Response("Not found", { status: 404 });
     }
     response.headers.set("X-Content-Type-Options", "nosniff");
-    response.headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+    response.headers.set("Referrer-Policy", "no-referrer");
     response.headers.set(
       "Content-Security-Policy",
       `default-src 'self'; script-src 'self' ${speakerHashes}; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'`,

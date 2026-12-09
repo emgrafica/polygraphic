@@ -1,0 +1,1 @@
+CREATE TABLE account_email_tokens(token_hash TEXT PRIMARY KEY, account_id TEXT NOT NULL REFERENCES email_accounts(account_id), kind TEXT NOT NULL CHECK(kind IN ('verify','reset')), credential_version INTEGER NOT NULL, verification_version INTEGER NOT NULL, expires INTEGER NOT NULL);
