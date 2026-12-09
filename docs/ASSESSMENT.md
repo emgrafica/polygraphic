@@ -30,3 +30,11 @@ The new example library is written for emgrafica. Broad ideas such as workplace 
 Checkout, webhook handling and paid authorization are implemented. They require the owner’s Stripe price, keys and webhook signing secret. Until configured, membership shows an enquiry path and protected endpoints reject unpaid access. There is no client-side “paid” switch. Full-page presentation sharing checks the owner’s current entitlement each time it retrieves content.
 
 The app is ready to run as a Node service with persistent SQLite storage. It needs a production HTTPS host, backup policy, payment configuration and owner-supplied legal/commercial pages before accepting real subscriptions. Email verification and automated account recovery remain separate production additions.
+
+## Hosted test service update
+
+The public read-only preview has been upgraded to a Worker and durable D1 storage. Browser-scoped private workspaces support story creation, template duplication, editing, explicit saves, full presentation launching and ZIP downloads without sign-in or payment. Public share links require the author to choose Publish public link. The library remains anonymous and public. Stripe is hard disabled in the hosted service, independent of environment values.
+
+Draft revisions prevent stale edits from overwriting newer saves. The editor retains edits typed during an in-flight save, and its slide editing bindings are refreshed after saving. Tests verify persistence across service instances, ownership checks on every draft route, same-origin writes, exports and unpaid launching. Browser testing covers creation, save/edit/save, slide reordering, reload, presentation launching and return to editing.
+
+This test mode uses a browser-held workspace key rather than cross-device accounts. Clearing site cookies loses access to that workspace. This limitation appears in the workspace UI; downloaded projects remain independent backups.

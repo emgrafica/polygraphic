@@ -29,12 +29,20 @@ async function init() {
           ? `/api/public/${encodeURIComponent(params.get("share"))}`
           : params.has("preview")
             ? `/api/preview/${encodeURIComponent(params.get("preview"))}`
-            : "/api/demo";
+            : import.meta.env.VITE_HOSTED_TEST === "true" &&
+                params.has("template")
+              ? `/api/demo?template=${encodeURIComponent(params.get("template"))}`
+              : "/api/demo";
     const response = await fetch(endpoint),
       story = await response.json();
     if (!response.ok) throw new Error(story.error);
     document.title = `${story.title} — Digital Stories`;
     $("#deck-name").textContent = story.title;
+    if (import.meta.env.VITE_HOSTED_TEST === "true" && params.has("preview")) {
+      const back = $(".present-bar a");
+      back.textContent = "Back to editing";
+      back.href = `/?view=mine&edit=${encodeURIComponent(params.get("preview"))}`;
+    }
     if (story.previewLimited) {
       $("#deck-name").textContent += " · First two slides";
       $("#fullscreen").hidden = true;

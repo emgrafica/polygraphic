@@ -1,6 +1,7 @@
 import "./style.css";
 import { TYPES, CATEGORIES } from "./theme.js";
 const PREVIEW_ONLY = import.meta.env.VITE_PREVIEW_ONLY === "true";
+const HOSTED_TEST = import.meta.env.VITE_HOSTED_TEST === "true";
 const $ = (s) => document.querySelector(s);
 const esc = (v) =>
   String(v ?? "").replace(
@@ -22,6 +23,7 @@ let state = {
   stories: [],
   user: null,
   billingReady: false,
+  testing: false,
   type: "All stories",
   category: "",
   search: "",
@@ -34,6 +36,7 @@ let editor = null,
   activeSlide = 0,
   dirty = false,
   modalCleanup = null;
+let editVersion = 0;
 async function api(path, options = {}) {
   if (PREVIEW_ONLY) {
     if (path === "/api/me") return { user: null };
@@ -101,6 +104,19 @@ function shell() {
     .querySelectorAll("[data-page]")
     .forEach((b) => (b.onclick = () => navigate(b.dataset.page)));
   wireActions($("#app"));
+  if (HOSTED_TEST) {
+    const note = document.querySelector(".closing .small-label");
+    if (note)
+      note.textContent =
+        "Create, save and present for free during testing. Stripe is disabled.";
+    const membership = document.querySelector('nav [data-action="membership"]');
+    if (membership) membership.textContent = "Test access";
+    const workspace = document.querySelector(".account-button");
+    if (workspace) workspace.setAttribute("aria-label", "Your workspace");
+    if (state.page === "mine")
+      document.querySelector(".my-stories>p").textContent =
+        "Saved online, private to this browser. Download a project to keep an independent copy.";
+  }
   if (PREVIEW_ONLY) {
     document
       .querySelectorAll('[data-page="mine"],.account-button')
@@ -286,7 +302,7 @@ function inlineStory(story, index, filtered) {
     position = filtered.findIndex((s) => s.id === story.id),
     prev = filtered[position - 1],
     next = filtered[position + 1];
-  return `<section class="story-card expanded-story" data-library-id="${story.id}" tabindex="-1" role="region" aria-label="${esc(story.title)} overview" style="--card:${theme.color};--ink:${theme.ink}"><div class="inline-story-main"><div class="eyebrow">${String(index + 1).padStart(2, "0")} / ${esc(story.type)}</div><div class="inline-story-heading">${motif(index)}<h2>${esc(story.title)}</h2><p>${esc(story.category)} · ${story.slideCount} slides · ${esc(story.duration)}</p></div></div><div class="inline-summary"><h3>Overview</h3><p>${esc(story.description)}</p><h3>The story structure</h3><p>Set the scene. Develop a point of view. Give your audience a clear next step.</p><dl><div><dt>Story type</dt><dd>${esc(story.type)}</dd></div><div><dt>Category</dt><dd>${esc(story.category)}</dd></div><div><dt>Format</dt><dd>Interactive presentation</dd></div></dl>${PREVIEW_ONLY || story.access === "demo" ? '<button class="button inline-primary" data-inline-play>Play presentation</button>' : ""}${!PREVIEW_ONLY ? '<button class="button inline-primary" data-inline-use>Use this template</button>' : ""}<p class="inline-note">${PREVIEW_ONLY ? "Free to explore. No sign-in. Payments are disabled." : "Make this story your own, then publish with Studio."}</p></div><div class="inline-controls"><button data-inline-copy class="inline-control">Copy story link</button><div class="inline-pagination"><button data-inline-neighbour="${prev?.id || ""}" class="inline-control" aria-label="Previous story" ${prev ? "" : "disabled"}>Previous</button><button data-inline-neighbour="${next?.id || ""}" class="inline-control" aria-label="Next story" ${next ? "" : "disabled"}>Next</button><button data-inline-close class="inline-control inline-close" aria-label="Close expanded story">Close <span aria-hidden="true">×</span></button></div></div></section>`;
+  return `<section class="story-card expanded-story" data-library-id="${story.id}" tabindex="-1" role="region" aria-label="${esc(story.title)} overview" style="--card:${theme.color};--ink:${theme.ink}"><div class="inline-story-main"><div class="eyebrow">${String(index + 1).padStart(2, "0")} / ${esc(story.type)}</div><div class="inline-story-heading">${motif(index)}<h2>${esc(story.title)}</h2><p>${esc(story.category)} · ${story.slideCount} slides · ${esc(story.duration)}</p></div></div><div class="inline-summary"><h3>Overview</h3><p>${esc(story.description)}</p><h3>The story structure</h3><p>Set the scene. Develop a point of view. Give your audience a clear next step.</p><dl><div><dt>Story type</dt><dd>${esc(story.type)}</dd></div><div><dt>Category</dt><dd>${esc(story.category)}</dd></div><div><dt>Format</dt><dd>Interactive presentation</dd></div></dl>${PREVIEW_ONLY || HOSTED_TEST || story.access === "demo" ? '<button class="button inline-primary" data-inline-play>Play presentation</button>' : ""}${!PREVIEW_ONLY ? '<button class="button inline-primary" data-inline-use>Use this template</button>' : ""}<p class="inline-note">${PREVIEW_ONLY ? "Free to explore. No sign-in. Payments are disabled." : HOSTED_TEST ? "Save your own version and launch it for free during testing." : "Make this story your own, then publish with Studio."}</p></div><div class="inline-controls"><button data-inline-copy class="inline-control">Copy story link</button><div class="inline-pagination"><button data-inline-neighbour="${prev?.id || ""}" class="inline-control" aria-label="Previous story" ${prev ? "" : "disabled"}>Previous</button><button data-inline-neighbour="${next?.id || ""}" class="inline-control" aria-label="Next story" ${next ? "" : "disabled"}>Next</button><button data-inline-close class="inline-control inline-close" aria-label="Close expanded story">Close <span aria-hidden="true">×</span></button></div></div></section>`;
 }
 function expandStory(id) {
   const previous = state.expanded;
@@ -360,7 +376,7 @@ function wireActions(root) {
 }
 function showDemo(templateId) {
   const story =
-    PREVIEW_ONLY && templateId
+    (PREVIEW_ONLY || HOSTED_TEST) && templateId
       ? state.stories.find((s) => s.id === templateId)
       : null;
   const presentationURL = `/present.html?demo=1${story ? `&template=${encodeURIComponent(story.id)}` : ""}`;
@@ -369,12 +385,14 @@ function showDemo(templateId) {
     true,
   );
   wireActions($("#modal"));
+  if (HOSTED_TEST && story)
+    $('#modal [data-action="create"]').onclick = () => createStory(story.id);
 }
 function storyDetail(id) {
   const s = state.stories.find((s) => s.id === id),
     theme = TYPES[s.type];
   modal(
-    `<div class="story-detail"><div class="detail-art" style="--card:${theme.color};--ink:${theme.ink}"><span class="eyebrow">${esc(s.type)}</span>${motif(state.stories.indexOf(s))}<h2>${esc(s.title)}</h2><span>${s.slideCount} slides / ${s.duration}</span></div><div class="detail-copy"><div class="eyebrow">A STARTING POINT, MADE YOURS</div><h2>Every great story starts somewhere.</h2><p>${esc(s.description)}</p><dl><div><dt>Story type</dt><dd>${esc(s.type)}</dd></div><div><dt>Category</dt><dd>${esc(s.category)}</dd></div><div><dt>Format</dt><dd>Interactive web presentation</dd></div></dl><button id="use-template" class="button primary">Use this template</button>${s.access === "demo" ? '<button data-action="demo" class="button">Play the live demo</button>' : ""}<p class="small-label">Free to draft. Studio membership to publish and download.</p></div></div>`,
+    `<div class="story-detail"><div class="detail-art" style="--card:${theme.color};--ink:${theme.ink}"><span class="eyebrow">${esc(s.type)}</span>${motif(state.stories.indexOf(s))}<h2>${esc(s.title)}</h2><span>${s.slideCount} slides / ${s.duration}</span></div><div class="detail-copy"><div class="eyebrow">A STARTING POINT, MADE YOURS</div><h2>Every great story starts somewhere.</h2><p>${esc(s.description)}</p><dl><div><dt>Story type</dt><dd>${esc(s.type)}</dd></div><div><dt>Category</dt><dd>${esc(s.category)}</dd></div><div><dt>Format</dt><dd>Interactive web presentation</dd></div></dl><button id="use-template" class="button primary">Use this template</button>${s.access === "demo" ? '<button data-action="demo" class="button">Play the live demo</button>' : ""}<p class="small-label">${HOSTED_TEST ? "Create, save and present for free during testing." : "Free to draft. Studio membership to publish and download."}</p></div></div>`,
     true,
   );
   $("#use-template").onclick = () => createStory(id);
@@ -386,12 +404,26 @@ function storyDetail(id) {
   wireActions($("#modal"));
 }
 function showHow() {
+  if (HOSTED_TEST) {
+    modal(
+      '<div class="modal-eyebrow">FROM IDEA TO AUDIENCE</div><h2>Make the story yours.</h2><div class="steps"><article><span>Choose your starting point</span><p>Use a library template or create a blank story.</p></article><article><span>Edit and save</span><p>Add slides, change the text and colour type, and write speaker notes. Save changes to keep your draft online in this browser’s private workspace.</p></article><article><span>Launch your presentation</span><p>Launch a full reveal.js presentation, download an independent project, or choose Publish public link to share with others. Everything is free during testing.</p></article></div><button data-action="create" class="button primary">Create a story</button>',
+    );
+    wireActions($("#modal"));
+    return;
+  }
   modal(
     `<div class="modal-eyebrow">THE PROCESS</div><h2>From idea to audience.</h2><div class="steps"><article><span>Find a starting point</span><p>Explore the library by story type, subject, or keyword. Choose a structure that fits what you want to say.</p></article><article><span>Make it your own</span><p>Create a free account. Edit your slides, add your voice, and save your work as a private draft.</p></article><article><span>Take the stage</span><p>With Studio membership, publish a shareable web presentation or download an independent reveal.js project.</p></article></div><button data-action="create" class="button primary">Start your story</button>`,
   );
   wireActions($("#modal"));
 }
 function showMembership() {
+  if (HOSTED_TEST) {
+    modal(
+      '<div class="modal-eyebrow">TEST ACCESS</div><h2>Create. Save. Present.</h2><p class="muted">Story creation, editing, full presentations and project downloads are free while we test. Stripe is disabled.</p><p>Your drafts are saved online and private to this browser. This browser keeps the workspace key; clearing site cookies or using a different browser opens a different workspace. Download projects to keep independent copies.</p><button class="button primary" data-action="create">Create a story</button>',
+    );
+    wireActions($("#modal"));
+    return;
+  }
   if (PREVIEW_ONLY) {
     modal(
       '<div class="modal-eyebrow">PREVIEW ACCESS</div><h2>Explore freely.</h2><p class="muted">The story library and live presentations are ready to try. Payments, accounts, and editing are disabled in this preview.</p><button class="button primary" data-action="demo">Play the live demo</button>',
@@ -462,6 +494,17 @@ function showAuth(
   };
 }
 function showAccount() {
+  if (HOSTED_TEST) {
+    modal(
+      '<div class="modal-eyebrow">YOUR WORKSPACE</div><h2>A home for your stories.</h2><p class="muted">Drafts are stored online and private to this browser. Return here in the same browser to keep working.</p><p>This browser holds your workspace key. Clearing its site cookies removes access to these drafts. Download your projects to keep independent copies.</p><div class="button-row"><button id="open-workspace" class="button primary">My stories</button><button data-action="create" class="button">Create a story</button></div><p class="small-label">No sign-in or payment is required during testing.</p>',
+    );
+    $("#open-workspace").onclick = () => {
+      closeModal();
+      navigate("mine");
+    };
+    wireActions($("#modal"));
+    return;
+  }
   if (!state.user) return showAuth();
   modal(
     `<div class="modal-eyebrow">YOUR ACCOUNT</div><h2>${state.user.plan === "studio" ? "Studio member." : "Room to create."}</h2><p>${esc(state.user.email)}</p><p class="muted">${state.user.plan === "studio" ? "Your stories are ready for their audience." : "You’re on Explorer. Build freely, then join Studio to publish."}</p><div class="button-row"><button data-action="membership" class="button primary">${state.user.plan === "studio" ? "Manage membership" : "Explore Studio"}</button><button id="account-stories" class="button">My stories</button><button id="signout" class="button">Sign out</button></div>`,
@@ -556,7 +599,7 @@ async function renderMine() {
     container.innerHTML = data.stories
       .map(
         (s) =>
-          `<article class="draft-row"><span class="draft-swatch" style="background:${TYPES[s.type].color}"></span><div><h3>${esc(s.title)}</h3><p>${esc(s.type)} · ${s.slides.length} slides · ${s.published ? "Published" : "Private draft"}</p></div><button class="button edit-draft" data-id="${s.id}">Edit story</button><button class="text-button delete-draft" data-id="${s.id}" aria-label="Delete ${esc(s.title)}">Delete</button></article>`,
+          `<article class="draft-row"><span class="draft-swatch" style="background:${TYPES[s.type].color}"></span><div><h3>${esc(s.title)}</h3><p>${esc(s.type)} · ${s.slides.length} slides · ${s.published ? "Published" : "Private draft"}</p></div>${HOSTED_TEST ? `<a class="button" href="/present.html?preview=${s.id}" target="_blank" rel="noopener">Launch</a>` : ""}<button class="button edit-draft" data-id="${s.id}">Edit story</button><button class="text-button delete-draft" data-id="${s.id}" aria-label="Delete ${esc(s.title)}">Delete</button></article>`,
       )
       .join("");
     container.querySelectorAll(".edit-draft").forEach(
@@ -592,6 +635,7 @@ function openEditor(story) {
   editor = structuredClone(story);
   activeSlide = 0;
   dirty = false;
+  editVersion = 0;
   drawEditor();
 }
 function drawEditor() {
@@ -619,18 +663,30 @@ function drawEditor() {
     (sel) => ($(sel).oninput = updateMeta),
   );
   $("#save-story").onclick = () => saveEditor();
+  if (HOSTED_TEST) {
+    const launch = document.createElement("button");
+    launch.className = "button primary";
+    launch.id = "launch-story";
+    launch.textContent = "Launch presentation";
+    $(".editor-footer .button-row").prepend(launch);
+    launch.onclick = async () => {
+      if (await saveEditor())
+        location.href = `/present.html?preview=${editor.id}`;
+    };
+    $("#publish-story").textContent = "Publish public link";
+  }
   $("#preview-story").onclick = async () => {
     if (await saveEditor()) {
       modalCleanup = null;
       modal(
-        `<div class="modal-eyebrow">PRIVATE DRAFT PREVIEW</div><h2>${esc(editor.title)}</h2><iframe class="demo-frame" title="Your draft preview" src="/present.html?preview=${editor.id}&embed=1" allow="fullscreen"></iframe><p class="muted">This private preview shows the first two slides on Explorer. Studio membership unlocks full presentations, publishing and project downloads.</p><button id="return-editor" class="button primary">Back to editing</button>`,
+        `<div class="modal-eyebrow">PRIVATE DRAFT PREVIEW</div><h2>${esc(editor.title)}</h2><iframe class="demo-frame" title="Your draft preview" src="/present.html?preview=${editor.id}&embed=1" allow="fullscreen"></iframe><p class="muted">${HOSTED_TEST ? "Your full presentation is ready to preview. It stays private unless you publish a public link." : "This private preview shows the first two slides on Explorer. Studio membership unlocks full presentations, publishing and project downloads."}</p><button id="return-editor" class="button primary">Back to editing</button>`,
         true,
       );
       $("#return-editor").onclick = () => drawEditor();
     }
   };
   const requirePaid = () => {
-    if (state.user.plan === "studio") return true;
+    if (state.testing || state.user.plan === "studio") return true;
     if (dirty) {
       toast("Save your changes before exploring membership.");
       return false;
@@ -684,6 +740,7 @@ function drawEditor() {
 }
 function markDirty() {
   dirty = true;
+  editVersion++;
   if ($("#save-status"))
     $("#save-status").textContent = "You have unsaved changes.";
 }
@@ -759,12 +816,27 @@ function renderSlideEditor() {
 async function saveEditor() {
   const button = $("#save-story");
   if (button) button.disabled = true;
+  const generation = editVersion;
+  const snapshot = structuredClone(editor);
   try {
-    editor = await api(`/api/stories/${editor.id}`, {
+    const saved = await api(`/api/stories/${snapshot.id}`, {
       method: "PUT",
-      body: JSON.stringify(editor),
+      body: JSON.stringify(snapshot),
     });
+    if (generation !== editVersion) {
+      editor.revision = saved.revision;
+      editor.published = saved.published;
+      if ($("#save-status"))
+        $("#save-status").textContent =
+          "Earlier changes saved. You have newer unsaved edits.";
+      return false;
+    }
+    editor = saved;
     dirty = false;
+    if ($(".slide-editor")) {
+      renderSlideList();
+      renderSlideEditor();
+    }
     if ($("#save-status")) $("#save-status").textContent = "All changes saved.";
     if ($("#editor-error")) $("#editor-error").textContent = "";
     if (state.page === "mine") renderMine();
@@ -791,6 +863,7 @@ async function init() {
       stories: library.stories,
       user: account.user,
       billingReady: config.billingReady,
+      testing: config.testing === true,
       type: TYPES[params.get("type")] ? params.get("type") : "All stories",
       category: CATEGORIES.includes(params.get("category"))
         ? params.get("category")
@@ -804,6 +877,15 @@ async function init() {
         : null,
     };
     shell();
+    if (HOSTED_TEST && params.has("edit")) {
+      try {
+        openEditor(
+          await api(`/api/stories/${encodeURIComponent(params.get("edit"))}`),
+        );
+      } catch (e) {
+        toast(e.message);
+      }
+    }
     if (params.get("checkout") === "success") {
       toast(
         "Checking your membership. Access updates after payment confirmation.",

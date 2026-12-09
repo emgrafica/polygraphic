@@ -1,0 +1,37 @@
+import { assets, projectAssets, speakerHashes } from "site-assets";
+import { createService } from "./service.js";
+const api = createService(projectAssets);
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    let response;
+    if (url.pathname.startsWith("/api/")) response = await api(request, env);
+    else {
+      const path =
+        url.pathname === "/"
+          ? "/index.html"
+          : url.pathname === "/present"
+            ? "/present.html"
+            : url.pathname;
+      const asset = Object.hasOwn(assets, path) ? assets[path] : null;
+      response =
+        asset && ["GET", "HEAD"].includes(request.method)
+          ? new Response(request.method === "HEAD" ? null : asset.body, {
+              headers: {
+                "Content-Type": asset.type,
+                "Cache-Control": path.startsWith("/assets/")
+                  ? "public,max-age=31536000,immutable"
+                  : "no-cache",
+              },
+            })
+          : new Response("Not found", { status: 404 });
+    }
+    response.headers.set("X-Content-Type-Options", "nosniff");
+    response.headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+    response.headers.set(
+      "Content-Security-Policy",
+      `default-src 'self'; script-src 'self' ${speakerHashes}; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'`,
+    );
+    return response;
+  },
+};
