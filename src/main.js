@@ -1127,4 +1127,8 @@ async function init() {
     $("#retry").onclick = init;
   }
 }
+// Email apps may reuse an existing tab, changing only its URL fragment.
+window.addEventListener("hashchange", () => {
+  if (HOSTED_TEST && /^#(?:verify|reset)=/.test(location.hash)) init();
+});
 init();
