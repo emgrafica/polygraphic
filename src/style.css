@@ -2306,3 +2306,72 @@ form > .button {
     display: none;
   }
 }
+
+/* Muuri positions persistent wrappers; the inner surface owns visibility. */
+.library-grid-shell {
+  width: 100%;
+  overflow: clip;
+  overflow-clip-margin: 6px;
+}
+.story-grid,
+.story-grid.list-view {
+  display: block;
+  position: relative;
+  gap: 0;
+  overflow-anchor: none;
+}
+.library-item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+.library-item.muuri-item-positioning {
+  z-index: 2;
+}
+.library-item[data-expanded="true"] {
+  z-index: 3;
+}
+.library-surface {
+  position: relative;
+  width: 100%;
+}
+.library-surface > .story-card {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  transition: filter 0.2s;
+}
+.library-surface > .expanded-story {
+  height: auto;
+  min-height: inherit;
+}
+.story-grid[data-detail-columns="1"] .expanded-story {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto auto;
+  padding: 24px;
+  gap: 28px;
+}
+.story-grid[data-detail-columns="1"] .inline-story-heading h2 {
+  font-size: 40px;
+}
+.story-grid[data-detail-columns="1"] .inline-controls {
+  grid-column: 1;
+  flex-wrap: wrap;
+}
+.story-grid[data-detail-columns="1"] .inline-pagination {
+  margin-left: auto;
+}
+.library-surface .card-title {
+  font-size: 25px;
+}
+.library-surface .card-top,
+.library-surface .card-bottom {
+  font-size: 11px;
+}
+.library-surface .card-badge {
+  font-size: 10px;
+}
+.list-view .library-surface > .story-card:not(.expanded-story) {
+  height: auto;
+}
