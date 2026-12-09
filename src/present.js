@@ -20,11 +20,16 @@ function $(s) {
 $("#fullscreen").onclick = () => document.documentElement.requestFullscreen?.();
 async function init() {
   try {
-    const endpoint = params.has("share")
-      ? `/api/public/${encodeURIComponent(params.get("share"))}`
-      : params.has("preview")
-        ? `/api/preview/${encodeURIComponent(params.get("preview"))}`
-        : "/api/demo";
+    const endpoint =
+      import.meta.env.VITE_PREVIEW_ONLY === "true"
+        ? params.has("template")
+          ? `/preview/templates/${encodeURIComponent(params.get("template"))}.json`
+          : "/preview/demo.json"
+        : params.has("share")
+          ? `/api/public/${encodeURIComponent(params.get("share"))}`
+          : params.has("preview")
+            ? `/api/preview/${encodeURIComponent(params.get("preview"))}`
+            : "/api/demo";
     const response = await fetch(endpoint),
       story = await response.json();
     if (!response.ok) throw new Error(story.error);

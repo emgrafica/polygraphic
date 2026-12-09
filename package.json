@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "node server/index.js --dev",
     "build": "vite build",
+    "build:preview": "node scripts/build-preview.mjs",
     "start": "node server/index.js",
     "test": "node --test test/*.test.js",
     "check": "node --check server/index.js && node --check src/main.js && node --check src/present.js",

@@ -6,6 +6,9 @@
   --line: #d8d8d2;
   --red: #e63600;
 }
+[hidden] {
+  display: none !important;
+}
 * {
   box-sizing: border-box;
 }

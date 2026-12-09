@@ -1,5 +1,6 @@
 import "./style.css";
 import { TYPES, CATEGORIES } from "./theme.js";
+const PREVIEW_ONLY = import.meta.env.VITE_PREVIEW_ONLY === "true";
 const $ = (s) => document.querySelector(s);
 const esc = (v) =>
   String(v ?? "").replace(
@@ -33,6 +34,15 @@ let editor = null,
   dirty = false,
   modalCleanup = null;
 async function api(path, options = {}) {
+  if (PREVIEW_ONLY) {
+    if (path === "/api/me") return { user: null };
+    if (path === "/api/config") return { billingReady: false };
+    if (path === "/api/library") path = "/preview/library.json";
+    else
+      throw new Error(
+        "This preview includes the library and live presentations. Accounts and payments are disabled.",
+      );
+  }
   const res = await fetch(path, {
     ...options,
     headers: { "Content-Type": "application/json", ...options.headers },
@@ -90,6 +100,18 @@ function shell() {
     .querySelectorAll("[data-page]")
     .forEach((b) => (b.onclick = () => navigate(b.dataset.page)));
   wireActions($("#app"));
+  if (PREVIEW_ONLY) {
+    document
+      .querySelectorAll('[data-page="mine"],.account-button')
+      .forEach((el) => (el.hidden = true));
+    document.querySelectorAll('[data-action="create"]').forEach((el) => {
+      el.textContent = "Try the live demo";
+    });
+    const note = document.querySelector(".closing .small-label");
+    if (note)
+      note.textContent =
+        "Preview the library and presentations. Payments are disabled.";
+  }
   if (state.page === "library") {
     $("#search").value = state.search;
     $("#category").value = state.category;
@@ -210,9 +232,14 @@ function wireActions(root) {
         })[b.dataset.action]?.()),
   );
 }
-function showDemo() {
+function showDemo(templateId) {
+  const story =
+    PREVIEW_ONLY && templateId
+      ? state.stories.find((s) => s.id === templateId)
+      : null;
+  const presentationURL = `/present.html?demo=1${story ? `&template=${encodeURIComponent(story.id)}` : ""}`;
   modal(
-    `<div class="modal-eyebrow">THE PUBLIC DEMO / DIGITAL STORIES</div><div class="modal-title"><h2>A story, in motion.</h2><a class="button" href="/present.html?demo=1" target="_blank" rel="noopener">Open presentation</a></div><iframe title="Live Digital Stories presentation demo" src="/present.html?demo=1&embed=1" allow="fullscreen" class="demo-frame"></iframe><p class="muted">Click the slides, then use your arrow keys. Esc opens the overview. Your own story starts with a template.</p><button data-action="create" class="button primary">Make it your own</button>`,
+    `<div class="modal-eyebrow">THE PUBLIC DEMO / DIGITAL STORIES</div><div class="modal-title"><h2>${story ? esc(story.title) : "A story, in motion."}</h2><a class="button" href="${presentationURL}" target="_blank" rel="noopener">Open presentation</a></div><iframe title="Live Digital Stories presentation demo" src="${presentationURL}&embed=1" allow="fullscreen" class="demo-frame"></iframe><p class="muted">Click the slides, then use your arrow keys. Esc opens the overview. ${PREVIEW_ONLY ? "This is a read-only preview. Accounts, editing, and payments are disabled." : "Your own story starts with a template."}</p>${PREVIEW_ONLY ? "" : '<button data-action="create" class="button primary">Make it your own</button>'}`,
     true,
   );
   wireActions($("#modal"));
@@ -225,6 +252,11 @@ function storyDetail(id) {
     true,
   );
   $("#use-template").onclick = () => createStory(id);
+  if (PREVIEW_ONLY) {
+    $("#use-template").textContent = "Play this story";
+    $(".detail-copy .small-label").textContent =
+      "Read-only preview. Accounts and payments are disabled.";
+  }
   wireActions($("#modal"));
 }
 function showHow() {
@@ -234,6 +266,13 @@ function showHow() {
   wireActions($("#modal"));
 }
 function showMembership() {
+  if (PREVIEW_ONLY) {
+    modal(
+      '<div class="modal-eyebrow">PREVIEW ACCESS</div><h2>Explore freely.</h2><p class="muted">The story library and live presentations are ready to try. Payments, accounts, and editing are disabled in this preview.</p><button class="button primary" data-action="demo">Play the live demo</button>',
+    );
+    wireActions($("#modal"));
+    return;
+  }
   modal(
     `<div class="modal-eyebrow">MEMBERSHIP</div><h2>Your next chapter.</h2><p class="muted">A free space to find your story.<br>A professional stage when you’re ready to share it.</p><div class="plans"><article><span class="eyebrow">EXPLORER</span><h3>Start with an idea.</h3><strong>Free</strong><ul><li>Explore every story template</li><li>Watch the public live demo</li><li>Create and edit private drafts</li><li>Save up to 100 stories</li></ul><button data-action="create" class="button">Create a free draft</button></article><article class="studio-plan"><span class="eyebrow">STUDIO</span><h3>Make it a live story.</h3><strong>${state.billingReady ? "Subscription" : "Opening soon"}</strong><ul><li>Everything in Explorer</li><li>Full-screen presentations</li><li>Publish stories with a shareable link</li><li>Download a reveal.js 5 project</li><li>Speaker notes and PDF print layout</li></ul><button id="subscribe" class="button primary">${state.user?.plan === "studio" ? "Manage subscription" : state.billingReady ? "Continue to secure checkout" : "Enquire about Studio"}</button><span class="small-label">${state.billingReady ? "Price and billing terms are shown at checkout." : "Speak to the studio about membership."}</span></article></div><p class="small-label">Published links remain available while your Studio subscription is active. Downloaded projects remain yours.</p>`,
     true,
@@ -319,6 +358,7 @@ function showAccount() {
   };
 }
 async function createStory(templateId) {
+  if (PREVIEW_ONLY) return showDemo(templateId);
   if (!state.user) return showAuth("signup", () => createStory(templateId));
   if (!templateId) {
     modal(
@@ -630,7 +670,7 @@ async function init() {
         ? params.get("category")
         : "",
       search: params.get("q") || "",
-      page: params.get("view") === "mine" ? "mine" : "library",
+      page: !PREVIEW_ONLY && params.get("view") === "mine" ? "mine" : "library",
     };
     shell();
     if (params.get("checkout") === "success") {
