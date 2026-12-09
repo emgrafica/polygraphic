@@ -48,3 +48,9 @@ Do not change a real customer's password or open a customer's bearer links for t
 See [CUSTOMER-JOURNEY-QA.md](CUSTOMER-JOURNEY-QA.md) for the completed live journey. It includes a same-tab email-link defect that was corrected and rechecked. The synthetic user was signed out afterward; its test story stayed private.
 
 Provider acceptance/simulated delivery, application link handling and browser playback have been tested. Real mailbox placement, large-scale load, exhaustive device coverage, accessibility conformance and disaster recovery are separate validation work; do not claim these passed from the smoke test.
+
+## Window resize regression
+
+The resize fix was checked in Chrome with actual viewport changes at 1300, 1000, 800 and 540 pixels, including rapid changes through 1100/1250/1000 pixels with an expanded story. Checks covered four/three/two/one-column layouts, retained card elements and focus during resize, filtering afterward, closing the detail panel, and no horizontal overflow in the settled 540px layout. Card rectangles were observed before motion and at the final positions; the resize handler now waits 150ms and animates the existing cards rather than rebuilding the library on each event.
+
+For future changes, drag the browser window continuously and reverse direction before the 1100ms animation finishes. Check that the cards move from their visible positions and that open-story controls do not fade in again. Also test with the operating system's reduced-motion preference enabled; the existing reduced-motion branch must skip card animation. That preference was preserved in this fix but was not separately toggled during this browser run.
