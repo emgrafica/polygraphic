@@ -1,4 +1,16 @@
-# Digital Stories / emgrafica
+# POLYGRAPHIC
+
+A public story library and reveal.js presentation studio by emgrafica. Intended product domain: https://polygraphic.app.
+
+## Email accounts (hosted testing)
+
+Customers can create an email/password account without ChatGPT. Signing in links unclaimed drafts in the current browser and makes them available across devices. Existing ChatGPT users can choose **Add email sign-in** from their account panel to keep their existing stories. Accounts are never merged by matching email alone.
+
+Passwords use salted scrypt (N=16384, r=8, p=5). Only hashes of seven-day session tokens are stored. Sessions use HttpOnly, SameSite cookies; writes require the same origin. Persistent sign-in throttles apply per email and IP. Email verification and password-recovery delivery are not configured during testing; do not treat an email identifier as verified ownership. Before paid launch, configure verified email delivery and recovery. Stripe remains hard disabled in the hosted service.
+
+When moving to the custom domain, first sign in on the existing site to link browser drafts, then sign in with the same email account at polygraphic.app. Browser cookies do not transfer between domains.
+
+## Earlier project notes / emgrafica
 
 A story library and presentation studio. The front page follows the searchable, filterable index of anti-pattern.ai; the typography follows the Swiss grid approach of Raster. Story types have stable colours taken from the existing IISA Atthis reference and cards have 24px corners.
 
@@ -55,7 +67,7 @@ With no billing configuration, the site deliberately displays “Opening soon”
 
 This is a full Node service, not a static-only GitHub Pages site. Use an HTTPS Node host with Node 24+, a persistent disk for SQLite, and the environment values above. One application instance per database is the initial deployment model. Do not place SQLite on an ephemeral filesystem or share it across unrelated instances. Terminate HTTPS at your hosting proxy. The production server listens on `0.0.0.0`; set `HOST` or `PORT` as needed.
 
-Container build: `docker build -t digital-stories .`. Run with your environment file and mount persistent storage at `/app/data`. Production requires an HTTPS `APP_URL`. Back up the database and preserve secret configuration in the host’s secret manager.
+Container build: `docker build -t polygraphic .`. Run with your environment file and mount persistent storage at `/app/data`. Production requires an HTTPS `APP_URL`. Back up the database and preserve secret configuration in the host’s secret manager.
 
 Before opening paid registrations, supply your commercial terms, privacy policy, cancellation/refund policy and support process. Automated email verification, password recovery, a transactional email provider, image uploads and a content administration UI are not included. Account recovery is currently handled through studio@emgrafica.com. Hosting and live payment credentials are intentionally not invented or committed.
 
@@ -73,7 +85,7 @@ Public site: https://emgrafica-digital-stories.emgrafica-0364.chatgpt.site
 
 The hosted test edition supports blank stories and template duplication, private saved drafts, slide editing/reordering, speaker notes, full presentation launches, project downloads and optional public share links. Stripe endpoints always reject requests and no payment credentials are included. The Node service described above remains a separate future subscription deployment; its account/billing rules do not control the hosted test edition.
 
-User accounts use the hosting platform’s Sign in with ChatGPT flow. The public library and live demo remain anonymous. Signed-in accounts use the stable, platform-verified user ID to authorize private draft access across browsers and devices. Identity is read only from the headers supplied by Sites dispatch, never from story URLs or request JSON.
+Email/password accounts are the primary customer sign-in. Existing accounts created with the hosting platform’s Sign in with ChatGPT flow remain supported. The public library and live demo remain anonymous. Signed-in accounts use the stable, platform-verified user ID to authorize private draft access across browsers and devices. Identity is read only from the headers supplied by Sites dispatch, never from story URLs or request JSON.
 
 When you sign in, existing unclaimed drafts in the current browser are linked to your account without copying stories or changing IDs, revisions or published links. Signing in on another device opens the same account-owned stories. Drafts from additional browsers can also be linked to that account, without duplication. The old browser key alone can no longer read or edit claimed stories after sign-out; switching to another account does not claim the previous account’s drafts.
 

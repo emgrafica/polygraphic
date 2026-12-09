@@ -4,3 +4,10 @@ data/
 .env
 *.log
 .DS_Store
+
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*

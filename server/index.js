@@ -405,7 +405,7 @@ export async function createApp(options = {}) {
               ),
               "deck.css": strToU8(theme),
               "README.txt": strToU8(
-                "Digital Stories / emgrafica\nOpen index.html to present. Arrow keys navigate; F opens full screen; Esc shows overview; S opens speaker notes (best served over HTTP).\nContact: studio@emgrafica.com\nIncludes reveal.js under its MIT license.\n",
+                "POLYGRAPHIC / emgrafica\nOpen index.html to present. Arrow keys navigate; F opens full screen; Esc shows overview; S opens speaker notes (best served over HTTP).\nContact: studio@emgrafica.com\nIncludes reveal.js under its MIT license.\n",
               ),
             };
             for (const [name, file] of [
@@ -524,7 +524,7 @@ if (
     port,
     process.env.HOST ||
       (process.env.NODE_ENV === "production" ? "0.0.0.0" : "127.0.0.1"),
-    () => console.log(`Digital Stories ready at http://localhost:${port}`),
+    () => console.log(`POLYGRAPHIC ready at http://localhost:${port}`),
   );
   const stop = () =>
     server.close(async () => {

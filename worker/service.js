@@ -2,6 +2,7 @@ import { stories } from "../src/content.js";
 import { validateStory, slideMarkup, escape } from "../shared/story.js";
 import { zipSync, strToU8 } from "fflate";
 import { accountIdentity } from "./identity.js";
+import { emailAuth, emailIdentity } from "./email-auth.js";
 
 const cookieName = "story_workspace";
 const year = 365 * 24 * 60 * 60;
@@ -101,12 +102,21 @@ export function createService(projectAssets = {}) {
         if (!row) fail(404, "This presentation is not available.");
         return json(JSON.parse(row.content));
       }
+      if (path.startsWith("/api/auth/") && method === "POST") {
+        const result = await emailAuth(
+          request,
+          env,
+          path.endsWith("/logout") ? {} : await body(request),
+        );
+        return json(result.data, 200, result.headers);
+      }
       const token = (request.headers.get("Cookie") || "")
         .split(";")
         .map((s) => s.trim())
         .find((s) => s.startsWith(`${cookieName}=`))
         ?.slice(cookieName.length + 1);
-      const account = accountIdentity(request);
+      const account =
+        (await emailIdentity(request, env)) || accountIdentity(request);
       const browserWorkspace =
         token && /^[a-f0-9]{64}$/.test(token)
           ? await env.DB.prepare(
@@ -334,7 +344,7 @@ export function createService(projectAssets = {}) {
               `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(content.title)}</title><link rel="stylesheet" href="reveal.css"><link rel="stylesheet" href="deck.css"></head><body><div class="reveal"><div class="slides">${slideMarkup(content)}</div></div><script src="reveal.js"></script><script src="notes.js"></script><script>Reveal.initialize({hash:true,slideNumber:'c/t',plugins:[RevealNotes],transition:'slide'});</script></body></html>`,
             ),
             "README.txt": strToU8(
-              "Digital Stories / emgrafica\nOpen index.html to present. Arrow keys navigate; F opens full screen; Esc shows overview; S opens speaker notes.\nIncludes reveal.js under its MIT license.\nContact studio@emgrafica.com\n",
+              "POLYGRAPHIC / emgrafica\nOpen index.html to present. Arrow keys navigate; F opens full screen; Esc shows overview; S opens speaker notes.\nIncludes reveal.js under its MIT license.\nContact studio@emgrafica.com\n",
             ),
           };
           for (const [name, text] of Object.entries(projectAssets))
