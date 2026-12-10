@@ -12,24 +12,24 @@ Browser → reveal.js player → same-origin story API
 
 ## Source map
 
-| Location               | Responsibility                                                                           |
-| ---------------------- | ---------------------------------------------------------------------------------------- |
-| `src/main.js`          | Library controls, account dialogs, email-link forms and story editor.                    |
-| `src/style.css`        | Product layout, typography, responsive rules and card styling.                           |
-| `src/content.js`       | Starter library content.                                                                 |
-| `src/theme.js`         | Story types, colours, contrast roles and categories.                                     |
-| `src/library-grid.js`  | Persistent Muuri tiles, responsive packing, filtering visibility and motion preferences. |
-| `src/present.js`       | reveal.js initialization, deck loading and presentation controls.                        |
-| `src/deck.css`         | Presentation and exported-project styling.                                               |
-| `shared/story.js`      | Input validation, plain-text escaping and slide markup.                                  |
-| `worker/index.js`      | Asset delivery, API dispatch and security headers.                                       |
-| `worker/service.js`    | Public APIs, workspace ownership, drafts, publishing and ZIP downloads.                  |
-| `worker/email-auth.js` | Email credentials, sessions, rate limits and single-use account links.                   |
-| `worker/mail.js`       | Resend transport and account email templates.                                            |
-| `worker/identity.js`   | Optional legacy identity supplied by trusted Sites dispatch.                             |
-| `drizzle/*.sql`        | Ordered, additive D1 migrations.                                                         |
-| `scripts/`             | Builds and local hosted preview adapter.                                                 |
-| `server/`              | Separate Node/SQLite implementation; not the live backend.                               |
+| Location               | Responsibility                                                          |
+| ---------------------- | ----------------------------------------------------------------------- |
+| `src/main.js`          | Library controls, account dialogs, email-link forms and story editor.   |
+| `src/style.css`        | Product layout, typography, responsive rules and card styling.          |
+| `src/content.js`       | Starter library content.                                                |
+| `src/theme.js`         | Story types, colours, contrast roles and categories.                    |
+| `src/library-grid.js`  | Selects responsive layout A or the retained fixed-tile layout B.        |
+| `src/present.js`       | reveal.js initialization, deck loading and presentation controls.       |
+| `src/deck.css`         | Presentation and exported-project styling.                              |
+| `shared/story.js`      | Input validation, plain-text escaping and slide markup.                 |
+| `worker/index.js`      | Asset delivery, API dispatch and security headers.                      |
+| `worker/service.js`    | Public APIs, workspace ownership, drafts, publishing and ZIP downloads. |
+| `worker/email-auth.js` | Email credentials, sessions, rate limits and single-use account links.  |
+| `worker/mail.js`       | Resend transport and account email templates.                           |
+| `worker/identity.js`   | Optional legacy identity supplied by trusted Sites dispatch.            |
+| `drizzle/*.sql`        | Ordered, additive D1 migrations.                                        |
+| `scripts/`             | Builds and local hosted preview adapter.                                |
+| `server/`              | Separate Node/SQLite implementation; not the live backend.              |
 
 ## Ownership and persistence
 
@@ -62,4 +62,4 @@ Mutations require the exact same request origin. Inputs are bounded and validate
 
 ## Library motion
 
-The library uses Muuri 0.9.5, pinned to the same version as anti-pattern.ai. Persistent outer items animate position; inner surfaces animate visibility. A synchronous packer fills gaps, with 1100ms layout movement using `cubic-bezier(0.45,0,0.2,1)`, 500ms show/400ms hide fades and a 150ms resize debounce. Tiles stay 300px square (or fit narrower screens), with POLYGRAPHIC’s 16px spacing and 24px corners. Expanded stories span up to three columns and stay stationary while surrounding tiles move, matching the reference. Filtering closes the detail view and marks excluded cards inert and hidden to assistive technology while they fade. Sorting synchronizes DOM order. Reduced-motion changes are handled live and disable movement/fades. Destroying the grid disconnects its observer and listener before leaving the library.
+The default library layout is A: a responsive CSS grid with fluid squares, responsive typography and animated position/size changes. The card shell animates while its destination content dimensions remain stable; the illustration has a coordinated relative position/size animation to prevent the expansion shake. B retains Muuri 0.9.5 fixed-tile packing as a separate controller, selected with `?layout=b`. Both use 1100ms movement and a 150ms resize pause, preserve 24px corners and respect reduced motion. See [LAYOUT-OPTIONS.md](LAYOUT-OPTIONS.md) for the selection rationale, configuration and preserved baselines.

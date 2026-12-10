@@ -1,5 +1,5 @@
 import "./style.css";
-import { createLibraryGrid } from "./library-grid.js";
+import { createLibraryGrid, libraryLayout } from "./library-grid.js";
 import { TYPES, CATEGORIES } from "./theme.js";
 const PREVIEW_ONLY = import.meta.env.VITE_PREVIEW_ONLY === "true";
 const HOSTED_TEST = import.meta.env.VITE_HOSTED_TEST === "true";
@@ -293,6 +293,7 @@ function renderLibrary(keepExpanded = false) {
     }
   };
   const params = new URLSearchParams();
+  if (libraryLayout === "b") params.set("layout", "b");
   if (state.type !== "All stories") params.set("type", state.type);
   if (state.category) params.set("category", state.category);
   if (state.search) params.set("q", state.search);

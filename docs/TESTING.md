@@ -56,3 +56,15 @@ Compared both live sites in Chrome, then replaced the custom layout animation wi
 Browser checks covered 1400/1300/1000/800/540px viewports, rapid 800/1100/800 changes with an open story, filtering and clearing during motion, previous/next story navigation, closing with the button and Escape, empty keyword results/reset, grid/list switching and no horizontal page overflow. Existing outer tiles survive these actions; filter controls retain focus. Rectangles and Muuri positioning classes were inspected while moving and after settling. A browser-emulated reduced-motion preference was also enabled: closing/filtering settled immediately with hidden cards excluded, then the emulation and viewport were reset.
 
 For future changes, compare actual movement with anti-pattern.ai rather than relying only on `data-layout-state`. Test repeated resizing, reversing an unfinished filter transition, filtering an expanded story, sorting, keyboard navigation, list view, narrow screens and reduced motion. Verify hidden cards cannot be focused. Application-specific spacing, content and colours are intentionally retained.
+
+## Selected responsive layout A and illustration regression
+
+The owner selected A for fluid squares, responsive text wrapping and viewport adaptation. A is now the default; B remains reachable at `?layout=b` with its independent Muuri controller. See [LAYOUT-OPTIONS.md](LAYOUT-OPTIONS.md).
+
+The illustration fix was checked at 1300, 1000, 800 and 540px, including expansion, contraction, filtering and grid/list changes. At 1300px, the first card settled at 293px square and expanded to 911px square; at 1000px, it settled at 304px square, confirming fluid sizing. Mobile expansion retained wrapping content without horizontal page overflow.
+
+For the first card, 45 DOM rectangle samples during opening and 45 during closing showed no reversals in the illustration's vertical movement (0.5px tolerance). The content surface held a single measured size throughout each sampled transition: 911px square while opening and 293px square while closing. Settled geometry matched the destination. This checks the reflow mechanism behind the reported shake; the samples are not a claim of exhaustive frame capture across every browser/device.
+
+Recheck multiple illustration types, an open panel during resize, normal closing and Escape, filters, list view, narrow viewports and reduced motion when changing this code. Preserve the separation between the animated shell and measured content; reintroducing per-frame text reflow can recreate the illustration jump.
+
+The selected A controller was also checked with browser-emulated reduced motion: closing and filtering settled immediately with two visible Brand stories. The emulation was cleared afterward. Previous/next navigation was verified after the panel settled.

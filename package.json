@@ -13,7 +13,7 @@
     "build:hosted": "node scripts/build-hosted.mjs",
     "start": "node server/index.js",
     "test": "node --test test/*.test.js",
-    "check": "node --check server/index.js && node --check src/main.js && node --check src/present.js",
+    "check": "node --check server/index.js && node --check src/main.js && node --check src/present.js && node --check src/library-grid.js && node --check src/layouts/responsive-grid.js && node --check src/layouts/fixed-grid.js",
     "format": "prettier --write .",
     "dev:hosted": "npm run build:hosted && node scripts/dev-hosted.mjs"
   },

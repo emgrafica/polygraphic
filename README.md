@@ -6,7 +6,7 @@ A story library and online presentation studio by emgrafica.
 
 ## What this version does
 
-- Public, searchable story library with category/type filters, sorting, grid/list views and animated in-place expansion.
+- Public, searchable story library with category/type filters, sorting, grid/list views and animated in-place expansion. Responsive layout A is the default; fixed-tile layout B remains available at `?layout=b` (see [layout options](docs/LAYOUT-OPTIONS.md)).
 - Twelve editable starting templates with bright story-type colours, Swiss typography and 24px card corners.
 - Public reveal.js 5 live demo, available without signing in.
 - Email/password accounts, email verification, password reset and saved stories across devices.
