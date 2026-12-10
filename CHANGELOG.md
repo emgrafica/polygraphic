@@ -2,6 +2,9 @@
 
 ## Current testing release — 9 December 2026
 
+- Selected responsive layout A as the default after owner comparison; retained B as a separate reusable controller and `?layout=b` option.
+- Stabilised A’s expansion illustration by separating the animated rounded shell from measured content dimensions and coordinating illustration position/size independently.
+
 - Established POLYGRAPHIC at polygraphic.app and moved the complete product/history to emgrafica/polygraphic.
 - Built the public, filterable story library with 12 starter templates, animated expansion/reflow, consistent story-type colours and 24px corners.
 - Replaced custom FLIP transitions with the reference’s Muuri 0.9.5 engine: persistent 300px tiles, synchronous gap filling, matching layout/fade timing, stationary expanded controls, live reduced-motion handling and wrapping previous/next navigation.

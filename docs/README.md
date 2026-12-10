@@ -19,3 +19,5 @@ Start with the [project README](../README.md) for the live product, capabilities
 The [Node service README](../server/README.md) describes the retained server option. Its membership and billing behaviour does not control polygraphic.app. [Build script notes](../scripts/README.md) explain the packaging commands.
 
 Runtime secrets, database contents, bearer links and customer account information must stay outside these documents and Git.
+
+- [Library layout options](LAYOUT-OPTIONS.md): selected A, retained B, selection rationale and illustration correction.

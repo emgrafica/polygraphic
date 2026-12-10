@@ -2308,70 +2308,136 @@ form > .button {
 }
 
 /* Muuri positions persistent wrappers; the inner surface owns visibility. */
-.library-grid-shell {
+.library[data-layout="b"] .library-grid-shell {
   width: 100%;
   overflow: clip;
   overflow-clip-margin: 6px;
 }
-.story-grid,
-.story-grid.list-view {
+.library[data-layout="b"] .story-grid,
+.library[data-layout="b"] .story-grid.list-view {
   display: block;
   position: relative;
   gap: 0;
   overflow-anchor: none;
 }
-.library-item {
+.library[data-layout="b"] .library-item {
   position: absolute;
   top: 0;
   left: 0;
   z-index: 1;
 }
-.library-item.muuri-item-positioning {
+.library[data-layout="b"] .library-item.muuri-item-positioning {
   z-index: 2;
 }
-.library-item[data-expanded="true"] {
+.library[data-layout="b"] .library-item[data-expanded="true"] {
   z-index: 3;
 }
-.library-surface {
+.library[data-layout="b"] .library-surface {
   position: relative;
   width: 100%;
 }
-.library-surface > .story-card {
+.library[data-layout="b"] .library-surface > .story-card {
   width: 100%;
   height: 100%;
   aspect-ratio: auto;
   transition: filter 0.2s;
 }
-.library-surface > .expanded-story {
+.library[data-layout="b"] .library-surface > .expanded-story {
   height: auto;
   min-height: inherit;
 }
-.story-grid[data-detail-columns="1"] .expanded-story {
+.library[data-layout="b"] .story-grid[data-detail-columns="1"] .expanded-story {
   grid-template-columns: 1fr;
   grid-template-rows: auto auto auto;
   padding: 24px;
   gap: 28px;
 }
-.story-grid[data-detail-columns="1"] .inline-story-heading h2 {
+.library[data-layout="b"]
+  .story-grid[data-detail-columns="1"]
+  .inline-story-heading
+  h2 {
   font-size: 40px;
 }
-.story-grid[data-detail-columns="1"] .inline-controls {
+.library[data-layout="b"]
+  .story-grid[data-detail-columns="1"]
+  .inline-controls {
   grid-column: 1;
   flex-wrap: wrap;
 }
-.story-grid[data-detail-columns="1"] .inline-pagination {
+.library[data-layout="b"]
+  .story-grid[data-detail-columns="1"]
+  .inline-pagination {
   margin-left: auto;
 }
-.library-surface .card-title {
+.library[data-layout="b"] .library-surface .card-title {
   font-size: 25px;
 }
-.library-surface .card-top,
-.library-surface .card-bottom {
+.library[data-layout="b"] .library-surface .card-top,
+.library[data-layout="b"] .library-surface .card-bottom {
   font-size: 11px;
 }
-.library-surface .card-badge {
+.library[data-layout="b"] .library-surface .card-badge {
   font-size: 10px;
 }
-.list-view .library-surface > .story-card:not(.expanded-story) {
+.library[data-layout="b"]
+  .list-view
+  .library-surface
+  > .story-card:not(.expanded-story) {
   height: auto;
+}
+
+/* A: fluid squares, responsive typography and a stable illustrated surface. */
+.library[data-layout="a"] .library-grid-shell {
+  width: 100%;
+  overflow: clip;
+  overflow-clip-margin: 6px;
+}
+.library[data-layout="a"] .story-grid {
+  overflow-anchor: none;
+}
+.library[data-layout="a"] .library-item {
+  position: relative;
+  min-width: 0;
+  border-radius: 24px;
+  background: var(--card);
+  color: var(--ink);
+  overflow: hidden;
+  transform-origin: top left;
+}
+.library[data-layout="a"] .library-item[hidden] {
+  display: none;
+}
+.library[data-layout="a"] .library-surface {
+  width: 100%;
+  height: 100%;
+}
+.library[data-layout="a"] .library-surface > .story-card {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.library[data-layout="a"] .library-item[data-expanded="true"] {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+.library[data-layout="a"] .list-view .library-item[data-expanded="true"] {
+  grid-column: 1 / -1;
+  grid-row: auto;
+}
+@media (min-width: 1200px) {
+  .library[data-layout="a"]
+    .story-grid:not(.list-view)
+    .library-item[data-expanded="true"] {
+    grid-column: span 3;
+    grid-row: span 3;
+  }
+}
+@media (max-width: 600px) {
+  .library[data-layout="a"] .library-item[data-expanded="true"] {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .library[data-layout="a"] .library-surface > .story-card {
+    height: auto;
+  }
 }
