@@ -89,7 +89,7 @@ export function slideMarkup(story, { assetPrefix = "" } = {}) {
   return story.slides
     .map((s, i) => {
       const art = validIllustration(s.illustration) ? s.illustration : null;
-      return `<section class="${art ? "illustrated-slide" : "text-slide"}" data-background-color="${i % 2 ? "#f6f6f3" : theme.color}" style="color:${i % 2 ? "#141414" : theme.ink}"><div class="slide-kicker">${escape(story.type)} / emgrafica</div><div class="slide-layout"><div class="slide-copy"><h1>${escape(s.title)}</h1><p>${escape(s.body).replace(/\n/g, "<br>")}</p></div>${art ? `<figure class="slide-figure"><img src="${escape(assetPrefix + art.src)}" alt="${escape(art.alt)}" width="512" height="512"><figcaption>${escape(art.caption || "")}</figcaption></figure>` : ""}</div><aside class="notes">${escape(s.notes || "")}</aside></section>`;
+      return `<section class="${art ? "illustrated-slide" : "text-slide"}" data-background-color="${i % 2 ? "#f6f6f3" : theme.color}" style="color:${i % 2 ? "#141414" : theme.ink};--art-filter:${i % 2 || theme.ink !== "#ffffff" ? "none" : "invert(1)"}"><div class="slide-kicker">${escape(story.type)} / emgrafica</div><div class="slide-layout"><div class="slide-copy"><h1>${escape(s.title)}</h1><p>${escape(s.body).replace(/\n/g, "<br>")}</p></div>${art ? `<figure class="slide-figure"><img src="${escape(assetPrefix + art.src)}" alt="${escape(art.alt)}" width="512" height="512"><figcaption>${escape(art.caption || "")}</figcaption></figure>` : ""}</div><aside class="notes">${escape(s.notes || "")}</aside></section>`;
     })
     .join("");
 }

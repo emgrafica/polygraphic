@@ -1,3 +1,4 @@
+import { canonicalIllustrationPath } from "../shared/illustration-paths.js";
 import http from "node:http";
 import { DatabaseSync } from "node:sqlite";
 import { mkdir, readFile, readdir } from "node:fs/promises";
@@ -58,7 +59,9 @@ const STORY_ART = {
   async get(key) {
     if (!/^story-art\/[a-z0-9-]+-[123]\.svg$/.test(key)) return null;
     try {
-      const bytes = await readFile(resolve(root, "public", key));
+      const bytes = await readFile(
+        resolve(root, "public", canonicalIllustrationPath("/" + key).slice(1)),
+      );
       return {
         body: bytes,
         arrayBuffer: async () =>

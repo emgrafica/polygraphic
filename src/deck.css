@@ -176,8 +176,9 @@ body.embedded > .reveal {
   height: auto;
   aspect-ratio: 1;
   object-fit: contain;
-  background: #fff;
-  border-radius: 20px;
+  background: transparent;
+  filter: var(--art-filter, none);
+  border-radius: 0;
   margin: 0;
 }
 .reveal .slide-figure figcaption {

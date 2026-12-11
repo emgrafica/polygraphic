@@ -31,3 +31,9 @@
 The retained Node server and static preview are alternative implementations, not the current production backend. Historical migration findings are in docs/ASSESSMENT.md.
 
 - Trace all 372 illustrations into scalable black-and-white SVG paths, serve from managed object storage and retain vector artwork in offline exports.
+
+## Transparent contour artwork
+
+- Replace paper-backed, cropped compositions with freestanding SVG vignettes whose edges follow complete figures, foliage and story objects.
+- Remove opaque illustration panels and rounded image frames across the library, editor and reveal.js slides; preserve the story-card layout.
+- Version artwork URLs, retain old saved-story references through aliases and enforce transparent ink-only assets at upload and release checks.

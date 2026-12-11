@@ -16,8 +16,7 @@ const { default: sharp } = await import(
 const { default: vectorizer } = await import(
   pathToFileURL(path.resolve(tools, "@neplex/vectorizer/index.js"))
 );
-const { vectorize, optimize, ColorMode, Hierarchical, PathSimplifyMode } =
-  vectorizer;
+const { vectorize, ColorMode, Hierarchical, PathSimplifyMode } = vectorizer;
 const manifestPath = "content/world-stories/illustration-manifest.json";
 const manifest = JSON.parse(await fs.readFile(manifestPath, "utf8"));
 for (const asset of manifest.assets) {
@@ -51,22 +50,26 @@ for (const asset of manifest.assets) {
     spliceThreshold: 45,
     pathPrecision: 2,
   });
+  svg = svg.replace(
+    "<svg ",
+    `<svg fill-rule="evenodd" viewBox="-32 -32 ${info.width + 64} ${info.height + 64}" `,
+  );
   svg = svg
-    .replace("<svg ", `<svg viewBox="0 0 ${info.width} ${info.height}" `)
-    .replace(
-      /(<svg[^>]*>)/,
-      '$1<path fill="#fff" d="M0 0h' +
-        info.width +
-        "v" +
-        info.height +
-        'H0z"/>',
-    );
-  svg = await optimize(svg, { multipass: true, multipassIterations: 2 });
-  if (!isVectorSVG(svg)) throw Error("Invalid vector artwork: " + asset.id);
+    .replace(/width="[^\"]+"/, `width="${info.width + 64}"`)
+    .replace(/height="[^\"]+"/, `height="${info.height + 64}"`);
+  // Preserve native compound paths: aggressive geometry optimization can remove linework.
+  svg = svg
+    .replace(/>\s+</g, "><")
+    .replace(/<\?xml[\s\S]*?\?>/g, "")
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/\sversion="[^"]*"/g, "")
+    .trim();
+  if (!isVectorSVG(svg) || /fill="#fff/i.test(svg))
+    throw Error("Invalid vector artwork: " + asset.id);
   await fs.writeFile("public" + asset.src, svg);
   Object.assign(asset, {
-    width: info.width,
-    height: info.height,
+    width: info.width + 64,
+    height: info.height + 64,
     bytes: Buffer.byteLength(svg),
     sha256: createHash("sha256").update(svg).digest("hex"),
   });

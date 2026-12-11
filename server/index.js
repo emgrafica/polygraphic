@@ -1,3 +1,7 @@
+import {
+  canonicalIllustrationPath,
+  illustrationPaths,
+} from "../shared/illustration-paths.js";
 import http from "node:http";
 import { DatabaseSync } from "node:sqlite";
 import { randomUUID, randomBytes, createHash } from "node:crypto";
@@ -428,7 +432,15 @@ export async function createApp(options = {}) {
               if (slide.illustration) {
                 const key = slide.illustration.src.slice(1);
                 files[key] = new Uint8Array(
-                  await readFile(resolve(ROOT, "public", key)),
+                  await readFile(
+                    resolve(
+                      ROOT,
+                      "public",
+                      canonicalIllustrationPath(slide.illustration.src).slice(
+                        1,
+                      ),
+                    ),
+                  ),
                 );
               }
             }
@@ -466,6 +478,16 @@ export async function createApp(options = {}) {
           }
         }
         return json(res, 404, { error: "Not found." });
+      }
+      if (illustrationPaths.has(path) && ["GET", "HEAD"].includes(method)) {
+        const bytes = await readFile(
+          resolve(ROOT, "public", canonicalIllustrationPath(path).slice(1)),
+        );
+        res.writeHead(200, {
+          "Content-Type": "image/svg+xml",
+          "Cache-Control": "public,max-age=3600",
+        });
+        return res.end(method === "HEAD" ? undefined : bytes);
       }
       if (vite)
         return vite.middlewares(req, res, () => {

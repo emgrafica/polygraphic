@@ -1,39 +1,25 @@
-# World-story release validation
+# Transparent contour edition — release checks
 
-This file records checks for the illustrated content release. Production publication is recorded separately after deployment.
+## Artwork
+
+The catalogue contains 124 world stories, including 16 presentation examples, with three distinct illustrations per story. All 372 publication files are restricted, ink-only SVG documents with viewBox, actual paths and no raster image, white backing geometry, rectangle, mask, clipping frame, script or external reference.
+
+Every source composition has zero dark ink pixels touching its canvas boundary. Every final SVG has transparent breathing room and zero rendered ink pixels in its outer edge band. The release manifest records source and SVG SHA-256 hashes, actual dimensions, ink bounds, generation prompts and conversion settings. Native compound paths use even-odd fill; geometry optimization is disabled after review found that it could lose linework. SVG source size is 344.09 MiB, delivered from object storage rather than embedded in the Worker. The largest file is under 1.8 MiB and the upload limit is 4 MiB.
+
+Seven full-catalogue contact sheets were reviewed for complete silhouettes and natural edges. Follow-up review checks corrected subject details for Gibran's king and chamberlain and the Antarctic voyage, and checks the formerly weak vector conversions. PNG originals and superseded compositions remain in the task workspace; historical SVGs remain in Git history.
 
 ## Automated checks
 
-The existing full account and backend suite passed: 34 tests, zero failures, including email verification/reset, cross-device ownership, private-draft protection, signed billing logic in the alternative Node backend, and the production Worker's hard-disabled Stripe routes. New content tests verify the 124-profile gate, all 16 public showcase endpoints, three image references per story, and rejection of external or traversing image paths.
+Full application suite: **35 tests passed, zero failures**. Coverage includes account ownership, verification/reset email logic, cross-device records, private drafts, public presentation access, disabled production Stripe routes, held-story exclusion, safe illustration paths, transparent SVG upload validation, storage readiness and compatibility with historical illustration URLs.
 
-An additional integration test exercises an illustrated draft through save, service re-creation, public sharing, and an SVG image ZIP export. Final release checks rerun the full suite after this addition.
+The illustrated integration test creates a draft, edits and saves it, recreates the service, publishes it and downloads a self-contained reveal.js ZIP. It verifies all three SVGs and relative image references. An alias test confirms old saved-story image URLs resolve to the corrected illustrations.
 
-## Browser workflow checked locally
+`npm run content:verify` is the release gate for all 372 distinct SVG hashes, transparent ink-only markup, zero edge pixels, minimum visible ink, retained compound paths and the compressed Worker size budget. The 57 held research profiles remain outside the publication pipeline.
 
-- Opened the public reveal.js presentation for The Lion and the Mouse without signing in.
-- Viewed the opening frontispiece and advanced using keyboard and the next-slide control.
-- Confirmed the key-scene image loaded.
-- Filtered the public library to that story and expanded its overview.
-- Confirmed all three illustrations loaded in the overview and that historical source credit was present.
-- Used the template to create a private browser-workspace draft without a ChatGPT account.
-- Changed its title and slide text, saved, and observed “All changes saved”.
-- Downloaded the project; independently inspected its ZIP to confirm three genuine path SVG files and relative `./story-art/` image paths.
-- Launched the saved presentation and observed the edited text with its illustration still present.
+## Browser workflow
 
-Tests use an isolated local SQLite database. No customer account was created, customer story changed, real email sent, payment attempted, or payment setting enabled.
+The local library and reveal.js preview were checked with the new Lion and Mouse compositions. All three SVGs loaded on the cyan story background. Computed image backgrounds were transparent and image corner radii were zero. The frontispiece shows the complete lion, mouse, paws, mane and tail; the gallery and presentation use the same unframed artwork.
 
-Further collection-filter, responsive-layout, complete-asset, production smoke and deployment checks are appended before the release is closed.
+Earlier authoring checks verified template copying, private draft editing/saving, launch and standalone project download. The current backend integration tests exercise these flows with the transparent SVG references and stable storage keys. Existing responsive layout A, its artwork animation compensation, layout B, and the public library/demo access are retained.
 
-A source check against Gibran's original *The Madman* corrected “The Wise King” character metadata from a queen to the lord chamberlain. Its artwork was replaced before publication to match the actual well, golden goblet, king, chamberlain, and townspeople. Superseded unpublished artwork remains outside the repository as a working record.
-
-
-## Final SVG and layout checks
-
-- All 372 publication files are distinct, restricted SVG documents with viewBox, actual paths and no embedded raster, script, foreign object or external references. SHA-256 hashes match the manifest; total SVG source size is 148.86 MiB, delivered separately from the 0.23 MiB compressed Worker.
-- Full suite: 34 passed, zero failures. This includes first-party R2 reads in standalone ZIP export, readiness gating, bearer-protected upload, a 4 MiB upload cap, rejection of held filenames and unsafe SVGs, and disabling uploads when the temporary secret is removed.
-- Reviewed all four full-catalogue contact sheets and the final traced Lion illustration. Generation originals remain available separately for future refinements.
-- Rebuilt and reloaded the local Worker preview. The Táin overview loaded all three SVGs; unaccented “Cu Chulainn” search found three matching entries. The showcase collection contains 16 six-slide examples.
-- At 390px viewport width, document width remained 390px, expanded story width 350px, collection filter width 350px, and category/sort widths 171px each. Temporary viewport override was reset.
-- Launched The Táin public demo, advanced through the reveal.js slides, created a new local draft from it, edited its title and saved successfully. The browser-downloaded ZIP contains its three SVGs with real paths and relative references, matching the first-party assets.
-
-Production smoke-check results will be reported with the deployment; this document does not assert a live customer email transaction or worldwide copyright clearance.
+Tests use isolated local databases and mocked email delivery. No customer account was created, customer story edited, real email sent or payment attempted. Production deployment and public smoke results are recorded separately after publication.

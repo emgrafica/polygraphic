@@ -46,7 +46,7 @@ for (const p of profiles) {
   if (source.ireland_uk_text_screen !== "baseline_text_candidate")
     throw Error("Held edition cannot supply a public template: " + p.title);
   const illustration = (i) => ({
-    src: `/story-art/${p.story_id}-${i}.svg`,
+    src: `/story-art/${p.story_id}-natural-${i}.svg`,
     alt: `${["Opening frontispiece", "Key scene", "Closing vignette"][i - 1]} for ${p.title}`,
     caption: "Original pen-and-ink illustration · emgrafica",
   });

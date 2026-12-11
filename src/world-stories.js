@@ -29,23 +29,23 @@ export const worldStories = [
       "locator": "The Lion and the Mouse"
     },
     "cover": {
-      "src": "/story-art/the-lion-and-the-mouse-1.svg",
+      "src": "/story-art/the-lion-and-the-mouse-natural-1.svg",
       "alt": "Opening frontispiece for The Lion and the Mouse",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-lion-and-the-mouse-1.svg",
+        "src": "/story-art/the-lion-and-the-mouse-natural-1.svg",
         "alt": "Opening frontispiece for The Lion and the Mouse",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-lion-and-the-mouse-2.svg",
+        "src": "/story-art/the-lion-and-the-mouse-natural-2.svg",
         "alt": "Key scene for The Lion and the Mouse",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-lion-and-the-mouse-3.svg",
+        "src": "/story-art/the-lion-and-the-mouse-natural-3.svg",
         "alt": "Closing vignette for The Lion and the Mouse",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -56,7 +56,7 @@ export const worldStories = [
         "body": "Reciprocity. Power. Kindness.",
         "notes": "Tradition / author: Aesopic. Based on historical source pg-21. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lion-and-the-mouse-1.svg",
+          "src": "/story-art/the-lion-and-the-mouse-natural-1.svg",
           "alt": "Opening frontispiece for The Lion and the Mouse",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -71,7 +71,7 @@ export const worldStories = [
         "body": "When hunters trap the lion, the mouse gnaws through the ropes.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lion-and-the-mouse-2.svg",
+          "src": "/story-art/the-lion-and-the-mouse-natural-2.svg",
           "alt": "Key scene for The Lion and the Mouse",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -81,7 +81,7 @@ export const worldStories = [
         "body": "The small creature supplies the help that strength cannot provide.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lion-and-the-mouse-3.svg",
+          "src": "/story-art/the-lion-and-the-mouse-natural-3.svg",
           "alt": "Closing vignette for The Lion and the Mouse",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -128,23 +128,23 @@ export const worldStories = [
       "locator": "The North Wind and the Sun"
     },
     "cover": {
-      "src": "/story-art/the-north-wind-and-the-sun-1.svg",
+      "src": "/story-art/the-north-wind-and-the-sun-natural-1.svg",
       "alt": "Opening frontispiece for The North Wind and the Sun",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-north-wind-and-the-sun-1.svg",
+        "src": "/story-art/the-north-wind-and-the-sun-natural-1.svg",
         "alt": "Opening frontispiece for The North Wind and the Sun",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-north-wind-and-the-sun-2.svg",
+        "src": "/story-art/the-north-wind-and-the-sun-natural-2.svg",
         "alt": "Key scene for The North Wind and the Sun",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-north-wind-and-the-sun-3.svg",
+        "src": "/story-art/the-north-wind-and-the-sun-natural-3.svg",
         "alt": "Closing vignette for The North Wind and the Sun",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -155,7 +155,7 @@ export const worldStories = [
         "body": "Persuasion. Force. Leadership.",
         "notes": "Tradition / author: Aesopic. Based on historical source pg-21. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-north-wind-and-the-sun-1.svg",
+          "src": "/story-art/the-north-wind-and-the-sun-natural-1.svg",
           "alt": "Opening frontispiece for The North Wind and the Sun",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -170,7 +170,7 @@ export const worldStories = [
         "body": "Stronger gusts make him hold it tighter; warmth makes him take it off.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-north-wind-and-the-sun-2.svg",
+          "src": "/story-art/the-north-wind-and-the-sun-natural-2.svg",
           "alt": "Key scene for The North Wind and the Sun",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -180,7 +180,7 @@ export const worldStories = [
         "body": "Their contest offers a practical way to explore the difference between coercion and persuasion.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-north-wind-and-the-sun-3.svg",
+          "src": "/story-art/the-north-wind-and-the-sun-natural-3.svg",
           "alt": "Closing vignette for The North Wind and the Sun",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -228,23 +228,23 @@ export const worldStories = [
       "locator": "The Cattle-Raid of Cualnge"
     },
     "cover": {
-      "src": "/story-art/the-tain-the-cattle-raid-of-cooley-1.svg",
+      "src": "/story-art/the-tain-the-cattle-raid-of-cooley-natural-1.svg",
       "alt": "Opening frontispiece for The Táin: The Cattle Raid of Cooley",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-tain-the-cattle-raid-of-cooley-1.svg",
+        "src": "/story-art/the-tain-the-cattle-raid-of-cooley-natural-1.svg",
         "alt": "Opening frontispiece for The Táin: The Cattle Raid of Cooley",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tain-the-cattle-raid-of-cooley-2.svg",
+        "src": "/story-art/the-tain-the-cattle-raid-of-cooley-natural-2.svg",
         "alt": "Key scene for The Táin: The Cattle Raid of Cooley",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tain-the-cattle-raid-of-cooley-3.svg",
+        "src": "/story-art/the-tain-the-cattle-raid-of-cooley-natural-3.svg",
         "alt": "Closing vignette for The Táin: The Cattle Raid of Cooley",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -255,7 +255,7 @@ export const worldStories = [
         "body": "Status. War. Loyalty.",
         "notes": "Tradition / author: Irish Ulster cycle. Based on historical source pg-14391. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: The Cattle-Raid of Cualnge (Tain Bo Cualnge) : An Old Irish Prose-Epic. https://www.gutenberg.org/ebooks/14391\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tain-the-cattle-raid-of-cooley-1.svg",
+          "src": "/story-art/the-tain-the-cattle-raid-of-cooley-natural-1.svg",
           "alt": "Opening frontispiece for The Táin: The Cattle Raid of Cooley",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -270,7 +270,7 @@ export const worldStories = [
         "body": "Cú Chulainn defends Ulster while its warriors are incapacitated.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: The Cattle-Raid of Cualnge (Tain Bo Cualnge) : An Old Irish Prose-Epic. https://www.gutenberg.org/ebooks/14391\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tain-the-cattle-raid-of-cooley-2.svg",
+          "src": "/story-art/the-tain-the-cattle-raid-of-cooley-natural-2.svg",
           "alt": "Key scene for The Táin: The Cattle Raid of Cooley",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -280,7 +280,7 @@ export const worldStories = [
         "body": "Personal rivalries, bonds of fosterage, and public ambition converge in a war whose prize cannot redeem its destruction.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: The Cattle-Raid of Cualnge (Tain Bo Cualnge) : An Old Irish Prose-Epic. https://www.gutenberg.org/ebooks/14391\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tain-the-cattle-raid-of-cooley-3.svg",
+          "src": "/story-art/the-tain-the-cattle-raid-of-cooley-natural-3.svg",
           "alt": "Closing vignette for The Táin: The Cattle Raid of Cooley",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -327,23 +327,23 @@ export const worldStories = [
       "locator": "Oisin in Tirnanoge"
     },
     "cover": {
-      "src": "/story-art/oisin-in-tir-na-nog-1.svg",
+      "src": "/story-art/oisin-in-tir-na-nog-natural-1.svg",
       "alt": "Opening frontispiece for Oisín in Tír na nÓg",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/oisin-in-tir-na-nog-1.svg",
+        "src": "/story-art/oisin-in-tir-na-nog-natural-1.svg",
         "alt": "Opening frontispiece for Oisín in Tír na nÓg",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/oisin-in-tir-na-nog-2.svg",
+        "src": "/story-art/oisin-in-tir-na-nog-natural-2.svg",
         "alt": "Key scene for Oisín in Tír na nÓg",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/oisin-in-tir-na-nog-3.svg",
+        "src": "/story-art/oisin-in-tir-na-nog-natural-3.svg",
         "alt": "Closing vignette for Oisín in Tír na nÓg",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -354,7 +354,7 @@ export const worldStories = [
         "body": "Time. Belonging. Longing.",
         "notes": "Tradition / author: Irish Fenian cycle. Based on historical source pg-38041. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: Old Celtic Romances. https://www.gutenberg.org/ebooks/38041\nTradition / author: Irish Fenian cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/oisin-in-tir-na-nog-1.svg",
+          "src": "/story-art/oisin-in-tir-na-nog-natural-1.svg",
           "alt": "Opening frontispiece for Oisín in Tír na nÓg",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -369,7 +369,7 @@ export const worldStories = [
         "body": "When he returns to Ireland, centuries have passed.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Old Celtic Romances. https://www.gutenberg.org/ebooks/38041\nTradition / author: Irish Fenian cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/oisin-in-tir-na-nog-2.svg",
+          "src": "/story-art/oisin-in-tir-na-nog-natural-2.svg",
           "alt": "Key scene for Oisín in Tír na nÓg",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -379,7 +379,7 @@ export const worldStories = [
         "body": "A prohibition on touching the ground cannot protect him forever, and the visit becomes an encounter with the irreversible loss of his own world.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Old Celtic Romances. https://www.gutenberg.org/ebooks/38041\nTradition / author: Irish Fenian cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/oisin-in-tir-na-nog-3.svg",
+          "src": "/story-art/oisin-in-tir-na-nog-natural-3.svg",
           "alt": "Closing vignette for Oisín in Tír na nÓg",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -427,23 +427,23 @@ export const worldStories = [
       "locator": "THE HISTORY OF ISIS AND OSIRIS"
     },
     "cover": {
-      "src": "/story-art/isis-and-osiris-1.svg",
+      "src": "/story-art/isis-and-osiris-natural-1.svg",
       "alt": "Opening frontispiece for Isis and Osiris",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/isis-and-osiris-1.svg",
+        "src": "/story-art/isis-and-osiris-natural-1.svg",
         "alt": "Opening frontispiece for Isis and Osiris",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/isis-and-osiris-2.svg",
+        "src": "/story-art/isis-and-osiris-natural-2.svg",
         "alt": "Key scene for Isis and Osiris",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/isis-and-osiris-3.svg",
+        "src": "/story-art/isis-and-osiris-natural-3.svg",
         "alt": "Closing vignette for Isis and Osiris",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -454,7 +454,7 @@ export const worldStories = [
         "body": "Loss. Restoration. Legitimacy.",
         "notes": "Tradition / author: Ancient Egyptian;Plutarch's account. Based on historical source pg-9411. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian;Plutarch's account. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/isis-and-osiris-1.svg",
+          "src": "/story-art/isis-and-osiris-natural-1.svg",
           "alt": "Opening frontispiece for Isis and Osiris",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -469,7 +469,7 @@ export const worldStories = [
         "body": "Isis searches for and restores what has been scattered, while Horus carries the conflict into another generation.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian;Plutarch's account. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/isis-and-osiris-2.svg",
+          "src": "/story-art/isis-and-osiris-natural-2.svg",
           "alt": "Key scene for Isis and Osiris",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -479,7 +479,7 @@ export const worldStories = [
         "body": "The surviving accounts vary; this record follows the historical source rather than presenting one universal Egyptian version.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian;Plutarch's account. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/isis-and-osiris-3.svg",
+          "src": "/story-art/isis-and-osiris-natural-3.svg",
           "alt": "Closing vignette for Isis and Osiris",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -527,23 +527,23 @@ export const worldStories = [
       "locator": "Gilgamesh"
     },
     "cover": {
-      "src": "/story-art/gilgamesh-s-search-for-life-1.svg",
+      "src": "/story-art/gilgamesh-s-search-for-life-natural-1.svg",
       "alt": "Opening frontispiece for Gilgamesh's Search for Life",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/gilgamesh-s-search-for-life-1.svg",
+        "src": "/story-art/gilgamesh-s-search-for-life-natural-1.svg",
         "alt": "Opening frontispiece for Gilgamesh's Search for Life",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/gilgamesh-s-search-for-life-2.svg",
+        "src": "/story-art/gilgamesh-s-search-for-life-natural-2.svg",
         "alt": "Key scene for Gilgamesh's Search for Life",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/gilgamesh-s-search-for-life-3.svg",
+        "src": "/story-art/gilgamesh-s-search-for-life-natural-3.svg",
         "alt": "Closing vignette for Gilgamesh's Search for Life",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -554,7 +554,7 @@ export const worldStories = [
         "body": "Mortality. Limits. Legacy.",
         "notes": "Tradition / author: Mesopotamian. Based on historical source pg-16653. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/gilgamesh-s-search-for-life-1.svg",
+          "src": "/story-art/gilgamesh-s-search-for-life-natural-1.svg",
           "alt": "Opening frontispiece for Gilgamesh's Search for Life",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -569,7 +569,7 @@ export const worldStories = [
         "body": "Trials and a lost rejuvenating plant frustrate his hopes.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/gilgamesh-s-search-for-life-2.svg",
+          "src": "/story-art/gilgamesh-s-search-for-life-natural-2.svg",
           "alt": "Key scene for Gilgamesh's Search for Life",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -579,7 +579,7 @@ export const worldStories = [
         "body": "His return directs attention toward the human city and the works that outlast an individual life.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/gilgamesh-s-search-for-life-3.svg",
+          "src": "/story-art/gilgamesh-s-search-for-life-natural-3.svg",
           "alt": "Closing vignette for Gilgamesh's Search for Life",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -625,23 +625,23 @@ export const worldStories = [
       "locator": "Giant Tortoise"
     },
     "cover": {
-      "src": "/story-art/the-giant-tortoise-s-golden-rule-1.svg",
+      "src": "/story-art/the-giant-tortoise-s-golden-rule-natural-1.svg",
       "alt": "Opening frontispiece for The Giant Tortoise's Golden Rule",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-giant-tortoise-s-golden-rule-1.svg",
+        "src": "/story-art/the-giant-tortoise-s-golden-rule-natural-1.svg",
         "alt": "Opening frontispiece for The Giant Tortoise's Golden Rule",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-giant-tortoise-s-golden-rule-2.svg",
+        "src": "/story-art/the-giant-tortoise-s-golden-rule-natural-2.svg",
         "alt": "Key scene for The Giant Tortoise's Golden Rule",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-giant-tortoise-s-golden-rule-3.svg",
+        "src": "/story-art/the-giant-tortoise-s-golden-rule-natural-3.svg",
         "alt": "Closing vignette for The Giant Tortoise's Golden Rule",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -652,7 +652,7 @@ export const worldStories = [
         "body": "Reciprocity. Care. Endurance.",
         "notes": "Tradition / author: Horacio Quiroga literary animal fiction. Based on historical source pg-46051. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-giant-tortoise-s-golden-rule-1.svg",
+          "src": "/story-art/the-giant-tortoise-s-golden-rule-natural-1.svg",
           "alt": "Opening frontispiece for The Giant Tortoise's Golden Rule",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -667,7 +667,7 @@ export const worldStories = [
         "body": "When he later becomes gravely ill, the tortoise carries him toward medical help with extraordinary persistence.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-giant-tortoise-s-golden-rule-2.svg",
+          "src": "/story-art/the-giant-tortoise-s-golden-rule-natural-2.svg",
           "alt": "Key scene for The Giant Tortoise's Golden Rule",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -677,7 +677,7 @@ export const worldStories = [
         "body": "Quiroga gives the forest animal the decisive role in a friendship built through repeated acts of care.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-giant-tortoise-s-golden-rule-3.svg",
+          "src": "/story-art/the-giant-tortoise-s-golden-rule-natural-3.svg",
           "alt": "Closing vignette for The Giant Tortoise's Golden Rule",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -724,23 +724,23 @@ export const worldStories = [
       "locator": "Lazy Bee"
     },
     "cover": {
-      "src": "/story-art/the-lazy-bee-1.svg",
+      "src": "/story-art/the-lazy-bee-natural-1.svg",
       "alt": "Opening frontispiece for The Lazy Bee",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-lazy-bee-1.svg",
+        "src": "/story-art/the-lazy-bee-natural-1.svg",
         "alt": "Opening frontispiece for The Lazy Bee",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-lazy-bee-2.svg",
+        "src": "/story-art/the-lazy-bee-natural-2.svg",
         "alt": "Key scene for The Lazy Bee",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-lazy-bee-3.svg",
+        "src": "/story-art/the-lazy-bee-natural-3.svg",
         "alt": "Closing vignette for The Lazy Bee",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -751,7 +751,7 @@ export const worldStories = [
         "body": "Work. Learning. Solidarity.",
         "notes": "Tradition / author: Horacio Quiroga literary animal fiction. Based on historical source pg-46051. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lazy-bee-1.svg",
+          "src": "/story-art/the-lazy-bee-natural-1.svg",
           "alt": "Opening frontispiece for The Lazy Bee",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -766,7 +766,7 @@ export const worldStories = [
         "body": "An encounter with a snake forces her to observe, reason, and survive.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lazy-bee-2.svg",
+          "src": "/story-art/the-lazy-bee-natural-2.svg",
           "alt": "Key scene for The Lazy Bee",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -776,7 +776,7 @@ export const worldStories = [
         "body": "She returns with a changed understanding of work as participation in a shared life.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lazy-bee-3.svg",
+          "src": "/story-art/the-lazy-bee-natural-3.svg",
           "alt": "Closing vignette for The Lazy Bee",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -824,23 +824,23 @@ export const worldStories = [
       "locator": "FORTUNE"
     },
     "cover": {
-      "src": "/story-art/the-fortune-teller-1.svg",
+      "src": "/story-art/the-fortune-teller-natural-1.svg",
       "alt": "Opening frontispiece for The Fortune-Teller",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-fortune-teller-1.svg",
+        "src": "/story-art/the-fortune-teller-natural-1.svg",
         "alt": "Opening frontispiece for The Fortune-Teller",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-fortune-teller-2.svg",
+        "src": "/story-art/the-fortune-teller-natural-2.svg",
         "alt": "Key scene for The Fortune-Teller",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-fortune-teller-3.svg",
+        "src": "/story-art/the-fortune-teller-natural-3.svg",
         "alt": "Closing vignette for The Fortune-Teller",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -851,7 +851,7 @@ export const worldStories = [
         "body": "Belief. Self-deception. Betrayal.",
         "notes": "Tradition / author: Machado de Assis. Based on historical source pg-21040. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: Brazilian Tales. https://www.gutenberg.org/ebooks/21040\nTradition / author: Machado de Assis. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-fortune-teller-1.svg",
+          "src": "/story-art/the-fortune-teller-natural-1.svg",
           "alt": "Opening frontispiece for The Fortune-Teller",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -866,7 +866,7 @@ export const worldStories = [
         "body": "The story follows his growing confidence toward a devastating discovery.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Brazilian Tales. https://www.gutenberg.org/ebooks/21040\nTradition / author: Machado de Assis. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-fortune-teller-2.svg",
+          "src": "/story-art/the-fortune-teller-natural-2.svg",
           "alt": "Key scene for The Fortune-Teller",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -876,7 +876,7 @@ export const worldStories = [
         "body": "Machado makes the appeal of comforting prediction central to an inquiry into interpretation and self-deception.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Brazilian Tales. https://www.gutenberg.org/ebooks/21040\nTradition / author: Machado de Assis. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-fortune-teller-3.svg",
+          "src": "/story-art/the-fortune-teller-natural-3.svg",
           "alt": "Closing vignette for The Fortune-Teller",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -923,23 +923,23 @@ export const worldStories = [
       "locator": "Dot and the Kangaroo"
     },
     "cover": {
-      "src": "/story-art/dot-and-the-kangaroo-1.svg",
+      "src": "/story-art/dot-and-the-kangaroo-natural-1.svg",
       "alt": "Opening frontispiece for Dot and the Kangaroo",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/dot-and-the-kangaroo-1.svg",
+        "src": "/story-art/dot-and-the-kangaroo-natural-1.svg",
         "alt": "Opening frontispiece for Dot and the Kangaroo",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/dot-and-the-kangaroo-2.svg",
+        "src": "/story-art/dot-and-the-kangaroo-natural-2.svg",
         "alt": "Key scene for Dot and the Kangaroo",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/dot-and-the-kangaroo-3.svg",
+        "src": "/story-art/dot-and-the-kangaroo-natural-3.svg",
         "alt": "Closing vignette for Dot and the Kangaroo",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -950,7 +950,7 @@ export const worldStories = [
         "body": "Care. Ecology. Homecoming.",
         "notes": "Tradition / author: Ethel Pedley literary fiction. Based on historical source pg-3703. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: Dot and the Kangaroo. https://www.gutenberg.org/ebooks/3703\nTradition / author: Ethel Pedley literary fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/dot-and-the-kangaroo-1.svg",
+          "src": "/story-art/dot-and-the-kangaroo-natural-1.svg",
           "alt": "Opening frontispiece for Dot and the Kangaroo",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -965,7 +965,7 @@ export const worldStories = [
         "body": "Her route home becomes an encounter with the needs and dangers of the bush.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Dot and the Kangaroo. https://www.gutenberg.org/ebooks/3703\nTradition / author: Ethel Pedley literary fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/dot-and-the-kangaroo-2.svg",
+          "src": "/story-art/dot-and-the-kangaroo-natural-2.svg",
           "alt": "Key scene for Dot and the Kangaroo",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -975,7 +975,7 @@ export const worldStories = [
         "body": "This authored novel supplies an Australian sample without substituting a commercial retelling of culturally held creation knowledge.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Dot and the Kangaroo. https://www.gutenberg.org/ebooks/3703\nTradition / author: Ethel Pedley literary fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/dot-and-the-kangaroo-3.svg",
+          "src": "/story-art/dot-and-the-kangaroo-natural-3.svg",
           "alt": "Closing vignette for Dot and the Kangaroo",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1022,23 +1022,23 @@ export const worldStories = [
       "locator": "Urashima"
     },
     "cover": {
-      "src": "/story-art/urashima-taro-1.svg",
+      "src": "/story-art/urashima-taro-natural-1.svg",
       "alt": "Opening frontispiece for Urashima Tarō",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/urashima-taro-1.svg",
+        "src": "/story-art/urashima-taro-natural-1.svg",
         "alt": "Opening frontispiece for Urashima Tarō",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/urashima-taro-2.svg",
+        "src": "/story-art/urashima-taro-natural-2.svg",
         "alt": "Key scene for Urashima Tarō",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/urashima-taro-3.svg",
+        "src": "/story-art/urashima-taro-natural-3.svg",
         "alt": "Closing vignette for Urashima Tarō",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -1049,7 +1049,7 @@ export const worldStories = [
         "body": "Time. Kindness. Homecoming.",
         "notes": "Tradition / author: Japanese folktale;Ozaki retelling. Based on historical source pg-4018. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese folktale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/urashima-taro-1.svg",
+          "src": "/story-art/urashima-taro-natural-1.svg",
           "alt": "Opening frontispiece for Urashima Tarō",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1064,7 +1064,7 @@ export const worldStories = [
         "body": "He longs for home, but his return reveals that the human world has moved far beyond the time he experienced.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese folktale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/urashima-taro-2.svg",
+          "src": "/story-art/urashima-taro-natural-2.svg",
           "alt": "Key scene for Urashima Tarō",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1074,7 +1074,7 @@ export const worldStories = [
         "body": "A forbidden box completes a transformation that kindness alone cannot prevent.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese folktale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/urashima-taro-3.svg",
+          "src": "/story-art/urashima-taro-natural-3.svg",
           "alt": "Closing vignette for Urashima Tarō",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1121,23 +1121,23 @@ export const worldStories = [
       "locator": "Savitri"
     },
     "cover": {
-      "src": "/story-art/savitri-and-satyavan-1.svg",
+      "src": "/story-art/savitri-and-satyavan-natural-1.svg",
       "alt": "Opening frontispiece for Savitri and Satyavan",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/savitri-and-satyavan-1.svg",
+        "src": "/story-art/savitri-and-satyavan-natural-1.svg",
         "alt": "Opening frontispiece for Savitri and Satyavan",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/savitri-and-satyavan-2.svg",
+        "src": "/story-art/savitri-and-satyavan-natural-2.svg",
         "alt": "Key scene for Savitri and Satyavan",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/savitri-and-satyavan-3.svg",
+        "src": "/story-art/savitri-and-satyavan-natural-3.svg",
         "alt": "Closing vignette for Savitri and Satyavan",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -1148,7 +1148,7 @@ export const worldStories = [
         "body": "Devotion. Dialogue. Death.",
         "notes": "Tradition / author: Indian epic tradition;Toru Dutt literary rendering. Based on historical source pg-23245. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: Ancient Ballads and Legends of Hindustan. https://www.gutenberg.org/ebooks/23245\nTradition / author: Indian epic tradition;Toru Dutt literary rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/savitri-and-satyavan-1.svg",
+          "src": "/story-art/savitri-and-satyavan-natural-1.svg",
           "alt": "Opening frontispiece for Savitri and Satyavan",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1163,7 +1163,7 @@ export const worldStories = [
         "body": "Her carefully framed requests make the restoration of Satyavan necessary to fulfil what has already been granted.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Ancient Ballads and Legends of Hindustan. https://www.gutenberg.org/ebooks/23245\nTradition / author: Indian epic tradition;Toru Dutt literary rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/savitri-and-satyavan-2.svg",
+          "src": "/story-art/savitri-and-satyavan-natural-2.svg",
           "alt": "Key scene for Savitri and Satyavan",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1173,7 +1173,7 @@ export const worldStories = [
         "body": "Persistence operates through reasoning rather than a weapon.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: Ancient Ballads and Legends of Hindustan. https://www.gutenberg.org/ebooks/23245\nTradition / author: Indian epic tradition;Toru Dutt literary rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/savitri-and-satyavan-3.svg",
+          "src": "/story-art/savitri-and-satyavan-natural-3.svg",
           "alt": "Closing vignette for Savitri and Satyavan",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1221,23 +1221,23 @@ export const worldStories = [
       "locator": "The Eye"
     },
     "cover": {
-      "src": "/story-art/the-eye-1.svg",
+      "src": "/story-art/the-eye-natural-1.svg",
       "alt": "Opening frontispiece for The Eye",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-eye-1.svg",
+        "src": "/story-art/the-eye-natural-1.svg",
         "alt": "Opening frontispiece for The Eye",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-eye-2.svg",
+        "src": "/story-art/the-eye-natural-2.svg",
         "alt": "Key scene for The Eye",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-eye-3.svg",
+        "src": "/story-art/the-eye-natural-3.svg",
         "alt": "Closing vignette for The Eye",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -1248,7 +1248,7 @@ export const worldStories = [
         "body": "Perspective. Knowledge. Disagreement.",
         "notes": "Tradition / author: Kahlil Gibran literary parable. Based on historical source pg-5616. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-eye-1.svg",
+          "src": "/story-art/the-eye-natural-1.svg",
           "alt": "Opening frontispiece for The Eye",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1263,7 +1263,7 @@ export const worldStories = [
         "body": "The disagreement shows how a limited method can be mistaken for a universal measure of reality.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-eye-2.svg",
+          "src": "/story-art/the-eye-natural-2.svg",
           "alt": "Key scene for The Eye",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1273,7 +1273,7 @@ export const worldStories = [
         "body": "No single participant recognises the boundary of its evidence.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-eye-3.svg",
+          "src": "/story-art/the-eye-natural-3.svg",
           "alt": "Closing vignette for The Eye",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1319,23 +1319,23 @@ export const worldStories = [
       "locator": "Gift of the Magi"
     },
     "cover": {
-      "src": "/story-art/the-gift-of-the-magi-1.svg",
+      "src": "/story-art/the-gift-of-the-magi-natural-1.svg",
       "alt": "Opening frontispiece for The Gift of the Magi",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-gift-of-the-magi-1.svg",
+        "src": "/story-art/the-gift-of-the-magi-natural-1.svg",
         "alt": "Opening frontispiece for The Gift of the Magi",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-gift-of-the-magi-2.svg",
+        "src": "/story-art/the-gift-of-the-magi-natural-2.svg",
         "alt": "Key scene for The Gift of the Magi",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-gift-of-the-magi-3.svg",
+        "src": "/story-art/the-gift-of-the-magi-natural-3.svg",
         "alt": "Closing vignette for The Gift of the Magi",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -1346,7 +1346,7 @@ export const worldStories = [
         "body": "Love. Sacrifice. Irony.",
         "notes": "Tradition / author: O. Henry literary fiction. Based on historical source pg-7256. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: The Gift of the Magi. https://www.gutenberg.org/ebooks/7256\nTradition / author: O. Henry literary fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-gift-of-the-magi-1.svg",
+          "src": "/story-art/the-gift-of-the-magi-natural-1.svg",
           "alt": "Opening frontispiece for The Gift of the Magi",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1361,7 +1361,7 @@ export const worldStories = [
         "body": "The gifts become impractical because each sale removes what the other present was meant to serve.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: The Gift of the Magi. https://www.gutenberg.org/ebooks/7256\nTradition / author: O. Henry literary fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-gift-of-the-magi-2.svg",
+          "src": "/story-art/the-gift-of-the-magi-natural-2.svg",
           "alt": "Key scene for The Gift of the Magi",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1371,7 +1371,7 @@ export const worldStories = [
         "body": "Their crossed sacrifices shift attention from utility to the relationship expressed by the exchange.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: The Gift of the Magi. https://www.gutenberg.org/ebooks/7256\nTradition / author: O. Henry literary fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-gift-of-the-magi-3.svg",
+          "src": "/story-art/the-gift-of-the-magi-natural-3.svg",
           "alt": "Closing vignette for The Gift of the Magi",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1419,23 +1419,23 @@ export const worldStories = [
       "locator": "South"
     },
     "cover": {
-      "src": "/story-art/endurance-the-decision-to-bring-everyone-home-1.svg",
+      "src": "/story-art/endurance-the-decision-to-bring-everyone-home-natural-1.svg",
       "alt": "Opening frontispiece for Endurance: The Decision to Bring Everyone Home",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/endurance-the-decision-to-bring-everyone-home-1.svg",
+        "src": "/story-art/endurance-the-decision-to-bring-everyone-home-natural-1.svg",
         "alt": "Opening frontispiece for Endurance: The Decision to Bring Everyone Home",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/endurance-the-decision-to-bring-everyone-home-2.svg",
+        "src": "/story-art/endurance-the-decision-to-bring-everyone-home-natural-2.svg",
         "alt": "Key scene for Endurance: The Decision to Bring Everyone Home",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/endurance-the-decision-to-bring-everyone-home-3.svg",
+        "src": "/story-art/endurance-the-decision-to-bring-everyone-home-natural-3.svg",
         "alt": "Closing vignette for Endurance: The Decision to Bring Everyone Home",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -1446,7 +1446,7 @@ export const worldStories = [
         "body": "Leadership. Adaptation. Survival.",
         "notes": "Tradition / author: Ernest Shackleton expedition account;not an Indigenous tradition. Based on historical source pg-5199. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: South: The Story of Shackleton's Last Expedition, 1914-1917. https://www.gutenberg.org/ebooks/5199\nTradition / author: Ernest Shackleton expedition account;not an Indigenous tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/endurance-the-decision-to-bring-everyone-home-1.svg",
+          "src": "/story-art/endurance-the-decision-to-bring-everyone-home-natural-1.svg",
           "alt": "Opening frontispiece for Endurance: The Decision to Bring Everyone Home",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1461,7 +1461,7 @@ export const worldStories = [
         "body": "Movement across ice and sea culminates in a desperate small-boat journey and a crossing of South Georgia.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: South: The Story of Shackleton's Last Expedition, 1914-1917. https://www.gutenberg.org/ebooks/5199\nTradition / author: Ernest Shackleton expedition account;not an Indigenous tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/endurance-the-decision-to-bring-everyone-home-2.svg",
+          "src": "/story-art/endurance-the-decision-to-bring-everyone-home-natural-2.svg",
           "alt": "Key scene for Endurance: The Decision to Bring Everyone Home",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1471,7 +1471,7 @@ export const worldStories = [
         "body": "The historical account can structure a presentation around changing goals under conditions no plan anticipated.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: South: The Story of Shackleton's Last Expedition, 1914-1917. https://www.gutenberg.org/ebooks/5199\nTradition / author: Ernest Shackleton expedition account;not an Indigenous tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/endurance-the-decision-to-bring-everyone-home-3.svg",
+          "src": "/story-art/endurance-the-decision-to-bring-everyone-home-natural-3.svg",
           "alt": "Closing vignette for Endurance: The Decision to Bring Everyone Home",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1519,23 +1519,23 @@ export const worldStories = [
       "locator": "Luke 10:25–37"
     },
     "cover": {
-      "src": "/story-art/the-good-samaritan-1.svg",
+      "src": "/story-art/the-good-samaritan-natural-1.svg",
       "alt": "Opening frontispiece for The Good Samaritan",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-good-samaritan-1.svg",
+        "src": "/story-art/the-good-samaritan-natural-1.svg",
         "alt": "Opening frontispiece for The Good Samaritan",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-good-samaritan-2.svg",
+        "src": "/story-art/the-good-samaritan-natural-2.svg",
         "alt": "Key scene for The Good Samaritan",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-good-samaritan-3.svg",
+        "src": "/story-art/the-good-samaritan-natural-3.svg",
         "alt": "Closing vignette for The Good Samaritan",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -1546,7 +1546,7 @@ export const worldStories = [
         "body": "Compassion. Prejudice. Action.",
         "notes": "Tradition / author: Christian Gospel parable. Based on historical source web. Text-only rights screen dated 2026-12-11; worldwide clearance is not asserted.\n\nSource: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-good-samaritan-1.svg",
+          "src": "/story-art/the-good-samaritan-natural-1.svg",
           "alt": "Opening frontispiece for The Good Samaritan",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1561,7 +1561,7 @@ export const worldStories = [
         "body": "Practical assistance changes the question from identifying an approved neighbour to becoming one through action.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-good-samaritan-2.svg",
+          "src": "/story-art/the-good-samaritan-natural-2.svg",
           "alt": "Key scene for The Good Samaritan",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1571,7 +1571,7 @@ export const worldStories = [
         "body": "The Gospel setting and the social tension of the encounter remain part of its meaning.",
         "notes": "Original editorial synopsis. This is a compact example, not the complete historical story.\n\nSource: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-good-samaritan-3.svg",
+          "src": "/story-art/the-good-samaritan-natural-3.svg",
           "alt": "Closing vignette for The Good Samaritan",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1617,23 +1617,23 @@ export const worldStories = [
       "locator": "The Hare and the Tortoise"
     },
     "cover": {
-      "src": "/story-art/the-tortoise-and-the-hare-1.svg",
+      "src": "/story-art/the-tortoise-and-the-hare-natural-1.svg",
       "alt": "Opening frontispiece for The Tortoise and the Hare",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-tortoise-and-the-hare-1.svg",
+        "src": "/story-art/the-tortoise-and-the-hare-natural-1.svg",
         "alt": "Opening frontispiece for The Tortoise and the Hare",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tortoise-and-the-hare-2.svg",
+        "src": "/story-art/the-tortoise-and-the-hare-natural-2.svg",
         "alt": "Key scene for The Tortoise and the Hare",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tortoise-and-the-hare-3.svg",
+        "src": "/story-art/the-tortoise-and-the-hare-natural-3.svg",
         "alt": "Closing vignette for The Tortoise and the Hare",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -1644,7 +1644,7 @@ export const worldStories = [
         "body": "Persistence. Overconfidence. Competition.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tortoise-and-the-hare-1.svg",
+          "src": "/story-art/the-tortoise-and-the-hare-natural-1.svg",
           "alt": "Opening frontispiece for The Tortoise and the Hare",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1659,7 +1659,7 @@ export const worldStories = [
         "body": "The tortoise keeps moving and reaches the finish first.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tortoise-and-the-hare-2.svg",
+          "src": "/story-art/the-tortoise-and-the-hare-natural-2.svg",
           "alt": "Key scene for The Tortoise and the Hare",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1669,7 +1669,7 @@ export const worldStories = [
         "body": "The familiar race turns attention from natural advantage to the choices made while using it.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tortoise-and-the-hare-3.svg",
+          "src": "/story-art/the-tortoise-and-the-hare-natural-3.svg",
           "alt": "Closing vignette for The Tortoise and the Hare",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1714,23 +1714,23 @@ export const worldStories = [
       "locator": "The Fox and the Grapes"
     },
     "cover": {
-      "src": "/story-art/the-fox-and-the-grapes-1.svg",
+      "src": "/story-art/the-fox-and-the-grapes-natural-1.svg",
       "alt": "Opening frontispiece for The Fox and the Grapes",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-fox-and-the-grapes-1.svg",
+        "src": "/story-art/the-fox-and-the-grapes-natural-1.svg",
         "alt": "Opening frontispiece for The Fox and the Grapes",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-fox-and-the-grapes-2.svg",
+        "src": "/story-art/the-fox-and-the-grapes-natural-2.svg",
         "alt": "Key scene for The Fox and the Grapes",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-fox-and-the-grapes-3.svg",
+        "src": "/story-art/the-fox-and-the-grapes-natural-3.svg",
         "alt": "Closing vignette for The Fox and the Grapes",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -1741,7 +1741,7 @@ export const worldStories = [
         "body": "Desire. Rationalisation. Failure.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-fox-and-the-grapes-1.svg",
+          "src": "/story-art/the-fox-and-the-grapes-natural-1.svg",
           "alt": "Opening frontispiece for The Fox and the Grapes",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1756,7 +1756,7 @@ export const worldStories = [
         "body": "After repeated attempts, he leaves and declares them sour.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-fox-and-the-grapes-2.svg",
+          "src": "/story-art/the-fox-and-the-grapes-natural-2.svg",
           "alt": "Key scene for The Fox and the Grapes",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1766,7 +1766,7 @@ export const worldStories = [
         "body": "The brief reversal exposes how a disappointed speaker can revise the value of something rather than acknowledge an unsuccessful effort.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-fox-and-the-grapes-3.svg",
+          "src": "/story-art/the-fox-and-the-grapes-natural-3.svg",
           "alt": "Closing vignette for The Fox and the Grapes",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1813,23 +1813,23 @@ export const worldStories = [
       "locator": "The Shepherd's Boy and the Wolf"
     },
     "cover": {
-      "src": "/story-art/the-boy-who-cried-wolf-1.svg",
+      "src": "/story-art/the-boy-who-cried-wolf-natural-1.svg",
       "alt": "Opening frontispiece for The Boy Who Cried Wolf",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-boy-who-cried-wolf-1.svg",
+        "src": "/story-art/the-boy-who-cried-wolf-natural-1.svg",
         "alt": "Opening frontispiece for The Boy Who Cried Wolf",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-boy-who-cried-wolf-2.svg",
+        "src": "/story-art/the-boy-who-cried-wolf-natural-2.svg",
         "alt": "Key scene for The Boy Who Cried Wolf",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-boy-who-cried-wolf-3.svg",
+        "src": "/story-art/the-boy-who-cried-wolf-natural-3.svg",
         "alt": "Closing vignette for The Boy Who Cried Wolf",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -1840,7 +1840,7 @@ export const worldStories = [
         "body": "Trust. Deception. Consequences.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-boy-who-cried-wolf-1.svg",
+          "src": "/story-art/the-boy-who-cried-wolf-natural-1.svg",
           "alt": "Opening frontispiece for The Boy Who Cried Wolf",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1855,7 +1855,7 @@ export const worldStories = [
         "body": "When a wolf really comes, the neighbours no longer respond.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-boy-who-cried-wolf-2.svg",
+          "src": "/story-art/the-boy-who-cried-wolf-natural-2.svg",
           "alt": "Key scene for The Boy Who Cried Wolf",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1865,7 +1865,7 @@ export const worldStories = [
         "body": "A community loses the ability to distinguish urgent truth from an established pattern of deception.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-boy-who-cried-wolf-3.svg",
+          "src": "/story-art/the-boy-who-cried-wolf-natural-3.svg",
           "alt": "Closing vignette for The Boy Who Cried Wolf",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1911,23 +1911,23 @@ export const worldStories = [
       "locator": "The Hen and the Golden Eggs"
     },
     "cover": {
-      "src": "/story-art/the-hen-and-the-golden-eggs-1.svg",
+      "src": "/story-art/the-hen-and-the-golden-eggs-natural-1.svg",
       "alt": "Opening frontispiece for The Hen and the Golden Eggs",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-hen-and-the-golden-eggs-1.svg",
+        "src": "/story-art/the-hen-and-the-golden-eggs-natural-1.svg",
         "alt": "Opening frontispiece for The Hen and the Golden Eggs",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-hen-and-the-golden-eggs-2.svg",
+        "src": "/story-art/the-hen-and-the-golden-eggs-natural-2.svg",
         "alt": "Key scene for The Hen and the Golden Eggs",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-hen-and-the-golden-eggs-3.svg",
+        "src": "/story-art/the-hen-and-the-golden-eggs-natural-3.svg",
         "alt": "Closing vignette for The Hen and the Golden Eggs",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -1938,7 +1938,7 @@ export const worldStories = [
         "body": "Greed. Patience. Sustainability.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-hen-and-the-golden-eggs-1.svg",
+          "src": "/story-art/the-hen-and-the-golden-eggs-natural-1.svg",
           "alt": "Opening frontispiece for The Hen and the Golden Eggs",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1953,7 +1953,7 @@ export const worldStories = [
         "body": "Wanting the whole supply immediately, they kill the bird and find no store of gold.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-hen-and-the-golden-eggs-2.svg",
+          "src": "/story-art/the-hen-and-the-golden-eggs-natural-2.svg",
           "alt": "Key scene for The Hen and the Golden Eggs",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -1963,7 +1963,7 @@ export const worldStories = [
         "body": "An attempt to accelerate prosperity destroys its continuing source.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-hen-and-the-golden-eggs-3.svg",
+          "src": "/story-art/the-hen-and-the-golden-eggs-natural-3.svg",
           "alt": "Closing vignette for The Hen and the Golden Eggs",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2009,23 +2009,23 @@ export const worldStories = [
       "locator": "The Town Mouse and the Country Mouse"
     },
     "cover": {
-      "src": "/story-art/the-town-mouse-and-the-country-mouse-1.svg",
+      "src": "/story-art/the-town-mouse-and-the-country-mouse-natural-1.svg",
       "alt": "Opening frontispiece for The Town Mouse and the Country Mouse",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-town-mouse-and-the-country-mouse-1.svg",
+        "src": "/story-art/the-town-mouse-and-the-country-mouse-natural-1.svg",
         "alt": "Opening frontispiece for The Town Mouse and the Country Mouse",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-town-mouse-and-the-country-mouse-2.svg",
+        "src": "/story-art/the-town-mouse-and-the-country-mouse-natural-2.svg",
         "alt": "Key scene for The Town Mouse and the Country Mouse",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-town-mouse-and-the-country-mouse-3.svg",
+        "src": "/story-art/the-town-mouse-and-the-country-mouse-natural-3.svg",
         "alt": "Closing vignette for The Town Mouse and the Country Mouse",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -2036,7 +2036,7 @@ export const worldStories = [
         "body": "Security. Luxury. Choice.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-town-mouse-and-the-country-mouse-1.svg",
+          "src": "/story-art/the-town-mouse-and-the-country-mouse-natural-1.svg",
           "alt": "Opening frontispiece for The Town Mouse and the Country Mouse",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2051,7 +2051,7 @@ export const worldStories = [
         "body": "The guest chooses a simpler life with greater safety.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-town-mouse-and-the-country-mouse-2.svg",
+          "src": "/story-art/the-town-mouse-and-the-country-mouse-natural-2.svg",
           "alt": "Key scene for The Town Mouse and the Country Mouse",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2061,7 +2061,7 @@ export const worldStories = [
         "body": "Their contrasting homes turn abundance into a question of what its owner must endure.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-town-mouse-and-the-country-mouse-3.svg",
+          "src": "/story-art/the-town-mouse-and-the-country-mouse-natural-3.svg",
           "alt": "Closing vignette for The Town Mouse and the Country Mouse",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2107,23 +2107,23 @@ export const worldStories = [
       "locator": "The Father and His Sons"
     },
     "cover": {
-      "src": "/story-art/the-bundle-of-sticks-1.svg",
+      "src": "/story-art/the-bundle-of-sticks-natural-1.svg",
       "alt": "Opening frontispiece for The Bundle of Sticks",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-bundle-of-sticks-1.svg",
+        "src": "/story-art/the-bundle-of-sticks-natural-1.svg",
         "alt": "Opening frontispiece for The Bundle of Sticks",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-bundle-of-sticks-2.svg",
+        "src": "/story-art/the-bundle-of-sticks-natural-2.svg",
         "alt": "Key scene for The Bundle of Sticks",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-bundle-of-sticks-3.svg",
+        "src": "/story-art/the-bundle-of-sticks-natural-3.svg",
         "alt": "Closing vignette for The Bundle of Sticks",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -2134,7 +2134,7 @@ export const worldStories = [
         "body": "Solidarity. Conflict. Cooperation.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-bundle-of-sticks-1.svg",
+          "src": "/story-art/the-bundle-of-sticks-natural-1.svg",
           "alt": "Opening frontispiece for The Bundle of Sticks",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2149,7 +2149,7 @@ export const worldStories = [
         "body": "They cannot, but the separated sticks snap easily.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-bundle-of-sticks-2.svg",
+          "src": "/story-art/the-bundle-of-sticks-natural-2.svg",
           "alt": "Key scene for The Bundle of Sticks",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2159,7 +2159,7 @@ export const worldStories = [
         "body": "A physical demonstration gives the family a memorable model for mutual support and the vulnerability of division.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-bundle-of-sticks-3.svg",
+          "src": "/story-art/the-bundle-of-sticks-natural-3.svg",
           "alt": "Closing vignette for The Bundle of Sticks",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2204,23 +2204,23 @@ export const worldStories = [
       "locator": "The Dog and the Shadow"
     },
     "cover": {
-      "src": "/story-art/the-dog-and-the-shadow-1.svg",
+      "src": "/story-art/the-dog-and-the-shadow-natural-1.svg",
       "alt": "Opening frontispiece for The Dog and the Shadow",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-dog-and-the-shadow-1.svg",
+        "src": "/story-art/the-dog-and-the-shadow-natural-1.svg",
         "alt": "Opening frontispiece for The Dog and the Shadow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-dog-and-the-shadow-2.svg",
+        "src": "/story-art/the-dog-and-the-shadow-natural-2.svg",
         "alt": "Key scene for The Dog and the Shadow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-dog-and-the-shadow-3.svg",
+        "src": "/story-art/the-dog-and-the-shadow-natural-3.svg",
         "alt": "Closing vignette for The Dog and the Shadow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -2231,7 +2231,7 @@ export const worldStories = [
         "body": "Greed. Illusion. Loss.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-dog-and-the-shadow-1.svg",
+          "src": "/story-art/the-dog-and-the-shadow-natural-1.svg",
           "alt": "Opening frontispiece for The Dog and the Shadow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2246,7 +2246,7 @@ export const worldStories = [
         "body": "It snaps at the apparent rival and drops its own food.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-dog-and-the-shadow-2.svg",
+          "src": "/story-art/the-dog-and-the-shadow-natural-2.svg",
           "alt": "Key scene for The Dog and the Shadow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2256,7 +2256,7 @@ export const worldStories = [
         "body": "The chase after an imagined improvement costs a real possession.",
         "notes": "Source: Three hundred Aesop’s fables\nTranslated by George Fyler Townsend. https://www.gutenberg.org/ebooks/21\nTradition / author: Aesopic. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-dog-and-the-shadow-3.svg",
+          "src": "/story-art/the-dog-and-the-shadow-natural-3.svg",
           "alt": "Closing vignette for The Dog and the Shadow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2303,23 +2303,23 @@ export const worldStories = [
       "locator": "Prometheus"
     },
     "cover": {
-      "src": "/story-art/prometheus-and-the-gift-of-fire-1.svg",
+      "src": "/story-art/prometheus-and-the-gift-of-fire-natural-1.svg",
       "alt": "Opening frontispiece for Prometheus and the Gift of Fire",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/prometheus-and-the-gift-of-fire-1.svg",
+        "src": "/story-art/prometheus-and-the-gift-of-fire-natural-1.svg",
         "alt": "Opening frontispiece for Prometheus and the Gift of Fire",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/prometheus-and-the-gift-of-fire-2.svg",
+        "src": "/story-art/prometheus-and-the-gift-of-fire-natural-2.svg",
         "alt": "Key scene for Prometheus and the Gift of Fire",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/prometheus-and-the-gift-of-fire-3.svg",
+        "src": "/story-art/prometheus-and-the-gift-of-fire-natural-3.svg",
         "alt": "Closing vignette for Prometheus and the Gift of Fire",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -2330,7 +2330,7 @@ export const worldStories = [
         "body": "Innovation. Sacrifice. Authority.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/prometheus-and-the-gift-of-fire-1.svg",
+          "src": "/story-art/prometheus-and-the-gift-of-fire-natural-1.svg",
           "alt": "Opening frontispiece for Prometheus and the Gift of Fire",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2345,7 +2345,7 @@ export const worldStories = [
         "body": "His punishment makes the benefit to others inseparable from a cost to the giver.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/prometheus-and-the-gift-of-fire-2.svg",
+          "src": "/story-art/prometheus-and-the-gift-of-fire-natural-2.svg",
           "alt": "Key scene for Prometheus and the Gift of Fire",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2355,7 +2355,7 @@ export const worldStories = [
         "body": "The myth can frame a debate about invention, responsibility, and defiance.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/prometheus-and-the-gift-of-fire-3.svg",
+          "src": "/story-art/prometheus-and-the-gift-of-fire-natural-3.svg",
           "alt": "Closing vignette for Prometheus and the Gift of Fire",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2402,23 +2402,23 @@ export const worldStories = [
       "locator": "Pandora"
     },
     "cover": {
-      "src": "/story-art/pandora-s-jar-1.svg",
+      "src": "/story-art/pandora-s-jar-natural-1.svg",
       "alt": "Opening frontispiece for Pandora's Jar",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/pandora-s-jar-1.svg",
+        "src": "/story-art/pandora-s-jar-natural-1.svg",
         "alt": "Opening frontispiece for Pandora's Jar",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/pandora-s-jar-2.svg",
+        "src": "/story-art/pandora-s-jar-natural-2.svg",
         "alt": "Key scene for Pandora's Jar",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/pandora-s-jar-3.svg",
+        "src": "/story-art/pandora-s-jar-natural-3.svg",
         "alt": "Closing vignette for Pandora's Jar",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -2429,7 +2429,7 @@ export const worldStories = [
         "body": "Curiosity. Consequences. Hope.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/pandora-s-jar-1.svg",
+          "src": "/story-art/pandora-s-jar-natural-1.svg",
           "alt": "Opening frontispiece for Pandora's Jar",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2444,7 +2444,7 @@ export const worldStories = [
         "body": "Later retellings often call it a box.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/pandora-s-jar-2.svg",
+          "src": "/story-art/pandora-s-jar-natural-2.svg",
           "alt": "Key scene for Pandora's Jar",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2454,7 +2454,7 @@ export const worldStories = [
         "body": "This record keeps the older jar image visible and treats the value of hope as a question.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/pandora-s-jar-3.svg",
+          "src": "/story-art/pandora-s-jar-natural-3.svg",
           "alt": "Closing vignette for Pandora's Jar",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2501,23 +2501,23 @@ export const worldStories = [
       "locator": "Proserpine"
     },
     "cover": {
-      "src": "/story-art/demeter-and-persephone-1.svg",
+      "src": "/story-art/demeter-and-persephone-natural-1.svg",
       "alt": "Opening frontispiece for Demeter and Persephone",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/demeter-and-persephone-1.svg",
+        "src": "/story-art/demeter-and-persephone-natural-1.svg",
         "alt": "Opening frontispiece for Demeter and Persephone",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/demeter-and-persephone-2.svg",
+        "src": "/story-art/demeter-and-persephone-natural-2.svg",
         "alt": "Key scene for Demeter and Persephone",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/demeter-and-persephone-3.svg",
+        "src": "/story-art/demeter-and-persephone-natural-3.svg",
         "alt": "Closing vignette for Demeter and Persephone",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -2528,7 +2528,7 @@ export const worldStories = [
         "body": "Grief. Seasons. Separation.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/demeter-and-persephone-1.svg",
+          "src": "/story-art/demeter-and-persephone-natural-1.svg",
           "alt": "Opening frontispiece for Demeter and Persephone",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2543,7 +2543,7 @@ export const worldStories = [
         "body": "Demeter's grief interrupts the earth's fertility until an arrangement allows a divided return.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/demeter-and-persephone-2.svg",
+          "src": "/story-art/demeter-and-persephone-natural-2.svg",
           "alt": "Key scene for Demeter and Persephone",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2553,7 +2553,7 @@ export const worldStories = [
         "body": "The changing agricultural world becomes a way to narrate loss, reunion, and a relationship that cannot return to its former state.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/demeter-and-persephone-3.svg",
+          "src": "/story-art/demeter-and-persephone-natural-3.svg",
           "alt": "Closing vignette for Demeter and Persephone",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2600,23 +2600,23 @@ export const worldStories = [
       "locator": "Orpheus"
     },
     "cover": {
-      "src": "/story-art/orpheus-and-eurydice-1.svg",
+      "src": "/story-art/orpheus-and-eurydice-natural-1.svg",
       "alt": "Opening frontispiece for Orpheus and Eurydice",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/orpheus-and-eurydice-1.svg",
+        "src": "/story-art/orpheus-and-eurydice-natural-1.svg",
         "alt": "Opening frontispiece for Orpheus and Eurydice",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/orpheus-and-eurydice-2.svg",
+        "src": "/story-art/orpheus-and-eurydice-natural-2.svg",
         "alt": "Key scene for Orpheus and Eurydice",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/orpheus-and-eurydice-3.svg",
+        "src": "/story-art/orpheus-and-eurydice-natural-3.svg",
         "alt": "Closing vignette for Orpheus and Eurydice",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -2627,7 +2627,7 @@ export const worldStories = [
         "body": "Love. Trust. Grief.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/orpheus-and-eurydice-1.svg",
+          "src": "/story-art/orpheus-and-eurydice-natural-1.svg",
           "alt": "Opening frontispiece for Orpheus and Eurydice",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2642,7 +2642,7 @@ export const worldStories = [
         "body": "Before the journey is complete he turns, and loses her again.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/orpheus-and-eurydice-2.svg",
+          "src": "/story-art/orpheus-and-eurydice-natural-2.svg",
           "alt": "Key scene for Orpheus and Eurydice",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2652,7 +2652,7 @@ export const worldStories = [
         "body": "An exceptional gift cannot remove the story's limit.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/orpheus-and-eurydice-3.svg",
+          "src": "/story-art/orpheus-and-eurydice-natural-3.svg",
           "alt": "Closing vignette for Orpheus and Eurydice",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2698,23 +2698,23 @@ export const worldStories = [
       "locator": "Daedalus"
     },
     "cover": {
-      "src": "/story-art/daedalus-and-icarus-1.svg",
+      "src": "/story-art/daedalus-and-icarus-natural-1.svg",
       "alt": "Opening frontispiece for Daedalus and Icarus",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/daedalus-and-icarus-1.svg",
+        "src": "/story-art/daedalus-and-icarus-natural-1.svg",
         "alt": "Opening frontispiece for Daedalus and Icarus",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/daedalus-and-icarus-2.svg",
+        "src": "/story-art/daedalus-and-icarus-natural-2.svg",
         "alt": "Key scene for Daedalus and Icarus",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/daedalus-and-icarus-3.svg",
+        "src": "/story-art/daedalus-and-icarus-natural-3.svg",
         "alt": "Closing vignette for Daedalus and Icarus",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -2725,7 +2725,7 @@ export const worldStories = [
         "body": "Invention. Limits. Freedom.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/daedalus-and-icarus-1.svg",
+          "src": "/story-art/daedalus-and-icarus-natural-1.svg",
           "alt": "Opening frontispiece for Daedalus and Icarus",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2740,7 +2740,7 @@ export const worldStories = [
         "body": "Icarus flies too near the sun and falls when the wings fail.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/daedalus-and-icarus-2.svg",
+          "src": "/story-art/daedalus-and-icarus-natural-2.svg",
           "alt": "Key scene for Daedalus and Icarus",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2750,7 +2750,7 @@ export const worldStories = [
         "body": "The escape becomes a story about exhilaration, practical knowledge, and the distance between a warning and its acceptance.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/daedalus-and-icarus-3.svg",
+          "src": "/story-art/daedalus-and-icarus-natural-3.svg",
           "alt": "Closing vignette for Daedalus and Icarus",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2797,23 +2797,23 @@ export const worldStories = [
       "locator": "Theseus"
     },
     "cover": {
-      "src": "/story-art/theseus-and-the-minotaur-1.svg",
+      "src": "/story-art/theseus-and-the-minotaur-natural-1.svg",
       "alt": "Opening frontispiece for Theseus and the Minotaur",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/theseus-and-the-minotaur-1.svg",
+        "src": "/story-art/theseus-and-the-minotaur-natural-1.svg",
         "alt": "Opening frontispiece for Theseus and the Minotaur",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/theseus-and-the-minotaur-2.svg",
+        "src": "/story-art/theseus-and-the-minotaur-natural-2.svg",
         "alt": "Key scene for Theseus and the Minotaur",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/theseus-and-the-minotaur-3.svg",
+        "src": "/story-art/theseus-and-the-minotaur-natural-3.svg",
         "alt": "Closing vignette for Theseus and the Minotaur",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -2824,7 +2824,7 @@ export const worldStories = [
         "body": "Courage. Guidance. Complexity.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/theseus-and-the-minotaur-1.svg",
+          "src": "/story-art/theseus-and-the-minotaur-natural-1.svg",
           "alt": "Opening frontispiece for Theseus and the Minotaur",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2839,7 +2839,7 @@ export const worldStories = [
         "body": "Ariadne's thread supplies a route back from the maze.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/theseus-and-the-minotaur-2.svg",
+          "src": "/story-art/theseus-and-the-minotaur-natural-2.svg",
           "alt": "Key scene for Theseus and the Minotaur",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2849,7 +2849,7 @@ export const worldStories = [
         "body": "The remembered victory depends on both a confrontation and a means of return, making assistance as important as individual daring.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/theseus-and-the-minotaur-3.svg",
+          "src": "/story-art/theseus-and-the-minotaur-natural-3.svg",
           "alt": "Closing vignette for Theseus and the Minotaur",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2895,23 +2895,23 @@ export const worldStories = [
       "locator": "Midas"
     },
     "cover": {
-      "src": "/story-art/king-midas-1.svg",
+      "src": "/story-art/king-midas-natural-1.svg",
       "alt": "Opening frontispiece for King Midas",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/king-midas-1.svg",
+        "src": "/story-art/king-midas-natural-1.svg",
         "alt": "Opening frontispiece for King Midas",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/king-midas-2.svg",
+        "src": "/story-art/king-midas-natural-2.svg",
         "alt": "Key scene for King Midas",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/king-midas-3.svg",
+        "src": "/story-art/king-midas-natural-3.svg",
         "alt": "Closing vignette for King Midas",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -2922,7 +2922,7 @@ export const worldStories = [
         "body": "Wealth. Desire. Unintended consequences.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/king-midas-1.svg",
+          "src": "/story-art/king-midas-natural-1.svg",
           "alt": "Opening frontispiece for King Midas",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2937,7 +2937,7 @@ export const worldStories = [
         "body": "The gift makes ordinary food and drink unusable, revealing the difference between possessing riches and sustaining life.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/king-midas-2.svg",
+          "src": "/story-art/king-midas-natural-2.svg",
           "alt": "Key scene for King Midas",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2947,7 +2947,7 @@ export const worldStories = [
         "body": "His wish must be undone before wealth can coexist with living needs.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/king-midas-3.svg",
+          "src": "/story-art/king-midas-natural-3.svg",
           "alt": "Closing vignette for King Midas",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -2995,23 +2995,23 @@ export const worldStories = [
       "locator": "Baucis"
     },
     "cover": {
-      "src": "/story-art/baucis-and-philemon-1.svg",
+      "src": "/story-art/baucis-and-philemon-natural-1.svg",
       "alt": "Opening frontispiece for Baucis and Philemon",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/baucis-and-philemon-1.svg",
+        "src": "/story-art/baucis-and-philemon-natural-1.svg",
         "alt": "Opening frontispiece for Baucis and Philemon",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/baucis-and-philemon-2.svg",
+        "src": "/story-art/baucis-and-philemon-natural-2.svg",
         "alt": "Key scene for Baucis and Philemon",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/baucis-and-philemon-3.svg",
+        "src": "/story-art/baucis-and-philemon-natural-3.svg",
         "alt": "Closing vignette for Baucis and Philemon",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -3022,7 +3022,7 @@ export const worldStories = [
         "body": "Hospitality. Generosity. Ageing.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Greco-Roman literary tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/baucis-and-philemon-1.svg",
+          "src": "/story-art/baucis-and-philemon-natural-1.svg",
           "alt": "Opening frontispiece for Baucis and Philemon",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3037,7 +3037,7 @@ export const worldStories = [
         "body": "Their modest hospitality is rewarded, and their wish to remain together shapes the ending.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Greco-Roman literary tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/baucis-and-philemon-2.svg",
+          "src": "/story-art/baucis-and-philemon-natural-2.svg",
           "alt": "Key scene for Baucis and Philemon",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3047,7 +3047,7 @@ export const worldStories = [
         "body": "A household with few resources becomes the moral centre of the landscape.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Greco-Roman literary tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/baucis-and-philemon-3.svg",
+          "src": "/story-art/baucis-and-philemon-natural-3.svg",
           "alt": "Closing vignette for Baucis and Philemon",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3094,23 +3094,23 @@ export const worldStories = [
       "locator": "Pygmalion"
     },
     "cover": {
-      "src": "/story-art/pygmalion-and-galatea-1.svg",
+      "src": "/story-art/pygmalion-and-galatea-natural-1.svg",
       "alt": "Opening frontispiece for Pygmalion and Galatea",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/pygmalion-and-galatea-1.svg",
+        "src": "/story-art/pygmalion-and-galatea-natural-1.svg",
         "alt": "Opening frontispiece for Pygmalion and Galatea",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/pygmalion-and-galatea-2.svg",
+        "src": "/story-art/pygmalion-and-galatea-natural-2.svg",
         "alt": "Key scene for Pygmalion and Galatea",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/pygmalion-and-galatea-3.svg",
+        "src": "/story-art/pygmalion-and-galatea-natural-3.svg",
         "alt": "Closing vignette for Pygmalion and Galatea",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -3121,7 +3121,7 @@ export const worldStories = [
         "body": "Creation. Desire. Agency.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Greco-Roman literary tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/pygmalion-and-galatea-1.svg",
+          "src": "/story-art/pygmalion-and-galatea-natural-1.svg",
           "alt": "Opening frontispiece for Pygmalion and Galatea",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3136,7 +3136,7 @@ export const worldStories = [
         "body": "The transformation offers a starting point for examining the distance between creating an ideal object and encountering another person with independent agency.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Greco-Roman literary tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/pygmalion-and-galatea-2.svg",
+          "src": "/story-art/pygmalion-and-galatea-natural-2.svg",
           "alt": "Key scene for Pygmalion and Galatea",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3146,7 +3146,7 @@ export const worldStories = [
         "body": "The transformation offers a starting point for examining the distance between creating an ideal object and encountering another person with independent agency.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Greco-Roman literary tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/pygmalion-and-galatea-3.svg",
+          "src": "/story-art/pygmalion-and-galatea-natural-3.svg",
           "alt": "Closing vignette for Pygmalion and Galatea",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3192,23 +3192,23 @@ export const worldStories = [
       "locator": "Narcissus"
     },
     "cover": {
-      "src": "/story-art/echo-and-narcissus-1.svg",
+      "src": "/story-art/echo-and-narcissus-natural-1.svg",
       "alt": "Opening frontispiece for Echo and Narcissus",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/echo-and-narcissus-1.svg",
+        "src": "/story-art/echo-and-narcissus-natural-1.svg",
         "alt": "Opening frontispiece for Echo and Narcissus",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/echo-and-narcissus-2.svg",
+        "src": "/story-art/echo-and-narcissus-natural-2.svg",
         "alt": "Key scene for Echo and Narcissus",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/echo-and-narcissus-3.svg",
+        "src": "/story-art/echo-and-narcissus-natural-3.svg",
         "alt": "Closing vignette for Echo and Narcissus",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -3219,7 +3219,7 @@ export const worldStories = [
         "body": "Identity. Attention. Unreturned love.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Greco-Roman literary tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/echo-and-narcissus-1.svg",
+          "src": "/story-art/echo-and-narcissus-natural-1.svg",
           "alt": "Opening frontispiece for Echo and Narcissus",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3234,7 +3234,7 @@ export const worldStories = [
         "body": "Narcissus becomes absorbed in his reflection and cannot form a reciprocal relationship.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Greco-Roman literary tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/echo-and-narcissus-2.svg",
+          "src": "/story-art/echo-and-narcissus-natural-2.svg",
           "alt": "Key scene for Echo and Narcissus",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3244,7 +3244,7 @@ export const worldStories = [
         "body": "Their intertwined losses bring voice and attention into the same story about being unable to meet another person.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Greco-Roman literary tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/echo-and-narcissus-3.svg",
+          "src": "/story-art/echo-and-narcissus-natural-3.svg",
           "alt": "Closing vignette for Echo and Narcissus",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3291,23 +3291,23 @@ export const worldStories = [
       "locator": "Fenris"
     },
     "cover": {
-      "src": "/story-art/the-binding-of-fenrir-1.svg",
+      "src": "/story-art/the-binding-of-fenrir-natural-1.svg",
       "alt": "Opening frontispiece for The Binding of Fenrir",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-binding-of-fenrir-1.svg",
+        "src": "/story-art/the-binding-of-fenrir-natural-1.svg",
         "alt": "Opening frontispiece for The Binding of Fenrir",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-binding-of-fenrir-2.svg",
+        "src": "/story-art/the-binding-of-fenrir-natural-2.svg",
         "alt": "Key scene for The Binding of Fenrir",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-binding-of-fenrir-3.svg",
+        "src": "/story-art/the-binding-of-fenrir-natural-3.svg",
         "alt": "Closing vignette for The Binding of Fenrir",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -3318,7 +3318,7 @@ export const worldStories = [
         "body": "Trust. Betrayal. Sacrifice.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-binding-of-fenrir-1.svg",
+          "src": "/story-art/the-binding-of-fenrir-natural-1.svg",
           "alt": "Opening frontispiece for The Binding of Fenrir",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3333,7 +3333,7 @@ export const worldStories = [
         "body": "He agrees to a test only if someone places a hand in his mouth as a pledge. Týr offers his hand and loses it when the restraint proves inescapable.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-binding-of-fenrir-2.svg",
+          "src": "/story-art/the-binding-of-fenrir-natural-2.svg",
           "alt": "Key scene for The Binding of Fenrir",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3343,7 +3343,7 @@ export const worldStories = [
         "body": "Security is purchased through a broken assurance.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-binding-of-fenrir-3.svg",
+          "src": "/story-art/the-binding-of-fenrir-natural-3.svg",
           "alt": "Closing vignette for The Binding of Fenrir",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3390,23 +3390,23 @@ export const worldStories = [
       "locator": "Utgard"
     },
     "cover": {
-      "src": "/story-art/thor-s-journey-to-utgarr-1.svg",
+      "src": "/story-art/thor-s-journey-to-utgarr-natural-1.svg",
       "alt": "Opening frontispiece for Thor's Journey to Útgarðr",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/thor-s-journey-to-utgarr-1.svg",
+        "src": "/story-art/thor-s-journey-to-utgarr-natural-1.svg",
         "alt": "Opening frontispiece for Thor's Journey to Útgarðr",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/thor-s-journey-to-utgarr-2.svg",
+        "src": "/story-art/thor-s-journey-to-utgarr-natural-2.svg",
         "alt": "Key scene for Thor's Journey to Útgarðr",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/thor-s-journey-to-utgarr-3.svg",
+        "src": "/story-art/thor-s-journey-to-utgarr-natural-3.svg",
         "alt": "Closing vignette for Thor's Journey to Útgarðr",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -3417,7 +3417,7 @@ export const worldStories = [
         "body": "Perception. Limits. Humility.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/thor-s-journey-to-utgarr-1.svg",
+          "src": "/story-art/thor-s-journey-to-utgarr-natural-1.svg",
           "alt": "Opening frontispiece for Thor's Journey to Útgarðr",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3432,7 +3432,7 @@ export const worldStories = [
         "body": "Drinking, lifting, and wrestling conceal encounters with forces far beyond ordinary competitors.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/thor-s-journey-to-utgarr-2.svg",
+          "src": "/story-art/thor-s-journey-to-utgarr-natural-2.svg",
           "alt": "Key scene for Thor's Journey to Útgarðr",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3442,7 +3442,7 @@ export const worldStories = [
         "body": "What appears to be humiliation is later revealed as astonishing effort against impossible conditions.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/thor-s-journey-to-utgarr-3.svg",
+          "src": "/story-art/thor-s-journey-to-utgarr-natural-3.svg",
           "alt": "Closing vignette for Thor's Journey to Útgarðr",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3490,23 +3490,23 @@ export const worldStories = [
       "locator": "Balder"
     },
     "cover": {
-      "src": "/story-art/the-death-of-baldr-1.svg",
+      "src": "/story-art/the-death-of-baldr-natural-1.svg",
       "alt": "Opening frontispiece for The Death of Baldr",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-death-of-baldr-1.svg",
+        "src": "/story-art/the-death-of-baldr-natural-1.svg",
         "alt": "Opening frontispiece for The Death of Baldr",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-death-of-baldr-2.svg",
+        "src": "/story-art/the-death-of-baldr-natural-2.svg",
         "alt": "Key scene for The Death of Baldr",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-death-of-baldr-3.svg",
+        "src": "/story-art/the-death-of-baldr-natural-3.svg",
         "alt": "Closing vignette for The Death of Baldr",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -3517,7 +3517,7 @@ export const worldStories = [
         "body": "Vulnerability. Grief. Deception.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-death-of-baldr-1.svg",
+          "src": "/story-art/the-death-of-baldr-natural-1.svg",
           "alt": "Opening frontispiece for The Death of Baldr",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3532,7 +3532,7 @@ export const worldStories = [
         "body": "Loki exploits the exception and guides a fatal act through another god.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-death-of-baldr-2.svg",
+          "src": "/story-art/the-death-of-baldr-natural-2.svg",
           "alt": "Key scene for The Death of Baldr",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3542,7 +3542,7 @@ export const worldStories = [
         "body": "The attempt to recover Baldr reveals the fragile dependence of a universal agreement on every participant.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-death-of-baldr-3.svg",
+          "src": "/story-art/the-death-of-baldr-natural-3.svg",
           "alt": "Closing vignette for The Death of Baldr",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3587,23 +3587,23 @@ export const worldStories = [
       "locator": "runes"
     },
     "cover": {
-      "src": "/story-art/odin-and-the-runes-1.svg",
+      "src": "/story-art/odin-and-the-runes-natural-1.svg",
       "alt": "Opening frontispiece for Odin and the Runes",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/odin-and-the-runes-1.svg",
+        "src": "/story-art/odin-and-the-runes-natural-1.svg",
         "alt": "Opening frontispiece for Odin and the Runes",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/odin-and-the-runes-2.svg",
+        "src": "/story-art/odin-and-the-runes-natural-2.svg",
         "alt": "Key scene for Odin and the Runes",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/odin-and-the-runes-3.svg",
+        "src": "/story-art/odin-and-the-runes-natural-3.svg",
         "alt": "Closing vignette for Odin and the Runes",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -3614,7 +3614,7 @@ export const worldStories = [
         "body": "Knowledge. Sacrifice. Transformation.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/odin-and-the-runes-1.svg",
+          "src": "/story-art/odin-and-the-runes-natural-1.svg",
           "alt": "Opening frontispiece for Odin and the Runes",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3629,7 +3629,7 @@ export const worldStories = [
         "body": "Rather than receiving wisdom as a comfortable reward, he reaches it through deprivation and self-offering.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/odin-and-the-runes-2.svg",
+          "src": "/story-art/odin-and-the-runes-natural-2.svg",
           "alt": "Key scene for Odin and the Runes",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3639,7 +3639,7 @@ export const worldStories = [
         "body": "The episode connects a gain in understanding to a profound personal cost.",
         "notes": "Source: Myths of the Norsemen: From the Eddas and Sagas. https://www.gutenberg.org/ebooks/28497\nTradition / author: Norse. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/odin-and-the-runes-3.svg",
+          "src": "/story-art/odin-and-the-runes-natural-3.svg",
           "alt": "Closing vignette for Odin and the Runes",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3686,23 +3686,23 @@ export const worldStories = [
       "locator": "Fafnir"
     },
     "cover": {
-      "src": "/story-art/sigurd-and-fafnir-1.svg",
+      "src": "/story-art/sigurd-and-fafnir-natural-1.svg",
       "alt": "Opening frontispiece for Sigurd and Fafnir",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/sigurd-and-fafnir-1.svg",
+        "src": "/story-art/sigurd-and-fafnir-natural-1.svg",
         "alt": "Opening frontispiece for Sigurd and Fafnir",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/sigurd-and-fafnir-2.svg",
+        "src": "/story-art/sigurd-and-fafnir-natural-2.svg",
         "alt": "Key scene for Sigurd and Fafnir",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/sigurd-and-fafnir-3.svg",
+        "src": "/story-art/sigurd-and-fafnir-natural-3.svg",
         "alt": "Closing vignette for Sigurd and Fafnir",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -3713,7 +3713,7 @@ export const worldStories = [
         "body": "Courage. Greed. Betrayal.",
         "notes": "Source: The Story of the Volsungs (Volsunga Saga); with Excerpts from the Poetic Edda. https://www.gutenberg.org/ebooks/1152\nTradition / author: Völsung cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/sigurd-and-fafnir-1.svg",
+          "src": "/story-art/sigurd-and-fafnir-natural-1.svg",
           "alt": "Opening frontispiece for Sigurd and Fafnir",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3728,7 +3728,7 @@ export const worldStories = [
         "body": "Tasting the dragon's blood allows him to understand birds, who warn him of betrayal.",
         "notes": "Source: The Story of the Volsungs (Volsunga Saga); with Excerpts from the Poetic Edda. https://www.gutenberg.org/ebooks/1152\nTradition / author: Völsung cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/sigurd-and-fafnir-2.svg",
+          "src": "/story-art/sigurd-and-fafnir-natural-2.svg",
           "alt": "Key scene for Sigurd and Fafnir",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3738,7 +3738,7 @@ export const worldStories = [
         "body": "The victory produces knowledge and wealth while drawing him into the destructive history of the treasure.",
         "notes": "Source: The Story of the Volsungs (Volsunga Saga); with Excerpts from the Poetic Edda. https://www.gutenberg.org/ebooks/1152\nTradition / author: Völsung cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/sigurd-and-fafnir-3.svg",
+          "src": "/story-art/sigurd-and-fafnir-natural-3.svg",
           "alt": "Closing vignette for Sigurd and Fafnir",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3785,23 +3785,23 @@ export const worldStories = [
       "locator": "Sampo"
     },
     "cover": {
-      "src": "/story-art/the-forging-of-the-sampo-1.svg",
+      "src": "/story-art/the-forging-of-the-sampo-natural-1.svg",
       "alt": "Opening frontispiece for The Forging of the Sampo",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-forging-of-the-sampo-1.svg",
+        "src": "/story-art/the-forging-of-the-sampo-natural-1.svg",
         "alt": "Opening frontispiece for The Forging of the Sampo",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-forging-of-the-sampo-2.svg",
+        "src": "/story-art/the-forging-of-the-sampo-natural-2.svg",
         "alt": "Key scene for The Forging of the Sampo",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-forging-of-the-sampo-3.svg",
+        "src": "/story-art/the-forging-of-the-sampo-natural-3.svg",
         "alt": "Closing vignette for The Forging of the Sampo",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -3812,7 +3812,7 @@ export const worldStories = [
         "body": "Craft. Prosperity. Exchange.",
         "notes": "Source: Kalevala : the Epic Poem of Finland — Complete. https://www.gutenberg.org/ebooks/5186\nTradition / author: Finnic-Karelian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-forging-of-the-sampo-1.svg",
+          "src": "/story-art/the-forging-of-the-sampo-natural-1.svg",
           "alt": "Opening frontispiece for The Forging of the Sampo",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3827,7 +3827,7 @@ export const worldStories = [
         "body": "Its construction links exceptional craft to promises, bargaining, and later conflict over who should control abundance.",
         "notes": "Source: Kalevala : the Epic Poem of Finland — Complete. https://www.gutenberg.org/ebooks/5186\nTradition / author: Finnic-Karelian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-forging-of-the-sampo-2.svg",
+          "src": "/story-art/the-forging-of-the-sampo-natural-2.svg",
           "alt": "Key scene for The Forging of the Sampo",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3837,7 +3837,7 @@ export const worldStories = [
         "body": "Its construction links exceptional craft to promises, bargaining, and later conflict over who should control abundance.",
         "notes": "Source: Kalevala : the Epic Poem of Finland — Complete. https://www.gutenberg.org/ebooks/5186\nTradition / author: Finnic-Karelian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-forging-of-the-sampo-3.svg",
+          "src": "/story-art/the-forging-of-the-sampo-natural-3.svg",
           "alt": "Closing vignette for The Forging of the Sampo",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3884,23 +3884,23 @@ export const worldStories = [
       "locator": "Joukahainen"
     },
     "cover": {
-      "src": "/story-art/vainamoinen-and-joukahainen-1.svg",
+      "src": "/story-art/vainamoinen-and-joukahainen-natural-1.svg",
       "alt": "Opening frontispiece for Väinämöinen and Joukahainen",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/vainamoinen-and-joukahainen-1.svg",
+        "src": "/story-art/vainamoinen-and-joukahainen-natural-1.svg",
         "alt": "Opening frontispiece for Väinämöinen and Joukahainen",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/vainamoinen-and-joukahainen-2.svg",
+        "src": "/story-art/vainamoinen-and-joukahainen-natural-2.svg",
         "alt": "Key scene for Väinämöinen and Joukahainen",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/vainamoinen-and-joukahainen-3.svg",
+        "src": "/story-art/vainamoinen-and-joukahainen-natural-3.svg",
         "alt": "Closing vignette for Väinämöinen and Joukahainen",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -3911,7 +3911,7 @@ export const worldStories = [
         "body": "Wisdom. Pride. Consent.",
         "notes": "Source: Kalevala : the Epic Poem of Finland — Complete. https://www.gutenberg.org/ebooks/5186\nTradition / author: Finnic-Karelian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/vainamoinen-and-joukahainen-1.svg",
+          "src": "/story-art/vainamoinen-and-joukahainen-natural-1.svg",
           "alt": "Opening frontispiece for Väinämöinen and Joukahainen",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3926,7 +3926,7 @@ export const worldStories = [
         "body": "To escape, he promises his sister Aino in marriage without her consent.",
         "notes": "Source: Kalevala : the Epic Poem of Finland — Complete. https://www.gutenberg.org/ebooks/5186\nTradition / author: Finnic-Karelian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/vainamoinen-and-joukahainen-2.svg",
+          "src": "/story-art/vainamoinen-and-joukahainen-natural-2.svg",
           "alt": "Key scene for Väinämöinen and Joukahainen",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3936,7 +3936,7 @@ export const worldStories = [
         "body": "The contest's apparent settlement transfers its burden to someone who did not compete.",
         "notes": "Source: Kalevala : the Epic Poem of Finland — Complete. https://www.gutenberg.org/ebooks/5186\nTradition / author: Finnic-Karelian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/vainamoinen-and-joukahainen-3.svg",
+          "src": "/story-art/vainamoinen-and-joukahainen-natural-3.svg",
           "alt": "Closing vignette for Väinämöinen and Joukahainen",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -3983,23 +3983,23 @@ export const worldStories = [
       "locator": "Ferdiad"
     },
     "cover": {
-      "src": "/story-art/cu-chulainn-and-ferdiad-1.svg",
+      "src": "/story-art/cu-chulainn-and-ferdiad-natural-1.svg",
       "alt": "Opening frontispiece for Cú Chulainn and Ferdiad",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/cu-chulainn-and-ferdiad-1.svg",
+        "src": "/story-art/cu-chulainn-and-ferdiad-natural-1.svg",
         "alt": "Opening frontispiece for Cú Chulainn and Ferdiad",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/cu-chulainn-and-ferdiad-2.svg",
+        "src": "/story-art/cu-chulainn-and-ferdiad-natural-2.svg",
         "alt": "Key scene for Cú Chulainn and Ferdiad",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/cu-chulainn-and-ferdiad-3.svg",
+        "src": "/story-art/cu-chulainn-and-ferdiad-natural-3.svg",
         "alt": "Closing vignette for Cú Chulainn and Ferdiad",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -4010,7 +4010,7 @@ export const worldStories = [
         "body": "Friendship. Duty. Tragedy.",
         "notes": "Source: The Ancient Irish Epic Tale Táin Bó Cúalnge. https://www.gutenberg.org/ebooks/16464\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/cu-chulainn-and-ferdiad-1.svg",
+          "src": "/story-art/cu-chulainn-and-ferdiad-natural-1.svg",
           "alt": "Opening frontispiece for Cú Chulainn and Ferdiad",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4025,7 +4025,7 @@ export const worldStories = [
         "body": "Their shared history deepens rather than prevents the conflict.",
         "notes": "Source: The Ancient Irish Epic Tale Táin Bó Cúalnge. https://www.gutenberg.org/ebooks/16464\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/cu-chulainn-and-ferdiad-2.svg",
+          "src": "/story-art/cu-chulainn-and-ferdiad-natural-2.svg",
           "alt": "Key scene for Cú Chulainn and Ferdiad",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4035,7 +4035,7 @@ export const worldStories = [
         "body": "The surviving warrior's grief makes the celebrated victory inseparable from an intimate loss.",
         "notes": "Source: The Ancient Irish Epic Tale Táin Bó Cúalnge. https://www.gutenberg.org/ebooks/16464\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/cu-chulainn-and-ferdiad-3.svg",
+          "src": "/story-art/cu-chulainn-and-ferdiad-natural-3.svg",
           "alt": "Closing vignette for Cú Chulainn and Ferdiad",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4082,23 +4082,23 @@ export const worldStories = [
       "locator": "Culann"
     },
     "cover": {
-      "src": "/story-art/how-setanta-became-cu-chulainn-1.svg",
+      "src": "/story-art/how-setanta-became-cu-chulainn-natural-1.svg",
       "alt": "Opening frontispiece for How Sétanta Became Cú Chulainn",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/how-setanta-became-cu-chulainn-1.svg",
+        "src": "/story-art/how-setanta-became-cu-chulainn-natural-1.svg",
         "alt": "Opening frontispiece for How Sétanta Became Cú Chulainn",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/how-setanta-became-cu-chulainn-2.svg",
+        "src": "/story-art/how-setanta-became-cu-chulainn-natural-2.svg",
         "alt": "Key scene for How Sétanta Became Cú Chulainn",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/how-setanta-became-cu-chulainn-3.svg",
+        "src": "/story-art/how-setanta-became-cu-chulainn-natural-3.svg",
         "alt": "Closing vignette for How Sétanta Became Cú Chulainn",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -4109,7 +4109,7 @@ export const worldStories = [
         "body": "Responsibility. Identity. Reparation.",
         "notes": "Source: Myths & Legends of the Celtic Race. https://www.gutenberg.org/ebooks/34081\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/how-setanta-became-cu-chulainn-1.svg",
+          "src": "/story-art/how-setanta-became-cu-chulainn-natural-1.svg",
           "alt": "Opening frontispiece for How Sétanta Became Cú Chulainn",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4124,7 +4124,7 @@ export const worldStories = [
         "body": "Recognising the loss he has caused, he offers to guard the household until another dog can be trained.",
         "notes": "Source: Myths & Legends of the Celtic Race. https://www.gutenberg.org/ebooks/34081\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/how-setanta-became-cu-chulainn-2.svg",
+          "src": "/story-art/how-setanta-became-cu-chulainn-natural-2.svg",
           "alt": "Key scene for How Sétanta Became Cú Chulainn",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4134,7 +4134,7 @@ export const worldStories = [
         "body": "The promise supplies the name Cú Chulainn, the hound of Culann.",
         "notes": "Source: Myths & Legends of the Celtic Race. https://www.gutenberg.org/ebooks/34081\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/how-setanta-became-cu-chulainn-3.svg",
+          "src": "/story-art/how-setanta-became-cu-chulainn-natural-3.svg",
           "alt": "Closing vignette for How Sétanta Became Cú Chulainn",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4181,23 +4181,23 @@ export const worldStories = [
       "locator": "Connla"
     },
     "cover": {
-      "src": "/story-art/connla-and-the-fairy-maiden-1.svg",
+      "src": "/story-art/connla-and-the-fairy-maiden-natural-1.svg",
       "alt": "Opening frontispiece for Connla and the Fairy Maiden",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/connla-and-the-fairy-maiden-1.svg",
+        "src": "/story-art/connla-and-the-fairy-maiden-natural-1.svg",
         "alt": "Opening frontispiece for Connla and the Fairy Maiden",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/connla-and-the-fairy-maiden-2.svg",
+        "src": "/story-art/connla-and-the-fairy-maiden-natural-2.svg",
         "alt": "Key scene for Connla and the Fairy Maiden",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/connla-and-the-fairy-maiden-3.svg",
+        "src": "/story-art/connla-and-the-fairy-maiden-natural-3.svg",
         "alt": "Closing vignette for Connla and the Fairy Maiden",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -4208,7 +4208,7 @@ export const worldStories = [
         "body": "Desire. Departure. Otherworld.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish otherworld tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/connla-and-the-fairy-maiden-1.svg",
+          "src": "/story-art/connla-and-the-fairy-maiden-natural-1.svg",
           "alt": "Opening frontispiece for Connla and the Fairy Maiden",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4223,7 +4223,7 @@ export const worldStories = [
         "body": "An otherworldly apple sustains him while longing separates him from ordinary life.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish otherworld tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/connla-and-the-fairy-maiden-2.svg",
+          "src": "/story-art/connla-and-the-fairy-maiden-natural-2.svg",
           "alt": "Key scene for Connla and the Fairy Maiden",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4233,7 +4233,7 @@ export const worldStories = [
         "body": "He eventually leaves by boat, and those who remain cannot follow the destination he has chosen.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish otherworld tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/connla-and-the-fairy-maiden-3.svg",
+          "src": "/story-art/connla-and-the-fairy-maiden-natural-3.svg",
           "alt": "Closing vignette for Connla and the Fairy Maiden",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4282,23 +4282,23 @@ export const worldStories = [
       "locator": "Children of Lir"
     },
     "cover": {
-      "src": "/story-art/the-children-of-lir-1.svg",
+      "src": "/story-art/the-children-of-lir-natural-1.svg",
       "alt": "Opening frontispiece for The Children of Lir",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-children-of-lir-1.svg",
+        "src": "/story-art/the-children-of-lir-natural-1.svg",
         "alt": "Opening frontispiece for The Children of Lir",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-children-of-lir-2.svg",
+        "src": "/story-art/the-children-of-lir-natural-2.svg",
         "alt": "Key scene for The Children of Lir",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-children-of-lir-3.svg",
+        "src": "/story-art/the-children-of-lir-natural-3.svg",
         "alt": "Closing vignette for The Children of Lir",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -4309,7 +4309,7 @@ export const worldStories = [
         "body": "Exile. Sibling solidarity. Time.",
         "notes": "Source: Old Celtic Romances. https://www.gutenberg.org/ebooks/38041\nTradition / author: Irish literary-folkloric tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-children-of-lir-1.svg",
+          "src": "/story-art/the-children-of-lir-natural-1.svg",
           "alt": "Opening frontispiece for The Children of Lir",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4324,7 +4324,7 @@ export const worldStories = [
         "body": "Their shared voices preserve attachment across exile and the passing of ages.",
         "notes": "Source: Old Celtic Romances. https://www.gutenberg.org/ebooks/38041\nTradition / author: Irish literary-folkloric tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-children-of-lir-2.svg",
+          "src": "/story-art/the-children-of-lir-natural-2.svg",
           "alt": "Key scene for The Children of Lir",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4334,7 +4334,7 @@ export const worldStories = [
         "body": "The eventual ending of the enchantment brings release together with the weight of the time they have survived.",
         "notes": "Source: Old Celtic Romances. https://www.gutenberg.org/ebooks/38041\nTradition / author: Irish literary-folkloric tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-children-of-lir-3.svg",
+          "src": "/story-art/the-children-of-lir-natural-3.svg",
           "alt": "Closing vignette for The Children of Lir",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4381,23 +4381,23 @@ export const worldStories = [
       "locator": "Deirdre"
     },
     "cover": {
-      "src": "/story-art/deirdre-of-the-sorrows-1.svg",
+      "src": "/story-art/deirdre-of-the-sorrows-natural-1.svg",
       "alt": "Opening frontispiece for Deirdre of the Sorrows",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/deirdre-of-the-sorrows-1.svg",
+        "src": "/story-art/deirdre-of-the-sorrows-natural-1.svg",
         "alt": "Opening frontispiece for Deirdre of the Sorrows",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/deirdre-of-the-sorrows-2.svg",
+        "src": "/story-art/deirdre-of-the-sorrows-natural-2.svg",
         "alt": "Key scene for Deirdre of the Sorrows",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/deirdre-of-the-sorrows-3.svg",
+        "src": "/story-art/deirdre-of-the-sorrows-natural-3.svg",
         "alt": "Closing vignette for Deirdre of the Sorrows",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -4408,7 +4408,7 @@ export const worldStories = [
         "body": "Power. Love. Betrayal.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/deirdre-of-the-sorrows-1.svg",
+          "src": "/story-art/deirdre-of-the-sorrows-natural-1.svg",
           "alt": "Opening frontispiece for Deirdre of the Sorrows",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4423,7 +4423,7 @@ export const worldStories = [
         "body": "She leaves with Naoise rather than accept the king's intended claim over her.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/deirdre-of-the-sorrows-2.svg",
+          "src": "/story-art/deirdre-of-the-sorrows-natural-2.svg",
           "alt": "Key scene for Deirdre of the Sorrows",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4433,7 +4433,7 @@ export const worldStories = [
         "body": "A promised safe return leads to betrayal, exposing how authority can manipulate both hospitality and the language of protection.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish Ulster cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/deirdre-of-the-sorrows-3.svg",
+          "src": "/story-art/deirdre-of-the-sorrows-natural-3.svg",
           "alt": "Closing vignette for Deirdre of the Sorrows",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4480,23 +4480,23 @@ export const worldStories = [
       "locator": "Knockmany"
     },
     "cover": {
-      "src": "/story-art/the-legend-of-knockmany-1.svg",
+      "src": "/story-art/the-legend-of-knockmany-natural-1.svg",
       "alt": "Opening frontispiece for The Legend of Knockmany",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-legend-of-knockmany-1.svg",
+        "src": "/story-art/the-legend-of-knockmany-natural-1.svg",
         "alt": "Opening frontispiece for The Legend of Knockmany",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-legend-of-knockmany-2.svg",
+        "src": "/story-art/the-legend-of-knockmany-natural-2.svg",
         "alt": "Key scene for The Legend of Knockmany",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-legend-of-knockmany-3.svg",
+        "src": "/story-art/the-legend-of-knockmany-natural-3.svg",
         "alt": "Closing vignette for The Legend of Knockmany",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -4507,7 +4507,7 @@ export const worldStories = [
         "body": "Ingenuity. Appearance. Partnership.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish Finn tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-legend-of-knockmany-1.svg",
+          "src": "/story-art/the-legend-of-knockmany-natural-1.svg",
           "alt": "Opening frontispiece for The Legend of Knockmany",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4522,7 +4522,7 @@ export const worldStories = [
         "body": "She presents him as an enormous baby and uses carefully prepared food and props to make the visitor imagine a far greater father.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish Finn tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-legend-of-knockmany-2.svg",
+          "src": "/story-art/the-legend-of-knockmany-natural-2.svg",
           "alt": "Key scene for The Legend of Knockmany",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4532,7 +4532,7 @@ export const worldStories = [
         "body": "Domestic intelligence redirects a contest of strength.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish Finn tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-legend-of-knockmany-3.svg",
+          "src": "/story-art/the-legend-of-knockmany-natural-3.svg",
           "alt": "Closing vignette for The Legend of Knockmany",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4580,23 +4580,23 @@ export const worldStories = [
       "locator": "Beth Gellert"
     },
     "cover": {
-      "src": "/story-art/beth-gellert-1.svg",
+      "src": "/story-art/beth-gellert-natural-1.svg",
       "alt": "Opening frontispiece for Beth Gellert",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/beth-gellert-1.svg",
+        "src": "/story-art/beth-gellert-natural-1.svg",
         "alt": "Opening frontispiece for Beth Gellert",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/beth-gellert-2.svg",
+        "src": "/story-art/beth-gellert-natural-2.svg",
         "alt": "Key scene for Beth Gellert",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/beth-gellert-3.svg",
+        "src": "/story-art/beth-gellert-natural-3.svg",
         "alt": "Closing vignette for Beth Gellert",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -4607,7 +4607,7 @@ export const worldStories = [
         "body": "Judgement. Loyalty. Regret.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Welsh popular legend. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/beth-gellert-1.svg",
+          "src": "/story-art/beth-gellert-natural-1.svg",
           "alt": "Opening frontispiece for Beth Gellert",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4622,7 +4622,7 @@ export const worldStories = [
         "body": "He strikes the dog before discovering that the animal defended the baby from a wolf.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Welsh popular legend. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/beth-gellert-2.svg",
+          "src": "/story-art/beth-gellert-natural-2.svg",
           "alt": "Key scene for Beth Gellert",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4632,7 +4632,7 @@ export const worldStories = [
         "body": "The memorial preserves a warning about conclusions drawn before evidence is complete.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Welsh popular legend. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/beth-gellert-3.svg",
+          "src": "/story-art/beth-gellert-natural-3.svg",
           "alt": "Closing vignette for Beth Gellert",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4678,23 +4678,23 @@ export const worldStories = [
       "locator": "Field of Boliauns"
     },
     "cover": {
-      "src": "/story-art/the-field-of-boliauns-1.svg",
+      "src": "/story-art/the-field-of-boliauns-natural-1.svg",
       "alt": "Opening frontispiece for The Field of Boliauns",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-field-of-boliauns-1.svg",
+        "src": "/story-art/the-field-of-boliauns-natural-1.svg",
         "alt": "Opening frontispiece for The Field of Boliauns",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-field-of-boliauns-2.svg",
+        "src": "/story-art/the-field-of-boliauns-natural-2.svg",
         "alt": "Key scene for The Field of Boliauns",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-field-of-boliauns-3.svg",
+        "src": "/story-art/the-field-of-boliauns-natural-3.svg",
         "alt": "Closing vignette for The Field of Boliauns",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -4705,7 +4705,7 @@ export const worldStories = [
         "body": "Greed. Cleverness. Ambiguity.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish leprechaun tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-field-of-boliauns-1.svg",
+          "src": "/story-art/the-field-of-boliauns-natural-1.svg",
           "alt": "Opening frontispiece for The Field of Boliauns",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4720,7 +4720,7 @@ export const worldStories = [
         "body": "He marks the plant before fetching a spade, securing a promise that the mark will remain.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish leprechaun tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-field-of-boliauns-2.svg",
+          "src": "/story-art/the-field-of-boliauns-natural-2.svg",
           "alt": "Key scene for The Field of Boliauns",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4730,7 +4730,7 @@ export const worldStories = [
         "body": "On his return, identical markers make the promise technically fulfilled and practically useless.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish leprechaun tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-field-of-boliauns-3.svg",
+          "src": "/story-art/the-field-of-boliauns-natural-3.svg",
           "alt": "Closing vignette for The Field of Boliauns",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4777,23 +4777,23 @@ export const worldStories = [
       "locator": "Pwyll"
     },
     "cover": {
-      "src": "/story-art/pwyll-and-arawn-1.svg",
+      "src": "/story-art/pwyll-and-arawn-natural-1.svg",
       "alt": "Opening frontispiece for Pwyll and Arawn",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/pwyll-and-arawn-1.svg",
+        "src": "/story-art/pwyll-and-arawn-natural-1.svg",
         "alt": "Opening frontispiece for Pwyll and Arawn",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/pwyll-and-arawn-2.svg",
+        "src": "/story-art/pwyll-and-arawn-natural-2.svg",
         "alt": "Key scene for Pwyll and Arawn",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/pwyll-and-arawn-3.svg",
+        "src": "/story-art/pwyll-and-arawn-natural-3.svg",
         "alt": "Closing vignette for Pwyll and Arawn",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -4804,7 +4804,7 @@ export const worldStories = [
         "body": "Honour. Restraint. Reciprocity.",
         "notes": "Source: The Mabinogion. https://www.gutenberg.org/ebooks/5160\nTradition / author: First Branch of the Mabinogi. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/pwyll-and-arawn-1.svg",
+          "src": "/story-art/pwyll-and-arawn-natural-1.svg",
           "alt": "Opening frontispiece for Pwyll and Arawn",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4819,7 +4819,7 @@ export const worldStories = [
         "body": "They exchange appearances and places, and Pwyll must complete a difficult task while respecting the trust placed in him.",
         "notes": "Source: The Mabinogion. https://www.gutenberg.org/ebooks/5160\nTradition / author: First Branch of the Mabinogi. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/pwyll-and-arawn-2.svg",
+          "src": "/story-art/pwyll-and-arawn-natural-2.svg",
           "alt": "Key scene for Pwyll and Arawn",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4829,7 +4829,7 @@ export const worldStories = [
         "body": "A relationship begun in wrongdoing becomes an enduring alliance through disciplined conduct.",
         "notes": "Source: The Mabinogion. https://www.gutenberg.org/ebooks/5160\nTradition / author: First Branch of the Mabinogi. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/pwyll-and-arawn-3.svg",
+          "src": "/story-art/pwyll-and-arawn-natural-3.svg",
           "alt": "Closing vignette for Pwyll and Arawn",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4877,23 +4877,23 @@ export const worldStories = [
       "locator": "Branwen"
     },
     "cover": {
-      "src": "/story-art/branwen-daughter-of-llyr-1.svg",
+      "src": "/story-art/branwen-daughter-of-llyr-natural-1.svg",
       "alt": "Opening frontispiece for Branwen Daughter of Llŷr",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/branwen-daughter-of-llyr-1.svg",
+        "src": "/story-art/branwen-daughter-of-llyr-natural-1.svg",
         "alt": "Opening frontispiece for Branwen Daughter of Llŷr",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/branwen-daughter-of-llyr-2.svg",
+        "src": "/story-art/branwen-daughter-of-llyr-natural-2.svg",
         "alt": "Key scene for Branwen Daughter of Llŷr",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/branwen-daughter-of-llyr-3.svg",
+        "src": "/story-art/branwen-daughter-of-llyr-natural-3.svg",
         "alt": "Closing vignette for Branwen Daughter of Llŷr",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -4904,7 +4904,7 @@ export const worldStories = [
         "body": "Reconciliation. War. Grief.",
         "notes": "Source: The Mabinogion. https://www.gutenberg.org/ebooks/5160\nTradition / author: Second Branch of the Mabinogi. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/branwen-daughter-of-llyr-1.svg",
+          "src": "/story-art/branwen-daughter-of-llyr-natural-1.svg",
           "alt": "Opening frontispiece for Branwen Daughter of Llŷr",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4919,7 +4919,7 @@ export const worldStories = [
         "body": "Attempts to repair the damage fail, and a devastating expedition follows.",
         "notes": "Source: The Mabinogion. https://www.gutenberg.org/ebooks/5160\nTradition / author: Second Branch of the Mabinogi. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/branwen-daughter-of-llyr-2.svg",
+          "src": "/story-art/branwen-daughter-of-llyr-natural-2.svg",
           "alt": "Key scene for Branwen Daughter of Llŷr",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4929,7 +4929,7 @@ export const worldStories = [
         "body": "A cauldron that restores warriors cannot restore the relationships consumed by escalating hostility.",
         "notes": "Source: The Mabinogion. https://www.gutenberg.org/ebooks/5160\nTradition / author: Second Branch of the Mabinogi. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/branwen-daughter-of-llyr-3.svg",
+          "src": "/story-art/branwen-daughter-of-llyr-natural-3.svg",
           "alt": "Closing vignette for Branwen Daughter of Llŷr",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -4977,23 +4977,23 @@ export const worldStories = [
       "locator": "Manawyddan"
     },
     "cover": {
-      "src": "/story-art/manawydan-and-the-enchanted-land-1.svg",
+      "src": "/story-art/manawydan-and-the-enchanted-land-natural-1.svg",
       "alt": "Opening frontispiece for Manawydan and the Enchanted Land",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/manawydan-and-the-enchanted-land-1.svg",
+        "src": "/story-art/manawydan-and-the-enchanted-land-natural-1.svg",
         "alt": "Opening frontispiece for Manawydan and the Enchanted Land",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/manawydan-and-the-enchanted-land-2.svg",
+        "src": "/story-art/manawydan-and-the-enchanted-land-natural-2.svg",
         "alt": "Key scene for Manawydan and the Enchanted Land",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/manawydan-and-the-enchanted-land-3.svg",
+        "src": "/story-art/manawydan-and-the-enchanted-land-natural-3.svg",
         "alt": "Closing vignette for Manawydan and the Enchanted Land",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -5004,7 +5004,7 @@ export const worldStories = [
         "body": "Patience. Craft. Negotiation.",
         "notes": "Source: The Mabinogion. https://www.gutenberg.org/ebooks/5160\nTradition / author: Third Branch of the Mabinogi. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/manawydan-and-the-enchanted-land-1.svg",
+          "src": "/story-art/manawydan-and-the-enchanted-land-natural-1.svg",
           "alt": "Opening frontispiece for Manawydan and the Enchanted Land",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5019,7 +5019,7 @@ export const worldStories = [
         "body": "Manawydan responds to repeated setbacks without reckless retaliation.",
         "notes": "Source: The Mabinogion. https://www.gutenberg.org/ebooks/5160\nTradition / author: Third Branch of the Mabinogi. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/manawydan-and-the-enchanted-land-2.svg",
+          "src": "/story-art/manawydan-and-the-enchanted-land-natural-2.svg",
           "alt": "Key scene for Manawydan and the Enchanted Land",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5029,7 +5029,7 @@ export const worldStories = [
         "body": "Capturing a mouse eventually gives him leverage to negotiate the release of his companions and the country itself.",
         "notes": "Source: The Mabinogion. https://www.gutenberg.org/ebooks/5160\nTradition / author: Third Branch of the Mabinogi. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/manawydan-and-the-enchanted-land-3.svg",
+          "src": "/story-art/manawydan-and-the-enchanted-land-natural-3.svg",
           "alt": "Closing vignette for Manawydan and the Enchanted Land",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5075,23 +5075,23 @@ export const worldStories = [
       "locator": "Boyhood"
     },
     "cover": {
-      "src": "/story-art/the-boyhood-of-fionn-1.svg",
+      "src": "/story-art/the-boyhood-of-fionn-natural-1.svg",
       "alt": "Opening frontispiece for The Boyhood of Fionn",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-boyhood-of-fionn-1.svg",
+        "src": "/story-art/the-boyhood-of-fionn-natural-1.svg",
         "alt": "Opening frontispiece for The Boyhood of Fionn",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-boyhood-of-fionn-2.svg",
+        "src": "/story-art/the-boyhood-of-fionn-natural-2.svg",
         "alt": "Key scene for The Boyhood of Fionn",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-boyhood-of-fionn-3.svg",
+        "src": "/story-art/the-boyhood-of-fionn-natural-3.svg",
         "alt": "Closing vignette for The Boyhood of Fionn",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -5102,7 +5102,7 @@ export const worldStories = [
         "body": "Wisdom. Identity. Apprenticeship.",
         "notes": "Source: Irish Fairy Tales. https://www.gutenberg.org/ebooks/2892\nTradition / author: Irish Fenian cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-boyhood-of-fionn-1.svg",
+          "src": "/story-art/the-boyhood-of-fionn-natural-1.svg",
           "alt": "Opening frontispiece for The Boyhood of Fionn",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5117,7 +5117,7 @@ export const worldStories = [
         "body": "In the salmon episode, an accidental burn gives him access to wisdom intended for another.",
         "notes": "Source: Irish Fairy Tales. https://www.gutenberg.org/ebooks/2892\nTradition / author: Irish Fenian cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-boyhood-of-fionn-2.svg",
+          "src": "/story-art/the-boyhood-of-fionn-natural-2.svg",
           "alt": "Key scene for The Boyhood of Fionn",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5127,7 +5127,7 @@ export const worldStories = [
         "body": "Learning and destiny meet in an event too small to look heroic.",
         "notes": "Source: Irish Fairy Tales. https://www.gutenberg.org/ebooks/2892\nTradition / author: Irish Fenian cycle. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-boyhood-of-fionn-3.svg",
+          "src": "/story-art/the-boyhood-of-fionn-natural-3.svg",
           "alt": "Closing vignette for The Boyhood of Fionn",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5174,23 +5174,23 @@ export const worldStories = [
       "locator": "THE LEGEND OF RA AND ISIS"
     },
     "cover": {
-      "src": "/story-art/isis-and-the-secret-name-of-ra-1.svg",
+      "src": "/story-art/isis-and-the-secret-name-of-ra-natural-1.svg",
       "alt": "Opening frontispiece for Isis and the Secret Name of Ra",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/isis-and-the-secret-name-of-ra-1.svg",
+        "src": "/story-art/isis-and-the-secret-name-of-ra-natural-1.svg",
         "alt": "Opening frontispiece for Isis and the Secret Name of Ra",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/isis-and-the-secret-name-of-ra-2.svg",
+        "src": "/story-art/isis-and-the-secret-name-of-ra-natural-2.svg",
         "alt": "Key scene for Isis and the Secret Name of Ra",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/isis-and-the-secret-name-of-ra-3.svg",
+        "src": "/story-art/isis-and-the-secret-name-of-ra-natural-3.svg",
         "alt": "Closing vignette for Isis and the Secret Name of Ra",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -5201,7 +5201,7 @@ export const worldStories = [
         "body": "Knowledge. Power. Healing.",
         "notes": "Source: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/isis-and-the-secret-name-of-ra-1.svg",
+          "src": "/story-art/isis-and-the-secret-name-of-ra-natural-1.svg",
           "alt": "Opening frontispiece for Isis and the Secret Name of Ra",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5216,7 +5216,7 @@ export const worldStories = [
         "body": "The bargain makes knowledge itself a source of power.",
         "notes": "Source: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/isis-and-the-secret-name-of-ra-2.svg",
+          "src": "/story-art/isis-and-the-secret-name-of-ra-natural-2.svg",
           "alt": "Key scene for Isis and the Secret Name of Ra",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5226,7 +5226,7 @@ export const worldStories = [
         "body": "The episode can be read through the unequal relationship between vulnerability and negotiated assistance.",
         "notes": "Source: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/isis-and-the-secret-name-of-ra-3.svg",
+          "src": "/story-art/isis-and-the-secret-name-of-ra-natural-3.svg",
           "alt": "Closing vignette for Isis and the Secret Name of Ra",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5273,23 +5273,23 @@ export const worldStories = [
       "locator": "DESTRUCTION OF MANKIND"
     },
     "cover": {
-      "src": "/story-art/the-destruction-of-humankind-1.svg",
+      "src": "/story-art/the-destruction-of-humankind-natural-1.svg",
       "alt": "Opening frontispiece for The Destruction of Humankind",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-destruction-of-humankind-1.svg",
+        "src": "/story-art/the-destruction-of-humankind-natural-1.svg",
         "alt": "Opening frontispiece for The Destruction of Humankind",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-destruction-of-humankind-2.svg",
+        "src": "/story-art/the-destruction-of-humankind-natural-2.svg",
         "alt": "Key scene for The Destruction of Humankind",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-destruction-of-humankind-3.svg",
+        "src": "/story-art/the-destruction-of-humankind-natural-3.svg",
         "alt": "Closing vignette for The Destruction of Humankind",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -5300,7 +5300,7 @@ export const worldStories = [
         "body": "Anger. Mercy. Restraint.",
         "notes": "Source: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-destruction-of-humankind-1.svg",
+          "src": "/story-art/the-destruction-of-humankind-natural-1.svg",
           "alt": "Opening frontispiece for The Destruction of Humankind",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5315,7 +5315,7 @@ export const worldStories = [
         "body": "Red-coloured beer is used to halt the destructive goddess by drawing her into intoxication.",
         "notes": "Source: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-destruction-of-humankind-2.svg",
+          "src": "/story-art/the-destruction-of-humankind-natural-2.svg",
           "alt": "Key scene for The Destruction of Humankind",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5325,7 +5325,7 @@ export const worldStories = [
         "body": "The resolution turns from escalation to interruption, preserving life through an indirect intervention.",
         "notes": "Source: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-destruction-of-humankind-3.svg",
+          "src": "/story-art/the-destruction-of-humankind-natural-3.svg",
           "alt": "Closing vignette for The Destruction of Humankind",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5372,23 +5372,23 @@ export const worldStories = [
       "locator": "SEVEN YEARS"
     },
     "cover": {
-      "src": "/story-art/khnum-and-the-seven-year-famine-1.svg",
+      "src": "/story-art/khnum-and-the-seven-year-famine-natural-1.svg",
       "alt": "Opening frontispiece for Khnum and the Seven-Year Famine",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/khnum-and-the-seven-year-famine-1.svg",
+        "src": "/story-art/khnum-and-the-seven-year-famine-natural-1.svg",
         "alt": "Opening frontispiece for Khnum and the Seven-Year Famine",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/khnum-and-the-seven-year-famine-2.svg",
+        "src": "/story-art/khnum-and-the-seven-year-famine-natural-2.svg",
         "alt": "Key scene for Khnum and the Seven-Year Famine",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/khnum-and-the-seven-year-famine-3.svg",
+        "src": "/story-art/khnum-and-the-seven-year-famine-natural-3.svg",
         "alt": "Closing vignette for Khnum and the Seven-Year Famine",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -5399,7 +5399,7 @@ export const worldStories = [
         "body": "Scarcity. Authority. River.",
         "notes": "Source: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian;Famine Stela tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/khnum-and-the-seven-year-famine-1.svg",
+          "src": "/story-art/khnum-and-the-seven-year-famine-natural-1.svg",
           "alt": "Opening frontispiece for Khnum and the Seven-Year Famine",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5414,7 +5414,7 @@ export const worldStories = [
         "body": "Royal inquiry leads toward Khnum and the river's sources, linking renewed abundance to divine acknowledgement and temple privileges.",
         "notes": "Source: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian;Famine Stela tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/khnum-and-the-seven-year-famine-2.svg",
+          "src": "/story-art/khnum-and-the-seven-year-famine-natural-2.svg",
           "alt": "Key scene for Khnum and the Seven-Year Famine",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5424,7 +5424,7 @@ export const worldStories = [
         "body": "The narrative also reveals how a story of relief can legitimate institutional claims.",
         "notes": "Source: Legends of the Gods\nThe Egyptian Texts, edited with Translations. https://www.gutenberg.org/ebooks/9411\nTradition / author: Ancient Egyptian;Famine Stela tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/khnum-and-the-seven-year-famine-3.svg",
+          "src": "/story-art/khnum-and-the-seven-year-famine-natural-3.svg",
           "alt": "Closing vignette for Khnum and the Seven-Year Famine",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5470,23 +5470,23 @@ export const worldStories = [
       "locator": "Shipwrecked"
     },
     "cover": {
-      "src": "/story-art/the-shipwrecked-sailor-1.svg",
+      "src": "/story-art/the-shipwrecked-sailor-natural-1.svg",
       "alt": "Opening frontispiece for The Shipwrecked Sailor",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-shipwrecked-sailor-1.svg",
+        "src": "/story-art/the-shipwrecked-sailor-natural-1.svg",
         "alt": "Opening frontispiece for The Shipwrecked Sailor",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-shipwrecked-sailor-2.svg",
+        "src": "/story-art/the-shipwrecked-sailor-natural-2.svg",
         "alt": "Key scene for The Shipwrecked Sailor",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-shipwrecked-sailor-3.svg",
+        "src": "/story-art/the-shipwrecked-sailor-natural-3.svg",
         "alt": "Closing vignette for The Shipwrecked Sailor",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -5497,7 +5497,7 @@ export const worldStories = [
         "body": "Survival. Hospitality. Testimony.",
         "notes": "Source: Myths and Legends of Ancient Egypt. https://www.gutenberg.org/ebooks/43662\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-shipwrecked-sailor-1.svg",
+          "src": "/story-art/the-shipwrecked-sailor-natural-1.svg",
           "alt": "Opening frontispiece for The Shipwrecked Sailor",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5512,7 +5512,7 @@ export const worldStories = [
         "body": "The host offers reassurance and foretells his return.",
         "notes": "Source: Myths and Legends of Ancient Egypt. https://www.gutenberg.org/ebooks/43662\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-shipwrecked-sailor-2.svg",
+          "src": "/story-art/the-shipwrecked-sailor-natural-2.svg",
           "alt": "Key scene for The Shipwrecked Sailor",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5522,7 +5522,7 @@ export const worldStories = [
         "body": "Treasures and a renewed voyage transform the castaway's isolation into a story about how an astonishing experience can be told and believed.",
         "notes": "Source: Myths and Legends of Ancient Egypt. https://www.gutenberg.org/ebooks/43662\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-shipwrecked-sailor-3.svg",
+          "src": "/story-art/the-shipwrecked-sailor-natural-3.svg",
           "alt": "Closing vignette for The Shipwrecked Sailor",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5569,23 +5569,23 @@ export const worldStories = [
       "locator": "Two Brothers"
     },
     "cover": {
-      "src": "/story-art/the-tale-of-two-brothers-1.svg",
+      "src": "/story-art/the-tale-of-two-brothers-natural-1.svg",
       "alt": "Opening frontispiece for The Tale of Two Brothers",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-tale-of-two-brothers-1.svg",
+        "src": "/story-art/the-tale-of-two-brothers-natural-1.svg",
         "alt": "Opening frontispiece for The Tale of Two Brothers",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tale-of-two-brothers-2.svg",
+        "src": "/story-art/the-tale-of-two-brothers-natural-2.svg",
         "alt": "Key scene for The Tale of Two Brothers",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tale-of-two-brothers-3.svg",
+        "src": "/story-art/the-tale-of-two-brothers-natural-3.svg",
         "alt": "Closing vignette for The Tale of Two Brothers",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -5596,7 +5596,7 @@ export const worldStories = [
         "body": "Betrayal. Transformation. Justice.",
         "notes": "Source: Myths and Legends of Ancient Egypt. https://www.gutenberg.org/ebooks/43662\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tale-of-two-brothers-1.svg",
+          "src": "/story-art/the-tale-of-two-brothers-natural-1.svg",
           "alt": "Opening frontispiece for The Tale of Two Brothers",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5611,7 +5611,7 @@ export const worldStories = [
         "body": "Repeated transformations and betrayals carry the story through death and renewal.",
         "notes": "Source: Myths and Legends of Ancient Egypt. https://www.gutenberg.org/ebooks/43662\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tale-of-two-brothers-2.svg",
+          "src": "/story-art/the-tale-of-two-brothers-natural-2.svg",
           "alt": "Key scene for The Tale of Two Brothers",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5621,7 +5621,7 @@ export const worldStories = [
         "body": "The fantastic sequence exposes the instability of appearances and the difficulty of restoring a relationship after an accepted lie.",
         "notes": "Source: Myths and Legends of Ancient Egypt. https://www.gutenberg.org/ebooks/43662\nTradition / author: Ancient Egyptian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tale-of-two-brothers-3.svg",
+          "src": "/story-art/the-tale-of-two-brothers-natural-3.svg",
           "alt": "Closing vignette for The Tale of Two Brothers",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5668,23 +5668,23 @@ export const worldStories = [
       "locator": "Gilgamesh"
     },
     "cover": {
-      "src": "/story-art/gilgamesh-and-enkidu-1.svg",
+      "src": "/story-art/gilgamesh-and-enkidu-natural-1.svg",
       "alt": "Opening frontispiece for Gilgamesh and Enkidu",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/gilgamesh-and-enkidu-1.svg",
+        "src": "/story-art/gilgamesh-and-enkidu-natural-1.svg",
         "alt": "Opening frontispiece for Gilgamesh and Enkidu",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/gilgamesh-and-enkidu-2.svg",
+        "src": "/story-art/gilgamesh-and-enkidu-natural-2.svg",
         "alt": "Key scene for Gilgamesh and Enkidu",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/gilgamesh-and-enkidu-3.svg",
+        "src": "/story-art/gilgamesh-and-enkidu-natural-3.svg",
         "alt": "Closing vignette for Gilgamesh and Enkidu",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -5695,7 +5695,7 @@ export const worldStories = [
         "body": "Friendship. Power. Mortality.",
         "notes": "Source: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/gilgamesh-and-enkidu-1.svg",
+          "src": "/story-art/gilgamesh-and-enkidu-natural-1.svg",
           "alt": "Opening frontispiece for Gilgamesh and Enkidu",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5710,7 +5710,7 @@ export const worldStories = [
         "body": "Their adventures bring fame and danger.",
         "notes": "Source: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/gilgamesh-and-enkidu-2.svg",
+          "src": "/story-art/gilgamesh-and-enkidu-natural-2.svg",
           "alt": "Key scene for Gilgamesh and Enkidu",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5720,7 +5720,7 @@ export const worldStories = [
         "body": "Enkidu's death breaks the king's confidence and redirects his energy from heroic achievement toward the problem of human mortality.",
         "notes": "Source: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/gilgamesh-and-enkidu-3.svg",
+          "src": "/story-art/gilgamesh-and-enkidu-natural-3.svg",
           "alt": "Closing vignette for Gilgamesh and Enkidu",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5768,23 +5768,23 @@ export const worldStories = [
       "locator": "Tiamat"
     },
     "cover": {
-      "src": "/story-art/enuma-elish-marduk-and-tiamat-1.svg",
+      "src": "/story-art/enuma-elish-marduk-and-tiamat-natural-1.svg",
       "alt": "Opening frontispiece for Enuma Elish: Marduk and Tiamat",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/enuma-elish-marduk-and-tiamat-1.svg",
+        "src": "/story-art/enuma-elish-marduk-and-tiamat-natural-1.svg",
         "alt": "Opening frontispiece for Enuma Elish: Marduk and Tiamat",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/enuma-elish-marduk-and-tiamat-2.svg",
+        "src": "/story-art/enuma-elish-marduk-and-tiamat-natural-2.svg",
         "alt": "Key scene for Enuma Elish: Marduk and Tiamat",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/enuma-elish-marduk-and-tiamat-3.svg",
+        "src": "/story-art/enuma-elish-marduk-and-tiamat-natural-3.svg",
         "alt": "Closing vignette for Enuma Elish: Marduk and Tiamat",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -5795,7 +5795,7 @@ export const worldStories = [
         "body": "Creation. Conflict. Political order.",
         "notes": "Source: The Babylonian Legends of the Creation. https://www.gutenberg.org/ebooks/9914\nTradition / author: Babylonian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/enuma-elish-marduk-and-tiamat-1.svg",
+          "src": "/story-art/enuma-elish-marduk-and-tiamat-natural-1.svg",
           "alt": "Opening frontispiece for Enuma Elish: Marduk and Tiamat",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5810,7 +5810,7 @@ export const worldStories = [
         "body": "The account links creation with the elevation of Babylon's god.",
         "notes": "Source: The Babylonian Legends of the Creation. https://www.gutenberg.org/ebooks/9914\nTradition / author: Babylonian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/enuma-elish-marduk-and-tiamat-2.svg",
+          "src": "/story-art/enuma-elish-marduk-and-tiamat-natural-2.svg",
           "alt": "Key scene for Enuma Elish: Marduk and Tiamat",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5820,7 +5820,7 @@ export const worldStories = [
         "body": "It offers both a cosmogony and a story about the authority behind an ordered world.",
         "notes": "Source: The Babylonian Legends of the Creation. https://www.gutenberg.org/ebooks/9914\nTradition / author: Babylonian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/enuma-elish-marduk-and-tiamat-3.svg",
+          "src": "/story-art/enuma-elish-marduk-and-tiamat-natural-3.svg",
           "alt": "Closing vignette for Enuma Elish: Marduk and Tiamat",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5866,23 +5866,23 @@ export const worldStories = [
       "locator": "Ishtar"
     },
     "cover": {
-      "src": "/story-art/the-descent-of-ishtar-1.svg",
+      "src": "/story-art/the-descent-of-ishtar-natural-1.svg",
       "alt": "Opening frontispiece for The Descent of Ishtar",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-descent-of-ishtar-1.svg",
+        "src": "/story-art/the-descent-of-ishtar-natural-1.svg",
         "alt": "Opening frontispiece for The Descent of Ishtar",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-descent-of-ishtar-2.svg",
+        "src": "/story-art/the-descent-of-ishtar-natural-2.svg",
         "alt": "Key scene for The Descent of Ishtar",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-descent-of-ishtar-3.svg",
+        "src": "/story-art/the-descent-of-ishtar-natural-3.svg",
         "alt": "Closing vignette for The Descent of Ishtar",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -5893,7 +5893,7 @@ export const worldStories = [
         "body": "Descent. Power. Renewal.",
         "notes": "Source: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Akkadian Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-descent-of-ishtar-1.svg",
+          "src": "/story-art/the-descent-of-ishtar-natural-1.svg",
           "alt": "Opening frontispiece for The Descent of Ishtar",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5908,7 +5908,7 @@ export const worldStories = [
         "body": "Her disappearance disrupts the living world and requires intervention.",
         "notes": "Source: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Akkadian Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-descent-of-ishtar-2.svg",
+          "src": "/story-art/the-descent-of-ishtar-natural-2.svg",
           "alt": "Key scene for The Descent of Ishtar",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5918,7 +5918,7 @@ export const worldStories = [
         "body": "This Akkadian narrative is related to, but should not be collapsed into, every Sumerian version about Inanna.",
         "notes": "Source: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Akkadian Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-descent-of-ishtar-3.svg",
+          "src": "/story-art/the-descent-of-ishtar-natural-3.svg",
           "alt": "Closing vignette for The Descent of Ishtar",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -5965,23 +5965,23 @@ export const worldStories = [
       "locator": "Etana"
     },
     "cover": {
-      "src": "/story-art/etana-and-the-eagle-1.svg",
+      "src": "/story-art/etana-and-the-eagle-natural-1.svg",
       "alt": "Opening frontispiece for Etana and the Eagle",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/etana-and-the-eagle-1.svg",
+        "src": "/story-art/etana-and-the-eagle-natural-1.svg",
         "alt": "Opening frontispiece for Etana and the Eagle",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/etana-and-the-eagle-2.svg",
+        "src": "/story-art/etana-and-the-eagle-natural-2.svg",
         "alt": "Key scene for Etana and the Eagle",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/etana-and-the-eagle-3.svg",
+        "src": "/story-art/etana-and-the-eagle-natural-3.svg",
         "alt": "Closing vignette for Etana and the Eagle",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -5992,7 +5992,7 @@ export const worldStories = [
         "body": "Trust. Ambition. Fertility.",
         "notes": "Source: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/etana-and-the-eagle-1.svg",
+          "src": "/story-art/etana-and-the-eagle-natural-1.svg",
           "alt": "Opening frontispiece for Etana and the Eagle",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6007,7 +6007,7 @@ export const worldStories = [
         "body": "Etana later aids the fallen bird, which carries him skyward in his quest for a life-giving plant.",
         "notes": "Source: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/etana-and-the-eagle-2.svg",
+          "src": "/story-art/etana-and-the-eagle-natural-2.svg",
           "alt": "Key scene for Etana and the Eagle",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6017,7 +6017,7 @@ export const worldStories = [
         "body": "Damaged trust and reciprocal assistance sit within an extraordinary journey beyond the human realm.",
         "notes": "Source: Myths of Babylonia and Assyria. https://www.gutenberg.org/ebooks/16653\nTradition / author: Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/etana-and-the-eagle-3.svg",
+          "src": "/story-art/etana-and-the-eagle-natural-3.svg",
           "alt": "Closing vignette for Etana and the Eagle",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6064,23 +6064,23 @@ export const worldStories = [
       "locator": "Alligator War"
     },
     "cover": {
-      "src": "/story-art/the-alligator-war-1.svg",
+      "src": "/story-art/the-alligator-war-natural-1.svg",
       "alt": "Opening frontispiece for The Alligator War",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-alligator-war-1.svg",
+        "src": "/story-art/the-alligator-war-natural-1.svg",
         "alt": "Opening frontispiece for The Alligator War",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-alligator-war-2.svg",
+        "src": "/story-art/the-alligator-war-natural-2.svg",
         "alt": "Key scene for The Alligator War",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-alligator-war-3.svg",
+        "src": "/story-art/the-alligator-war-natural-3.svg",
         "alt": "Closing vignette for The Alligator War",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -6091,7 +6091,7 @@ export const worldStories = [
         "body": "Ecology. Resistance. Cooperation.",
         "notes": "Source: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-alligator-war-1.svg",
+          "src": "/story-art/the-alligator-war-natural-1.svg",
           "alt": "Opening frontispiece for The Alligator War",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6106,7 +6106,7 @@ export const worldStories = [
         "body": "Their attempts to block the disturbance escalate into conflict, and an unlikely aquatic ally supplies a decisive intervention.",
         "notes": "Source: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-alligator-war-2.svg",
+          "src": "/story-art/the-alligator-war-natural-2.svg",
           "alt": "Key scene for The Alligator War",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6116,7 +6116,7 @@ export const worldStories = [
         "body": "The animal perspective turns technological progress into an argument about whose habitat bears its costs.",
         "notes": "Source: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-alligator-war-3.svg",
+          "src": "/story-art/the-alligator-war-natural-3.svg",
           "alt": "Closing vignette for The Alligator War",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6163,23 +6163,23 @@ export const worldStories = [
       "locator": "Flamingoes"
     },
     "cover": {
-      "src": "/story-art/how-the-flamingoes-got-their-stockings-1.svg",
+      "src": "/story-art/how-the-flamingoes-got-their-stockings-natural-1.svg",
       "alt": "Opening frontispiece for How the Flamingoes Got Their Stockings",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/how-the-flamingoes-got-their-stockings-1.svg",
+        "src": "/story-art/how-the-flamingoes-got-their-stockings-natural-1.svg",
         "alt": "Opening frontispiece for How the Flamingoes Got Their Stockings",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/how-the-flamingoes-got-their-stockings-2.svg",
+        "src": "/story-art/how-the-flamingoes-got-their-stockings-natural-2.svg",
         "alt": "Key scene for How the Flamingoes Got Their Stockings",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/how-the-flamingoes-got-their-stockings-3.svg",
+        "src": "/story-art/how-the-flamingoes-got-their-stockings-natural-3.svg",
         "alt": "Closing vignette for How the Flamingoes Got Their Stockings",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -6190,7 +6190,7 @@ export const worldStories = [
         "body": "Vanity. Deception. Consequences.",
         "notes": "Source: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/how-the-flamingoes-got-their-stockings-1.svg",
+          "src": "/story-art/how-the-flamingoes-got-their-stockings-natural-1.svg",
           "alt": "Opening frontispiece for How the Flamingoes Got Their Stockings",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6205,7 +6205,7 @@ export const worldStories = [
         "body": "Recognition turns celebration into pursuit and lasting injury.",
         "notes": "Source: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/how-the-flamingoes-got-their-stockings-2.svg",
+          "src": "/story-art/how-the-flamingoes-got-their-stockings-natural-2.svg",
           "alt": "Key scene for How the Flamingoes Got Their Stockings",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6215,7 +6215,7 @@ export const worldStories = [
         "body": "Quiroga's invented explanation for the birds' legs combines visual spectacle with a harsh lesson about envy and borrowed appearances.",
         "notes": "Source: South American Jungle Tales. https://www.gutenberg.org/ebooks/46051\nTradition / author: Horacio Quiroga literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/how-the-flamingoes-got-their-stockings-3.svg",
+          "src": "/story-art/how-the-flamingoes-got-their-stockings-natural-3.svg",
           "alt": "Closing vignette for How the Flamingoes Got Their Stockings",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6261,23 +6261,23 @@ export const worldStories = [
       "locator": "El almohadón de plumas"
     },
     "cover": {
-      "src": "/story-art/the-feather-pillow-1.svg",
+      "src": "/story-art/the-feather-pillow-natural-1.svg",
       "alt": "Opening frontispiece for The Feather Pillow",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-feather-pillow-1.svg",
+        "src": "/story-art/the-feather-pillow-natural-1.svg",
         "alt": "Opening frontispiece for The Feather Pillow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-feather-pillow-2.svg",
+        "src": "/story-art/the-feather-pillow-natural-2.svg",
         "alt": "Key scene for The Feather Pillow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-feather-pillow-3.svg",
+        "src": "/story-art/the-feather-pillow-natural-3.svg",
         "alt": "Closing vignette for The Feather Pillow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -6288,7 +6288,7 @@ export const worldStories = [
         "body": "Isolation. Horror. Care.",
         "notes": "Source: Cuentos de Amor de Locura y de Muerte. https://www.gutenberg.org/ebooks/13507\nTradition / author: Horacio Quiroga. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-feather-pillow-1.svg",
+          "src": "/story-art/the-feather-pillow-natural-1.svg",
           "alt": "Opening frontispiece for The Feather Pillow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6303,7 +6303,7 @@ export const worldStories = [
         "body": "A final discovery in her pillow supplies a grotesque explanation.",
         "notes": "Source: Cuentos de Amor de Locura y de Muerte. https://www.gutenberg.org/ebooks/13507\nTradition / author: Horacio Quiroga. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-feather-pillow-2.svg",
+          "src": "/story-art/the-feather-pillow-natural-2.svg",
           "alt": "Key scene for The Feather Pillow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6313,7 +6313,7 @@ export const worldStories = [
         "body": "The story combines domestic distance and physical horror; its violence and imagery make it suitable for an adult rather than a children's sample.",
         "notes": "Source: Cuentos de Amor de Locura y de Muerte. https://www.gutenberg.org/ebooks/13507\nTradition / author: Horacio Quiroga. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-feather-pillow-3.svg",
+          "src": "/story-art/the-feather-pillow-natural-3.svg",
           "alt": "Closing vignette for The Feather Pillow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6362,23 +6362,23 @@ export const worldStories = [
       "locator": "Momotaro"
     },
     "cover": {
-      "src": "/story-art/momotaro-the-peach-boy-1.svg",
+      "src": "/story-art/momotaro-the-peach-boy-natural-1.svg",
       "alt": "Opening frontispiece for Momotarō: The Peach Boy",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/momotaro-the-peach-boy-1.svg",
+        "src": "/story-art/momotaro-the-peach-boy-natural-1.svg",
         "alt": "Opening frontispiece for Momotarō: The Peach Boy",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/momotaro-the-peach-boy-2.svg",
+        "src": "/story-art/momotaro-the-peach-boy-natural-2.svg",
         "alt": "Key scene for Momotarō: The Peach Boy",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/momotaro-the-peach-boy-3.svg",
+        "src": "/story-art/momotaro-the-peach-boy-natural-3.svg",
         "alt": "Closing vignette for Momotarō: The Peach Boy",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -6389,7 +6389,7 @@ export const worldStories = [
         "body": "Companionship. Courage. Reward.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese folktale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/momotaro-the-peach-boy-1.svg",
+          "src": "/story-art/momotaro-the-peach-boy-natural-1.svg",
           "alt": "Opening frontispiece for Momotarō: The Peach Boy",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6404,7 +6404,7 @@ export const worldStories = [
         "body": "He shares food with animal companions who join him against the oni.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese folktale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/momotaro-the-peach-boy-2.svg",
+          "src": "/story-art/momotaro-the-peach-boy-natural-2.svg",
           "alt": "Key scene for Momotarō: The Peach Boy",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6414,7 +6414,7 @@ export const worldStories = [
         "body": "The compact journey offers a sequence of arrival, recruitment, confrontation, and return while inviting questions about how a tale defines outsiders and victory.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese folktale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/momotaro-the-peach-boy-3.svg",
+          "src": "/story-art/momotaro-the-peach-boy-natural-3.svg",
           "alt": "Closing vignette for Momotarō: The Peach Boy",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6461,23 +6461,23 @@ export const worldStories = [
       "locator": "Sparrow"
     },
     "cover": {
-      "src": "/story-art/the-tongue-cut-sparrow-1.svg",
+      "src": "/story-art/the-tongue-cut-sparrow-natural-1.svg",
       "alt": "Opening frontispiece for The Tongue-Cut Sparrow",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-tongue-cut-sparrow-1.svg",
+        "src": "/story-art/the-tongue-cut-sparrow-natural-1.svg",
         "alt": "Opening frontispiece for The Tongue-Cut Sparrow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tongue-cut-sparrow-2.svg",
+        "src": "/story-art/the-tongue-cut-sparrow-natural-2.svg",
         "alt": "Key scene for The Tongue-Cut Sparrow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tongue-cut-sparrow-3.svg",
+        "src": "/story-art/the-tongue-cut-sparrow-natural-3.svg",
         "alt": "Closing vignette for The Tongue-Cut Sparrow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -6488,7 +6488,7 @@ export const worldStories = [
         "body": "Kindness. Greed. Choice.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese folktale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tongue-cut-sparrow-1.svg",
+          "src": "/story-art/the-tongue-cut-sparrow-natural-1.svg",
           "alt": "Opening frontispiece for The Tongue-Cut Sparrow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6503,7 +6503,7 @@ export const worldStories = [
         "body": "A greedy imitation seeks a greater reward with different results.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese folktale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tongue-cut-sparrow-2.svg",
+          "src": "/story-art/the-tongue-cut-sparrow-natural-2.svg",
           "alt": "Key scene for The Tongue-Cut Sparrow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6513,7 +6513,7 @@ export const worldStories = [
         "body": "Parallel visits make intention, conduct, and the size of a chosen burden visible.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese folktale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tongue-cut-sparrow-3.svg",
+          "src": "/story-art/the-tongue-cut-sparrow-natural-3.svg",
           "alt": "Closing vignette for The Tongue-Cut Sparrow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6560,23 +6560,23 @@ export const worldStories = [
       "locator": "Bamboo"
     },
     "cover": {
-      "src": "/story-art/the-bamboo-cutter-and-the-moon-child-1.svg",
+      "src": "/story-art/the-bamboo-cutter-and-the-moon-child-natural-1.svg",
       "alt": "Opening frontispiece for The Bamboo-Cutter and the Moon Child",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-bamboo-cutter-and-the-moon-child-1.svg",
+        "src": "/story-art/the-bamboo-cutter-and-the-moon-child-natural-1.svg",
         "alt": "Opening frontispiece for The Bamboo-Cutter and the Moon Child",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-bamboo-cutter-and-the-moon-child-2.svg",
+        "src": "/story-art/the-bamboo-cutter-and-the-moon-child-natural-2.svg",
         "alt": "Key scene for The Bamboo-Cutter and the Moon Child",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-bamboo-cutter-and-the-moon-child-3.svg",
+        "src": "/story-art/the-bamboo-cutter-and-the-moon-child-natural-3.svg",
         "alt": "Closing vignette for The Bamboo-Cutter and the Moon Child",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -6587,7 +6587,7 @@ export const worldStories = [
         "body": "Belonging. Impossible tasks. Departure.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese Kaguya tradition;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-bamboo-cutter-and-the-moon-child-1.svg",
+          "src": "/story-art/the-bamboo-cutter-and-the-moon-child-natural-1.svg",
           "alt": "Opening frontispiece for The Bamboo-Cutter and the Moon Child",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6602,7 +6602,7 @@ export const worldStories = [
         "body": "Earthly affection cannot erase her connection with the moon.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese Kaguya tradition;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-bamboo-cutter-and-the-moon-child-2.svg",
+          "src": "/story-art/the-bamboo-cutter-and-the-moon-child-natural-2.svg",
           "alt": "Key scene for The Bamboo-Cutter and the Moon Child",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6612,7 +6612,7 @@ export const worldStories = [
         "body": "The final departure turns a miraculous arrival into a story about care that does not confer permanent possession.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese Kaguya tradition;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-bamboo-cutter-and-the-moon-child-3.svg",
+          "src": "/story-art/the-bamboo-cutter-and-the-moon-child-natural-3.svg",
           "alt": "Closing vignette for The Bamboo-Cutter and the Moon Child",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6659,23 +6659,23 @@ export const worldStories = [
       "locator": "Happy Hunter"
     },
     "cover": {
-      "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-1.svg",
+      "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-natural-1.svg",
       "alt": "Opening frontispiece for The Happy Hunter and the Skilful Fisher",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-1.svg",
+        "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-natural-1.svg",
         "alt": "Opening frontispiece for The Happy Hunter and the Skilful Fisher",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-2.svg",
+        "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-natural-2.svg",
         "alt": "Key scene for The Happy Hunter and the Skilful Fisher",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-3.svg",
+        "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-natural-3.svg",
         "alt": "Closing vignette for The Happy Hunter and the Skilful Fisher",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -6686,7 +6686,7 @@ export const worldStories = [
         "body": "Loss. Exchange. Reconciliation.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese mythic tale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-1.svg",
+          "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-natural-1.svg",
           "alt": "Opening frontispiece for The Happy Hunter and the Skilful Fisher",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6701,7 +6701,7 @@ export const worldStories = [
         "body": "A journey into the sea realm offers both assistance and a new relationship.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese mythic tale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-2.svg",
+          "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-natural-2.svg",
           "alt": "Key scene for The Happy Hunter and the Skilful Fisher",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6711,7 +6711,7 @@ export const worldStories = [
         "body": "The dispute links a small borrowed object to a much larger imbalance of power.",
         "notes": "Source: Japanese Fairy Tales. https://www.gutenberg.org/ebooks/4018\nTradition / author: Japanese mythic tale;Ozaki retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-3.svg",
+          "src": "/story-art/the-happy-hunter-and-the-skilful-fisher-natural-3.svg",
           "alt": "Closing vignette for The Happy Hunter and the Skilful Fisher",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6759,23 +6759,23 @@ export const worldStories = [
       "locator": "Forty-Seven"
     },
     "cover": {
-      "src": "/story-art/the-forty-seven-ronin-1.svg",
+      "src": "/story-art/the-forty-seven-ronin-natural-1.svg",
       "alt": "Opening frontispiece for The Forty-Seven Rōnin",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-forty-seven-ronin-1.svg",
+        "src": "/story-art/the-forty-seven-ronin-natural-1.svg",
         "alt": "Opening frontispiece for The Forty-Seven Rōnin",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-forty-seven-ronin-2.svg",
+        "src": "/story-art/the-forty-seven-ronin-natural-2.svg",
         "alt": "Key scene for The Forty-Seven Rōnin",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-forty-seven-ronin-3.svg",
+        "src": "/story-art/the-forty-seven-ronin-natural-3.svg",
         "alt": "Closing vignette for The Forty-Seven Rōnin",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -6786,7 +6786,7 @@ export const worldStories = [
         "body": "Loyalty. Law. Revenge.",
         "notes": "Source: Tales of Old Japan. https://www.gutenberg.org/ebooks/13015\nTradition / author: Japanese historical legend;Mitford account. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-forty-seven-ronin-1.svg",
+          "src": "/story-art/the-forty-seven-ronin-natural-1.svg",
           "alt": "Opening frontispiece for The Forty-Seven Rōnin",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6801,7 +6801,7 @@ export const worldStories = [
         "body": "The account has inspired conflicting responses to loyalty and lawful order.",
         "notes": "Source: Tales of Old Japan. https://www.gutenberg.org/ebooks/13015\nTradition / author: Japanese historical legend;Mitford account. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-forty-seven-ronin-2.svg",
+          "src": "/story-art/the-forty-seven-ronin-natural-2.svg",
           "alt": "Key scene for The Forty-Seven Rōnin",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6811,7 +6811,7 @@ export const worldStories = [
         "body": "It is included as a historical-literary narrative, not as uncomplicated advice to imitate its violence.",
         "notes": "Source: Tales of Old Japan. https://www.gutenberg.org/ebooks/13015\nTradition / author: Japanese historical legend;Mitford account. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-forty-seven-ronin-3.svg",
+          "src": "/story-art/the-forty-seven-ronin-natural-3.svg",
           "alt": "Closing vignette for The Forty-Seven Rōnin",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6858,23 +6858,23 @@ export const worldStories = [
       "locator": "Tongue-cut"
     },
     "cover": {
-      "src": "/story-art/the-tongue-cut-sparrow-mitford-version-1.svg",
+      "src": "/story-art/the-tongue-cut-sparrow-mitford-version-natural-1.svg",
       "alt": "Opening frontispiece for The Tongue-Cut Sparrow: Mitford Version",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-tongue-cut-sparrow-mitford-version-1.svg",
+        "src": "/story-art/the-tongue-cut-sparrow-mitford-version-natural-1.svg",
         "alt": "Opening frontispiece for The Tongue-Cut Sparrow: Mitford Version",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tongue-cut-sparrow-mitford-version-2.svg",
+        "src": "/story-art/the-tongue-cut-sparrow-mitford-version-natural-2.svg",
         "alt": "Key scene for The Tongue-Cut Sparrow: Mitford Version",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tongue-cut-sparrow-mitford-version-3.svg",
+        "src": "/story-art/the-tongue-cut-sparrow-mitford-version-natural-3.svg",
         "alt": "Closing vignette for The Tongue-Cut Sparrow: Mitford Version",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -6885,7 +6885,7 @@ export const worldStories = [
         "body": "Versions. Kindness. Greed.",
         "notes": "Source: Tales of Old Japan. https://www.gutenberg.org/ebooks/13015\nTradition / author: Japanese folktale;Mitford version. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tongue-cut-sparrow-mitford-version-1.svg",
+          "src": "/story-art/the-tongue-cut-sparrow-mitford-version-natural-1.svg",
           "alt": "Opening frontispiece for The Tongue-Cut Sparrow: Mitford Version",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6900,7 +6900,7 @@ export const worldStories = [
         "body": "Keeping both records allows an editor to compare language, emphasis, and narrative choices rather than assuming a single fixed text behind a familiar title.",
         "notes": "Source: Tales of Old Japan. https://www.gutenberg.org/ebooks/13015\nTradition / author: Japanese folktale;Mitford version. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tongue-cut-sparrow-mitford-version-2.svg",
+          "src": "/story-art/the-tongue-cut-sparrow-mitford-version-natural-2.svg",
           "alt": "Key scene for The Tongue-Cut Sparrow: Mitford Version",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6910,7 +6910,7 @@ export const worldStories = [
         "body": "Keeping both records allows an editor to compare language, emphasis, and narrative choices rather than assuming a single fixed text behind a familiar title.",
         "notes": "Source: Tales of Old Japan. https://www.gutenberg.org/ebooks/13015\nTradition / author: Japanese folktale;Mitford version. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tongue-cut-sparrow-mitford-version-3.svg",
+          "src": "/story-art/the-tongue-cut-sparrow-mitford-version-natural-3.svg",
           "alt": "Closing vignette for The Tongue-Cut Sparrow: Mitford Version",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6955,23 +6955,23 @@ export const worldStories = [
       "locator": "Nü"
     },
     "cover": {
-      "src": "/story-art/nuwa-repairs-the-sky-1.svg",
+      "src": "/story-art/nuwa-repairs-the-sky-natural-1.svg",
       "alt": "Opening frontispiece for Nüwa Repairs the Sky",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/nuwa-repairs-the-sky-1.svg",
+        "src": "/story-art/nuwa-repairs-the-sky-natural-1.svg",
         "alt": "Opening frontispiece for Nüwa Repairs the Sky",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/nuwa-repairs-the-sky-2.svg",
+        "src": "/story-art/nuwa-repairs-the-sky-natural-2.svg",
         "alt": "Key scene for Nüwa Repairs the Sky",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/nuwa-repairs-the-sky-3.svg",
+        "src": "/story-art/nuwa-repairs-the-sky-natural-3.svg",
         "alt": "Closing vignette for Nüwa Repairs the Sky",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -6982,7 +6982,7 @@ export const worldStories = [
         "body": "Repair. Care. Cosmic order.",
         "notes": "Source: Myths and Legends of China. https://www.gutenberg.org/ebooks/15250\nTradition / author: Chinese myth;Werner compilation. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/nuwa-repairs-the-sky-1.svg",
+          "src": "/story-art/nuwa-repairs-the-sky-natural-1.svg",
           "alt": "Opening frontispiece for Nüwa Repairs the Sky",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -6997,7 +6997,7 @@ export const worldStories = [
         "body": "The narrative gives creative power the form of restoration.",
         "notes": "Source: Myths and Legends of China. https://www.gutenberg.org/ebooks/15250\nTradition / author: Chinese myth;Werner compilation. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/nuwa-repairs-the-sky-2.svg",
+          "src": "/story-art/nuwa-repairs-the-sky-natural-2.svg",
           "alt": "Key scene for Nüwa Repairs the Sky",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7007,7 +7007,7 @@ export const worldStories = [
         "body": "Its visual sequence can shift a presentation about change toward maintenance, resilience, and the labour of keeping a world habitable.",
         "notes": "Source: Myths and Legends of China. https://www.gutenberg.org/ebooks/15250\nTradition / author: Chinese myth;Werner compilation. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/nuwa-repairs-the-sky-3.svg",
+          "src": "/story-art/nuwa-repairs-the-sky-natural-3.svg",
           "alt": "Closing vignette for Nüwa Repairs the Sky",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7054,23 +7054,23 @@ export const worldStories = [
       "locator": "Vasilisa"
     },
     "cover": {
-      "src": "/story-art/vasilisa-and-baba-yaga-1.svg",
+      "src": "/story-art/vasilisa-and-baba-yaga-natural-1.svg",
       "alt": "Opening frontispiece for Vasilisa and Baba Yaga",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/vasilisa-and-baba-yaga-1.svg",
+        "src": "/story-art/vasilisa-and-baba-yaga-natural-1.svg",
         "alt": "Opening frontispiece for Vasilisa and Baba Yaga",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/vasilisa-and-baba-yaga-2.svg",
+        "src": "/story-art/vasilisa-and-baba-yaga-natural-2.svg",
         "alt": "Key scene for Vasilisa and Baba Yaga",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/vasilisa-and-baba-yaga-3.svg",
+        "src": "/story-art/vasilisa-and-baba-yaga-natural-3.svg",
         "alt": "Closing vignette for Vasilisa and Baba Yaga",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -7081,7 +7081,7 @@ export const worldStories = [
         "body": "Guidance. Ordeal. Resourcefulness.",
         "notes": "Source: Russian Folk-Tales. https://www.gutenberg.org/ebooks/62509\nTradition / author: Russian folktale;Afanasyev/Magnus. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/vasilisa-and-baba-yaga-1.svg",
+          "src": "/story-art/vasilisa-and-baba-yaga-natural-1.svg",
           "alt": "Opening frontispiece for Vasilisa and Baba Yaga",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7096,7 +7096,7 @@ export const worldStories = [
         "body": "A small inherited helper supports her, but attention and restraint remain essential.",
         "notes": "Source: Russian Folk-Tales. https://www.gutenberg.org/ebooks/62509\nTradition / author: Russian folktale;Afanasyev/Magnus. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/vasilisa-and-baba-yaga-2.svg",
+          "src": "/story-art/vasilisa-and-baba-yaga-natural-2.svg",
           "alt": "Key scene for Vasilisa and Baba Yaga",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7106,7 +7106,7 @@ export const worldStories = [
         "body": "The journey returns dangerous fire to the household that sent her away, making survival different from a simple restoration of peace.",
         "notes": "Source: Russian Folk-Tales. https://www.gutenberg.org/ebooks/62509\nTradition / author: Russian folktale;Afanasyev/Magnus. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/vasilisa-and-baba-yaga-3.svg",
+          "src": "/story-art/vasilisa-and-baba-yaga-natural-3.svg",
           "alt": "Closing vignette for Vasilisa and Baba Yaga",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7153,23 +7153,23 @@ export const worldStories = [
       "locator": "Fire-bird"
     },
     "cover": {
-      "src": "/story-art/the-firebird-and-the-grey-wolf-1.svg",
+      "src": "/story-art/the-firebird-and-the-grey-wolf-natural-1.svg",
       "alt": "Opening frontispiece for The Firebird and the Grey Wolf",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-firebird-and-the-grey-wolf-1.svg",
+        "src": "/story-art/the-firebird-and-the-grey-wolf-natural-1.svg",
         "alt": "Opening frontispiece for The Firebird and the Grey Wolf",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-firebird-and-the-grey-wolf-2.svg",
+        "src": "/story-art/the-firebird-and-the-grey-wolf-natural-2.svg",
         "alt": "Key scene for The Firebird and the Grey Wolf",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-firebird-and-the-grey-wolf-3.svg",
+        "src": "/story-art/the-firebird-and-the-grey-wolf-natural-3.svg",
         "alt": "Closing vignette for The Firebird and the Grey Wolf",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -7180,7 +7180,7 @@ export const worldStories = [
         "body": "Desire. Guidance. Disobedience.",
         "notes": "Source: Russian Folk-Tales. https://www.gutenberg.org/ebooks/62509\nTradition / author: Russian folktale;Afanasyev/Magnus. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-firebird-and-the-grey-wolf-1.svg",
+          "src": "/story-art/the-firebird-and-the-grey-wolf-natural-1.svg",
           "alt": "Opening frontispiece for The Firebird and the Grey Wolf",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7195,7 +7195,7 @@ export const worldStories = [
         "body": "A wolf becomes an indispensable guide and rescuer.",
         "notes": "Source: Russian Folk-Tales. https://www.gutenberg.org/ebooks/62509\nTradition / author: Russian folktale;Afanasyev/Magnus. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-firebird-and-the-grey-wolf-2.svg",
+          "src": "/story-art/the-firebird-and-the-grey-wolf-natural-2.svg",
           "alt": "Key scene for The Firebird and the Grey Wolf",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7205,7 +7205,7 @@ export const worldStories = [
         "body": "Repeated mistakes supply a structure for examining whether the hero learns and how much success depends on another being's patience.",
         "notes": "Source: Russian Folk-Tales. https://www.gutenberg.org/ebooks/62509\nTradition / author: Russian folktale;Afanasyev/Magnus. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-firebird-and-the-grey-wolf-3.svg",
+          "src": "/story-art/the-firebird-and-the-grey-wolf-natural-3.svg",
           "alt": "Closing vignette for The Firebird and the Grey Wolf",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7251,23 +7251,23 @@ export const worldStories = [
       "locator": "Death"
     },
     "cover": {
-      "src": "/story-art/the-soldier-and-death-1.svg",
+      "src": "/story-art/the-soldier-and-death-natural-1.svg",
       "alt": "Opening frontispiece for The Soldier and Death",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-soldier-and-death-1.svg",
+        "src": "/story-art/the-soldier-and-death-natural-1.svg",
         "alt": "Opening frontispiece for The Soldier and Death",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-soldier-and-death-2.svg",
+        "src": "/story-art/the-soldier-and-death-natural-2.svg",
         "alt": "Key scene for The Soldier and Death",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-soldier-and-death-3.svg",
+        "src": "/story-art/the-soldier-and-death-natural-3.svg",
         "alt": "Closing vignette for The Soldier and Death",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -7278,7 +7278,7 @@ export const worldStories = [
         "body": "Mortality. Fairness. Consequences.",
         "notes": "Source: Russian Folk-Tales. https://www.gutenberg.org/ebooks/62509\nTradition / author: Russian folktale;Ralston collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-soldier-and-death-1.svg",
+          "src": "/story-art/the-soldier-and-death-natural-1.svg",
           "alt": "Opening frontispiece for The Soldier and Death",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7293,7 +7293,7 @@ export const worldStories = [
         "body": "The apparent victory produces a world in which the ordinary completion of life is obstructed.",
         "notes": "Source: Russian Folk-Tales. https://www.gutenberg.org/ebooks/62509\nTradition / author: Russian folktale;Ralston collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-soldier-and-death-2.svg",
+          "src": "/story-art/the-soldier-and-death-natural-2.svg",
           "alt": "Key scene for The Soldier and Death",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7303,7 +7303,7 @@ export const worldStories = [
         "body": "The tale asks whether defeating an unwelcome force always improves the conditions under which everyone must live.",
         "notes": "Source: Russian Folk-Tales. https://www.gutenberg.org/ebooks/62509\nTradition / author: Russian folktale;Ralston collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-soldier-and-death-3.svg",
+          "src": "/story-art/the-soldier-and-death-natural-3.svg",
           "alt": "Closing vignette for The Soldier and Death",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7349,23 +7349,23 @@ export const worldStories = [
       "locator": "jackal"
     },
     "cover": {
-      "src": "/story-art/the-blue-jackal-1.svg",
+      "src": "/story-art/the-blue-jackal-natural-1.svg",
       "alt": "Opening frontispiece for The Blue Jackal",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-blue-jackal-1.svg",
+        "src": "/story-art/the-blue-jackal-natural-1.svg",
         "alt": "Opening frontispiece for The Blue Jackal",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-blue-jackal-2.svg",
+        "src": "/story-art/the-blue-jackal-natural-2.svg",
         "alt": "Key scene for The Blue Jackal",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-blue-jackal-3.svg",
+        "src": "/story-art/the-blue-jackal-natural-3.svg",
         "alt": "Closing vignette for The Blue Jackal",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -7376,7 +7376,7 @@ export const worldStories = [
         "body": "Appearance. Authority. Identity.",
         "notes": "Source: Tibetan Tales, Derived from Indian Sources. https://www.gutenberg.org/ebooks/66870\nTradition / author: Sanskrit animal-fable tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-blue-jackal-1.svg",
+          "src": "/story-art/the-blue-jackal-natural-1.svg",
           "alt": "Opening frontispiece for The Blue Jackal",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7391,7 +7391,7 @@ export const worldStories = [
         "body": "Its ordinary cry eventually exposes the disguise.",
         "notes": "Source: Tibetan Tales, Derived from Indian Sources. https://www.gutenberg.org/ebooks/66870\nTradition / author: Sanskrit animal-fable tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-blue-jackal-2.svg",
+          "src": "/story-art/the-blue-jackal-natural-2.svg",
           "alt": "Key scene for The Blue Jackal",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7401,7 +7401,7 @@ export const worldStories = [
         "body": "An accidental visual difference becomes a demonstration of how authority can be manufactured and how performance can betray it.",
         "notes": "Source: Tibetan Tales, Derived from Indian Sources. https://www.gutenberg.org/ebooks/66870\nTradition / author: Sanskrit animal-fable tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-blue-jackal-3.svg",
+          "src": "/story-art/the-blue-jackal-natural-3.svg",
           "alt": "Closing vignette for The Blue Jackal",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7447,23 +7447,23 @@ export const worldStories = [
       "locator": "hare"
     },
     "cover": {
-      "src": "/story-art/the-lion-and-the-hare-1.svg",
+      "src": "/story-art/the-lion-and-the-hare-natural-1.svg",
       "alt": "Opening frontispiece for The Lion and the Hare",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-lion-and-the-hare-1.svg",
+        "src": "/story-art/the-lion-and-the-hare-natural-1.svg",
         "alt": "Opening frontispiece for The Lion and the Hare",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-lion-and-the-hare-2.svg",
+        "src": "/story-art/the-lion-and-the-hare-natural-2.svg",
         "alt": "Key scene for The Lion and the Hare",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-lion-and-the-hare-3.svg",
+        "src": "/story-art/the-lion-and-the-hare-natural-3.svg",
         "alt": "Closing vignette for The Lion and the Hare",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -7474,7 +7474,7 @@ export const worldStories = [
         "body": "Ingenuity. Tyranny. Reflection.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Sanskrit animal-fable tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lion-and-the-hare-1.svg",
+          "src": "/story-art/the-lion-and-the-hare-natural-1.svg",
           "alt": "Opening frontispiece for The Lion and the Hare",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7489,7 +7489,7 @@ export const worldStories = [
         "body": "By describing a rival and leading the lion to a well, the hare turns the predator's aggression against its own reflection.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Sanskrit animal-fable tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lion-and-the-hare-2.svg",
+          "src": "/story-art/the-lion-and-the-hare-natural-2.svg",
           "alt": "Key scene for The Lion and the Hare",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7499,7 +7499,7 @@ export const worldStories = [
         "body": "A small actor changes the problem instead of meeting strength on its preferred terms.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Sanskrit animal-fable tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lion-and-the-hare-3.svg",
+          "src": "/story-art/the-lion-and-the-hare-natural-3.svg",
           "alt": "Closing vignette for The Lion and the Hare",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7546,23 +7546,23 @@ export const worldStories = [
       "locator": "Nala"
     },
     "cover": {
-      "src": "/story-art/nala-and-damayanti-1.svg",
+      "src": "/story-art/nala-and-damayanti-natural-1.svg",
       "alt": "Opening frontispiece for Nala and Damayanti",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/nala-and-damayanti-1.svg",
+        "src": "/story-art/nala-and-damayanti-natural-1.svg",
         "alt": "Opening frontispiece for Nala and Damayanti",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/nala-and-damayanti-2.svg",
+        "src": "/story-art/nala-and-damayanti-natural-2.svg",
         "alt": "Key scene for Nala and Damayanti",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/nala-and-damayanti-3.svg",
+        "src": "/story-art/nala-and-damayanti-natural-3.svg",
         "alt": "Closing vignette for Nala and Damayanti",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -7573,7 +7573,7 @@ export const worldStories = [
         "body": "Choice. Misfortune. Recognition.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Mahābhārata episode;historical English rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/nala-and-damayanti-1.svg",
+          "src": "/story-art/nala-and-damayanti-natural-1.svg",
           "alt": "Opening frontispiece for Nala and Damayanti",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7588,7 +7588,7 @@ export const worldStories = [
         "body": "Disguise and recognition carry the movement toward reunion.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Mahābhārata episode;historical English rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/nala-and-damayanti-2.svg",
+          "src": "/story-art/nala-and-damayanti-natural-2.svg",
           "alt": "Key scene for Nala and Damayanti",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7598,7 +7598,7 @@ export const worldStories = [
         "body": "The episode allows a long presentation to distinguish a partner's enduring commitment from the damage caused by destructive decisions.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Mahābhārata episode;historical English rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/nala-and-damayanti-3.svg",
+          "src": "/story-art/nala-and-damayanti-natural-3.svg",
           "alt": "Closing vignette for Nala and Damayanti",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7644,23 +7644,23 @@ export const worldStories = [
       "locator": "Sakoontala"
     },
     "cover": {
-      "src": "/story-art/shakuntala-1.svg",
+      "src": "/story-art/shakuntala-natural-1.svg",
       "alt": "Opening frontispiece for Shakuntala",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/shakuntala-1.svg",
+        "src": "/story-art/shakuntala-natural-1.svg",
         "alt": "Opening frontispiece for Shakuntala",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/shakuntala-2.svg",
+        "src": "/story-art/shakuntala-natural-2.svg",
         "alt": "Key scene for Shakuntala",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/shakuntala-3.svg",
+        "src": "/story-art/shakuntala-natural-3.svg",
         "alt": "Closing vignette for Shakuntala",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -7671,7 +7671,7 @@ export const worldStories = [
         "body": "Memory. Recognition. Power.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Kālidāsa dramatic tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/shakuntala-1.svg",
+          "src": "/story-art/shakuntala-natural-1.svg",
           "alt": "Opening frontispiece for Shakuntala",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7686,7 +7686,7 @@ export const worldStories = [
         "body": "A lost ring becomes evidence, but recovery of memory cannot erase the pain of abandonment.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Kālidāsa dramatic tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/shakuntala-2.svg",
+          "src": "/story-art/shakuntala-natural-2.svg",
           "alt": "Key scene for Shakuntala",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7696,7 +7696,7 @@ export const worldStories = [
         "body": "The dramatic tradition gives memory both a personal and a public consequence.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Kālidāsa dramatic tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/shakuntala-3.svg",
+          "src": "/story-art/shakuntala-natural-3.svg",
           "alt": "Closing vignette for Shakuntala",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7743,23 +7743,23 @@ export const worldStories = [
       "locator": "Tiger"
     },
     "cover": {
-      "src": "/story-art/the-tiger-the-brahman-and-the-jackal-1.svg",
+      "src": "/story-art/the-tiger-the-brahman-and-the-jackal-natural-1.svg",
       "alt": "Opening frontispiece for The Tiger, the Brahman, and the Jackal",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-tiger-the-brahman-and-the-jackal-1.svg",
+        "src": "/story-art/the-tiger-the-brahman-and-the-jackal-natural-1.svg",
         "alt": "Opening frontispiece for The Tiger, the Brahman, and the Jackal",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tiger-the-brahman-and-the-jackal-2.svg",
+        "src": "/story-art/the-tiger-the-brahman-and-the-jackal-natural-2.svg",
         "alt": "Key scene for The Tiger, the Brahman, and the Jackal",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-tiger-the-brahman-and-the-jackal-3.svg",
+        "src": "/story-art/the-tiger-the-brahman-and-the-jackal-natural-3.svg",
         "alt": "Closing vignette for The Tiger, the Brahman, and the Jackal",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -7770,7 +7770,7 @@ export const worldStories = [
         "body": "Gratitude. Justice. Ingenuity.",
         "notes": "Source: Tales of the Punjab: Folklore of India. https://www.gutenberg.org/ebooks/6145\nTradition / author: Punjabi folktale;Steel collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tiger-the-brahman-and-the-jackal-1.svg",
+          "src": "/story-art/the-tiger-the-brahman-and-the-jackal-natural-1.svg",
           "alt": "Opening frontispiece for The Tiger, the Brahman, and the Jackal",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7785,7 +7785,7 @@ export const worldStories = [
         "body": "Appeals for judgement produce little relief until a jackal asks for a demonstration of how the original situation worked.",
         "notes": "Source: Tales of the Punjab: Folklore of India. https://www.gutenberg.org/ebooks/6145\nTradition / author: Punjabi folktale;Steel collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tiger-the-brahman-and-the-jackal-2.svg",
+          "src": "/story-art/the-tiger-the-brahman-and-the-jackal-natural-2.svg",
           "alt": "Key scene for The Tiger, the Brahman, and the Jackal",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7795,7 +7795,7 @@ export const worldStories = [
         "body": "Recreating the scene returns the tiger to the trap and restores the decision to its starting point.",
         "notes": "Source: Tales of the Punjab: Folklore of India. https://www.gutenberg.org/ebooks/6145\nTradition / author: Punjabi folktale;Steel collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-tiger-the-brahman-and-the-jackal-3.svg",
+          "src": "/story-art/the-tiger-the-brahman-and-the-jackal-natural-3.svg",
           "alt": "Closing vignette for The Tiger, the Brahman, and the Jackal",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7842,23 +7842,23 @@ export const worldStories = [
       "locator": "Wise King"
     },
     "cover": {
-      "src": "/story-art/the-wise-king-1.svg",
+      "src": "/story-art/the-wise-king-natural-1.svg",
       "alt": "Opening frontispiece for The Wise King",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-wise-king-1.svg",
+        "src": "/story-art/the-wise-king-natural-1.svg",
         "alt": "Opening frontispiece for The Wise King",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-wise-king-2.svg",
+        "src": "/story-art/the-wise-king-natural-2.svg",
         "alt": "Key scene for The Wise King",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-wise-king-3.svg",
+        "src": "/story-art/the-wise-king-natural-3.svg",
         "alt": "Closing vignette for The Wise King",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -7869,7 +7869,7 @@ export const worldStories = [
         "body": "Conformity. Sanity. Leadership.",
         "notes": "Source: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-wise-king-1.svg",
+          "src": "/story-art/the-wise-king-natural-1.svg",
           "alt": "Opening frontispiece for The Wise King",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7884,7 +7884,7 @@ export const worldStories = [
         "body": "The ruler's eventual response restores his standing by making him like everyone else.",
         "notes": "Source: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-wise-king-2.svg",
+          "src": "/story-art/the-wise-king-natural-2.svg",
           "alt": "Key scene for The Wise King",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7894,7 +7894,7 @@ export const worldStories = [
         "body": "The parable leaves recognition, consensus, and wisdom in uneasy relation.",
         "notes": "Source: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-wise-king-3.svg",
+          "src": "/story-art/the-wise-king-natural-3.svg",
           "alt": "Closing vignette for The Wise King",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7939,23 +7939,23 @@ export const worldStories = [
       "locator": "Two Hermits"
     },
     "cover": {
-      "src": "/story-art/the-two-hermits-1.svg",
+      "src": "/story-art/the-two-hermits-natural-1.svg",
       "alt": "Opening frontispiece for The Two Hermits",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-two-hermits-1.svg",
+        "src": "/story-art/the-two-hermits-natural-1.svg",
         "alt": "Opening frontispiece for The Two Hermits",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-two-hermits-2.svg",
+        "src": "/story-art/the-two-hermits-natural-2.svg",
         "alt": "Key scene for The Two Hermits",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-two-hermits-3.svg",
+        "src": "/story-art/the-two-hermits-natural-3.svg",
         "alt": "Closing vignette for The Two Hermits",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -7966,7 +7966,7 @@ export const worldStories = [
         "body": "Conflict. Possession. Absurdity.",
         "notes": "Source: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-two-hermits-1.svg",
+          "src": "/story-art/the-two-hermits-natural-1.svg",
           "alt": "Opening frontispiece for The Two Hermits",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7981,7 +7981,7 @@ export const worldStories = [
         "body": "Their inability to conduct a quarrel as expected turns a small possession into a comic examination of ownership and the desire to manufacture a dispute.",
         "notes": "Source: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-two-hermits-2.svg",
+          "src": "/story-art/the-two-hermits-natural-2.svg",
           "alt": "Key scene for The Two Hermits",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -7991,7 +7991,7 @@ export const worldStories = [
         "body": "Their inability to conduct a quarrel as expected turns a small possession into a comic examination of ownership and the desire to manufacture a dispute.",
         "notes": "Source: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-two-hermits-3.svg",
+          "src": "/story-art/the-two-hermits-natural-3.svg",
           "alt": "Closing vignette for The Two Hermits",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8037,23 +8037,23 @@ export const worldStories = [
       "locator": "Scarecrow"
     },
     "cover": {
-      "src": "/story-art/the-scarecrow-1.svg",
+      "src": "/story-art/the-scarecrow-natural-1.svg",
       "alt": "Opening frontispiece for The Scarecrow",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-scarecrow-1.svg",
+        "src": "/story-art/the-scarecrow-natural-1.svg",
         "alt": "Opening frontispiece for The Scarecrow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-scarecrow-2.svg",
+        "src": "/story-art/the-scarecrow-natural-2.svg",
         "alt": "Key scene for The Scarecrow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-scarecrow-3.svg",
+        "src": "/story-art/the-scarecrow-natural-3.svg",
         "alt": "Closing vignette for The Scarecrow",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -8064,7 +8064,7 @@ export const worldStories = [
         "body": "Identity. Fear. Appearance.",
         "notes": "Source: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-scarecrow-1.svg",
+          "src": "/story-art/the-scarecrow-natural-1.svg",
           "alt": "Opening frontispiece for The Scarecrow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8079,7 +8079,7 @@ export const worldStories = [
         "body": "A later observation complicates that claim as birds become comfortable in its presence.",
         "notes": "Source: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-scarecrow-2.svg",
+          "src": "/story-art/the-scarecrow-natural-2.svg",
           "alt": "Key scene for The Scarecrow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8089,7 +8089,7 @@ export const worldStories = [
         "body": "The compact encounter asks how an identity built around intimidation survives familiarity and change.",
         "notes": "Source: The Madman: His Parables and Poems. https://www.gutenberg.org/ebooks/5616\nTradition / author: Kahlil Gibran literary parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-scarecrow-3.svg",
+          "src": "/story-art/the-scarecrow-natural-3.svg",
           "alt": "Closing vignette for The Scarecrow",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8135,23 +8135,23 @@ export const worldStories = [
       "locator": "Happy Prince"
     },
     "cover": {
-      "src": "/story-art/the-happy-prince-1.svg",
+      "src": "/story-art/the-happy-prince-natural-1.svg",
       "alt": "Opening frontispiece for The Happy Prince",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-happy-prince-1.svg",
+        "src": "/story-art/the-happy-prince-natural-1.svg",
         "alt": "Opening frontispiece for The Happy Prince",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-happy-prince-2.svg",
+        "src": "/story-art/the-happy-prince-natural-2.svg",
         "alt": "Key scene for The Happy Prince",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-happy-prince-3.svg",
+        "src": "/story-art/the-happy-prince-natural-3.svg",
         "alt": "Closing vignette for The Happy Prince",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -8162,7 +8162,7 @@ export const worldStories = [
         "body": "Compassion. Inequality. Sacrifice.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-happy-prince-1.svg",
+          "src": "/story-art/the-happy-prince-natural-1.svg",
           "alt": "Opening frontispiece for The Happy Prince",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8177,7 +8177,7 @@ export const worldStories = [
         "body": "Their partnership gradually consumes the resources that make them admired.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-happy-prince-2.svg",
+          "src": "/story-art/the-happy-prince-natural-2.svg",
           "alt": "Key scene for The Happy Prince",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8187,7 +8187,7 @@ export const worldStories = [
         "body": "The city's judgement of their worth differs from the story's final valuation.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-happy-prince-3.svg",
+          "src": "/story-art/the-happy-prince-natural-3.svg",
           "alt": "Closing vignette for The Happy Prince",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8234,23 +8234,23 @@ export const worldStories = [
       "locator": "Selfish Giant"
     },
     "cover": {
-      "src": "/story-art/the-selfish-giant-1.svg",
+      "src": "/story-art/the-selfish-giant-natural-1.svg",
       "alt": "Opening frontispiece for The Selfish Giant",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-selfish-giant-1.svg",
+        "src": "/story-art/the-selfish-giant-natural-1.svg",
         "alt": "Opening frontispiece for The Selfish Giant",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-selfish-giant-2.svg",
+        "src": "/story-art/the-selfish-giant-natural-2.svg",
         "alt": "Key scene for The Selfish Giant",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-selfish-giant-3.svg",
+        "src": "/story-art/the-selfish-giant-natural-3.svg",
         "alt": "Closing vignette for The Selfish Giant",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -8261,7 +8261,7 @@ export const worldStories = [
         "body": "Exclusion. Renewal. Care.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-selfish-giant-1.svg",
+          "src": "/story-art/the-selfish-giant-natural-1.svg",
           "alt": "Opening frontispiece for The Selfish Giant",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8276,7 +8276,7 @@ export const worldStories = [
         "body": "Their return changes the garden and eventually the giant's understanding of possession.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-selfish-giant-2.svg",
+          "src": "/story-art/the-selfish-giant-natural-2.svg",
           "alt": "Key scene for The Selfish Giant",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8286,7 +8286,7 @@ export const worldStories = [
         "body": "The ending carries explicit Christian imagery, which should remain visible rather than being presented as culturally neutral wisdom.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-selfish-giant-3.svg",
+          "src": "/story-art/the-selfish-giant-natural-3.svg",
           "alt": "Closing vignette for The Selfish Giant",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8333,23 +8333,23 @@ export const worldStories = [
       "locator": "Nightingale"
     },
     "cover": {
-      "src": "/story-art/the-nightingale-and-the-rose-1.svg",
+      "src": "/story-art/the-nightingale-and-the-rose-natural-1.svg",
       "alt": "Opening frontispiece for The Nightingale and the Rose",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-nightingale-and-the-rose-1.svg",
+        "src": "/story-art/the-nightingale-and-the-rose-natural-1.svg",
         "alt": "Opening frontispiece for The Nightingale and the Rose",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-nightingale-and-the-rose-2.svg",
+        "src": "/story-art/the-nightingale-and-the-rose-natural-2.svg",
         "alt": "Key scene for The Nightingale and the Rose",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-nightingale-and-the-rose-3.svg",
+        "src": "/story-art/the-nightingale-and-the-rose-natural-3.svg",
         "alt": "Closing vignette for The Nightingale and the Rose",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -8360,7 +8360,7 @@ export const worldStories = [
         "body": "Sacrifice. Art. Misunderstanding.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-nightingale-and-the-rose-1.svg",
+          "src": "/story-art/the-nightingale-and-the-rose-natural-1.svg",
           "alt": "Opening frontispiece for The Nightingale and the Rose",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8375,7 +8375,7 @@ export const worldStories = [
         "body": "The humans do not understand the cost or fulfil the ideal that motivated it.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-nightingale-and-the-rose-2.svg",
+          "src": "/story-art/the-nightingale-and-the-rose-natural-2.svg",
           "alt": "Key scene for The Nightingale and the Rose",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8385,7 +8385,7 @@ export const worldStories = [
         "body": "The story places sincere sacrifice beside an audience incapable of recognising its meaning.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-nightingale-and-the-rose-3.svg",
+          "src": "/story-art/the-nightingale-and-the-rose-natural-3.svg",
           "alt": "Closing vignette for The Nightingale and the Rose",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8433,23 +8433,23 @@ export const worldStories = [
       "locator": "Devoted Friend"
     },
     "cover": {
-      "src": "/story-art/the-devoted-friend-1.svg",
+      "src": "/story-art/the-devoted-friend-natural-1.svg",
       "alt": "Opening frontispiece for The Devoted Friend",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-devoted-friend-1.svg",
+        "src": "/story-art/the-devoted-friend-natural-1.svg",
         "alt": "Opening frontispiece for The Devoted Friend",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-devoted-friend-2.svg",
+        "src": "/story-art/the-devoted-friend-natural-2.svg",
         "alt": "Key scene for The Devoted Friend",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-devoted-friend-3.svg",
+        "src": "/story-art/the-devoted-friend-natural-3.svg",
         "alt": "Closing vignette for The Devoted Friend",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -8460,7 +8460,7 @@ export const worldStories = [
         "body": "Exploitation. Friendship. Language.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-devoted-friend-1.svg",
+          "src": "/story-art/the-devoted-friend-natural-1.svg",
           "alt": "Opening frontispiece for The Devoted Friend",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8475,7 +8475,7 @@ export const worldStories = [
         "body": "A frame conversation complicates the telling by showing how a listener can miss its criticism.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-devoted-friend-2.svg",
+          "src": "/story-art/the-devoted-friend-natural-2.svg",
           "alt": "Key scene for The Devoted Friend",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8485,7 +8485,7 @@ export const worldStories = [
         "body": "The narrative distinguishes the rhetoric of mutual care from a relationship that benefits only one side.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-devoted-friend-3.svg",
+          "src": "/story-art/the-devoted-friend-natural-3.svg",
           "alt": "Closing vignette for The Devoted Friend",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8533,23 +8533,23 @@ export const worldStories = [
       "locator": "Christmas Carol"
     },
     "cover": {
-      "src": "/story-art/a-christmas-carol-1.svg",
+      "src": "/story-art/a-christmas-carol-natural-1.svg",
       "alt": "Opening frontispiece for A Christmas Carol",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/a-christmas-carol-1.svg",
+        "src": "/story-art/a-christmas-carol-natural-1.svg",
         "alt": "Opening frontispiece for A Christmas Carol",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/a-christmas-carol-2.svg",
+        "src": "/story-art/a-christmas-carol-natural-2.svg",
         "alt": "Key scene for A Christmas Carol",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/a-christmas-carol-3.svg",
+        "src": "/story-art/a-christmas-carol-natural-3.svg",
         "alt": "Closing vignette for A Christmas Carol",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -8560,7 +8560,7 @@ export const worldStories = [
         "body": "Memory. Inequality. Change.",
         "notes": "Source: A Christmas Carol in Prose; Being a Ghost Story of Christmas. https://www.gutenberg.org/ebooks/46\nTradition / author: Charles Dickens literary fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/a-christmas-carol-1.svg",
+          "src": "/story-art/a-christmas-carol-natural-1.svg",
           "alt": "Opening frontispiece for A Christmas Carol",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8575,7 +8575,7 @@ export const worldStories = [
         "body": "Witnessing the effects of his choices changes how he participates in the lives around him.",
         "notes": "Source: A Christmas Carol in Prose; Being a Ghost Story of Christmas. https://www.gutenberg.org/ebooks/46\nTradition / author: Charles Dickens literary fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/a-christmas-carol-2.svg",
+          "src": "/story-art/a-christmas-carol-natural-2.svg",
           "alt": "Key scene for A Christmas Carol",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8585,7 +8585,7 @@ export const worldStories = [
         "body": "The sequence supplies a clear presentation structure for linking remembered causes, current consequences, and a future that remains alterable.",
         "notes": "Source: A Christmas Carol in Prose; Being a Ghost Story of Christmas. https://www.gutenberg.org/ebooks/46\nTradition / author: Charles Dickens literary fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/a-christmas-carol-3.svg",
+          "src": "/story-art/a-christmas-carol-natural-3.svg",
           "alt": "Closing vignette for A Christmas Carol",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8633,23 +8633,23 @@ export const worldStories = [
       "locator": "Alice"
     },
     "cover": {
-      "src": "/story-art/alice-s-adventures-in-wonderland-1.svg",
+      "src": "/story-art/alice-s-adventures-in-wonderland-natural-1.svg",
       "alt": "Opening frontispiece for Alice's Adventures in Wonderland",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/alice-s-adventures-in-wonderland-1.svg",
+        "src": "/story-art/alice-s-adventures-in-wonderland-natural-1.svg",
         "alt": "Opening frontispiece for Alice's Adventures in Wonderland",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/alice-s-adventures-in-wonderland-2.svg",
+        "src": "/story-art/alice-s-adventures-in-wonderland-natural-2.svg",
         "alt": "Key scene for Alice's Adventures in Wonderland",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/alice-s-adventures-in-wonderland-3.svg",
+        "src": "/story-art/alice-s-adventures-in-wonderland-natural-3.svg",
         "alt": "Closing vignette for Alice's Adventures in Wonderland",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -8660,7 +8660,7 @@ export const worldStories = [
         "body": "Identity. Language. Rules.",
         "notes": "Source: Alice's Adventures in Wonderland. https://www.gutenberg.org/ebooks/11\nTradition / author: Lewis Carroll literary nonsense. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/alice-s-adventures-in-wonderland-1.svg",
+          "src": "/story-art/alice-s-adventures-in-wonderland-natural-1.svg",
           "alt": "Opening frontispiece for Alice's Adventures in Wonderland",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8675,7 +8675,7 @@ export const worldStories = [
         "body": "Her attempts to reason through its encounters expose arbitrary authority and unstable categories.",
         "notes": "Source: Alice's Adventures in Wonderland. https://www.gutenberg.org/ebooks/11\nTradition / author: Lewis Carroll literary nonsense. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/alice-s-adventures-in-wonderland-2.svg",
+          "src": "/story-art/alice-s-adventures-in-wonderland-natural-2.svg",
           "alt": "Key scene for Alice's Adventures in Wonderland",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8685,7 +8685,7 @@ export const worldStories = [
         "body": "The original novel supplies a flexible visual narrative while remaining distinct from later film designs and dialogue.",
         "notes": "Source: Alice's Adventures in Wonderland. https://www.gutenberg.org/ebooks/11\nTradition / author: Lewis Carroll literary nonsense. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/alice-s-adventures-in-wonderland-3.svg",
+          "src": "/story-art/alice-s-adventures-in-wonderland-natural-3.svg",
           "alt": "Closing vignette for Alice's Adventures in Wonderland",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8733,23 +8733,23 @@ export const worldStories = [
       "locator": "Wonderful Wizard"
     },
     "cover": {
-      "src": "/story-art/the-wonderful-wizard-of-oz-1.svg",
+      "src": "/story-art/the-wonderful-wizard-of-oz-natural-1.svg",
       "alt": "Opening frontispiece for The Wonderful Wizard of Oz",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-wonderful-wizard-of-oz-1.svg",
+        "src": "/story-art/the-wonderful-wizard-of-oz-natural-1.svg",
         "alt": "Opening frontispiece for The Wonderful Wizard of Oz",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-wonderful-wizard-of-oz-2.svg",
+        "src": "/story-art/the-wonderful-wizard-of-oz-natural-2.svg",
         "alt": "Key scene for The Wonderful Wizard of Oz",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-wonderful-wizard-of-oz-3.svg",
+        "src": "/story-art/the-wonderful-wizard-of-oz-natural-3.svg",
         "alt": "Closing vignette for The Wonderful Wizard of Oz",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -8760,7 +8760,7 @@ export const worldStories = [
         "body": "Home. Self-knowledge. Companionship.",
         "notes": "Source: The Wonderful Wizard of Oz. https://www.gutenberg.org/ebooks/55\nTradition / author: L. Frank Baum literary fantasy. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-wonderful-wizard-of-oz-1.svg",
+          "src": "/story-art/the-wonderful-wizard-of-oz-natural-1.svg",
           "alt": "Opening frontispiece for The Wonderful Wizard of Oz",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8775,7 +8775,7 @@ export const worldStories = [
         "body": "Their actions repeatedly display the qualities they seek.",
         "notes": "Source: The Wonderful Wizard of Oz. https://www.gutenberg.org/ebooks/55\nTradition / author: L. Frank Baum literary fantasy. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-wonderful-wizard-of-oz-2.svg",
+          "src": "/story-art/the-wonderful-wizard-of-oz-natural-2.svg",
           "alt": "Key scene for The Wonderful Wizard of Oz",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8785,7 +8785,7 @@ export const worldStories = [
         "body": "The 1900 novel includes silver shoes; later film-specific designs, songs, and ruby slippers are outside this source record.",
         "notes": "Source: The Wonderful Wizard of Oz. https://www.gutenberg.org/ebooks/55\nTradition / author: L. Frank Baum literary fantasy. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-wonderful-wizard-of-oz-3.svg",
+          "src": "/story-art/the-wonderful-wizard-of-oz-natural-3.svg",
           "alt": "Closing vignette for The Wonderful Wizard of Oz",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8834,23 +8834,23 @@ export const worldStories = [
       "locator": "Mowgli"
     },
     "cover": {
-      "src": "/story-art/mowgli-s-brothers-1.svg",
+      "src": "/story-art/mowgli-s-brothers-natural-1.svg",
       "alt": "Opening frontispiece for Mowgli's Brothers",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/mowgli-s-brothers-1.svg",
+        "src": "/story-art/mowgli-s-brothers-natural-1.svg",
         "alt": "Opening frontispiece for Mowgli's Brothers",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/mowgli-s-brothers-2.svg",
+        "src": "/story-art/mowgli-s-brothers-natural-2.svg",
         "alt": "Key scene for Mowgli's Brothers",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/mowgli-s-brothers-3.svg",
+        "src": "/story-art/mowgli-s-brothers-natural-3.svg",
         "alt": "Closing vignette for Mowgli's Brothers",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -8861,7 +8861,7 @@ export const worldStories = [
         "body": "Belonging. Law. Protection.",
         "notes": "Source: The Jungle Book. https://www.gutenberg.org/ebooks/236\nTradition / author: Rudyard Kipling literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/mowgli-s-brothers-1.svg",
+          "src": "/story-art/mowgli-s-brothers-natural-1.svg",
           "alt": "Opening frontispiece for Mowgli's Brothers",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8876,7 +8876,7 @@ export const worldStories = [
         "body": "Protectors negotiate his place while a tiger challenges it.",
         "notes": "Source: The Jungle Book. https://www.gutenberg.org/ebooks/236\nTradition / author: Rudyard Kipling literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/mowgli-s-brothers-2.svg",
+          "src": "/story-art/mowgli-s-brothers-natural-2.svg",
           "alt": "Key scene for Mowgli's Brothers",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8886,7 +8886,7 @@ export const worldStories = [
         "body": "The original literary text offers a story about membership and obligation, with colonial framing and later adaptations requiring careful separation from the source.",
         "notes": "Source: The Jungle Book. https://www.gutenberg.org/ebooks/236\nTradition / author: Rudyard Kipling literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/mowgli-s-brothers-3.svg",
+          "src": "/story-art/mowgli-s-brothers-natural-3.svg",
           "alt": "Closing vignette for Mowgli's Brothers",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8934,23 +8934,23 @@ export const worldStories = [
       "locator": "Rikki"
     },
     "cover": {
-      "src": "/story-art/rikki-tikki-tavi-1.svg",
+      "src": "/story-art/rikki-tikki-tavi-natural-1.svg",
       "alt": "Opening frontispiece for Rikki-Tikki-Tavi",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/rikki-tikki-tavi-1.svg",
+        "src": "/story-art/rikki-tikki-tavi-natural-1.svg",
         "alt": "Opening frontispiece for Rikki-Tikki-Tavi",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/rikki-tikki-tavi-2.svg",
+        "src": "/story-art/rikki-tikki-tavi-natural-2.svg",
         "alt": "Key scene for Rikki-Tikki-Tavi",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/rikki-tikki-tavi-3.svg",
+        "src": "/story-art/rikki-tikki-tavi-natural-3.svg",
         "alt": "Closing vignette for Rikki-Tikki-Tavi",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -8961,7 +8961,7 @@ export const worldStories = [
         "body": "Courage. Territory. Protection.",
         "notes": "Source: The Jungle Book. https://www.gutenberg.org/ebooks/236\nTradition / author: Rudyard Kipling literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/rikki-tikki-tavi-1.svg",
+          "src": "/story-art/rikki-tikki-tavi-natural-1.svg",
           "alt": "Opening frontispiece for Rikki-Tikki-Tavi",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8976,7 +8976,7 @@ export const worldStories = [
         "body": "The narrative supplies escalating confrontations and shifts of danger, but its depiction of the colonial household should remain part of editorial context rather than disappear behind a simple heroic summary.",
         "notes": "Source: The Jungle Book. https://www.gutenberg.org/ebooks/236\nTradition / author: Rudyard Kipling literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/rikki-tikki-tavi-2.svg",
+          "src": "/story-art/rikki-tikki-tavi-natural-2.svg",
           "alt": "Key scene for Rikki-Tikki-Tavi",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -8986,7 +8986,7 @@ export const worldStories = [
         "body": "The narrative supplies escalating confrontations and shifts of danger, but its depiction of the colonial household should remain part of editorial context rather than disappear behind a simple heroic summary.",
         "notes": "Source: The Jungle Book. https://www.gutenberg.org/ebooks/236\nTradition / author: Rudyard Kipling literary animal fiction. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/rikki-tikki-tavi-3.svg",
+          "src": "/story-art/rikki-tikki-tavi-natural-3.svg",
           "alt": "Closing vignette for Rikki-Tikki-Tavi",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9033,23 +9033,23 @@ export const worldStories = [
       "locator": "Elephant's Child"
     },
     "cover": {
-      "src": "/story-art/the-elephant-s-child-1.svg",
+      "src": "/story-art/the-elephant-s-child-natural-1.svg",
       "alt": "Opening frontispiece for The Elephant's Child",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-elephant-s-child-1.svg",
+        "src": "/story-art/the-elephant-s-child-natural-1.svg",
         "alt": "Opening frontispiece for The Elephant's Child",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-elephant-s-child-2.svg",
+        "src": "/story-art/the-elephant-s-child-natural-2.svg",
         "alt": "Key scene for The Elephant's Child",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-elephant-s-child-3.svg",
+        "src": "/story-art/the-elephant-s-child-natural-3.svg",
         "alt": "Closing vignette for The Elephant's Child",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -9060,7 +9060,7 @@ export const worldStories = [
         "body": "Curiosity. Change. Power.",
         "notes": "Source: Just so stories. https://www.gutenberg.org/ebooks/2781\nTradition / author: Kipling authored origin fable;not an Indigenous creation account. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-elephant-s-child-1.svg",
+          "src": "/story-art/the-elephant-s-child-natural-1.svg",
           "alt": "Opening frontispiece for The Elephant's Child",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9075,7 +9075,7 @@ export const worldStories = [
         "body": "A new physical capacity changes his relationships on returning home.",
         "notes": "Source: Just so stories. https://www.gutenberg.org/ebooks/2781\nTradition / author: Kipling authored origin fable;not an Indigenous creation account. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-elephant-s-child-2.svg",
+          "src": "/story-art/the-elephant-s-child-natural-2.svg",
           "alt": "Key scene for The Elephant's Child",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9085,7 +9085,7 @@ export const worldStories = [
         "body": "The setting is African, but the story is authored British fiction and must not be catalogued as African traditional knowledge.",
         "notes": "Source: Just so stories. https://www.gutenberg.org/ebooks/2781\nTradition / author: Kipling authored origin fable;not an Indigenous creation account. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-elephant-s-child-3.svg",
+          "src": "/story-art/the-elephant-s-child-natural-3.svg",
           "alt": "Closing vignette for The Elephant's Child",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9132,23 +9132,23 @@ export const worldStories = [
       "locator": "Camel"
     },
     "cover": {
-      "src": "/story-art/how-the-camel-got-his-hump-1.svg",
+      "src": "/story-art/how-the-camel-got-his-hump-natural-1.svg",
       "alt": "Opening frontispiece for How the Camel Got His Hump",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/how-the-camel-got-his-hump-1.svg",
+        "src": "/story-art/how-the-camel-got-his-hump-natural-1.svg",
         "alt": "Opening frontispiece for How the Camel Got His Hump",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/how-the-camel-got-his-hump-2.svg",
+        "src": "/story-art/how-the-camel-got-his-hump-natural-2.svg",
         "alt": "Key scene for How the Camel Got His Hump",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/how-the-camel-got-his-hump-3.svg",
+        "src": "/story-art/how-the-camel-got-his-hump-natural-3.svg",
         "alt": "Closing vignette for How the Camel Got His Hump",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -9159,7 +9159,7 @@ export const worldStories = [
         "body": "Work. Fairness. Consequences.",
         "notes": "Source: Just so stories. https://www.gutenberg.org/ebooks/2781\nTradition / author: Kipling authored origin fable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/how-the-camel-got-his-hump-1.svg",
+          "src": "/story-art/how-the-camel-got-his-hump-natural-1.svg",
           "alt": "Opening frontispiece for How the Camel Got His Hump",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9174,7 +9174,7 @@ export const worldStories = [
         "body": "A djinn makes that response visible as a hump and changes the camel's capacity to labour.",
         "notes": "Source: Just so stories. https://www.gutenberg.org/ebooks/2781\nTradition / author: Kipling authored origin fable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/how-the-camel-got-his-hump-2.svg",
+          "src": "/story-art/how-the-camel-got-his-hump-natural-2.svg",
           "alt": "Key scene for How the Camel Got His Hump",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9184,7 +9184,7 @@ export const worldStories = [
         "body": "The invented origin tale invites debate about fairness as well as punishment.",
         "notes": "Source: Just so stories. https://www.gutenberg.org/ebooks/2781\nTradition / author: Kipling authored origin fable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/how-the-camel-got-his-hump-3.svg",
+          "src": "/story-art/how-the-camel-got-his-hump-natural-3.svg",
           "alt": "Closing vignette for How the Camel Got His Hump",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9232,23 +9232,23 @@ export const worldStories = [
       "locator": "Cat That Walked"
     },
     "cover": {
-      "src": "/story-art/the-cat-that-walked-by-himself-1.svg",
+      "src": "/story-art/the-cat-that-walked-by-himself-natural-1.svg",
       "alt": "Opening frontispiece for The Cat That Walked by Himself",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-cat-that-walked-by-himself-1.svg",
+        "src": "/story-art/the-cat-that-walked-by-himself-natural-1.svg",
         "alt": "Opening frontispiece for The Cat That Walked by Himself",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-cat-that-walked-by-himself-2.svg",
+        "src": "/story-art/the-cat-that-walked-by-himself-natural-2.svg",
         "alt": "Key scene for The Cat That Walked by Himself",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-cat-that-walked-by-himself-3.svg",
+        "src": "/story-art/the-cat-that-walked-by-himself-natural-3.svg",
         "alt": "Closing vignette for The Cat That Walked by Himself",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -9259,7 +9259,7 @@ export const worldStories = [
         "body": "Independence. Bargaining. Domestication.",
         "notes": "Source: Just so stories. https://www.gutenberg.org/ebooks/2781\nTradition / author: Kipling authored origin fable;imagined prehistoric setting. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-cat-that-walked-by-himself-1.svg",
+          "src": "/story-art/the-cat-that-walked-by-himself-natural-1.svg",
           "alt": "Opening frontispiece for The Cat That Walked by Himself",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9274,7 +9274,7 @@ export const worldStories = [
         "body": "Repeated conditions organise the exchange.",
         "notes": "Source: Just so stories. https://www.gutenberg.org/ebooks/2781\nTradition / author: Kipling authored origin fable;imagined prehistoric setting. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-cat-that-walked-by-himself-2.svg",
+          "src": "/story-art/the-cat-that-walked-by-himself-natural-2.svg",
           "alt": "Key scene for The Cat That Walked by Himself",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9284,7 +9284,7 @@ export const worldStories = [
         "body": "The tale is useful for examining contracts and identity, alongside the gender assumptions built into its imagined domestic order.",
         "notes": "Source: Just so stories. https://www.gutenberg.org/ebooks/2781\nTradition / author: Kipling authored origin fable;imagined prehistoric setting. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-cat-that-walked-by-himself-3.svg",
+          "src": "/story-art/the-cat-that-walked-by-himself-natural-3.svg",
           "alt": "Closing vignette for The Cat That Walked by Himself",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9331,23 +9331,23 @@ export const worldStories = [
       "locator": "Antarctic Mystery"
     },
     "cover": {
-      "src": "/story-art/an-antarctic-mystery-1.svg",
+      "src": "/story-art/an-antarctic-mystery-natural-1.svg",
       "alt": "Opening frontispiece for An Antarctic Mystery",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/an-antarctic-mystery-1.svg",
+        "src": "/story-art/an-antarctic-mystery-natural-1.svg",
         "alt": "Opening frontispiece for An Antarctic Mystery",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/an-antarctic-mystery-2.svg",
+        "src": "/story-art/an-antarctic-mystery-natural-2.svg",
         "alt": "Key scene for An Antarctic Mystery",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/an-antarctic-mystery-3.svg",
+        "src": "/story-art/an-antarctic-mystery-natural-3.svg",
         "alt": "Closing vignette for An Antarctic Mystery",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -9358,7 +9358,7 @@ export const worldStories = [
         "body": "Exploration. Uncertainty. Intertextuality.",
         "notes": "Source: An Antarctic Mystery. https://www.gutenberg.org/ebooks/10339\nTradition / author: Jules Verne speculative fiction;French literary origin. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/an-antarctic-mystery-1.svg",
+          "src": "/story-art/an-antarctic-mystery-natural-1.svg",
           "alt": "Opening frontispiece for An Antarctic Mystery",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9373,7 +9373,7 @@ export const worldStories = [
         "body": "The voyage turns earlier testimony into a problem to investigate.",
         "notes": "Source: An Antarctic Mystery. https://www.gutenberg.org/ebooks/10339\nTradition / author: Jules Verne speculative fiction;French literary origin. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/an-antarctic-mystery-2.svg",
+          "src": "/story-art/an-antarctic-mystery-natural-2.svg",
           "alt": "Key scene for An Antarctic Mystery",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9383,7 +9383,7 @@ export const worldStories = [
         "body": "Its polar setting is speculative literary geography, not evidence of an Antarctic oral civilisation.",
         "notes": "Source: An Antarctic Mystery. https://www.gutenberg.org/ebooks/10339\nTradition / author: Jules Verne speculative fiction;French literary origin. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/an-antarctic-mystery-3.svg",
+          "src": "/story-art/an-antarctic-mystery-natural-3.svg",
           "alt": "Closing vignette for An Antarctic Mystery",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9430,23 +9430,23 @@ export const worldStories = [
       "locator": "Beanstalk"
     },
     "cover": {
-      "src": "/story-art/jack-and-the-beanstalk-1.svg",
+      "src": "/story-art/jack-and-the-beanstalk-natural-1.svg",
       "alt": "Opening frontispiece for Jack and the Beanstalk",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/jack-and-the-beanstalk-1.svg",
+        "src": "/story-art/jack-and-the-beanstalk-natural-1.svg",
         "alt": "Opening frontispiece for Jack and the Beanstalk",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/jack-and-the-beanstalk-2.svg",
+        "src": "/story-art/jack-and-the-beanstalk-natural-2.svg",
         "alt": "Key scene for Jack and the Beanstalk",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/jack-and-the-beanstalk-3.svg",
+        "src": "/story-art/jack-and-the-beanstalk-natural-3.svg",
         "alt": "Closing vignette for Jack and the Beanstalk",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -9457,7 +9457,7 @@ export const worldStories = [
         "body": "Risk. Wealth. Ingenuity.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/jack-and-the-beanstalk-1.svg",
+          "src": "/story-art/jack-and-the-beanstalk-natural-1.svg",
           "alt": "Opening frontispiece for Jack and the Beanstalk",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9472,7 +9472,7 @@ export const worldStories = [
         "body": "Jack's repeated journeys bring treasure and escalating danger.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/jack-and-the-beanstalk-2.svg",
+          "src": "/story-art/jack-and-the-beanstalk-natural-2.svg",
           "alt": "Key scene for Jack and the Beanstalk",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9482,7 +9482,7 @@ export const worldStories = [
         "body": "The source supplies a recognisable sequence while leaving the ethics of taking wealth open to discussion rather than assuming an uncomplicated model of enterprise.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/jack-and-the-beanstalk-3.svg",
+          "src": "/story-art/jack-and-the-beanstalk-natural-3.svg",
           "alt": "Closing vignette for Jack and the Beanstalk",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9528,23 +9528,23 @@ export const worldStories = [
       "locator": "Three Little Pigs"
     },
     "cover": {
-      "src": "/story-art/the-three-little-pigs-1.svg",
+      "src": "/story-art/the-three-little-pigs-natural-1.svg",
       "alt": "Opening frontispiece for The Three Little Pigs",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-three-little-pigs-1.svg",
+        "src": "/story-art/the-three-little-pigs-natural-1.svg",
         "alt": "Opening frontispiece for The Three Little Pigs",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-three-little-pigs-2.svg",
+        "src": "/story-art/the-three-little-pigs-natural-2.svg",
         "alt": "Key scene for The Three Little Pigs",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-three-little-pigs-3.svg",
+        "src": "/story-art/the-three-little-pigs-natural-3.svg",
         "alt": "Closing vignette for The Three Little Pigs",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -9555,7 +9555,7 @@ export const worldStories = [
         "body": "Preparation. Security. Consequences.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-three-little-pigs-1.svg",
+          "src": "/story-art/the-three-little-pigs-natural-1.svg",
           "alt": "Opening frontispiece for The Three Little Pigs",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9570,7 +9570,7 @@ export const worldStories = [
         "body": "Repetition makes the contrast in preparation visible before the final confrontation.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-three-little-pigs-2.svg",
+          "src": "/story-art/the-three-little-pigs-natural-2.svg",
           "alt": "Key scene for The Three Little Pigs",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9580,7 +9580,7 @@ export const worldStories = [
         "body": "The old collected version is harsher than some modern adaptations, so a sample needs an explicit choice about violence and ending.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-three-little-pigs-3.svg",
+          "src": "/story-art/the-three-little-pigs-natural-3.svg",
           "alt": "Closing vignette for The Three Little Pigs",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9626,23 +9626,23 @@ export const worldStories = [
       "locator": "Three Bears"
     },
     "cover": {
-      "src": "/story-art/the-three-bears-1.svg",
+      "src": "/story-art/the-three-bears-natural-1.svg",
       "alt": "Opening frontispiece for The Three Bears",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-three-bears-1.svg",
+        "src": "/story-art/the-three-bears-natural-1.svg",
         "alt": "Opening frontispiece for The Three Bears",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-three-bears-2.svg",
+        "src": "/story-art/the-three-bears-natural-2.svg",
         "alt": "Key scene for The Three Bears",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-three-bears-3.svg",
+        "src": "/story-art/the-three-bears-natural-3.svg",
         "alt": "Closing vignette for The Three Bears",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -9653,7 +9653,7 @@ export const worldStories = [
         "body": "Boundaries. Scale. Intrusion.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection;old-woman variant. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-three-bears-1.svg",
+          "src": "/story-art/the-three-bears-natural-1.svg",
           "alt": "Opening frontispiece for The Three Bears",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9668,7 +9668,7 @@ export const worldStories = [
         "body": "In Jacobs's collected version the visitor is an old woman, not the later familiar Goldilocks.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection;old-woman variant. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-three-bears-2.svg",
+          "src": "/story-art/the-three-bears-natural-2.svg",
           "alt": "Key scene for The Three Bears",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9678,7 +9678,7 @@ export const worldStories = [
         "body": "Keeping that difference visible makes the record a useful demonstration of version-specific metadata.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection;old-woman variant. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-three-bears-3.svg",
+          "src": "/story-art/the-three-bears-natural-3.svg",
           "alt": "Closing vignette for The Three Bears",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9725,23 +9725,23 @@ export const worldStories = [
       "locator": "Tom Tit Tot"
     },
     "cover": {
-      "src": "/story-art/tom-tit-tot-1.svg",
+      "src": "/story-art/tom-tit-tot-natural-1.svg",
       "alt": "Opening frontispiece for Tom Tit Tot",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/tom-tit-tot-1.svg",
+        "src": "/story-art/tom-tit-tot-natural-1.svg",
         "alt": "Opening frontispiece for Tom Tit Tot",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/tom-tit-tot-2.svg",
+        "src": "/story-art/tom-tit-tot-natural-2.svg",
         "alt": "Key scene for Tom Tit Tot",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/tom-tit-tot-3.svg",
+        "src": "/story-art/tom-tit-tot-natural-3.svg",
         "alt": "Closing vignette for Tom Tit Tot",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -9752,7 +9752,7 @@ export const worldStories = [
         "body": "Coercion. Names. Bargaining.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: East Anglian tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/tom-tit-tot-1.svg",
+          "src": "/story-art/tom-tit-tot-natural-1.svg",
           "alt": "Opening frontispiece for Tom Tit Tot",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9767,7 +9767,7 @@ export const worldStories = [
         "body": "A strange helper offers relief on conditions involving its concealed name.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: East Anglian tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/tom-tit-tot-2.svg",
+          "src": "/story-art/tom-tit-tot-natural-2.svg",
           "alt": "Key scene for Tom Tit Tot",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9777,7 +9777,7 @@ export const worldStories = [
         "body": "The tale provides an English comparison with Rumpelstiltskin while retaining its own speech, social situation, and comic reversals.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: East Anglian tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/tom-tit-tot-3.svg",
+          "src": "/story-art/tom-tit-tot-natural-3.svg",
           "alt": "Closing vignette for Tom Tit Tot",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9824,23 +9824,23 @@ export const worldStories = [
       "locator": "Three Sillies"
     },
     "cover": {
-      "src": "/story-art/the-three-sillies-1.svg",
+      "src": "/story-art/the-three-sillies-natural-1.svg",
       "alt": "Opening frontispiece for The Three Sillies",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-three-sillies-1.svg",
+        "src": "/story-art/the-three-sillies-natural-1.svg",
         "alt": "Opening frontispiece for The Three Sillies",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-three-sillies-2.svg",
+        "src": "/story-art/the-three-sillies-natural-2.svg",
         "alt": "Key scene for The Three Sillies",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-three-sillies-3.svg",
+        "src": "/story-art/the-three-sillies-natural-3.svg",
         "alt": "Closing vignette for The Three Sillies",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -9851,7 +9851,7 @@ export const worldStories = [
         "body": "Anticipation. Absurdity. Perspective.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-three-sillies-1.svg",
+          "src": "/story-art/the-three-sillies-natural-1.svg",
           "alt": "Opening frontispiece for The Three Sillies",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9866,7 +9866,7 @@ export const worldStories = [
         "body": "A departing suitor then encounters other forms of elaborate foolishness.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-three-sillies-2.svg",
+          "src": "/story-art/the-three-sillies-natural-2.svg",
           "alt": "Key scene for The Three Sillies",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9876,7 +9876,7 @@ export const worldStories = [
         "body": "The comic journey shifts a judgement about one household into a wider examination of how people reason about ordinary problems.",
         "notes": "Source: English Fairy Tales. https://www.gutenberg.org/ebooks/7439\nTradition / author: Joseph Jacobs English collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-three-sillies-3.svg",
+          "src": "/story-art/the-three-sillies-natural-3.svg",
           "alt": "Closing vignette for The Three Sillies",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9923,23 +9923,23 @@ export const worldStories = [
       "locator": "Horned Women"
     },
     "cover": {
-      "src": "/story-art/the-horned-women-1.svg",
+      "src": "/story-art/the-horned-women-natural-1.svg",
       "alt": "Opening frontispiece for The Horned Women",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-horned-women-1.svg",
+        "src": "/story-art/the-horned-women-natural-1.svg",
         "alt": "Opening frontispiece for The Horned Women",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-horned-women-2.svg",
+        "src": "/story-art/the-horned-women-natural-2.svg",
         "alt": "Key scene for The Horned Women",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-horned-women-3.svg",
+        "src": "/story-art/the-horned-women-natural-3.svg",
         "alt": "Closing vignette for The Horned Women",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -9950,7 +9950,7 @@ export const worldStories = [
         "body": "Boundaries. Resourcefulness. Domestic labour.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish household supernatural tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-horned-women-1.svg",
+          "src": "/story-art/the-horned-women-natural-1.svg",
           "alt": "Opening frontispiece for The Horned Women",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9965,7 +9965,7 @@ export const worldStories = [
         "body": "Advice from an outside helper shows her how to remove the intruders and secure the household against their return.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish household supernatural tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-horned-women-2.svg",
+          "src": "/story-art/the-horned-women-natural-2.svg",
           "alt": "Key scene for The Horned Women",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -9975,7 +9975,7 @@ export const worldStories = [
         "body": "The ordinary tasks of a home become a sequence of defensive actions.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish household supernatural tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-horned-women-3.svg",
+          "src": "/story-art/the-horned-women-natural-3.svg",
           "alt": "Closing vignette for The Horned Women",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10023,23 +10023,23 @@ export const worldStories = [
       "locator": "Trembling"
     },
     "cover": {
-      "src": "/story-art/fair-brown-and-trembling-1.svg",
+      "src": "/story-art/fair-brown-and-trembling-natural-1.svg",
       "alt": "Opening frontispiece for Fair, Brown, and Trembling",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/fair-brown-and-trembling-1.svg",
+        "src": "/story-art/fair-brown-and-trembling-natural-1.svg",
         "alt": "Opening frontispiece for Fair, Brown, and Trembling",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/fair-brown-and-trembling-2.svg",
+        "src": "/story-art/fair-brown-and-trembling-natural-2.svg",
         "alt": "Key scene for Fair, Brown, and Trembling",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/fair-brown-and-trembling-3.svg",
+        "src": "/story-art/fair-brown-and-trembling-natural-3.svg",
         "alt": "Closing vignette for Fair, Brown, and Trembling",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -10050,7 +10050,7 @@ export const worldStories = [
         "body": "Recognition. Envy. Rescue.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish Cinderella-related tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/fair-brown-and-trembling-1.svg",
+          "src": "/story-art/fair-brown-and-trembling-natural-1.svg",
           "alt": "Opening frontispiece for Fair, Brown, and Trembling",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10065,7 +10065,7 @@ export const worldStories = [
         "body": "Rivalry continues after recognition, making the apparent happy ending only one stage of the tale.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish Cinderella-related tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/fair-brown-and-trembling-2.svg",
+          "src": "/story-art/fair-brown-and-trembling-natural-2.svg",
           "alt": "Key scene for Fair, Brown, and Trembling",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10075,7 +10075,7 @@ export const worldStories = [
         "body": "The record keeps this Irish version distinct from Grimm, Perrault, and later cinematic versions.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Irish Cinderella-related tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/fair-brown-and-trembling-3.svg",
+          "src": "/story-art/fair-brown-and-trembling-natural-3.svg",
           "alt": "Closing vignette for Fair, Brown, and Trembling",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10121,23 +10121,23 @@ export const worldStories = [
       "locator": "Eggshells"
     },
     "cover": {
-      "src": "/story-art/the-brewery-of-eggshells-1.svg",
+      "src": "/story-art/the-brewery-of-eggshells-natural-1.svg",
       "alt": "Opening frontispiece for The Brewery of Eggshells",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-brewery-of-eggshells-1.svg",
+        "src": "/story-art/the-brewery-of-eggshells-natural-1.svg",
         "alt": "Opening frontispiece for The Brewery of Eggshells",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-brewery-of-eggshells-2.svg",
+        "src": "/story-art/the-brewery-of-eggshells-natural-2.svg",
         "alt": "Key scene for The Brewery of Eggshells",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-brewery-of-eggshells-3.svg",
+        "src": "/story-art/the-brewery-of-eggshells-natural-3.svg",
         "alt": "Closing vignette for The Brewery of Eggshells",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -10148,7 +10148,7 @@ export const worldStories = [
         "body": "Recognition. Care. Historical belief.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Welsh changeling tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-brewery-of-eggshells-1.svg",
+          "src": "/story-art/the-brewery-of-eggshells-natural-1.svg",
           "alt": "Opening frontispiece for The Brewery of Eggshells",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10163,7 +10163,7 @@ export const worldStories = [
         "body": "The unexpected response reveals an age and identity beyond appearances.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Welsh changeling tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-brewery-of-eggshells-2.svg",
+          "src": "/story-art/the-brewery-of-eggshells-natural-2.svg",
           "alt": "Key scene for The Brewery of Eggshells",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10173,7 +10173,7 @@ export const worldStories = [
         "body": "Historical changeling beliefs could harm vulnerable people; any modern retelling should make that context visible rather than present the test as real-world advice.",
         "notes": "Source: Celtic Fairy Tales. https://www.gutenberg.org/ebooks/7885\nTradition / author: Welsh changeling tale;Jacobs collection. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-brewery-of-eggshells-3.svg",
+          "src": "/story-art/the-brewery-of-eggshells-natural-3.svg",
           "alt": "Closing vignette for The Brewery of Eggshells",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10220,23 +10220,23 @@ export const worldStories = [
       "locator": "Rocket"
     },
     "cover": {
-      "src": "/story-art/the-remarkable-rocket-1.svg",
+      "src": "/story-art/the-remarkable-rocket-natural-1.svg",
       "alt": "Opening frontispiece for The Remarkable Rocket",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-remarkable-rocket-1.svg",
+        "src": "/story-art/the-remarkable-rocket-natural-1.svg",
         "alt": "Opening frontispiece for The Remarkable Rocket",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-remarkable-rocket-2.svg",
+        "src": "/story-art/the-remarkable-rocket-natural-2.svg",
         "alt": "Key scene for The Remarkable Rocket",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-remarkable-rocket-3.svg",
+        "src": "/story-art/the-remarkable-rocket-natural-3.svg",
         "alt": "Closing vignette for The Remarkable Rocket",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -10247,7 +10247,7 @@ export const worldStories = [
         "body": "Vanity. Attention. Self-deception.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-remarkable-rocket-1.svg",
+          "src": "/story-art/the-remarkable-rocket-natural-1.svg",
           "alt": "Opening frontispiece for The Remarkable Rocket",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10262,7 +10262,7 @@ export const worldStories = [
         "body": "Its eventual discharge occurs without the audience it imagines it deserves.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-remarkable-rocket-2.svg",
+          "src": "/story-art/the-remarkable-rocket-natural-2.svg",
           "alt": "Key scene for The Remarkable Rocket",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10272,7 +10272,7 @@ export const worldStories = [
         "body": "Wilde turns a spectacular object into a study of self-regard that survives the absence of recognition.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Oscar Wilde literary fairy tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-remarkable-rocket-3.svg",
+          "src": "/story-art/the-remarkable-rocket-natural-3.svg",
           "alt": "Closing vignette for The Remarkable Rocket",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10319,23 +10319,23 @@ export const worldStories = [
       "locator": "Luke 15:11–32"
     },
     "cover": {
-      "src": "/story-art/the-prodigal-son-1.svg",
+      "src": "/story-art/the-prodigal-son-natural-1.svg",
       "alt": "Opening frontispiece for The Prodigal Son",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-prodigal-son-1.svg",
+        "src": "/story-art/the-prodigal-son-natural-1.svg",
         "alt": "Opening frontispiece for The Prodigal Son",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-prodigal-son-2.svg",
+        "src": "/story-art/the-prodigal-son-natural-2.svg",
         "alt": "Key scene for The Prodigal Son",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-prodigal-son-3.svg",
+        "src": "/story-art/the-prodigal-son-natural-3.svg",
         "alt": "Closing vignette for The Prodigal Son",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -10346,7 +10346,7 @@ export const worldStories = [
         "body": "Forgiveness. Resentment. Belonging.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-prodigal-son-1.svg",
+          "src": "/story-art/the-prodigal-son-natural-1.svg",
           "alt": "Opening frontispiece for The Prodigal Son",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10361,7 +10361,7 @@ export const worldStories = [
         "body": "His father's welcome provokes the resentment of an older brother who has remained.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-prodigal-son-2.svg",
+          "src": "/story-art/the-prodigal-son-natural-2.svg",
           "alt": "Key scene for The Prodigal Son",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10371,7 +10371,7 @@ export const worldStories = [
         "body": "The unfinished encounter with that brother leaves restoration and fairness in unresolved conversation.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-prodigal-son-3.svg",
+          "src": "/story-art/the-prodigal-son-natural-3.svg",
           "alt": "Closing vignette for The Prodigal Son",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10417,23 +10417,23 @@ export const worldStories = [
       "locator": "Luke 15:1–7"
     },
     "cover": {
-      "src": "/story-art/the-lost-sheep-1.svg",
+      "src": "/story-art/the-lost-sheep-natural-1.svg",
       "alt": "Opening frontispiece for The Lost Sheep",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-lost-sheep-1.svg",
+        "src": "/story-art/the-lost-sheep-natural-1.svg",
         "alt": "Opening frontispiece for The Lost Sheep",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-lost-sheep-2.svg",
+        "src": "/story-art/the-lost-sheep-natural-2.svg",
         "alt": "Key scene for The Lost Sheep",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-lost-sheep-3.svg",
+        "src": "/story-art/the-lost-sheep-natural-3.svg",
         "alt": "Closing vignette for The Lost Sheep",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -10444,7 +10444,7 @@ export const worldStories = [
         "body": "Care. Recovery. Value.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lost-sheep-1.svg",
+          "src": "/story-art/the-lost-sheep-natural-1.svg",
           "alt": "Opening frontispiece for The Lost Sheep",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10459,7 +10459,7 @@ export const worldStories = [
         "body": "The small-scale pastoral image makes restoration the centre of attention rather than treating the missing individual as an acceptable loss.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lost-sheep-2.svg",
+          "src": "/story-art/the-lost-sheep-natural-2.svg",
           "alt": "Key scene for The Lost Sheep",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10469,7 +10469,7 @@ export const worldStories = [
         "body": "Its religious setting concerns repentance and divine concern, not just operational efficiency.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-lost-sheep-3.svg",
+          "src": "/story-art/the-lost-sheep-natural-3.svg",
           "alt": "Closing vignette for The Lost Sheep",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10514,23 +10514,23 @@ export const worldStories = [
       "locator": "Matthew 7:24–27"
     },
     "cover": {
-      "src": "/story-art/the-wise-and-foolish-builders-1.svg",
+      "src": "/story-art/the-wise-and-foolish-builders-natural-1.svg",
       "alt": "Opening frontispiece for The Wise and Foolish Builders",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-wise-and-foolish-builders-1.svg",
+        "src": "/story-art/the-wise-and-foolish-builders-natural-1.svg",
         "alt": "Opening frontispiece for The Wise and Foolish Builders",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-wise-and-foolish-builders-2.svg",
+        "src": "/story-art/the-wise-and-foolish-builders-natural-2.svg",
         "alt": "Key scene for The Wise and Foolish Builders",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-wise-and-foolish-builders-3.svg",
+        "src": "/story-art/the-wise-and-foolish-builders-natural-3.svg",
         "alt": "Closing vignette for The Wise and Foolish Builders",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -10541,7 +10541,7 @@ export const worldStories = [
         "body": "Foundations. Practice. Resilience.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-wise-and-foolish-builders-1.svg",
+          "src": "/story-art/the-wise-and-foolish-builders-natural-1.svg",
           "alt": "Opening frontispiece for The Wise and Foolish Builders",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10556,7 +10556,7 @@ export const worldStories = [
         "body": "Their contrasting outcomes connect hearing a teaching with putting it into practice.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-wise-and-foolish-builders-2.svg",
+          "src": "/story-art/the-wise-and-foolish-builders-natural-2.svg",
           "alt": "Key scene for The Wise and Foolish Builders",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10566,7 +10566,7 @@ export const worldStories = [
         "body": "The visible building is not the whole structure; what was done before the crisis determines what the crisis reveals.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-wise-and-foolish-builders-3.svg",
+          "src": "/story-art/the-wise-and-foolish-builders-natural-3.svg",
           "alt": "Closing vignette for The Wise and Foolish Builders",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10612,23 +10612,23 @@ export const worldStories = [
       "locator": "Matthew 20:1–16"
     },
     "cover": {
-      "src": "/story-art/the-workers-in-the-vineyard-1.svg",
+      "src": "/story-art/the-workers-in-the-vineyard-natural-1.svg",
       "alt": "Opening frontispiece for The Workers in the Vineyard",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-workers-in-the-vineyard-1.svg",
+        "src": "/story-art/the-workers-in-the-vineyard-natural-1.svg",
         "alt": "Opening frontispiece for The Workers in the Vineyard",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-workers-in-the-vineyard-2.svg",
+        "src": "/story-art/the-workers-in-the-vineyard-natural-2.svg",
         "alt": "Key scene for The Workers in the Vineyard",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-workers-in-the-vineyard-3.svg",
+        "src": "/story-art/the-workers-in-the-vineyard-natural-3.svg",
         "alt": "Closing vignette for The Workers in the Vineyard",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -10639,7 +10639,7 @@ export const worldStories = [
         "body": "Fairness. Generosity. Comparison.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-workers-in-the-vineyard-1.svg",
+          "src": "/story-art/the-workers-in-the-vineyard-natural-1.svg",
           "alt": "Opening frontispiece for The Workers in the Vineyard",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10654,7 +10654,7 @@ export const worldStories = [
         "body": "Those who worked longest object, while the landowner appeals to the agreement and the freedom to be generous.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-workers-in-the-vineyard-2.svg",
+          "src": "/story-art/the-workers-in-the-vineyard-natural-2.svg",
           "alt": "Key scene for The Workers in the Vineyard",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10664,7 +10664,7 @@ export const worldStories = [
         "body": "The parable makes comparisons of reward unsettled rather than offering a simple wage-setting rule.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-workers-in-the-vineyard-3.svg",
+          "src": "/story-art/the-workers-in-the-vineyard-natural-3.svg",
           "alt": "Closing vignette for The Workers in the Vineyard",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10710,23 +10710,23 @@ export const worldStories = [
       "locator": "Matthew 13:31–32"
     },
     "cover": {
-      "src": "/story-art/the-mustard-seed-1.svg",
+      "src": "/story-art/the-mustard-seed-natural-1.svg",
       "alt": "Opening frontispiece for The Mustard Seed",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-mustard-seed-1.svg",
+        "src": "/story-art/the-mustard-seed-natural-1.svg",
         "alt": "Opening frontispiece for The Mustard Seed",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-mustard-seed-2.svg",
+        "src": "/story-art/the-mustard-seed-natural-2.svg",
         "alt": "Key scene for The Mustard Seed",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-mustard-seed-3.svg",
+        "src": "/story-art/the-mustard-seed-natural-3.svg",
         "alt": "Closing vignette for The Mustard Seed",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -10737,7 +10737,7 @@ export const worldStories = [
         "body": "Growth. Potential. Scale.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-mustard-seed-1.svg",
+          "src": "/story-art/the-mustard-seed-natural-1.svg",
           "alt": "Opening frontispiece for The Mustard Seed",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10752,7 +10752,7 @@ export const worldStories = [
         "body": "The image contrasts modest beginnings with an unexpectedly expansive result.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-mustard-seed-2.svg",
+          "src": "/story-art/the-mustard-seed-natural-2.svg",
           "alt": "Key scene for The Mustard Seed",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10762,7 +10762,7 @@ export const worldStories = [
         "body": "Its Gospel context concerns the kingdom of heaven; a modern presentation should identify that origin when using the image to explore potential.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Christian Gospel parable. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-mustard-seed-3.svg",
+          "src": "/story-art/the-mustard-seed-natural-3.svg",
           "alt": "Closing vignette for The Mustard Seed",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10809,23 +10809,23 @@ export const worldStories = [
       "locator": "Jonah 1–4"
     },
     "cover": {
-      "src": "/story-art/jonah-1.svg",
+      "src": "/story-art/jonah-natural-1.svg",
       "alt": "Opening frontispiece for Jonah",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/jonah-1.svg",
+        "src": "/story-art/jonah-natural-1.svg",
         "alt": "Opening frontispiece for Jonah",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/jonah-2.svg",
+        "src": "/story-art/jonah-natural-2.svg",
         "alt": "Key scene for Jonah",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/jonah-3.svg",
+        "src": "/story-art/jonah-natural-3.svg",
         "alt": "Closing vignette for Jonah",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -10836,7 +10836,7 @@ export const worldStories = [
         "body": "Mercy. Avoidance. Resentment.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/jonah-1.svg",
+          "src": "/story-art/jonah-natural-1.svg",
           "alt": "Opening frontispiece for Jonah",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10851,7 +10851,7 @@ export const worldStories = [
         "body": "Their survival angers him.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/jonah-2.svg",
+          "src": "/story-art/jonah-natural-2.svg",
           "alt": "Key scene for Jonah",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10861,7 +10861,7 @@ export const worldStories = [
         "body": "The closing exchange makes compassion for others, rather than the prophet's spectacular escape, the story's unresolved ethical centre.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/jonah-3.svg",
+          "src": "/story-art/jonah-natural-3.svg",
           "alt": "Closing vignette for Jonah",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10908,23 +10908,23 @@ export const worldStories = [
       "locator": "1 Kings 3:16–28"
     },
     "cover": {
-      "src": "/story-art/the-judgement-of-solomon-1.svg",
+      "src": "/story-art/the-judgement-of-solomon-natural-1.svg",
       "alt": "Opening frontispiece for The Judgement of Solomon",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-judgement-of-solomon-1.svg",
+        "src": "/story-art/the-judgement-of-solomon-natural-1.svg",
         "alt": "Opening frontispiece for The Judgement of Solomon",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-judgement-of-solomon-2.svg",
+        "src": "/story-art/the-judgement-of-solomon-natural-2.svg",
         "alt": "Key scene for The Judgement of Solomon",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-judgement-of-solomon-3.svg",
+        "src": "/story-art/the-judgement-of-solomon-natural-3.svg",
         "alt": "Closing vignette for The Judgement of Solomon",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -10935,7 +10935,7 @@ export const worldStories = [
         "body": "Justice. Care. Discernment.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-judgement-of-solomon-1.svg",
+          "src": "/story-art/the-judgement-of-solomon-natural-1.svg",
           "alt": "Opening frontispiece for The Judgement of Solomon",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10950,7 +10950,7 @@ export const worldStories = [
         "body": "Solomon proposes a division that reveals one claimant's willingness to relinquish possession to preserve the child's life.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-judgement-of-solomon-2.svg",
+          "src": "/story-art/the-judgement-of-solomon-natural-2.svg",
           "alt": "Key scene for The Judgement of Solomon",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -10960,7 +10960,7 @@ export const worldStories = [
         "body": "The unsettling test turns the difference between ownership and care into evidence for a judicial decision.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-judgement-of-solomon-3.svg",
+          "src": "/story-art/the-judgement-of-solomon-natural-3.svg",
           "alt": "Closing vignette for The Judgement of Solomon",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11007,23 +11007,23 @@ export const worldStories = [
       "locator": "Genesis 37–50"
     },
     "cover": {
-      "src": "/story-art/joseph-and-his-brothers-1.svg",
+      "src": "/story-art/joseph-and-his-brothers-natural-1.svg",
       "alt": "Opening frontispiece for Joseph and His Brothers",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/joseph-and-his-brothers-1.svg",
+        "src": "/story-art/joseph-and-his-brothers-natural-1.svg",
         "alt": "Opening frontispiece for Joseph and His Brothers",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/joseph-and-his-brothers-2.svg",
+        "src": "/story-art/joseph-and-his-brothers-natural-2.svg",
         "alt": "Key scene for Joseph and His Brothers",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/joseph-and-his-brothers-3.svg",
+        "src": "/story-art/joseph-and-his-brothers-natural-3.svg",
         "alt": "Closing vignette for Joseph and His Brothers",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -11034,7 +11034,7 @@ export const worldStories = [
         "body": "Betrayal. Interpretation. Reconciliation.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/joseph-and-his-brothers-1.svg",
+          "src": "/story-art/joseph-and-his-brothers-natural-1.svg",
           "alt": "Opening frontispiece for Joseph and His Brothers",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11049,7 +11049,7 @@ export const worldStories = [
         "body": "His brothers later depend on the person they harmed.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/joseph-and-his-brothers-2.svg",
+          "src": "/story-art/joseph-and-his-brothers-natural-2.svg",
           "alt": "Key scene for Joseph and His Brothers",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11059,7 +11059,7 @@ export const worldStories = [
         "body": "Recognition creates a moment in which revenge and a different family future are both possible.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/joseph-and-his-brothers-3.svg",
+          "src": "/story-art/joseph-and-his-brothers-natural-3.svg",
           "alt": "Closing vignette for Joseph and His Brothers",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11106,23 +11106,23 @@ export const worldStories = [
       "locator": "Ruth 1–4"
     },
     "cover": {
-      "src": "/story-art/ruth-and-naomi-1.svg",
+      "src": "/story-art/ruth-and-naomi-natural-1.svg",
       "alt": "Opening frontispiece for Ruth and Naomi",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/ruth-and-naomi-1.svg",
+        "src": "/story-art/ruth-and-naomi-natural-1.svg",
         "alt": "Opening frontispiece for Ruth and Naomi",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/ruth-and-naomi-2.svg",
+        "src": "/story-art/ruth-and-naomi-natural-2.svg",
         "alt": "Key scene for Ruth and Naomi",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/ruth-and-naomi-3.svg",
+        "src": "/story-art/ruth-and-naomi-natural-3.svg",
         "alt": "Closing vignette for Ruth and Naomi",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -11133,7 +11133,7 @@ export const worldStories = [
         "body": "Loyalty. Migration. Care.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/ruth-and-naomi-1.svg",
+          "src": "/story-art/ruth-and-naomi-natural-1.svg",
           "alt": "Opening frontispiece for Ruth and Naomi",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11148,7 +11148,7 @@ export const worldStories = [
         "body": "Gleaning, kinship obligations, and practical acts of protection shape a new household.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/ruth-and-naomi-2.svg",
+          "src": "/story-art/ruth-and-naomi-natural-2.svg",
           "alt": "Key scene for Ruth and Naomi",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11158,7 +11158,7 @@ export const worldStories = [
         "body": "The narrative makes enduring attachment visible through work and decisions made under economic vulnerability.",
         "notes": "Source: World English Bible Classic, stable 2020 text. https://ebible.org/eng-web/\nTradition / author: Hebrew Bible narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/ruth-and-naomi-3.svg",
+          "src": "/story-art/ruth-and-naomi-natural-3.svg",
           "alt": "Closing vignette for Ruth and Naomi",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11207,23 +11207,23 @@ export const worldStories = [
       "locator": "Rámáyana"
     },
     "cover": {
-      "src": "/story-art/rama-sita-and-the-exile-1.svg",
+      "src": "/story-art/rama-sita-and-the-exile-natural-1.svg",
       "alt": "Opening frontispiece for Rama, Sita, and the Exile",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/rama-sita-and-the-exile-1.svg",
+        "src": "/story-art/rama-sita-and-the-exile-natural-1.svg",
         "alt": "Opening frontispiece for Rama, Sita, and the Exile",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/rama-sita-and-the-exile-2.svg",
+        "src": "/story-art/rama-sita-and-the-exile-natural-2.svg",
         "alt": "Key scene for Rama, Sita, and the Exile",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/rama-sita-and-the-exile-3.svg",
+        "src": "/story-art/rama-sita-and-the-exile-natural-3.svg",
         "alt": "Closing vignette for Rama, Sita, and the Exile",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -11234,7 +11234,7 @@ export const worldStories = [
         "body": "Duty. Exile. Loyalty.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Rāmāyaṇa;historical English selections. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/rama-sita-and-the-exile-1.svg",
+          "src": "/story-art/rama-sita-and-the-exile-natural-1.svg",
           "alt": "Opening frontispiece for Rama, Sita, and the Exile",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11249,7 +11249,7 @@ export const worldStories = [
         "body": "The selected English source contains portions rather than a complete critical edition of the epic.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Rāmāyaṇa;historical English selections. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/rama-sita-and-the-exile-2.svg",
+          "src": "/story-art/rama-sita-and-the-exile-natural-2.svg",
           "alt": "Key scene for Rama, Sita, and the Exile",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11259,7 +11259,7 @@ export const worldStories = [
         "body": "Any sample should state which episode it adapts and avoid claiming to represent all regional Rāmāyaṇa traditions.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Rāmāyaṇa;historical English selections. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/rama-sita-and-the-exile-3.svg",
+          "src": "/story-art/rama-sita-and-the-exile-natural-3.svg",
           "alt": "Closing vignette for Rama, Sita, and the Exile",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11305,23 +11305,23 @@ export const worldStories = [
       "locator": "Monkey and the Wedge"
     },
     "cover": {
-      "src": "/story-art/the-monkey-and-the-wedge-1.svg",
+      "src": "/story-art/the-monkey-and-the-wedge-natural-1.svg",
       "alt": "Opening frontispiece for The Monkey and the Wedge",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-monkey-and-the-wedge-1.svg",
+        "src": "/story-art/the-monkey-and-the-wedge-natural-1.svg",
         "alt": "Opening frontispiece for The Monkey and the Wedge",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-monkey-and-the-wedge-2.svg",
+        "src": "/story-art/the-monkey-and-the-wedge-natural-2.svg",
         "alt": "Key scene for The Monkey and the Wedge",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-monkey-and-the-wedge-3.svg",
+        "src": "/story-art/the-monkey-and-the-wedge-natural-3.svg",
         "alt": "Closing vignette for The Monkey and the Wedge",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -11332,7 +11332,7 @@ export const worldStories = [
         "body": "Curiosity. Interference. Consequences.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Hitopadeśa;Arnold rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-monkey-and-the-wedge-1.svg",
+          "src": "/story-art/the-monkey-and-the-wedge-natural-1.svg",
           "alt": "Opening frontispiece for The Monkey and the Wedge",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11347,7 +11347,7 @@ export const worldStories = [
         "body": "Removing the device turns curiosity into a painful trap.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Hitopadeśa;Arnold rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-monkey-and-the-wedge-2.svg",
+          "src": "/story-art/the-monkey-and-the-wedge-natural-2.svg",
           "alt": "Key scene for The Monkey and the Wedge",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11357,7 +11357,7 @@ export const worldStories = [
         "body": "The short episode offers a concrete model for considering a mechanism before changing the part whose purpose is not understood.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Hitopadeśa;Arnold rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-monkey-and-the-wedge-3.svg",
+          "src": "/story-art/the-monkey-and-the-wedge-natural-3.svg",
           "alt": "Closing vignette for The Monkey and the Wedge",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11404,23 +11404,23 @@ export const worldStories = [
       "locator": "Vulture"
     },
     "cover": {
-      "src": "/story-art/the-vulture-the-cat-and-the-birds-1.svg",
+      "src": "/story-art/the-vulture-the-cat-and-the-birds-natural-1.svg",
       "alt": "Opening frontispiece for The Vulture, the Cat, and the Birds",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-vulture-the-cat-and-the-birds-1.svg",
+        "src": "/story-art/the-vulture-the-cat-and-the-birds-natural-1.svg",
         "alt": "Opening frontispiece for The Vulture, the Cat, and the Birds",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-vulture-the-cat-and-the-birds-2.svg",
+        "src": "/story-art/the-vulture-the-cat-and-the-birds-natural-2.svg",
         "alt": "Key scene for The Vulture, the Cat, and the Birds",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-vulture-the-cat-and-the-birds-3.svg",
+        "src": "/story-art/the-vulture-the-cat-and-the-birds-natural-3.svg",
         "alt": "Closing vignette for The Vulture, the Cat, and the Birds",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -11431,7 +11431,7 @@ export const worldStories = [
         "body": "Trust. Deception. Accountability.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Hitopadeśa;Arnold rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-vulture-the-cat-and-the-birds-1.svg",
+          "src": "/story-art/the-vulture-the-cat-and-the-birds-natural-1.svg",
           "alt": "Opening frontispiece for The Vulture, the Cat, and the Birds",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11446,7 +11446,7 @@ export const worldStories = [
         "body": "The ensuing losses expose the difference between professed virtue and the evidence of behaviour.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Hitopadeśa;Arnold rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-vulture-the-cat-and-the-birds-2.svg",
+          "src": "/story-art/the-vulture-the-cat-and-the-birds-natural-2.svg",
           "alt": "Key scene for The Vulture, the Cat, and the Birds",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11456,7 +11456,7 @@ export const worldStories = [
         "body": "The costs fall on those whose trust was exploited as well as on those directly harmed.",
         "notes": "Source: Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala. https://www.gutenberg.org/ebooks/13268\nTradition / author: Hitopadeśa;Arnold rendering. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-vulture-the-cat-and-the-birds-3.svg",
+          "src": "/story-art/the-vulture-the-cat-and-the-birds-natural-3.svg",
           "alt": "Closing vignette for The Vulture, the Cat, and the Birds",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11503,23 +11503,23 @@ export const worldStories = [
       "locator": "Cyclops"
     },
     "cover": {
-      "src": "/story-art/odysseus-and-the-cyclops-1.svg",
+      "src": "/story-art/odysseus-and-the-cyclops-natural-1.svg",
       "alt": "Opening frontispiece for Odysseus and the Cyclops",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/odysseus-and-the-cyclops-1.svg",
+        "src": "/story-art/odysseus-and-the-cyclops-natural-1.svg",
         "alt": "Opening frontispiece for Odysseus and the Cyclops",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/odysseus-and-the-cyclops-2.svg",
+        "src": "/story-art/odysseus-and-the-cyclops-natural-2.svg",
         "alt": "Key scene for Odysseus and the Cyclops",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/odysseus-and-the-cyclops-3.svg",
+        "src": "/story-art/odysseus-and-the-cyclops-natural-3.svg",
         "alt": "Closing vignette for Odysseus and the Cyclops",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -11530,7 +11530,7 @@ export const worldStories = [
         "body": "Ingenuity. Pride. Consequences.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek epic;Bulfinch retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/odysseus-and-the-cyclops-1.svg",
+          "src": "/story-art/odysseus-and-the-cyclops-natural-1.svg",
           "alt": "Opening frontispiece for Odysseus and the Cyclops",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11545,7 +11545,7 @@ export const worldStories = [
         "body": "Afterward, a boast exposes the identity that secrecy had protected.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek epic;Bulfinch retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/odysseus-and-the-cyclops-2.svg",
+          "src": "/story-art/odysseus-and-the-cyclops-natural-2.svg",
           "alt": "Key scene for Odysseus and the Cyclops",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11555,7 +11555,7 @@ export const worldStories = [
         "body": "The successful escape is followed by a new danger created by the victor's need for recognition.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek epic;Bulfinch retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/odysseus-and-the-cyclops-3.svg",
+          "src": "/story-art/odysseus-and-the-cyclops-natural-3.svg",
           "alt": "Closing vignette for Odysseus and the Cyclops",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11602,23 +11602,23 @@ export const worldStories = [
       "locator": "Sirens"
     },
     "cover": {
-      "src": "/story-art/odysseus-and-the-sirens-1.svg",
+      "src": "/story-art/odysseus-and-the-sirens-natural-1.svg",
       "alt": "Opening frontispiece for Odysseus and the Sirens",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/odysseus-and-the-sirens-1.svg",
+        "src": "/story-art/odysseus-and-the-sirens-natural-1.svg",
         "alt": "Opening frontispiece for Odysseus and the Sirens",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/odysseus-and-the-sirens-2.svg",
+        "src": "/story-art/odysseus-and-the-sirens-natural-2.svg",
         "alt": "Key scene for Odysseus and the Sirens",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/odysseus-and-the-sirens-3.svg",
+        "src": "/story-art/odysseus-and-the-sirens-natural-3.svg",
         "alt": "Closing vignette for Odysseus and the Sirens",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -11629,7 +11629,7 @@ export const worldStories = [
         "body": "Temptation. Precommitment. Trust.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek epic;Bulfinch retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/odysseus-and-the-sirens-1.svg",
+          "src": "/story-art/odysseus-and-the-sirens-natural-1.svg",
           "alt": "Opening frontispiece for Odysseus and the Sirens",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11644,7 +11644,7 @@ export const worldStories = [
         "body": "His crew block their hearing and bind him so that his later commands cannot overturn the earlier plan.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek epic;Bulfinch retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/odysseus-and-the-sirens-2.svg",
+          "src": "/story-art/odysseus-and-the-sirens-natural-2.svg",
           "alt": "Key scene for Odysseus and the Sirens",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11654,7 +11654,7 @@ export const worldStories = [
         "body": "The episode makes advance preparation a way to protect a judgement from a predictable future desire.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek epic;Bulfinch retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/odysseus-and-the-sirens-3.svg",
+          "src": "/story-art/odysseus-and-the-sirens-natural-3.svg",
           "alt": "Closing vignette for Odysseus and the Sirens",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11701,23 +11701,23 @@ export const worldStories = [
       "locator": "Priam"
     },
     "cover": {
-      "src": "/story-art/achilles-and-priam-1.svg",
+      "src": "/story-art/achilles-and-priam-natural-1.svg",
       "alt": "Opening frontispiece for Achilles and Priam",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/achilles-and-priam-1.svg",
+        "src": "/story-art/achilles-and-priam-natural-1.svg",
         "alt": "Opening frontispiece for Achilles and Priam",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/achilles-and-priam-2.svg",
+        "src": "/story-art/achilles-and-priam-natural-2.svg",
         "alt": "Key scene for Achilles and Priam",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/achilles-and-priam-3.svg",
+        "src": "/story-art/achilles-and-priam-natural-3.svg",
         "alt": "Closing vignette for Achilles and Priam",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -11728,7 +11728,7 @@ export const worldStories = [
         "body": "Grief. Mercy. Shared humanity.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek epic;Bulfinch retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/achilles-and-priam-1.svg",
+          "src": "/story-art/achilles-and-priam-natural-1.svg",
           "alt": "Opening frontispiece for Achilles and Priam",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11743,7 +11743,7 @@ export const worldStories = [
         "body": "Shared recognition of grief interrupts the logic of victory and revenge.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek epic;Bulfinch retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/achilles-and-priam-2.svg",
+          "src": "/story-art/achilles-and-priam-natural-2.svg",
           "alt": "Key scene for Achilles and Priam",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11753,7 +11753,7 @@ export const worldStories = [
         "body": "The encounter does not end the war, but it creates a space in which an enemy can be met as a bereaved person.",
         "notes": "Source: Bulfinch's Mythology: The Age of Fable. https://www.gutenberg.org/ebooks/3327\nTradition / author: Ancient Greek epic;Bulfinch retelling. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/achilles-and-priam-3.svg",
+          "src": "/story-art/achilles-and-priam-natural-3.svg",
           "alt": "Closing vignette for Achilles and Priam",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11799,23 +11799,23 @@ export const worldStories = [
       "locator": "Arthur"
     },
     "cover": {
-      "src": "/story-art/arthur-and-the-sword-1.svg",
+      "src": "/story-art/arthur-and-the-sword-natural-1.svg",
       "alt": "Opening frontispiece for Arthur and the Sword",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/arthur-and-the-sword-1.svg",
+        "src": "/story-art/arthur-and-the-sword-natural-1.svg",
         "alt": "Opening frontispiece for Arthur and the Sword",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/arthur-and-the-sword-2.svg",
+        "src": "/story-art/arthur-and-the-sword-natural-2.svg",
         "alt": "Key scene for Arthur and the Sword",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/arthur-and-the-sword-3.svg",
+        "src": "/story-art/arthur-and-the-sword-natural-3.svg",
         "alt": "Closing vignette for Arthur and the Sword",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -11826,7 +11826,7 @@ export const worldStories = [
         "body": "Legitimacy. Identity. Leadership.",
         "notes": "Source: Myths & Legends of the Celtic Race. https://www.gutenberg.org/ebooks/34081\nTradition / author: Arthurian traditions;Rolleston synthesis. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/arthur-and-the-sword-1.svg",
+          "src": "/story-art/arthur-and-the-sword-natural-1.svg",
           "alt": "Opening frontispiece for Arthur and the Sword",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11841,7 +11841,7 @@ export const worldStories = [
         "body": "The image of authority emerging from outside established expectations has many versions.",
         "notes": "Source: Myths & Legends of the Celtic Race. https://www.gutenberg.org/ebooks/34081\nTradition / author: Arthurian traditions;Rolleston synthesis. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/arthur-and-the-sword-2.svg",
+          "src": "/story-art/arthur-and-the-sword-natural-2.svg",
           "alt": "Key scene for Arthur and the Sword",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11851,7 +11851,7 @@ export const worldStories = [
         "body": "This record identifies a historical synthesis rather than treating every sword-in-stone and lake-sword episode as the same event.",
         "notes": "Source: Myths & Legends of the Celtic Race. https://www.gutenberg.org/ebooks/34081\nTradition / author: Arthurian traditions;Rolleston synthesis. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/arthur-and-the-sword-3.svg",
+          "src": "/story-art/arthur-and-the-sword-natural-3.svg",
           "alt": "Closing vignette for Arthur and the Sword",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11899,23 +11899,23 @@ export const worldStories = [
       "locator": "Uta-Napishtim"
     },
     "cover": {
-      "src": "/story-art/utnapishtim-and-the-great-flood-1.svg",
+      "src": "/story-art/utnapishtim-and-the-great-flood-natural-1.svg",
       "alt": "Opening frontispiece for Utnapishtim and the Great Flood",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/utnapishtim-and-the-great-flood-1.svg",
+        "src": "/story-art/utnapishtim-and-the-great-flood-natural-1.svg",
         "alt": "Opening frontispiece for Utnapishtim and the Great Flood",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/utnapishtim-and-the-great-flood-2.svg",
+        "src": "/story-art/utnapishtim-and-the-great-flood-natural-2.svg",
         "alt": "Key scene for Utnapishtim and the Great Flood",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/utnapishtim-and-the-great-flood-3.svg",
+        "src": "/story-art/utnapishtim-and-the-great-flood-natural-3.svg",
         "alt": "Closing vignette for Utnapishtim and the Great Flood",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -11926,7 +11926,7 @@ export const worldStories = [
         "body": "Survival. Warning. Mortality.",
         "notes": "Source: The Babylonian Story of the Deluge as Told by Assyrian Tablets from Nineveh\nThe Discovery of the Tablets at Nineveh by Layard, Rassam and Smith. https://www.gutenberg.org/ebooks/7096\nTradition / author: Akkadian Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/utnapishtim-and-the-great-flood-1.svg",
+          "src": "/story-art/utnapishtim-and-the-great-flood-natural-1.svg",
           "alt": "Opening frontispiece for Utnapishtim and the Great Flood",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11941,7 +11941,7 @@ export const worldStories = [
         "body": "The account includes the storm, the search for land, and an exceptional aftermath for the survivor and his wife.",
         "notes": "Source: The Babylonian Story of the Deluge as Told by Assyrian Tablets from Nineveh\nThe Discovery of the Tablets at Nineveh by Layard, Rassam and Smith. https://www.gutenberg.org/ebooks/7096\nTradition / author: Akkadian Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/utnapishtim-and-the-great-flood-2.svg",
+          "src": "/story-art/utnapishtim-and-the-great-flood-natural-2.svg",
           "alt": "Key scene for Utnapishtim and the Great Flood",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11951,7 +11951,7 @@ export const worldStories = [
         "body": "In Gilgamesh's journey, hearing it exposes the difference between a unique exception and a repeatable escape from death.",
         "notes": "Source: The Babylonian Story of the Deluge as Told by Assyrian Tablets from Nineveh\nThe Discovery of the Tablets at Nineveh by Layard, Rassam and Smith. https://www.gutenberg.org/ebooks/7096\nTradition / author: Akkadian Mesopotamian. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/utnapishtim-and-the-great-flood-3.svg",
+          "src": "/story-art/utnapishtim-and-the-great-flood-natural-3.svg",
           "alt": "Closing vignette for Utnapishtim and the Great Flood",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -11997,23 +11997,23 @@ export const worldStories = [
       "locator": "Dhruva"
     },
     "cover": {
-      "src": "/story-art/dhruva-and-the-fixed-star-1.svg",
+      "src": "/story-art/dhruva-and-the-fixed-star-natural-1.svg",
       "alt": "Opening frontispiece for Dhruva and the Fixed Star",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/dhruva-and-the-fixed-star-1.svg",
+        "src": "/story-art/dhruva-and-the-fixed-star-natural-1.svg",
         "alt": "Opening frontispiece for Dhruva and the Fixed Star",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/dhruva-and-the-fixed-star-2.svg",
+        "src": "/story-art/dhruva-and-the-fixed-star-natural-2.svg",
         "alt": "Key scene for Dhruva and the Fixed Star",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/dhruva-and-the-fixed-star-3.svg",
+        "src": "/story-art/dhruva-and-the-fixed-star-natural-3.svg",
         "alt": "Closing vignette for Dhruva and the Fixed Star",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -12024,7 +12024,7 @@ export const worldStories = [
         "body": "Recognition. Devotion. Steadfastness.",
         "notes": "Source: Ancient Ballads and Legends of Hindustan. https://www.gutenberg.org/ebooks/23245\nTradition / author: Toru Dutt literary rendering of Purāṇic tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/dhruva-and-the-fixed-star-1.svg",
+          "src": "/story-art/dhruva-and-the-fixed-star-natural-1.svg",
           "alt": "Opening frontispiece for Dhruva and the Fixed Star",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -12039,7 +12039,7 @@ export const worldStories = [
         "body": "Dutt's authored English rendering allows the library to show a named Indian writer revitalising an inherited narrative, rather than describing every English retelling as an outside translation.",
         "notes": "Source: Ancient Ballads and Legends of Hindustan. https://www.gutenberg.org/ebooks/23245\nTradition / author: Toru Dutt literary rendering of Purāṇic tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/dhruva-and-the-fixed-star-2.svg",
+          "src": "/story-art/dhruva-and-the-fixed-star-natural-2.svg",
           "alt": "Key scene for Dhruva and the Fixed Star",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -12049,7 +12049,7 @@ export const worldStories = [
         "body": "Dutt's authored English rendering allows the library to show a named Indian writer revitalising an inherited narrative, rather than describing every English retelling as an outside translation.",
         "notes": "Source: Ancient Ballads and Legends of Hindustan. https://www.gutenberg.org/ebooks/23245\nTradition / author: Toru Dutt literary rendering of Purāṇic tradition. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/dhruva-and-the-fixed-star-3.svg",
+          "src": "/story-art/dhruva-and-the-fixed-star-natural-3.svg",
           "alt": "Closing vignette for Dhruva and the Fixed Star",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -12096,23 +12096,23 @@ export const worldStories = [
       "locator": "Buttoo"
     },
     "cover": {
-      "src": "/story-art/buttoo-the-excluded-archer-1.svg",
+      "src": "/story-art/buttoo-the-excluded-archer-natural-1.svg",
       "alt": "Opening frontispiece for Buttoo: The Excluded Archer",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/buttoo-the-excluded-archer-1.svg",
+        "src": "/story-art/buttoo-the-excluded-archer-natural-1.svg",
         "alt": "Opening frontispiece for Buttoo: The Excluded Archer",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/buttoo-the-excluded-archer-2.svg",
+        "src": "/story-art/buttoo-the-excluded-archer-natural-2.svg",
         "alt": "Key scene for Buttoo: The Excluded Archer",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/buttoo-the-excluded-archer-3.svg",
+        "src": "/story-art/buttoo-the-excluded-archer-natural-3.svg",
         "alt": "Closing vignette for Buttoo: The Excluded Archer",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -12123,7 +12123,7 @@ export const worldStories = [
         "body": "Exclusion. Learning. Inequality.",
         "notes": "Source: Ancient Ballads and Legends of Hindustan. https://www.gutenberg.org/ebooks/23245\nTradition / author: Toru Dutt rendering of Ekalavya narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/buttoo-the-excluded-archer-1.svg",
+          "src": "/story-art/buttoo-the-excluded-archer-natural-1.svg",
           "alt": "Opening frontispiece for Buttoo: The Excluded Archer",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -12138,7 +12138,7 @@ export const worldStories = [
         "body": "The teacher whose image he honours demands a devastating payment.",
         "notes": "Source: Ancient Ballads and Legends of Hindustan. https://www.gutenberg.org/ebooks/23245\nTradition / author: Toru Dutt rendering of Ekalavya narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/buttoo-the-excluded-archer-2.svg",
+          "src": "/story-art/buttoo-the-excluded-archer-natural-2.svg",
           "alt": "Key scene for Buttoo: The Excluded Archer",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -12148,7 +12148,7 @@ export const worldStories = [
         "body": "The poem makes a compelling counterpoint to simple stories of rewarded dedication by exposing the unequal power governing access to knowledge.",
         "notes": "Source: Ancient Ballads and Legends of Hindustan. https://www.gutenberg.org/ebooks/23245\nTradition / author: Toru Dutt rendering of Ekalavya narrative. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/buttoo-the-excluded-archer-3.svg",
+          "src": "/story-art/buttoo-the-excluded-archer-natural-3.svg",
           "alt": "Closing vignette for Buttoo: The Excluded Archer",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -12194,23 +12194,23 @@ export const worldStories = [
       "locator": "Happy Prince"
     },
     "cover": {
-      "src": "/story-art/the-happy-prince-the-swallow-s-choice-1.svg",
+      "src": "/story-art/the-happy-prince-the-swallow-s-choice-natural-1.svg",
       "alt": "Opening frontispiece for The Happy Prince: The Swallow's Choice",
       "caption": "Original pen-and-ink illustration · emgrafica"
     },
     "illustrations": [
       {
-        "src": "/story-art/the-happy-prince-the-swallow-s-choice-1.svg",
+        "src": "/story-art/the-happy-prince-the-swallow-s-choice-natural-1.svg",
         "alt": "Opening frontispiece for The Happy Prince: The Swallow's Choice",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-happy-prince-the-swallow-s-choice-2.svg",
+        "src": "/story-art/the-happy-prince-the-swallow-s-choice-natural-2.svg",
         "alt": "Key scene for The Happy Prince: The Swallow's Choice",
         "caption": "Original pen-and-ink illustration · emgrafica"
       },
       {
-        "src": "/story-art/the-happy-prince-the-swallow-s-choice-3.svg",
+        "src": "/story-art/the-happy-prince-the-swallow-s-choice-natural-3.svg",
         "alt": "Closing vignette for The Happy Prince: The Swallow's Choice",
         "caption": "Original pen-and-ink illustration · emgrafica"
       }
@@ -12221,7 +12221,7 @@ export const worldStories = [
         "body": "Care. Commitment. Time.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Episode within Oscar Wilde's Happy Prince;not a distinct traditional tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-happy-prince-the-swallow-s-choice-1.svg",
+          "src": "/story-art/the-happy-prince-the-swallow-s-choice-natural-1.svg",
           "alt": "Opening frontispiece for The Happy Prince: The Swallow's Choice",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -12236,7 +12236,7 @@ export const worldStories = [
         "body": "Each delay changes a temporary favour into a commitment with growing physical cost.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Episode within Oscar Wilde's Happy Prince;not a distinct traditional tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-happy-prince-the-swallow-s-choice-2.svg",
+          "src": "/story-art/the-happy-prince-the-swallow-s-choice-natural-2.svg",
           "alt": "Key scene for The Happy Prince: The Swallow's Choice",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }
@@ -12246,7 +12246,7 @@ export const worldStories = [
         "body": "This episode record is linked to its parent story, demonstrating how a long narrative can yield a focused presentation without being counted as a separate traditional tale.",
         "notes": "Source: The Happy Prince, and Other Tales. https://www.gutenberg.org/ebooks/902\nTradition / author: Episode within Oscar Wilde's Happy Prince;not a distinct traditional tale. Original short editorial adaptation for POLYGRAPHIC; interpretations can differ.",
         "illustration": {
-          "src": "/story-art/the-happy-prince-the-swallow-s-choice-3.svg",
+          "src": "/story-art/the-happy-prince-the-swallow-s-choice-natural-3.svg",
           "alt": "Closing vignette for The Happy Prince: The Swallow's Choice",
           "caption": "Original pen-and-ink illustration · emgrafica"
         }

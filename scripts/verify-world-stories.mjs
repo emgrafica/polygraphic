@@ -32,6 +32,11 @@ for (const story of worldStories) {
       const record = recorded.get(art.src);
       if (
         !record ||
+        !record.transparent ||
+        record.svg_ink_pixels_256 < 650 ||
+        record.vectorization.geometry_optimization !== false ||
+        record.source_ink_edge_pixels !== 0 ||
+        record.svg_ink_edge_pixels !== 0 ||
         record.sha256 !== createHash("sha256").update(b).digest("hex")
       )
         throw Error("Illustration hash mismatch");

@@ -145,7 +145,8 @@ test("illustrated templates survive saving, service restart, public sharing and 
           STORY_ART_READY: "1",
           STORY_ART: {
             async get(key) {
-              const asset = assets["/" + key];
+              const asset =
+                assets["/" + key.replace(/-([123])\.svg$/, "-natural-$1.svg")];
               if (!asset) return null;
               const bytes = Buffer.from(asset.body);
               return {
@@ -304,4 +305,50 @@ test("SVG bucket bootstrap hides unready examples and upload is temporary, bound
   );
   delete env.POLY_STORY_ART_UPLOAD_TOKEN;
   assert.equal((await upload(svg)).status, 404);
+});
+
+test("artwork is unframed ink and legacy saved illustration URLs resolve to the new contours", async () => {
+  const { canonicalIllustrationPath } =
+    await import("../shared/illustration-paths.js");
+  const src = worldStories[0].illustrations[0].src;
+  assert.match(src, /-natural-1\.svg$/);
+  const legacy = src.replace("-natural-1.svg", "-1.svg");
+  assert.equal(canonicalIllustrationPath(legacy), src);
+  const svg = await readFile(
+    new URL("../public" + src, import.meta.url),
+    "utf8",
+  );
+  assert.ok(isVectorSVG(svg));
+  assert.equal(
+    isVectorSVG(
+      svg.replace("</svg>", '<path fill="#fff" d="M0 0h1024v1024H0z"/></svg>'),
+    ),
+    false,
+  );
+  assert.equal(
+    isVectorSVG(
+      svg.replace("</svg>", '<rect width="1024" height="1024"/></svg>'),
+    ),
+    false,
+  );
+  assert.equal(
+    isVectorSVG(svg.replace("</svg>", '<g clip-path="url(#frame)"></g></svg>')),
+    false,
+  );
+  let requested;
+  const env = {
+    STORY_ART: {
+      async get(key) {
+        requested = key;
+        return { body: svg };
+      },
+    },
+  };
+  const response = await storyArtResponse(
+    new Request("https://polygraphic.app" + legacy),
+    env,
+  );
+  assert.equal(response.status, 200);
+  assert.equal(requested, legacy.slice(1));
+  assert.equal(await response.text(), svg);
 });

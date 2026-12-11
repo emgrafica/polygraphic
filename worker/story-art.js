@@ -1,7 +1,9 @@
-import { worldStories } from "../src/world-stories.js";
-export const illustrationPaths = new Set(
-  worldStories.flatMap((s) => s.illustrations.map((a) => a.src)),
-);
+import {
+  illustrationPaths,
+  canonicalIllustrationPath,
+  illustrationStorageKey,
+} from "../shared/illustration-paths.js";
+export { illustrationPaths };
 export const catalogueReady = (env) =>
   !env.STORY_ART || env.STORY_ART_READY === "1";
 export function isVectorSVG(svg) {
@@ -10,12 +12,15 @@ export function isVectorSVG(svg) {
     /^<svg\b/.test(svg) &&
     /\bviewBox="[\d. -]+"/.test(svg) &&
     /<path\b/.test(svg) &&
+    [...svg.matchAll(/\bfill="([^"]+)"/g)].every((m) =>
+      ["#000", "#000000", "black", "none"].includes(m[1]),
+    ) &&
     /<\/svg>$/.test(svg) &&
     !/<!|<\?|\b(?:href|style|on\w+)\s*=|url\s*\(|data:|javascript:/i.test(
       svg,
     ) &&
     [...svg.matchAll(/<\/?([\w:-]+)/g)].every((m) =>
-      ["svg", "path", "g", "rect"].includes(m[1]),
+      ["svg", "path", "g"].includes(m[1]),
     ) &&
     [...svg.matchAll(/\s([\w:-]+)\s*=/g)].every((m) =>
       [
@@ -40,6 +45,8 @@ export async function storyArtResponse(request, env) {
   if (!illustrationPaths.has(assetPath) || !env.STORY_ART)
     return new Response("Not found", { status: 404 });
   if (upload) {
+    if (canonicalIllustrationPath(assetPath) !== assetPath)
+      return new Response("Not found", { status: 404 });
     if (
       !env.POLY_STORY_ART_UPLOAD_TOKEN ||
       request.headers.get("Authorization") !==
@@ -65,7 +72,7 @@ export async function storyArtResponse(request, env) {
     const svg = new TextDecoder().decode(bytes);
     if (!isVectorSVG(svg))
       return new Response("Invalid vector artwork", { status: 400 });
-    await env.STORY_ART.put(assetPath.slice(1), bytes, {
+    await env.STORY_ART.put(illustrationStorageKey(assetPath), bytes, {
       httpMetadata: {
         contentType: "image/svg+xml",
         cacheControl: "public,max-age=3600",
@@ -75,7 +82,7 @@ export async function storyArtResponse(request, env) {
   }
   if (!["GET", "HEAD"].includes(request.method))
     return new Response("Method not allowed", { status: 405 });
-  const object = await env.STORY_ART.get(assetPath.slice(1));
+  const object = await env.STORY_ART.get(illustrationStorageKey(assetPath));
   if (!object) return new Response("Not found", { status: 404 });
   const headers = new Headers({
     "Content-Type": "image/svg+xml",

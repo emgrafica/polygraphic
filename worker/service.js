@@ -1,3 +1,4 @@
+import { illustrationStorageKey } from "../shared/illustration-paths.js";
 import { catalogueReady } from "./story-art.js";
 import { stories } from "../src/content.js";
 import { validateStory, slideMarkup, escape } from "../shared/story.js";
@@ -372,7 +373,7 @@ export function createService(
               const asset = illustrationAssets[src];
               const stored =
                 !asset && env.STORY_ART
-                  ? await env.STORY_ART.get(src.slice(1))
+                  ? await env.STORY_ART.get(illustrationStorageKey(src))
                   : null;
               if (!asset && !stored)
                 fail(

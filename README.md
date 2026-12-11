@@ -72,4 +72,4 @@ This version supports plain-text slides and a fixed library of starter templates
 
 reveal.js and other dependencies retain their respective licences. Exported decks include the reveal.js MIT licence.
 
-The illustrated world-story library uses 372 genuine SVG illustrations (three per story), with first-party R2 delivery and SVG files bundled into offline reveal.js exports. See [content and artwork documentation](docs/world-stories/README.md) for publication gates, provenance, tracing and deployment.
+The illustrated world-story library uses 372 freestanding, transparent SVG illustrations (three per story), with complete silhouettes and natural edges, with first-party R2 delivery and SVG files bundled into offline reveal.js exports. See [content and artwork documentation](docs/world-stories/README.md) for publication gates, provenance, tracing and deployment.

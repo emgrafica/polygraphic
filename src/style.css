@@ -2457,8 +2457,9 @@ form > .button {
   height: 100%;
   aspect-ratio: 1;
   object-fit: contain;
-  border-radius: 12px;
-  background: #fff;
+  border-radius: 0;
+  background: transparent;
+  filter: var(--art-filter, none);
 }
 .story-card:has(.card-art) .card-title {
   margin-top: auto;
@@ -2480,8 +2481,9 @@ form > .button {
   height: auto;
   aspect-ratio: 1;
   object-fit: contain;
-  border-radius: 12px;
-  background: #fff;
+  border-radius: 0;
+  background: transparent;
+  filter: var(--art-filter, none);
 }
 .story-context,
 .story-source {
@@ -2497,9 +2499,10 @@ form > .button {
   height: auto;
   aspect-ratio: 1;
   object-fit: contain;
-  border-radius: 12px;
+  border-radius: 0;
   margin: 20px 0 12px 20px;
-  background: #fff;
+  background: transparent;
+  filter: var(--art-filter, none);
 }
 .list-view .story-card .card-art {
   width: 72px;
