@@ -1,0 +1,2476 @@
+[
+  {
+    "source_id": "pg-21",
+    "repository": "Project Gutenberg",
+    "title": "Three hundred Aesop’s fables\nTranslated by George Fyler Townsend",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Fables, Greek -- Translations into English",
+      "Aesop's fables -- Translations into English"
+    ],
+    "library_of_congress_classifications": [
+      "PA",
+      "PZ"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Mythology, Legends & Folklore",
+      "Category: Classics of Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Aesop, 621? BCE-565? BCE; Townsend, George Fyler, 1814-1900 [Translator]",
+    "historical_edition_year": 1867,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2008-06-25",
+    "tradition_as_researched": "Aesopic",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Greece"
+    ],
+    "default_form": "fable",
+    "contributors": [
+      {
+        "name": "Aesop",
+        "birth_year": null,
+        "death_year": null,
+        "role": "creator"
+      },
+      {
+        "name": "Townsend, George Fyler",
+        "birth_year": "1814",
+        "death_year": "1900",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [
+      "Aesop"
+    ],
+    "latest_known_text_contributor_death_year": 1900,
+    "general_life70_candidate_start_year": 1971,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/21",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/21/pg21.rdf",
+    "cached_source_sha256": "e5e1c7a919a1ba8992d3df0e80d8beef2253a16684ca80bd2eaf706fe931d133",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-7885",
+    "repository": "Project Gutenberg",
+    "title": "Celtic Fairy Tales",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Fairy tales",
+      "Tales -- Ireland",
+      "Folklore -- Ireland",
+      "Folklore -- Great Britain",
+      "Celts -- Folklore",
+      "Fairy tales -- Great Britain",
+      "Tales -- Great Britain",
+      "Fairy tales -- Ireland"
+    ],
+    "library_of_congress_classifications": [
+      "PZ"
+    ],
+    "gutenberg_bookshelves": [
+      "Folklore",
+      "Children's Myths, Fairy Tales, etc.",
+      "Category: Children & Young Adult Reading",
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Jacobs, Joseph, 1854-1916 [Compiler]",
+    "historical_edition_year": 1892,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2005-04-01",
+    "tradition_as_researched": "Celtic collection",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Ireland",
+      "Scotland",
+      "Wales"
+    ],
+    "default_form": "fairy_tale",
+    "contributors": [
+      {
+        "name": "Jacobs, Joseph",
+        "birth_year": "1854",
+        "death_year": "1916",
+        "role": "com"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1916,
+    "general_life70_candidate_start_year": 1987,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/7885",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/7885/pg7885.rdf",
+    "cached_source_sha256": "22f1b4c9ae46bb1b631591086b0759cafb7b0619609963bfed02d61ac409491f",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-7439",
+    "repository": "Project Gutenberg",
+    "title": "English Fairy Tales",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Folklore -- England",
+      "Fairy tales -- England"
+    ],
+    "library_of_congress_classifications": [
+      "GR",
+      "PN"
+    ],
+    "gutenberg_bookshelves": [
+      "Children's Myths, Fairy Tales, etc.",
+      "Category: Children & Young Adult Reading",
+      "Category: Mythology, Legends & Folklore",
+      "Category: British Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Jacobs, Joseph, 1854-1916 [Compiler]",
+    "historical_edition_year": 1890,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2005-02-01",
+    "tradition_as_researched": "English collection",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "United Kingdom"
+    ],
+    "default_form": "fairy_tale",
+    "contributors": [
+      {
+        "name": "Jacobs, Joseph",
+        "birth_year": "1854",
+        "death_year": "1916",
+        "role": "com"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1916,
+    "general_life70_candidate_start_year": 1987,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/7439",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/7439/pg7439.rdf",
+    "cached_source_sha256": "d180fd08a3f2360f09f4f14c32ee15175dde857ae1f2b986b77a6ce02138604c",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-5160",
+    "repository": "Project Gutenberg",
+    "title": "The Mabinogion",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Welsh literature -- 1100-1400 -- Translations into English",
+      "Mythology, Celtic -- Wales",
+      "Tales -- Wales"
+    ],
+    "library_of_congress_classifications": [
+      "PB"
+    ],
+    "gutenberg_bookshelves": [
+      "Fantasy",
+      "Category: Historical Novels",
+      "Category: Adventure",
+      "Category: Mythology, Legends & Folklore",
+      "Category: Classics of Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Schreiber, Charlotte, Lady, 1812-1895 [Translator]",
+    "historical_edition_year": 1877,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2004-02-01",
+    "tradition_as_researched": "Medieval Welsh",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Wales"
+    ],
+    "default_form": "myth",
+    "contributors": [
+      {
+        "name": "Schreiber, Charlotte, Lady",
+        "birth_year": "1812",
+        "death_year": "1895",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1895,
+    "general_life70_candidate_start_year": 1966,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/5160",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/5160/pg5160.rdf",
+    "cached_source_sha256": "dbc8bfe181e79b7450d16a20e6adc09f1be26f1df9eaf58636a030832eb82e0b",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-5186",
+    "repository": "Project Gutenberg",
+    "title": "Kalevala : the Epic Poem of Finland — Complete",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Finnish poetry -- Translations into English"
+    ],
+    "library_of_congress_classifications": [
+      "PH"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Poetry",
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Lönnrot, Elias, 1802-1884 [Compiler]; Crawford, John Martin, 1845-1916 [Translator]",
+    "historical_edition_year": 1888,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2004-02-01",
+    "tradition_as_researched": "Finnic-Karelian epic",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Finland"
+    ],
+    "default_form": "epic",
+    "contributors": [
+      {
+        "name": "Lönnrot, Elias",
+        "birth_year": "1802",
+        "death_year": "1884",
+        "role": "com"
+      },
+      {
+        "name": "Crawford, John Martin",
+        "birth_year": "1845",
+        "death_year": "1916",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1916,
+    "general_life70_candidate_start_year": 1987,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/5186",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/5186/pg5186.rdf",
+    "cached_source_sha256": "b604ab254f6b3264afd5aa963f5b205c38da3aba1d1f2e9016369de4e9f70bee",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-28497",
+    "repository": "Project Gutenberg",
+    "title": "Myths of the Norsemen: From the Eddas and Sagas",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Mythology, Norse"
+    ],
+    "library_of_congress_classifications": [
+      "BL"
+    ],
+    "gutenberg_bookshelves": [
+      "Paganism",
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Guerber, H. A. (Hélène Adeline), 1859-1929",
+    "historical_edition_year": 1909,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2009-04-04",
+    "tradition_as_researched": "Norse literary compendium",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Iceland",
+      "Norway",
+      "Denmark",
+      "Sweden"
+    ],
+    "default_form": "myth",
+    "contributors": [
+      {
+        "name": "Guerber, H. A. (Hélène Adeline)",
+        "birth_year": "1859",
+        "death_year": "1929",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1929,
+    "general_life70_candidate_start_year": 2000,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/28497",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/28497/pg28497.rdf",
+    "cached_source_sha256": "928870661212aa4a637ef42012e12cf5206f0ee3125ed2ba9b1a7d617e7f327c",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-14391",
+    "repository": "Project Gutenberg",
+    "title": "The Cattle-Raid of Cualnge (Tain Bo Cualnge) : An Old Irish Prose-Epic",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Epic literature, Irish -- Translations into English",
+      "Cattle stealing -- Fiction",
+      "Heroes -- Ulster (Northern Ireland and Ireland) -- Legends",
+      "Tales -- Ulster (Northern Ireland and Ireland)",
+      "Cuchulain (Legendary character) -- Fiction",
+      "Mythology, Celtic -- Ulster (Northern Ireland and Ireland)",
+      "Tales, Medieval -- Translations into English"
+    ],
+    "library_of_congress_classifications": [
+      "PB"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Mythology, Legends & Folklore",
+      "Category: Classics of Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Faraday, Lucy Winifred, 1872-1948 [Translator]",
+    "historical_edition_year": 1904,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2004-12-20",
+    "tradition_as_researched": "Ulster cycle",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Ireland"
+    ],
+    "default_form": "epic",
+    "contributors": [
+      {
+        "name": "Faraday, Lucy Winifred",
+        "birth_year": "1872",
+        "death_year": "1948",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1948,
+    "general_life70_candidate_start_year": 2019,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/14391",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/14391/pg14391.rdf",
+    "cached_source_sha256": "7ab3734b873a711fa6439909ca592a00330291b1ef40391716cef1d662adff14",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-16464",
+    "repository": "Project Gutenberg",
+    "title": "The Ancient Irish Epic Tale Táin Bó Cúalnge",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Mythology, Celtic -- Ireland"
+    ],
+    "library_of_congress_classifications": [
+      "PB"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Historical Novels",
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Dunn, Joseph, 1872-1951 [Translator]",
+    "historical_edition_year": 1914,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2005-08-07",
+    "tradition_as_researched": "Ulster cycle",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Ireland"
+    ],
+    "default_form": "epic",
+    "contributors": [
+      {
+        "name": "Dunn, Joseph",
+        "birth_year": "1872",
+        "death_year": "1951",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1951,
+    "general_life70_candidate_start_year": 2022,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/16464",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/16464/pg16464.rdf",
+    "cached_source_sha256": "d11f8e8cd09b6824397ae8410f064015deca75d778605c654ce75d0f394b77bf",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-34081",
+    "repository": "Project Gutenberg",
+    "title": "Myths & Legends of the Celtic Race",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Celts -- Religion",
+      "Mythology, Celtic"
+    ],
+    "library_of_congress_classifications": [
+      "BL",
+      "PB"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Mythology, Legends & Folklore",
+      "Category: History - British",
+      "Category: History - European"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Rolleston, T. W. (Thomas William), 1857-1920",
+    "historical_edition_year": 1911,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2010-10-17",
+    "tradition_as_researched": "Celtic compendium",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Ireland",
+      "Wales",
+      "United Kingdom"
+    ],
+    "default_form": "myth",
+    "contributors": [
+      {
+        "name": "Rolleston, T. W. (Thomas William)",
+        "birth_year": "1857",
+        "death_year": "1920",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1920,
+    "general_life70_candidate_start_year": 1991,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/34081",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/34081/pg34081.rdf",
+    "cached_source_sha256": "cc224b5213406f435991751333811d5cb4f3d35765a376d1fb7aa86abd4b799c",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-2892",
+    "repository": "Project Gutenberg",
+    "title": "Irish Fairy Tales",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Tales -- Ireland",
+      "Folklore -- Ireland",
+      "Fairy tales -- Ireland"
+    ],
+    "library_of_congress_classifications": [
+      "PR",
+      "PZ"
+    ],
+    "gutenberg_bookshelves": [
+      "Fantasy",
+      "Folklore",
+      "Children's Myths, Fairy Tales, etc.",
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Stephens, James, 1882-1950; Rackham, Arthur, 1867-1939 [Illustrator]",
+    "historical_edition_year": 1920,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2001-11-01",
+    "tradition_as_researched": "Irish literary retellings",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Ireland"
+    ],
+    "default_form": "folktale",
+    "contributors": [
+      {
+        "name": "Stephens, James",
+        "birth_year": "1882",
+        "death_year": "1950",
+        "role": "creator"
+      },
+      {
+        "name": "Rackham, Arthur",
+        "birth_year": "1867",
+        "death_year": "1939",
+        "role": "ill"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1950,
+    "general_life70_candidate_start_year": 2021,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/2892",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/2892/pg2892.rdf",
+    "cached_source_sha256": "2fa451f122e68054d2ea67bc020d72d2c11fddcdba34fe0f7758f39c8f9aa7a7",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-9411",
+    "repository": "Project Gutenberg",
+    "title": "Legends of the Gods\nThe Egyptian Texts, edited with Translations",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Egyptian literature -- Translations into English",
+      "Mythology, Egyptian"
+    ],
+    "library_of_congress_classifications": [
+      "BL"
+    ],
+    "gutenberg_bookshelves": [
+      "Egypt",
+      "Paganism",
+      "Mythology",
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Budge, E. A. Wallis (Ernest Alfred Wallis), Sir, 1857-1934",
+    "historical_edition_year": 1912,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2005-12-01",
+    "tradition_as_researched": "Ancient Egyptian",
+    "broad_geographic_scope": "Africa",
+    "modern_place_locators": [
+      "Egypt"
+    ],
+    "default_form": "myth",
+    "contributors": [
+      {
+        "name": "Budge, E. A. Wallis (Ernest Alfred Wallis), Sir",
+        "birth_year": "1857",
+        "death_year": "1934",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1934,
+    "general_life70_candidate_start_year": 2005,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/9411",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/9411/pg9411.rdf",
+    "cached_source_sha256": "b3fd25776cf45559696b09d76ec3095a7337648100ee3bd1b9485b1a25f58f87",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-9914",
+    "repository": "Project Gutenberg",
+    "title": "The Babylonian Legends of the Creation",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Cosmogony, Babylonian",
+      "Assyro-Babylonian literature"
+    ],
+    "library_of_congress_classifications": [
+      "BL"
+    ],
+    "gutenberg_bookshelves": [
+      "Mythology",
+      "Category: Mythology, Legends & Folklore",
+      "Category: Archaeology & Anthropology"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Budge, E. A. Wallis (Ernest Alfred Wallis), Sir, 1857-1934",
+    "historical_edition_year": 1921,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2006-02-01",
+    "tradition_as_researched": "Babylonian",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "Iraq"
+    ],
+    "default_form": "creation_myth",
+    "contributors": [
+      {
+        "name": "Budge, E. A. Wallis (Ernest Alfred Wallis), Sir",
+        "birth_year": "1857",
+        "death_year": "1934",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1934,
+    "general_life70_candidate_start_year": 2005,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/9914",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/9914/pg9914.rdf",
+    "cached_source_sha256": "2433c45a712caacbe6afd21e5bb189fba69aa984782ff1b0086fc392c8bb84bb",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-43662",
+    "repository": "Project Gutenberg",
+    "title": "Myths and Legends of Ancient Egypt",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Egypt -- Antiquities",
+      "Egypt -- Religion"
+    ],
+    "library_of_congress_classifications": [
+      "BL"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Mythology, Legends & Folklore",
+      "Category: History - Ancient",
+      "Category: Archaeology & Anthropology",
+      "Category: Religion/Spirituality"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Spence, Lewis, 1874-1955; Paul, Evelyn, 1883-1963 [Illustrator]",
+    "historical_edition_year": 1915,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2013-09-07",
+    "tradition_as_researched": "Ancient Egyptian",
+    "broad_geographic_scope": "Africa",
+    "modern_place_locators": [
+      "Egypt"
+    ],
+    "default_form": "myth",
+    "contributors": [
+      {
+        "name": "Spence, Lewis",
+        "birth_year": "1874",
+        "death_year": "1955",
+        "role": "creator"
+      },
+      {
+        "name": "Paul, Evelyn",
+        "birth_year": "1883",
+        "death_year": "1963",
+        "role": "ill"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1955,
+    "general_life70_candidate_start_year": 2026,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/43662",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/43662/pg43662.rdf",
+    "cached_source_sha256": "638da1292fea295aa5de8082147819f92a5bae156aaa6d4f377bd45783815987",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-46051",
+    "repository": "Project Gutenberg",
+    "title": "South American Jungle Tales",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Animals -- Juvenile fiction"
+    ],
+    "library_of_congress_classifications": [
+      "PZ"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Short Stories",
+      "Category: Children & Young Adult Reading"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Quiroga, Horacio, 1878-1937; Ripley, Aiden Lassell, 1896-1969 [Illustrator]; Livingston, Arthur, 1883-1944 [Translator]",
+    "historical_edition_year": 1922,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2014-06-20",
+    "tradition_as_researched": "Rioplatense literary animal stories",
+    "broad_geographic_scope": "South America",
+    "modern_place_locators": [
+      "Argentina",
+      "Uruguay"
+    ],
+    "default_form": "literary_short_story",
+    "contributors": [
+      {
+        "name": "Quiroga, Horacio",
+        "birth_year": "1878",
+        "death_year": "1937",
+        "role": "creator"
+      },
+      {
+        "name": "Ripley, Aiden Lassell",
+        "birth_year": "1896",
+        "death_year": "1969",
+        "role": "ill"
+      },
+      {
+        "name": "Livingston, Arthur",
+        "birth_year": "1883",
+        "death_year": "1944",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1944,
+    "general_life70_candidate_start_year": 2015,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/46051",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/46051/pg46051.rdf",
+    "cached_source_sha256": "b69d8fea106718a3bbdcaab2238520f63aa120ca66edb3fc809c350110ee5ad7",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-21040",
+    "repository": "Project Gutenberg",
+    "title": "Brazilian Tales",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Short stories, Brazilian -- Translations into English",
+      "Brazil -- Social life and customs -- Fiction"
+    ],
+    "library_of_congress_classifications": [
+      "PQ"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Literature - Other",
+      "Category: Short Stories"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Goldberg, Isaac, 1887-1938 [Translator]; Albuquerque, Medeiros e, 1867-1934; Coelho Netto, Henrique, 1864-1934; Dolores, Carmen, 1852-1910; Machado de Assis, 1839-1908",
+    "historical_edition_year": 1921,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2007-04-12",
+    "tradition_as_researched": "Brazilian literary stories",
+    "broad_geographic_scope": "South America",
+    "modern_place_locators": [
+      "Brazil"
+    ],
+    "default_form": "literary_short_story",
+    "contributors": [
+      {
+        "name": "Goldberg, Isaac",
+        "birth_year": "1887",
+        "death_year": "1938",
+        "role": "trl"
+      },
+      {
+        "name": "Albuquerque, Medeiros e",
+        "birth_year": "1867",
+        "death_year": "1934",
+        "role": "creator"
+      },
+      {
+        "name": "Coelho Netto, Henrique",
+        "birth_year": "1864",
+        "death_year": "1934",
+        "role": "creator"
+      },
+      {
+        "name": "Dolores, Carmen",
+        "birth_year": "1852",
+        "death_year": "1910",
+        "role": "creator"
+      },
+      {
+        "name": "Machado de Assis",
+        "birth_year": "1839",
+        "death_year": "1908",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1938,
+    "general_life70_candidate_start_year": 2009,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/21040",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/21040/pg21040.rdf",
+    "cached_source_sha256": "36ebe28157ef14d904115229fbb16265305fbcd6031ef445d65e432d538f4c94",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-13507",
+    "repository": "Project Gutenberg",
+    "title": "Cuentos de Amor de Locura y de Muerte",
+    "source_language": "es",
+    "catalogue_subject_headings": [
+      "Short stories, Uruguayan",
+      "Uruguayan fiction"
+    ],
+    "library_of_congress_classifications": [
+      "PQ"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Short Stories"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Quiroga, Horacio, 1878-1937",
+    "historical_edition_year": 1917,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2004-09-20",
+    "tradition_as_researched": "Rioplatense literary stories",
+    "broad_geographic_scope": "South America",
+    "modern_place_locators": [
+      "Uruguay",
+      "Argentina"
+    ],
+    "default_form": "literary_short_story",
+    "contributors": [
+      {
+        "name": "Quiroga, Horacio",
+        "birth_year": "1878",
+        "death_year": "1937",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1937,
+    "general_life70_candidate_start_year": 2008,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/13507",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/13507/pg13507.rdf",
+    "cached_source_sha256": "bae1fe5e29ed25aeaee2b0f6f4fc869f59cb5e68b7cb8efb55e8df5468564a00",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-4018",
+    "repository": "Project Gutenberg",
+    "title": "Japanese Fairy Tales",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Fairy tales",
+      "Folklore -- Japan",
+      "Fairy tales -- Japan"
+    ],
+    "library_of_congress_classifications": [
+      "PZ"
+    ],
+    "gutenberg_bookshelves": [
+      "Folklore",
+      "Children's Myths, Fairy Tales, etc.",
+      "Category: Short Stories",
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Ozaki, Yei Theodora",
+    "historical_edition_year": 1903,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2003-05-01",
+    "tradition_as_researched": "Japanese collection",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "Japan"
+    ],
+    "default_form": "folktale",
+    "contributors": [
+      {
+        "name": "Ozaki, Yei Theodora",
+        "birth_year": null,
+        "death_year": "1932",
+        "role": "creator",
+        "authority_url": "https://id.ndl.go.jp/auth/ndlna/01162614"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1932,
+    "general_life70_candidate_start_year": 2003,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/4018",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/4018/pg4018.rdf",
+    "cached_source_sha256": "19f7aa69703ee03fc37faaf9917b6dbd7eb842c135b46157285a6df1c85a9498",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-15250",
+    "repository": "Project Gutenberg",
+    "title": "Myths and Legends of China",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Tales -- China",
+      "Mythology, Chinese",
+      "Legends -- China"
+    ],
+    "library_of_congress_classifications": [
+      "GR"
+    ],
+    "gutenberg_bookshelves": [
+      "Mythology",
+      "Folklore",
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Werner, E. T. C. (Edward Theodore Chalmers), 1864-1954",
+    "historical_edition_year": 1922,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2005-03-04",
+    "tradition_as_researched": "Chinese myth compendium",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "China"
+    ],
+    "default_form": "myth",
+    "contributors": [
+      {
+        "name": "Werner, E. T. C. (Edward Theodore Chalmers)",
+        "birth_year": "1864",
+        "death_year": "1954",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1954,
+    "general_life70_candidate_start_year": 2025,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/15250",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/15250/pg15250.rdf",
+    "cached_source_sha256": "4e65b0187235e4dfc67d165d01ace7ebd7ffb4f8d3fa33915091aa8ad7d7601e",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-13015",
+    "repository": "Project Gutenberg",
+    "title": "Tales of Old Japan",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Folklore -- Japan",
+      "Japan -- Social life and customs"
+    ],
+    "library_of_congress_classifications": [
+      "GR"
+    ],
+    "gutenberg_bookshelves": [
+      "Folklore",
+      "Category: Mythology, Legends & Folklore",
+      "Category: History - Other"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Redesdale, Algernon Bertram Freeman-Mitford, Baron, 1837-1916",
+    "historical_edition_year": 1871,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2004-07-24",
+    "tradition_as_researched": "Japanese historical and folk collection",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "Japan"
+    ],
+    "default_form": "legend",
+    "contributors": [
+      {
+        "name": "Redesdale, Algernon Bertram Freeman-Mitford, Baron",
+        "birth_year": "1837",
+        "death_year": "1916",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1916,
+    "general_life70_candidate_start_year": 1987,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/13015",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/13015/pg13015.rdf",
+    "cached_source_sha256": "34957f5c4244f17b1cd17b8e6dd0c2d07c79c65009c5eced508e5e5e72490ead",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-62509",
+    "repository": "Project Gutenberg",
+    "title": "Russian Folk-Tales",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Folklore -- Russia"
+    ],
+    "library_of_congress_classifications": [
+      "GR"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Mythology, Legends & Folklore",
+      "Category: Russian Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Afanas'ev, A. N. (Aleksandr Nikolaevich), 1826-1871; Magnus, Leonard A. (Leonard Arthur), 1879-1924 [Translator]",
+    "historical_edition_year": 1916,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2020-06-28",
+    "tradition_as_researched": "Russian collection",
+    "broad_geographic_scope": "Europe;Asia",
+    "modern_place_locators": [
+      "Russia"
+    ],
+    "default_form": "folktale",
+    "contributors": [
+      {
+        "name": "Afanas'ev, A. N. (Aleksandr Nikolaevich)",
+        "birth_year": "1826",
+        "death_year": "1871",
+        "role": "creator"
+      },
+      {
+        "name": "Magnus, Leonard A. (Leonard Arthur)",
+        "birth_year": "1879",
+        "death_year": "1924",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1924,
+    "general_life70_candidate_start_year": 1995,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/62509",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/62509/pg62509.rdf",
+    "cached_source_sha256": "f3a6bb2032e0d31badbc81aaa9cd368c2c821e6a76adc77abda738a56c2f4706",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-13268",
+    "repository": "Project Gutenberg",
+    "title": "Hindu literature : Comprising The Book of good counsels, Nala and Damayanti, The Ramayana, and Sakoontala",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Sanskrit literature -- Translations into English"
+    ],
+    "library_of_congress_classifications": [
+      "PK"
+    ],
+    "gutenberg_bookshelves": [
+      "Hinduism",
+      "Best Books Ever Listings",
+      "Category: Poetry",
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Wilson, Epiphanius, 1845-1916 [Commentator]; Dutt, Toru, 1856-1877; Kālidāsa; Valmiki; Arnold, Edwin, Sir, 1832-1904 [Translator]; Griffith, Ralph T. H. (Ralph Thomas Hotchkin), 1826-1906 [Translator]; Monier-Williams, Monier, Sir, 1819-1899 [Translator]",
+    "historical_edition_year": 1900,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2004-08-24",
+    "tradition_as_researched": "Sanskrit literary compendium",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "India"
+    ],
+    "default_form": "wisdom_tale",
+    "contributors": [
+      {
+        "name": "Wilson, Epiphanius",
+        "birth_year": "1845",
+        "death_year": "1916",
+        "role": "cmm"
+      },
+      {
+        "name": "Dutt, Toru",
+        "birth_year": "1856",
+        "death_year": "1877",
+        "role": "creator"
+      },
+      {
+        "name": "Kālidāsa",
+        "birth_year": null,
+        "death_year": null,
+        "role": "creator"
+      },
+      {
+        "name": "Valmiki",
+        "birth_year": null,
+        "death_year": null,
+        "role": "creator"
+      },
+      {
+        "name": "Arnold, Edwin, Sir",
+        "birth_year": "1832",
+        "death_year": "1904",
+        "role": "trl"
+      },
+      {
+        "name": "Griffith, Ralph T. H. (Ralph Thomas Hotchkin)",
+        "birth_year": "1826",
+        "death_year": "1906",
+        "role": "trl"
+      },
+      {
+        "name": "Monier-Williams, Monier, Sir",
+        "birth_year": "1819",
+        "death_year": "1899",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [
+      "Kālidāsa",
+      "Valmiki"
+    ],
+    "latest_known_text_contributor_death_year": 1916,
+    "general_life70_candidate_start_year": 1987,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/13268",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/13268/pg13268.rdf",
+    "cached_source_sha256": "415fd499443c845d061787df43e5551e60774a47822634c555fb3ae81a036178",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-1152",
+    "repository": "Project Gutenberg",
+    "title": "The Story of the Volsungs (Volsunga Saga); with Excerpts from the Poetic Edda",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Sagas -- Translations into English",
+      "Siegfried (Legendary character) -- Romances",
+      "Eddas -- Translations into English",
+      "Nibelungen -- Romances"
+    ],
+    "library_of_congress_classifications": [
+      "PT"
+    ],
+    "gutenberg_bookshelves": [
+      "Fantasy",
+      "Category: Mythology, Legends & Folklore",
+      "Category: Classics of Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Eiríkr Magnússon, 1833-1913 [Translator]; Morris, William, 1834-1896 [Translator]",
+    "historical_edition_year": 1870,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "1997-12-01",
+    "tradition_as_researched": "Völsung cycle",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Iceland",
+      "Norway"
+    ],
+    "default_form": "epic",
+    "contributors": [
+      {
+        "name": "Eiríkr Magnússon",
+        "birth_year": "1833",
+        "death_year": "1913",
+        "role": "trl"
+      },
+      {
+        "name": "Morris, William",
+        "birth_year": "1834",
+        "death_year": "1896",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1913,
+    "general_life70_candidate_start_year": 1984,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/1152",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/1152/pg1152.rdf",
+    "cached_source_sha256": "135395ce3c4bb17722ac19bc617d612c1d09db7e0c06a5e66ec6a04b604bc2fd",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-5616",
+    "repository": "Project Gutenberg",
+    "title": "The Madman: His Parables and Poems",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Parables",
+      "Mysticism -- Poetry"
+    ],
+    "library_of_congress_classifications": [
+      "PS"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Poetry",
+      "Category: Essays, Letters & Speeches"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Gibran, Kahlil, 1883-1931",
+    "historical_edition_year": 1918,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2004-05-01",
+    "tradition_as_researched": "Gibran literary parables",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "Lebanon",
+      "United States"
+    ],
+    "default_form": "parable",
+    "contributors": [
+      {
+        "name": "Gibran, Kahlil",
+        "birth_year": "1883",
+        "death_year": "1931",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1931,
+    "general_life70_candidate_start_year": 2002,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/5616",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/5616/pg5616.rdf",
+    "cached_source_sha256": "ccb5518c5606c17894ce995d061e60f6ac82eb9a31e9a65e56e2fa76f68ee870",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-16653",
+    "repository": "Project Gutenberg",
+    "title": "Myths of Babylonia and Assyria",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Assyro-Babylonian religion",
+      "Mythology, Assyro-Babylonian"
+    ],
+    "library_of_congress_classifications": [
+      "BL"
+    ],
+    "gutenberg_bookshelves": [
+      "Mythology",
+      "Category: Mythology, Legends & Folklore",
+      "Category: History - Ancient"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Mackenzie, Donald A. (Donald Alexander), 1873-1936",
+    "historical_edition_year": 1915,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2005-09-05",
+    "tradition_as_researched": "Babylonian and Assyrian compendium",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "Iraq"
+    ],
+    "default_form": "myth",
+    "contributors": [
+      {
+        "name": "Mackenzie, Donald A. (Donald Alexander)",
+        "birth_year": "1873",
+        "death_year": "1936",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1936,
+    "general_life70_candidate_start_year": 2007,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/16653",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/16653/pg16653.rdf",
+    "cached_source_sha256": "44b59181788d5da7ddc21c3bcc04dd25dcca4da17ae8eb85086a59d3cb28b70e",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-6145",
+    "repository": "Project Gutenberg",
+    "title": "Tales of the Punjab: Folklore of India",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Folklore -- India",
+      "Panjabis (South Asian people) -- Folklore",
+      "Tales -- India -- Punjab"
+    ],
+    "library_of_congress_classifications": [
+      "GR"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Steel, Flora Annie Webster, 1847-1929; Temple, Richard Carnac, Sir, 1850-1931 [Commentator]",
+    "historical_edition_year": 1894,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2004-07-01",
+    "tradition_as_researched": "Punjabi collection",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "India",
+      "Pakistan"
+    ],
+    "default_form": "folktale",
+    "contributors": [
+      {
+        "name": "Steel, Flora Annie Webster",
+        "birth_year": "1847",
+        "death_year": "1929",
+        "role": "creator"
+      },
+      {
+        "name": "Temple, Richard Carnac, Sir",
+        "birth_year": "1850",
+        "death_year": "1931",
+        "role": "cmm"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1931,
+    "general_life70_candidate_start_year": 2002,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/6145",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/6145/pg6145.rdf",
+    "cached_source_sha256": "155502fbe172a4ea18b408b560929f93b8f9d97f30a772b1fe74b760eb53224b",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-66870",
+    "repository": "Project Gutenberg",
+    "title": "Tibetan Tales, Derived from Indian Sources",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Tales -- China -- Tibet Autonomous Region",
+      "Folklore -- China -- Tibet Autonomous Region",
+      "Buddhists -- China -- Tibet Autonomous Region -- Folklore"
+    ],
+    "library_of_congress_classifications": [
+      "GR"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Schiefner, Anton, 1817-1879 [Translator]; Ralston, William Ralston Shedden, 1828-1889 [Translator]",
+    "historical_edition_year": 1882,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2021-12-02",
+    "tradition_as_researched": "Tibetan Buddhist narrative collection",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "Tibet",
+      "India"
+    ],
+    "default_form": "wisdom_tale",
+    "contributors": [
+      {
+        "name": "Schiefner, Anton",
+        "birth_year": "1817",
+        "death_year": "1879",
+        "role": "trl"
+      },
+      {
+        "name": "Ralston, William Ralston Shedden",
+        "birth_year": "1828",
+        "death_year": "1889",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1889,
+    "general_life70_candidate_start_year": 1960,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/66870",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/66870/pg66870.rdf",
+    "cached_source_sha256": "d13b0970f5eb60a49e83f8fef8a09d8a1d2a65f4bbe85c44ebb9e3b22ad571ba",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-5199",
+    "repository": "Project Gutenberg",
+    "title": "South: The Story of Shackleton's Last Expedition, 1914-1917",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Shackleton, Ernest Henry, Sir, 1874-1922 -- Travel -- Antarctica",
+      "Imperial Trans-Antarctic Expedition (1914-1917)",
+      "Antarctica -- Discovery and exploration -- British",
+      "Endurance (Ship)"
+    ],
+    "library_of_congress_classifications": [
+      "G"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Biographies",
+      "Category: Adventure",
+      "Category: Travel Writing",
+      "Category: History - Other",
+      "Category: History - Modern (1750+)"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Shackleton, Ernest Henry, Sir, 1874-1922",
+    "historical_edition_year": 1919,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2004-02-01",
+    "tradition_as_researched": "Shackleton expedition account",
+    "broad_geographic_scope": "Antarctica",
+    "modern_place_locators": [
+      "Antarctica",
+      "United Kingdom"
+    ],
+    "default_form": "historical_narrative",
+    "contributors": [
+      {
+        "name": "Shackleton, Ernest Henry, Sir",
+        "birth_year": "1874",
+        "death_year": "1922",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1922,
+    "general_life70_candidate_start_year": 1993,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/5199",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/5199/pg5199.rdf",
+    "cached_source_sha256": "bcbd27be18b1e4565568664700b7f15c4806e9243029b36c5652f3b791e83993",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-10339",
+    "repository": "Project Gutenberg",
+    "title": "An Antarctic Mystery",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Antarctica -- Discovery and exploration -- Fiction"
+    ],
+    "library_of_congress_classifications": [
+      "PQ"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Adventure",
+      "Category: Novels",
+      "Category: Classics of Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Verne, Jules, 1828-1905; Hoey, Frances Cashel, 1830-1908 [Translator]",
+    "historical_edition_year": 1899,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2003-11-01",
+    "tradition_as_researched": "French speculative voyage",
+    "broad_geographic_scope": "Antarctica",
+    "modern_place_locators": [
+      "Antarctica",
+      "France"
+    ],
+    "default_form": "novel",
+    "contributors": [
+      {
+        "name": "Verne, Jules",
+        "birth_year": "1828",
+        "death_year": "1905",
+        "role": "creator"
+      },
+      {
+        "name": "Hoey, Frances Cashel",
+        "birth_year": "1830",
+        "death_year": "1908",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1908,
+    "general_life70_candidate_start_year": 1979,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/10339",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/10339/pg10339.rdf",
+    "cached_source_sha256": "e82f844b2fce9bead37b710a6c2bdcfeb0020bb8464dda40e7ae959b9824132b",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-902",
+    "repository": "Project Gutenberg",
+    "title": "The Happy Prince, and Other Tales",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Fairy tales",
+      "Children's stories, English",
+      "Short stories, English"
+    ],
+    "library_of_congress_classifications": [
+      "PR",
+      "PZ"
+    ],
+    "gutenberg_bookshelves": [
+      "Children's Literature",
+      "Category: Short Stories",
+      "Category: Children & Young Adult Reading",
+      "Category: British Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Wilde, Oscar, 1854-1900",
+    "historical_edition_year": 1888,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "1997-05-01",
+    "tradition_as_researched": "Oscar Wilde literary tales",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Ireland",
+      "United Kingdom"
+    ],
+    "default_form": "literary_fairy_tale",
+    "contributors": [
+      {
+        "name": "Wilde, Oscar",
+        "birth_year": "1854",
+        "death_year": "1900",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1900,
+    "general_life70_candidate_start_year": 1971,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/902",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/902/pg902.rdf",
+    "cached_source_sha256": "8926a499152ff25a236056bb41b9ac406cde4d1fa41b6a861da7be55180aa3f2",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-7256",
+    "repository": "Project Gutenberg",
+    "title": "The Gift of the Magi",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Short stories",
+      "Christmas stories",
+      "Gifts -- Fiction"
+    ],
+    "library_of_congress_classifications": [
+      "PS"
+    ],
+    "gutenberg_bookshelves": [
+      "Christmas",
+      "Category: Short Stories",
+      "Category: American Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Henry, O., 1862-1910",
+    "historical_edition_year": 1905,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2005-01-01",
+    "tradition_as_researched": "O. Henry literary story",
+    "broad_geographic_scope": "North America",
+    "modern_place_locators": [
+      "United States"
+    ],
+    "default_form": "literary_short_story",
+    "contributors": [
+      {
+        "name": "Henry, O.",
+        "birth_year": "1862",
+        "death_year": "1910",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1910,
+    "general_life70_candidate_start_year": 1981,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/7256",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/7256/pg7256.rdf",
+    "cached_source_sha256": "cc29edfad8c6f0f9e06d98c1b01f1ded00974e1db075005e3160ca2ddd297fdf",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-11",
+    "repository": "Project Gutenberg",
+    "title": "Alice's Adventures in Wonderland",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Fantasy fiction",
+      "Children's stories",
+      "Imaginary places -- Juvenile fiction",
+      "Alice (Fictitious character from Carroll) -- Juvenile fiction"
+    ],
+    "library_of_congress_classifications": [
+      "PR",
+      "PZ"
+    ],
+    "gutenberg_bookshelves": [
+      "Children's Literature",
+      "Category: Children & Young Adult Reading",
+      "Category: Novels",
+      "Category: Classics of Literature",
+      "Category: British Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Carroll, Lewis, 1832-1898",
+    "historical_edition_year": 1865,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2008-06-27",
+    "tradition_as_researched": "Lewis Carroll literary fantasy",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "United Kingdom"
+    ],
+    "default_form": "novel",
+    "contributors": [
+      {
+        "name": "Carroll, Lewis",
+        "birth_year": "1832",
+        "death_year": "1898",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1898,
+    "general_life70_candidate_start_year": 1969,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/11",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/11/pg11.rdf",
+    "cached_source_sha256": "ed5ae759a00c294b8879001f791fdfab55bdf2062242135758c5c97f97c4c737",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-55",
+    "repository": "Project Gutenberg",
+    "title": "The Wonderful Wizard of Oz",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Oz (Imaginary place) -- Juvenile fiction",
+      "Fantasy literature",
+      "Courage -- Juvenile fiction",
+      "Home -- Juvenile fiction",
+      "Good and evil -- Juvenile fiction",
+      "Dreams -- Juvenile fiction",
+      "Gale, Dorothy (Fictitious character) -- Juvenile fiction",
+      "Cowardly Lion (Fictitious character) -- Juvenile fiction",
+      "Cyclones -- Juvenile fiction",
+      "Scarecrow (Fictitious character from Baum) -- Juvenile fiction",
+      "Toto (Fictitious character) -- Juvenile fiction",
+      "Witches -- Juvenile fiction",
+      "Wizard of Oz (Fictitious character) -- Juvenile fiction",
+      "Tin Woodman (Fictitious character) -- Juvenile fiction"
+    ],
+    "library_of_congress_classifications": [
+      "PZ"
+    ],
+    "gutenberg_bookshelves": [
+      "Children's Literature",
+      "Fantasy",
+      "Category: Children & Young Adult Reading",
+      "Category: Science-Fiction & Fantasy",
+      "Category: Adventure",
+      "Category: American Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Baum, L. Frank (Lyman Frank), 1856-1919",
+    "historical_edition_year": 1900,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "1993-02-01",
+    "tradition_as_researched": "L. Frank Baum literary fantasy",
+    "broad_geographic_scope": "North America",
+    "modern_place_locators": [
+      "United States"
+    ],
+    "default_form": "novel",
+    "contributors": [
+      {
+        "name": "Baum, L. Frank (Lyman Frank)",
+        "birth_year": "1856",
+        "death_year": "1919",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1919,
+    "general_life70_candidate_start_year": 1990,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/55",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/55/pg55.rdf",
+    "cached_source_sha256": "f18a97cd4bbd124767ef2c43823a5dfa371c937856a3f4473b1a04e7178d168a",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-46",
+    "repository": "Project Gutenberg",
+    "title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Christmas stories",
+      "London (England) -- Fiction",
+      "Poor families -- Fiction",
+      "Ghost stories",
+      "Misers -- Fiction",
+      "Sick children -- Fiction",
+      "Scrooge, Ebenezer (Fictitious character) -- Fiction"
+    ],
+    "library_of_congress_classifications": [
+      "PR"
+    ],
+    "gutenberg_bookshelves": [
+      "Children's Literature",
+      "Christmas",
+      "Category: Novels",
+      "Category: Classics of Literature",
+      "Category: British Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Dickens, Charles, 1812-1870; Leech, John, 1817-1864 [Illustrator]",
+    "historical_edition_year": 1843,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2004-08-11",
+    "tradition_as_researched": "Charles Dickens literary novella",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "United Kingdom"
+    ],
+    "default_form": "novella",
+    "contributors": [
+      {
+        "name": "Dickens, Charles",
+        "birth_year": "1812",
+        "death_year": "1870",
+        "role": "creator"
+      },
+      {
+        "name": "Leech, John",
+        "birth_year": "1817",
+        "death_year": "1864",
+        "role": "ill"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1870,
+    "general_life70_candidate_start_year": 1941,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/46",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/46/pg46.rdf",
+    "cached_source_sha256": "5b73f18f2fb2a23758067c1f213cb65213c5644f917b80509fc9469b32996e80",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-236",
+    "repository": "Project Gutenberg",
+    "title": "The Jungle Book",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Short stories",
+      "Animals -- Fiction",
+      "Jungles -- Fiction",
+      "India -- Fiction",
+      "Jungle animals -- Fiction",
+      "Mowgli (Fictitious character) -- Fiction",
+      "Adventure stories, English",
+      "Feral children -- Fiction",
+      "India -- History -- 19th century -- Fiction"
+    ],
+    "library_of_congress_classifications": [
+      "PR"
+    ],
+    "gutenberg_bookshelves": [
+      "Scouts",
+      "Children's Literature",
+      "Movie Books",
+      "Contemporary Reviews",
+      "Category: Short Stories",
+      "Category: Children & Young Adult Reading",
+      "Category: Adventure",
+      "Category: British Literature",
+      "Nobel Prizes in Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Kipling, Rudyard, 1865-1936",
+    "historical_edition_year": 1894,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2006-01-16",
+    "tradition_as_researched": "Kipling authored animal stories",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "India",
+      "United Kingdom"
+    ],
+    "default_form": "literary_short_story",
+    "contributors": [
+      {
+        "name": "Kipling, Rudyard",
+        "birth_year": "1865",
+        "death_year": "1936",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1936,
+    "general_life70_candidate_start_year": 2007,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/236",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/236/pg236.rdf",
+    "cached_source_sha256": "0ec006f6cad95b49df5790a45d15a503a07e8fe5b9db9c8cecc922bd77b15844",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-2781",
+    "repository": "Project Gutenberg",
+    "title": "Just so stories",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Short stories",
+      "Children's stories, English",
+      "Animals -- Fiction"
+    ],
+    "library_of_congress_classifications": [
+      "PR",
+      "PZ"
+    ],
+    "gutenberg_bookshelves": [
+      "Scouts",
+      "Children's Literature",
+      "Category: Short Stories",
+      "Category: Children & Young Adult Reading",
+      "Category: Mythology, Legends & Folklore",
+      "Category: British Literature",
+      "Nobel Prizes in Literature"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Kipling, Rudyard, 1865-1936",
+    "historical_edition_year": 1902,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2001-08-01",
+    "tradition_as_researched": "Kipling authored origin fables",
+    "broad_geographic_scope": "Multiple",
+    "modern_place_locators": [
+      "Multiple"
+    ],
+    "default_form": "etiological_tale",
+    "contributors": [
+      {
+        "name": "Kipling, Rudyard",
+        "birth_year": "1865",
+        "death_year": "1936",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1936,
+    "general_life70_candidate_start_year": 2007,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/2781",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/2781/pg2781.rdf",
+    "cached_source_sha256": "c7786da6c1d7afdfcd3499d0aa7895b2d0448f229ef4e476e55ab83ad2f0749d",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-3703",
+    "repository": "Project Gutenberg",
+    "title": "Dot and the Kangaroo",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Kangaroos -- Juvenile fiction",
+      "Animals -- Australia -- Juvenile fiction"
+    ],
+    "library_of_congress_classifications": [
+      "PZ"
+    ],
+    "gutenberg_bookshelves": [
+      "Australia",
+      "Category: Children & Young Adult Reading",
+      "Category: Adventure",
+      "Category: Novels"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Pedley, Ethel C., 1860?-1898",
+    "historical_edition_year": 1899,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2003-02-01",
+    "tradition_as_researched": "Ethel Pedley literary animal fantasy",
+    "broad_geographic_scope": "Australia",
+    "modern_place_locators": [
+      "Australia"
+    ],
+    "default_form": "novel",
+    "contributors": [
+      {
+        "name": "Pedley, Ethel C.",
+        "birth_year": "1859",
+        "death_year": "1898",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1898,
+    "general_life70_candidate_start_year": 1969,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/3703",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/3703/pg3703.rdf",
+    "cached_source_sha256": "64937fa724b0379fdcc70c4b8b59724012b93d67592900aea43e744a3125ec5b",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-3327",
+    "repository": "Project Gutenberg",
+    "title": "Bulfinch's Mythology: The Age of Fable",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Mythology, Classical",
+      "Mythology",
+      "Folklore -- Europe"
+    ],
+    "library_of_congress_classifications": [
+      "BL"
+    ],
+    "gutenberg_bookshelves": [
+      "Paganism",
+      "Mythology",
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Bulfinch, Thomas, 1796-1867",
+    "historical_edition_year": 1855,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2002-07-01",
+    "tradition_as_researched": "Bulfinch classical and medieval compendium",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Greece",
+      "Rome",
+      "United Kingdom"
+    ],
+    "default_form": "myth",
+    "contributors": [
+      {
+        "name": "Bulfinch, Thomas",
+        "birth_year": "1796",
+        "death_year": "1867",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1867,
+    "general_life70_candidate_start_year": 1938,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/3327",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/3327/pg3327.rdf",
+    "cached_source_sha256": "ea392f7ff4f2a2afdf6e57ea6b0e87edf7d300e9a81db4ad0c238c5227c7f487",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-38041",
+    "repository": "Project Gutenberg",
+    "title": "Old Celtic Romances",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Tales -- Ireland",
+      "Epic literature, Irish -- Translations into English",
+      "Mythology, Celtic -- Ireland",
+      "Heroes -- Ireland -- Legends"
+    ],
+    "library_of_congress_classifications": [
+      "PB"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Joyce, P. W. (Patrick Weston), 1827-1914 [Translator]",
+    "historical_edition_year": 1879,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2011-11-17",
+    "tradition_as_researched": "P. W. Joyce Irish prose translations",
+    "broad_geographic_scope": "Europe",
+    "modern_place_locators": [
+      "Ireland"
+    ],
+    "default_form": "legend",
+    "contributors": [
+      {
+        "name": "Joyce, P. W. (Patrick Weston)",
+        "birth_year": "1827",
+        "death_year": "1914",
+        "role": "trl"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1914,
+    "general_life70_candidate_start_year": 1985,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/38041",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/38041/pg38041.rdf",
+    "cached_source_sha256": "d37ad0a4f13d7900cccdb0d1088bcd2f85b1b7c73afc579fe8eb5e2c138ff3b9",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-23245",
+    "repository": "Project Gutenberg",
+    "title": "Ancient Ballads and Legends of Hindustan",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Indic poetry (English)"
+    ],
+    "library_of_congress_classifications": [
+      "PR"
+    ],
+    "gutenberg_bookshelves": [
+      "Folklore",
+      "India",
+      "Category: Poetry",
+      "Category: Mythology, Legends & Folklore"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Dutt, Toru, 1856-1877; Gosse, Edmund, 1849-1928 [Author of introduction, etc.]",
+    "historical_edition_year": 1882,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2007-10-29",
+    "tradition_as_researched": "Toru Dutt literary renderings",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "India"
+    ],
+    "default_form": "epic_episode",
+    "contributors": [
+      {
+        "name": "Dutt, Toru",
+        "birth_year": "1856",
+        "death_year": "1877",
+        "role": "creator"
+      },
+      {
+        "name": "Gosse, Edmund",
+        "birth_year": "1849",
+        "death_year": "1928",
+        "role": "aui"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1928,
+    "general_life70_candidate_start_year": 1999,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/23245",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/23245/pg23245.rdf",
+    "cached_source_sha256": "e8c5f24d38cd2301ff76634a233ae974d4fa3f124fa890cab0f23aa8fbfa9b6c",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "pg-7096",
+    "repository": "Project Gutenberg",
+    "title": "The Babylonian Story of the Deluge as Told by Assyrian Tablets from Nineveh\nThe Discovery of the Tablets at Nineveh by Layard, Rassam and Smith",
+    "source_language": "en",
+    "catalogue_subject_headings": [
+      "Deluge",
+      "Libraries -- Iraq -- Nineveh (Extinct city)"
+    ],
+    "library_of_congress_classifications": [
+      "PJ"
+    ],
+    "gutenberg_bookshelves": [
+      "Category: Mythology, Legends & Folklore",
+      "Category: History - Ancient",
+      "Category: Archaeology & Anthropology",
+      "Category: Religion/Spirituality"
+    ],
+    "catalogue_resource_type": "Text",
+    "catalogue_author_string": "Budge, E. A. Wallis (Ernest Alfred Wallis), Sir, 1857-1934",
+    "historical_edition_year": 1920,
+    "edition_year_status": "research_estimate_verify_print_front_matter",
+    "catalogue_release_date": "2004-12-01",
+    "tradition_as_researched": "Budge Babylonian flood account",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "Iraq"
+    ],
+    "default_form": "myth",
+    "contributors": [
+      {
+        "name": "Budge, E. A. Wallis (Ernest Alfred Wallis), Sir",
+        "birth_year": "1857",
+        "death_year": "1934",
+        "role": "creator"
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": 1934,
+    "general_life70_candidate_start_year": 2005,
+    "us_rights_statement": [
+      "Public domain in the USA."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Named historical text contributors screened against the general Ireland/UK life + 70 term and the edition’s U.S. public-domain statement. Text only; exceptions and other territories not cleared.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://www.gutenberg.org/ebooks/7096",
+    "metadata_url": "https://www.gutenberg.org/cache/epub/7096/pg7096.rdf",
+    "cached_source_sha256": "4c6142016ec296a4f22b70e66400e75875556d74711df8398fd9a76699c1cd88",
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "historical digital transcription; not a modern critical edition"
+  },
+  {
+    "source_id": "web",
+    "repository": "eBible.org",
+    "title": "World English Bible Classic, stable 2020 text",
+    "source_language": "en",
+    "historical_edition_year": 2020,
+    "edition_year_status": "provider_statement",
+    "catalogue_release_date": null,
+    "tradition_as_researched": "Hebrew Bible / Christian Gospel texts in modern English",
+    "broad_geographic_scope": "Asia",
+    "modern_place_locators": [
+      "Israel",
+      "Palestine",
+      "Iraq",
+      "Egypt"
+    ],
+    "default_form": "scriptural_narrative",
+    "contributors": [
+      {
+        "name": "World English Bible translators",
+        "role": "translation_project",
+        "death_year": null,
+        "birth_year": null
+      }
+    ],
+    "unresolved_text_contributors": [],
+    "latest_known_text_contributor_death_year": null,
+    "general_life70_candidate_start_year": null,
+    "us_rights_statement": [
+      "Provider explicitly dedicates translation text to the public domain."
+    ],
+    "ireland_uk_text_screen": "baseline_text_candidate",
+    "screen_reason": "Provider explicitly dedicates its translation text to the public domain and permits commercial reuse. Modified retellings must not be described as the unchanged World English Bible. No illustrations or recordings included.",
+    "cultural_review_required": false,
+    "worldwide_clearance": "not_asserted",
+    "assets_cleared": [],
+    "text_only": true,
+    "source_url": "https://ebible.org/eng-web/",
+    "metadata_url": "https://ebible.org/eng-web/copyright.htm",
+    "cached_source_sha256": null,
+    "checked_on": "2026-12-11",
+    "source_text_imported": false,
+    "edition_relation": "modern explicitly public-domain translation"
+  }
+]

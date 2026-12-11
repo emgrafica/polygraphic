@@ -93,7 +93,11 @@ test("hosted drafts are durable, browser-private, editable and free during testi
       const response = await call("/api/stories", {
         method: "POST",
         cookie: cookieA,
-        body: { templateId: library.stories[1].id },
+        body: {
+          templateId: library.stories.find(
+            (s) => s.id === "make-the-next-big-thing-make-sense",
+          ).id,
+        },
       });
       assert.equal(response.status, 201);
       story = await response.json();

@@ -1,3 +1,4 @@
+import { worldStories } from "./world-stories.js";
 import { TYPES, CATEGORIES } from "./theme.js";
 export { TYPES, CATEGORIES };
 
@@ -135,7 +136,7 @@ const rows = [
     "Show a familiar situation, demonstrate the change, and let the experience tell the story.",
   ],
 ];
-export const stories = rows.map(
+const studioStories = rows.map(
   (
     [
       title,
@@ -213,3 +214,5 @@ export const stories = rows.map(
     ],
   }),
 );
+
+export const stories = [...worldStories, ...studioStories];

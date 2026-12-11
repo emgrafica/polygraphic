@@ -65,7 +65,7 @@ test("accounts, story ownership, publishing paywall, signed billing and exports"
       const r = await req("/api/library");
       const d = await r.json();
       assert.equal(r.status, 200);
-      assert.equal(d.stories.length, 12);
+      assert.equal(d.stories.length, 136);
       assert.equal(d.stories[0].slides, undefined);
       assert.equal((await (await req("/api/demo")).json()).slides.length, 6);
       assert.equal((await req("/api/stories")).status, 401);
@@ -135,7 +135,7 @@ test("accounts, story ownership, publishing paywall, signed billing and exports"
       const r = await req("/api/stories", {
         method: "POST",
         cookie: cookieA,
-        body: { templateId: library.stories[0].id },
+        body: { templateId: library.stories.find((s) => !s.sampleKind).id },
       });
       assert.equal(r.status, 201);
       const s = await r.json();

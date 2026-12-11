@@ -1,3 +1,4 @@
+import { catalogueReady } from "./story-art.js";
 import { stories } from "../src/content.js";
 import { validateStory, slideMarkup, escape } from "../shared/story.js";
 import { zipSync, strToU8 } from "fflate";
@@ -57,7 +58,11 @@ async function body(request) {
     fail(400, "The story data could not be read.");
   }
 }
-export function createService(projectAssets = {}, authOptions = {}) {
+export function createService(
+  projectAssets = {},
+  authOptions = {},
+  illustrationAssets = {},
+) {
   // Only short-lived throttling lives in memory. All draft and workspace records
   // live in D1; a new Worker instance keeps access to the same saved stories.
   const sessionRates = new Map();
@@ -66,6 +71,9 @@ export function createService(projectAssets = {}, authOptions = {}) {
       const url = new URL(request.url),
         path = url.pathname,
         method = request.method;
+      const catalogue = catalogueReady(env)
+        ? stories
+        : stories.filter((s) => !s.id.startsWith("world-"));
       if (path.startsWith("/api/billing/"))
         return json({ error: "Stripe is disabled during testing." }, 403);
       if (
@@ -83,15 +91,17 @@ export function createService(projectAssets = {}, authOptions = {}) {
         });
       if (path === "/api/library" && method === "GET")
         return json({
-          stories: stories.map(({ slides, ...s }) => ({
+          stories: catalogue.map(({ slides, ...s }) => ({
             ...s,
             slideCount: slides.length,
           })),
         });
       if (path === "/api/demo" && method === "GET") {
-        const story =
-          stories.find((s) => s.id === url.searchParams.get("template")) ||
-          stories[0];
+        const templateId = url.searchParams.get("template");
+        const story = templateId
+          ? catalogue.find((s) => s.id === templateId)
+          : catalogue[0];
+        if (!story) fail(404, "This library story is not available.");
         return json(story);
       }
       const shared = path.match(/^\/api\/public\/([\w-]+)$/);
@@ -243,7 +253,7 @@ export function createService(projectAssets = {}, authOptions = {}) {
       }
       if (path === "/api/stories" && method === "POST") {
         const input = await body(request),
-          template = stories.find((s) => s.id === input?.templateId),
+          template = catalogue.find((s) => s.id === input?.templateId),
           content = validateStory(template || input);
         const count = await env.DB.prepare(
           `SELECT COUNT(*) AS count FROM story_drafts WHERE ${scope}`,
@@ -348,7 +358,7 @@ export function createService(projectAssets = {}, authOptions = {}) {
         if (action === "download" && method === "GET") {
           const files = {
             "index.html": strToU8(
-              `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(content.title)}</title><link rel="stylesheet" href="reveal.css"><link rel="stylesheet" href="deck.css"></head><body><div class="reveal"><div class="slides">${slideMarkup(content)}</div></div><script src="reveal.js"></script><script src="notes.js"></script><script>Reveal.initialize({hash:true,slideNumber:'c/t',plugins:[RevealNotes],transition:'slide'});</script></body></html>`,
+              `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(content.title)}</title><link rel="stylesheet" href="reveal.css"><link rel="stylesheet" href="deck.css"></head><body class="standalone"><div class="reveal"><div class="slides">${slideMarkup(content, { assetPrefix: "." })}</div></div><script src="reveal.js"></script><script src="notes.js"></script><script>Reveal.initialize({width:1280,height:720,margin:0.08,center:false,hash:true,slideNumber:'c/t',plugins:[RevealNotes],transition:'slide'});</script></body></html>`,
             ),
             "README.txt": strToU8(
               "POLYGRAPHIC / emgrafica\nOpen index.html to present. Arrow keys navigate; F opens full screen; Esc shows overview; S opens speaker notes.\nIncludes reveal.js under its MIT license.\nContact studio@emgrafica.com\n",
@@ -356,6 +366,26 @@ export function createService(projectAssets = {}, authOptions = {}) {
           };
           for (const [name, text] of Object.entries(projectAssets))
             files[name] = strToU8(text);
+          for (const slide of content.slides) {
+            if (slide.illustration) {
+              const src = slide.illustration.src;
+              const asset = illustrationAssets[src];
+              const stored =
+                !asset && env.STORY_ART
+                  ? await env.STORY_ART.get(src.slice(1))
+                  : null;
+              if (!asset && !stored)
+                fail(
+                  503,
+                  "A story illustration is unavailable. Try again shortly.",
+                );
+              files[src.slice(1)] = asset
+                ? asset.base64
+                  ? Uint8Array.from(atob(asset.body), (c) => c.charCodeAt(0))
+                  : strToU8(asset.body)
+                : new Uint8Array(await stored.arrayBuffer());
+            }
+          }
           const archive = zipSync(files);
           return new Response(archive, {
             headers: {

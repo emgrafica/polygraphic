@@ -1,5 +1,7 @@
 # POLYGRAPHIC
 
+The public library now includes **124 illustrated world stories**, including **16 featured presentation examples**, alongside the original 12 studio templates. Each world story has three original black-and-white pen-and-ink illustrations and a six-slide reveal.js presentation. Held research remains unpublished. See [world-story content and artwork documentation](docs/world-stories/README.md).
+
 A story library and online presentation studio by emgrafica.
 
 **Live product:** [polygraphic.app](https://polygraphic.app) · **Source:** [emgrafica/polygraphic](https://github.com/emgrafica/polygraphic) · **Support:** [studio@emgrafica.com](mailto:studio@emgrafica.com)
@@ -69,3 +71,5 @@ Verification links last 24 hours; reset links last 30 minutes. Password reset in
 This version supports plain-text slides and a fixed library of starter templates. It does not include image uploads, a library administration dashboard, organisation/team workspaces or active subscriptions. Commercial policies and paid-launch requirements remain product work. Do not enable billing by adding Stripe values to hosting settings: the hosted API rejects billing requests regardless.
 
 reveal.js and other dependencies retain their respective licences. Exported decks include the reveal.js MIT licence.
+
+The illustrated world-story library uses 372 genuine SVG illustrations (three per story), with first-party R2 delivery and SVG files bundled into offline reveal.js exports. See [content and artwork documentation](docs/world-stories/README.md) for publication gates, provenance, tracing and deployment.

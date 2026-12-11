@@ -200,8 +200,15 @@ export async function createApp(options = {}) {
               slideCount: slides.length,
             })),
           });
-        if (path === "/api/demo" && method === "GET")
-          return json(res, 200, stories[0]);
+        if (path === "/api/demo" && method === "GET") {
+          const templateId = url.searchParams.get("template");
+          const story = templateId
+            ? stories.find((s) => s.id === templateId && s.access === "demo")
+            : stories[0];
+          return story
+            ? json(res, 200, story)
+            : json(res, 404, { error: "This library story is not available." });
+        }
         if (
           ["/api/auth/signup", "/api/auth/login"].includes(path) &&
           method === "POST"
@@ -401,7 +408,7 @@ export async function createApp(options = {}) {
             const theme = await readFile(resolve(ROOT, "src/deck.css"), "utf8");
             const files = {
               "index.html": strToU8(
-                `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(content.title)}</title><link rel="stylesheet" href="reveal.css"><link rel="stylesheet" href="deck.css"></head><body><div class="reveal"><div class="slides">${slideMarkup(content)}</div></div><script src="reveal.js"></script><script src="notes.js"></script><script>Reveal.initialize({hash:true,slideNumber:'c/t',plugins:[RevealNotes],transition:'slide'});</script></body></html>`,
+                `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(content.title)}</title><link rel="stylesheet" href="reveal.css"><link rel="stylesheet" href="deck.css"></head><body class="standalone"><div class="reveal"><div class="slides">${slideMarkup(content, { assetPrefix: "." })}</div></div><script src="reveal.js"></script><script src="notes.js"></script><script>Reveal.initialize({width:1280,height:720,margin:0.08,center:false,hash:true,slideNumber:'c/t',plugins:[RevealNotes],transition:'slide'});</script></body></html>`,
               ),
               "deck.css": strToU8(theme),
               "README.txt": strToU8(
@@ -417,6 +424,14 @@ export async function createApp(options = {}) {
               files[name] = new Uint8Array(
                 await readFile(resolve(ROOT, "node_modules/reveal.js", file)),
               );
+            for (const slide of content.slides) {
+              if (slide.illustration) {
+                const key = slide.illustration.src.slice(1);
+                files[key] = new Uint8Array(
+                  await readFile(resolve(ROOT, "public", key)),
+                );
+              }
+            }
             res.writeHead(200, {
               "Content-Type": "application/zip",
               "Content-Disposition": `attachment; filename="${content.title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.zip"`,
@@ -483,6 +498,7 @@ export async function createApp(options = {}) {
         ".js": "text/javascript; charset=utf-8",
         ".css": "text/css; charset=utf-8",
         ".svg": "image/svg+xml",
+        ".avif": "image/avif",
         ".json": "application/json",
         ".woff2": "font/woff2",
       };

@@ -1,5 +1,14 @@
 # Changelog
 
+## Illustrated world-story library — 11 December 2026
+
+- Added 124 screened world-story profiles and 16 featured presentation examples; retained 12 studio templates. Held profiles and unreviewed research headings remain excluded.
+- Added three original black-and-white pen-and-ink illustrations per new story, with source-linked contexts and editorial questions.
+- Extended reveal.js rendering, private draft persistence, editor previews, and standalone ZIP exports to preserve local illustration assets and accessible alt text.
+- Added narrative-type filters and character/theme/place search while retaining responsive layout A, its stabilised artwork animation, and layout B.
+- Added reproducible content generation, publication and artwork manifests, binary-safe image delivery, image-path validation, content-gate tests, and release documentation.
+- Kept the library and live demo public and production Stripe routes disabled.
+
 ## Current testing release — 9 December 2026
 
 - Selected responsive layout A as the default after owner comparison; retained B as a separate reusable controller and `?layout=b` option.
@@ -20,3 +29,5 @@
 - Added a current-product local preview command and complete setup, architecture, content, account, deployment and testing documentation.
 
 The retained Node server and static preview are alternative implementations, not the current production backend. Historical migration findings are in docs/ASSESSMENT.md.
+
+- Trace all 372 illustrations into scalable black-and-white SVG paths, serve from managed object storage and retain vector artwork in offline exports.

@@ -1,4 +1,12 @@
 export const TYPES = {
+  "Myths & legends": { color: "#045AE6", ink: "#ffffff", label: "Myth" },
+  "Fables & wisdom": { color: "#00CDE6", ink: "#141414", label: "Wisdom" },
+  "Fairy tales": { color: "#FFA408", ink: "#141414", label: "Fairy tale" },
+  "Literature & journeys": {
+    color: "#003F70",
+    ink: "#ffffff",
+    label: "Literature",
+  },
   "Brand stories": { color: "#FFA408", ink: "#141414", label: "Brand" },
   "Pitch decks": { color: "#045AE6", ink: "#ffffff", label: "Pitch" },
   "Case studies": { color: "#00CDE6", ink: "#141414", label: "Case study" },

@@ -146,3 +146,50 @@ body.embedded > .reveal {
     break-after: page;
   }
 }
+
+/* Fixed image geometry keeps slide layout independent of image decode time. */
+.reveal .illustrated-slide .slide-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: center;
+  height: calc(100% - 45px);
+}
+.reveal .illustrated-slide h1 {
+  font-size: clamp(42px, 5vw, 68px);
+  margin: 0 0 28px;
+}
+.reveal .illustrated-slide p {
+  font-size: 27px;
+  line-height: 1.35;
+}
+.reveal .slide-copy {
+  min-width: 0;
+}
+.reveal .slide-figure {
+  margin: 0;
+  width: 100%;
+}
+.reveal .slide-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 20px;
+  margin: 0;
+}
+.reveal .slide-figure figcaption {
+  font-size: 14px;
+  margin-top: 12px;
+  opacity: 0.8;
+}
+@media print {
+  .reveal .slide-figure img {
+    max-height: 450px;
+  }
+}
+body.standalone > .reveal {
+  height: 100dvh;
+}

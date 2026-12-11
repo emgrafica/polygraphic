@@ -1,3 +1,4 @@
+import "./build-world-stories.mjs";
 import { build as viteBuild } from "vite";
 import { build as bundle } from "esbuild";
 import { readFile, readdir, mkdir, cp, rm } from "node:fs/promises";
@@ -13,16 +14,22 @@ const types = {
   ".js": "text/javascript; charset=utf-8",
   ".css": "text/css; charset=utf-8",
   ".svg": "image/svg+xml",
+  ".avif": "image/avif",
   ".json": "application/json",
 };
 async function collect(directory, prefix = "") {
   for (const entry of await readdir(directory, { withFileTypes: true })) {
     const key = `${prefix}/${entry.name}`,
       path = join(directory, entry.name);
+    if (key === "/story-art") continue;
     if (entry.isDirectory()) await collect(path, key);
     else
       assets[key] = {
-        body: await readFile(path, "utf8"),
+        body:
+          extname(path) === ".avif"
+            ? (await readFile(path)).toString("base64")
+            : await readFile(path, "utf8"),
+        base64: extname(path) === ".avif",
         type: types[extname(path)] || "text/plain",
       };
   }

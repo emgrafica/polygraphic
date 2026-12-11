@@ -7,6 +7,20 @@ export const escape = (value) =>
         c
       ],
   );
+export function validIllustration(value) {
+  return (
+    value &&
+    typeof value === "object" &&
+    typeof value.src === "string" &&
+    value.src.length <= 240 &&
+    /^\/story-art\/[a-z0-9-]+-[123]\.svg$/.test(value.src) &&
+    typeof value.alt === "string" &&
+    value.alt.trim().length > 0 &&
+    value.alt.length <= 300 &&
+    (value.caption === undefined ||
+      (typeof value.caption === "string" && value.caption.length <= 200))
+  );
+}
 export function validateStory(input) {
   if (!input || typeof input !== "object") {
     const error = new Error("Add your story details.");
@@ -43,7 +57,20 @@ export function validateStory(input) {
         (typeof s.notes !== "string" || s.notes.length > 5000))
     )
       invalid("Check slide titles, body text, and speaker notes.");
+    if (s.illustration !== undefined && !validIllustration(s.illustration))
+      invalid("Choose a valid story illustration.");
     return {
+      ...(s.illustration
+        ? {
+            illustration: {
+              src: s.illustration.src,
+              alt: s.illustration.alt.trim(),
+              ...(s.illustration.caption
+                ? { caption: s.illustration.caption.trim() }
+                : {}),
+            },
+          }
+        : {}),
       title: s.title.trim(),
       body: s.body.trim(),
       notes: s.notes?.trim() || "",
@@ -57,12 +84,12 @@ export function validateStory(input) {
     slides,
   };
 }
-export function slideMarkup(story) {
+export function slideMarkup(story, { assetPrefix = "" } = {}) {
   const theme = TYPES[story.type];
   return story.slides
-    .map(
-      (s, i) =>
-        `<section data-background-color="${i % 2 ? "#f6f6f3" : theme.color}" style="color:${i % 2 ? "#141414" : theme.ink}"><div class="slide-kicker">${escape(story.type)} / emgrafica</div><h1>${escape(s.title)}</h1><p>${escape(s.body).replace(/\n/g, "<br>")}</p><aside class="notes">${escape(s.notes)}</aside></section>`,
-    )
+    .map((s, i) => {
+      const art = validIllustration(s.illustration) ? s.illustration : null;
+      return `<section class="${art ? "illustrated-slide" : "text-slide"}" data-background-color="${i % 2 ? "#f6f6f3" : theme.color}" style="color:${i % 2 ? "#141414" : theme.ink}"><div class="slide-kicker">${escape(story.type)} / emgrafica</div><div class="slide-layout"><div class="slide-copy"><h1>${escape(s.title)}</h1><p>${escape(s.body).replace(/\n/g, "<br>")}</p></div>${art ? `<figure class="slide-figure"><img src="${escape(assetPrefix + art.src)}" alt="${escape(art.alt)}" width="512" height="512"><figcaption>${escape(art.caption || "")}</figcaption></figure>` : ""}</div><aside class="notes">${escape(s.notes || "")}</aside></section>`;
+    })
     .join("");
 }

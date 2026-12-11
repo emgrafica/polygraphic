@@ -15,7 +15,7 @@ export function createResponsiveLibraryGrid(grid) {
       [...cards]
         .filter(([, card]) => !card.hidden)
         .map(([id, card]) => {
-          const motif = card.querySelector(".motif");
+          const motif = card.querySelector(".motif, .card-art");
           return [id, { card: rect(card), motif: motif && rect(motif) }];
         }),
     );
@@ -47,7 +47,7 @@ export function createResponsiveLibraryGrid(grid) {
       .map(([id, card]) => {
         const bounds = rect(card),
           surface = card.firstElementChild;
-        const motif = card.querySelector(".motif");
+        const motif = card.querySelector(".motif, .card-art");
         const style = getComputedStyle(card);
         return {
           id,

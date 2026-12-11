@@ -27,6 +27,7 @@ let state = {
   testing: false,
   type: "All stories",
   category: "",
+  collection: "",
   search: "",
   sort: "featured",
   view: "grid",
@@ -111,7 +112,7 @@ function shell() {
   libraryGrid?.destroy();
   libraryGrid = null;
   $("#app").innerHTML =
-    `${header()}<main id="main">${state.page === "library" ? `<section class="hero"><div><div class="eyebrow"><span class="red-rule"></span>A LIBRARY OF POSSIBILITIES</div><h1>Stories worth telling<span class="title-dot">.</span></h1></div><div class="hero-aside"><span class="edition">A new chapter in digital storytelling</span><p>Find your narrative. Make it your own.<br>Turn a presentation into an experience.</p><button class="demo-link" data-action="demo"><span class="play-circle">${icons.play}</span> Take the live demo <span class="small-label">No sign-up needed</span></button></div></section><section aria-label="Story library" class="library"><div class="library-heading"><h2>The story library <span>${state.stories.length.toString().padStart(2, "0")}</span></h2><p>A starting point for your next great story.</p></div><div class="type-filters" aria-label="Story types"></div><div class="tools"><label class="search">${icons.search}<input id="search" type="search" placeholder="Find a story, idea, or keyword…" aria-label="Filter by keyword"></label><div class="select-wrap"><select id="category" aria-label="Filter by category"><option value="">All categories</option>${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></div><div class="select-wrap sort"><select id="sort" aria-label="Sort stories"><option value="featured">Featured first</option><option value="az">Title: A–Z</option><option value="short">Shortest first</option></select></div><div class="view-toggle" aria-label="Display style"><button data-view="grid" class="icon-button" aria-label="Grid view">${icons.grid}</button><button data-view="list" class="icon-button" aria-label="List view">${icons.list}</button></div></div><div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><button id="clear" class="text-button" hidden>Clear filters</button><span class="colour-note"><i></i> Colour coded by story type</span></div><div class="library-grid-shell"><div id="story-grid" class="story-grid"></div></div><div id="library-empty" class="empty" hidden><h3>No stories found.</h3><p>Try a different keyword, story type, or category.</p><button class="button" id="reset-empty">Reset filters</button></div></section><section class="closing"><span class="eyebrow">FROM IDEA TO AUDIENCE</span><h2>Your story.<br>Your stage.</h2><div><p>Build with intention. Present with confidence.<br>Beautiful, interactive stories, ready for the web.</p><button data-action="create" class="button primary">Create your first story</button><span class="small-label">Start with a free draft. Publish with Studio.</span></div></section>` : `<section class="my-stories"><div class="eyebrow">YOUR CREATIVE SPACE</div><div class="page-title"><h1>My stories<span class="title-dot">.</span></h1><button data-action="create" class="button primary">${icons.plus} New story</button></div><p>From a first thought to a finished presentation.</p><div id="my-content"></div></section>`}</main><footer><a class="footer-brand" href="/">POLYGRAPHIC <span>/ emgrafica</span></a><p>A little structure. A lot of possibility.</p><a href="mailto:studio@emgrafica.com">Let’s talk</a><span>© ${new Date().getFullYear()} emgrafica</span></footer>`;
+    `${header()}<main id="main">${state.page === "library" ? `<section class="hero"><div><div class="eyebrow"><span class="red-rule"></span>A LIBRARY OF POSSIBILITIES</div><h1>Stories worth telling<span class="title-dot">.</span></h1></div><div class="hero-aside"><span class="edition">A new chapter in digital storytelling</span><p>Find your narrative. Make it your own.<br>Turn a presentation into an experience.</p><button class="demo-link" data-action="demo"><span class="play-circle">${icons.play}</span> Take the live demo <span class="small-label">No sign-up needed</span></button></div></section><section aria-label="Story library" class="library"><div class="library-heading"><h2>The story library <span>${state.stories.length.toString().padStart(2, "0")}</span></h2><p>A starting point for your next great story.</p></div><div class="type-filters" aria-label="Story types"></div><div class="tools"><label class="search">${icons.search}<input id="search" type="search" placeholder="Find a story, idea, or keyword…" aria-label="Filter by keyword"></label><div class="select-wrap collection"><select id="collection" aria-label="Filter by collection"><option value="">All collections</option><option value="world">World stories</option><option value="showcase">16 presentation examples</option><option value="studio">Studio templates</option></select></div><div class="select-wrap"><select id="category" aria-label="Filter by category"><option value="">All categories</option>${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></div><div class="select-wrap sort"><select id="sort" aria-label="Sort stories"><option value="featured">Featured first</option><option value="az">Title: A–Z</option><option value="short">Shortest first</option></select></div><div class="view-toggle" aria-label="Display style"><button data-view="grid" class="icon-button" aria-label="Grid view">${icons.grid}</button><button data-view="list" class="icon-button" aria-label="List view">${icons.list}</button></div></div><div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><button id="clear" class="text-button" hidden>Clear filters</button><span class="colour-note"><i></i> Colour coded by story type</span></div><div class="library-grid-shell"><div id="story-grid" class="story-grid"></div></div><div id="library-empty" class="empty" hidden><h3>No stories found.</h3><p>Try a different keyword, story type, or category.</p><button class="button" id="reset-empty">Reset filters</button></div></section><section class="closing"><span class="eyebrow">FROM IDEA TO AUDIENCE</span><h2>Your story.<br>Your stage.</h2><div><p>Build with intention. Present with confidence.<br>Beautiful, interactive stories, ready for the web.</p><button data-action="create" class="button primary">Create your first story</button><span class="small-label">Start with a free draft. Publish with Studio.</span></div></section>` : `<section class="my-stories"><div class="eyebrow">YOUR CREATIVE SPACE</div><div class="page-title"><h1>My stories<span class="title-dot">.</span></h1><button data-action="create" class="button primary">${icons.plus} New story</button></div><p>From a first thought to a finished presentation.</p><div id="my-content"></div></section>`}</main><footer><a class="footer-brand" href="/">POLYGRAPHIC <span>/ emgrafica</span></a><p>A little structure. A lot of possibility.</p><a href="mailto:studio@emgrafica.com">Let’s talk</a><span>© ${new Date().getFullYear()} emgrafica</span></footer>`;
   $("#app")
     .querySelectorAll("[data-page]")
     .forEach((b) => (b.onclick = () => navigate(b.dataset.page)));
@@ -152,9 +153,14 @@ function shell() {
   if (state.page === "library") {
     $("#search").value = state.search;
     $("#category").value = state.category;
+    $("#collection").value = state.collection;
     $("#sort").value = state.sort;
     $("#search").oninput = (e) => {
       state.search = e.target.value;
+      renderLibrary();
+    };
+    $("#collection").onchange = (e) => {
+      state.collection = e.target.value;
       renderLibrary();
     };
     $("#category").onchange = (e) => {
@@ -168,9 +174,11 @@ function shell() {
     $("#clear").onclick = () => {
       state.type = "All stories";
       state.category = "";
+      state.collection = "";
       state.search = "";
       $("#search").value = "";
       $("#category").value = "";
+      $("#collection").value = "";
       renderLibrary();
     };
     document.querySelectorAll("[data-view]").forEach(
@@ -188,6 +196,11 @@ function navigate(page) {
   history.replaceState(null, "", page === "mine" ? "/?view=mine" : "/");
   shell();
   window.scrollTo({ top: 0, behavior: "smooth" });
+}
+function storyArtwork(story, index) {
+  return story.cover
+    ? `<span class="card-art"><img src="${esc(story.cover.src)}" alt="${esc(story.cover.alt)}" width="512" height="512" loading="lazy" decoding="async"></span>`
+    : motif(index);
 }
 function motif(index) {
   return `<span class="motif motif-${index % 6}" aria-hidden="true">${Array.from({ length: 6 }, () => "<i></i>").join("")}</span>`;
@@ -215,15 +228,26 @@ function renderLibrary(keepExpanded = false) {
     button.classList.toggle("selected", selected);
     button.setAttribute("aria-pressed", String(selected));
   });
-  const query = state.search.toLowerCase().trim();
+  const normaliseSearch = (value) =>
+    String(value)
+      .normalize("NFD")
+      .replace(/\p{Diacritic}/gu, "")
+      .toLowerCase();
+  const query = normaliseSearch(state.search).trim();
   let filtered = state.stories.filter(
     (s) =>
       (state.type === "All stories" || s.type === state.type) &&
       (!state.category || s.category === state.category) &&
+      (!state.collection ||
+        (state.collection === "world"
+          ? Boolean(s.sampleKind)
+          : state.collection === "showcase"
+            ? s.sampleKind === "presentation-example"
+            : !s.sampleKind)) &&
       (!query ||
-        `${s.title} ${s.description} ${s.category} ${s.type}`
-          .toLowerCase()
-          .includes(query)),
+        normaliseSearch(
+          `${s.title} ${s.description} ${s.category} ${s.type} ${s.geography || ""} ${s.tradition || ""} ${(s.themes || []).join(" ")} ${(s.characters || []).join(" ")}`,
+        ).includes(query)),
   );
   filtered.sort(
     state.sort === "az"
@@ -239,6 +263,7 @@ function renderLibrary(keepExpanded = false) {
   $("#clear").hidden = !(
     state.type !== "All stories" ||
     state.category ||
+    state.collection ||
     state.search
   );
   document.querySelectorAll("[data-view]").forEach((b) => {
@@ -296,6 +321,7 @@ function renderLibrary(keepExpanded = false) {
   if (libraryLayout === "b") params.set("layout", "b");
   if (state.type !== "All stories") params.set("type", state.type);
   if (state.category) params.set("category", state.category);
+  if (state.collection) params.set("collection", state.collection);
   if (state.search) params.set("q", state.search);
   if (state.expanded) params.set("story", state.expanded);
   history.replaceState(null, "", `/${params.size ? "?" + params : ""}`);
@@ -303,14 +329,24 @@ function renderLibrary(keepExpanded = false) {
 function libraryCard(s) {
   const theme = TYPES[s.type],
     index = state.stories.indexOf(s);
-  return `<button class="story-card" data-story="${s.id}" aria-expanded="false" style="--card:${theme.color};--ink:${theme.ink}" aria-label="Explore ${esc(s.title)}"><span class="card-top"><span>${String(index + 1).padStart(2, "0")} / ${esc(s.category)}</span><span class="card-badge">${s.access === "demo" ? "Live demo" : "Story template"}</span></span>${motif(index)}<span class="card-title">${esc(s.title)}</span><span class="card-description">${esc(s.description)}</span><span class="card-bottom"><span>${esc(s.type)}</span><span>${s.slideCount} slides <span class="divider">/</span> ${esc(s.duration)}</span></span><span class="card-hover">Explore story ${icons.plus}</span></button>`;
+  return `<button class="story-card" data-story="${s.id}" aria-expanded="false" style="--card:${theme.color};--ink:${theme.ink}" aria-label="Explore ${esc(s.title)}"><span class="card-top"><span>${String(index + 1).padStart(2, "0")} / ${esc(s.category)}</span><span class="card-badge">${s.sampleKind === "presentation-example" ? "Presentation example" : s.sampleKind === "world-story" ? "World story" : s.access === "demo" ? "Live demo" : "Story template"}</span></span>${storyArtwork(s, index)}<span class="card-title">${esc(s.title)}</span><span class="card-description">${esc(s.description)}</span><span class="card-bottom"><span>${esc(s.type)}</span><span>${s.slideCount} slides <span class="divider">/</span> ${esc(s.duration)}</span></span><span class="card-hover">Explore story ${icons.plus}</span></button>`;
 }
 function inlineStory(story, index, filtered) {
   const theme = TYPES[story.type],
     position = filtered.findIndex((s) => s.id === story.id),
     prev = filtered[(position - 1 + filtered.length) % filtered.length],
     next = filtered[(position + 1) % filtered.length];
-  return `<section class="story-card expanded-story" tabindex="-1" role="region" aria-label="${esc(story.title)} overview" style="--card:${theme.color};--ink:${theme.ink}"><div class="inline-story-main"><div class="eyebrow">${String(index + 1).padStart(2, "0")} / ${esc(story.type)}</div><div class="inline-story-heading">${motif(index)}<h2>${esc(story.title)}</h2><p>${esc(story.category)} · ${story.slideCount} slides · ${esc(story.duration)}</p></div></div><div class="inline-summary"><h3>Overview</h3><p>${esc(story.description)}</p><h3>The story structure</h3><p>Set the scene. Develop a point of view. Give your audience a clear next step.</p><dl><div><dt>Story type</dt><dd>${esc(story.type)}</dd></div><div><dt>Category</dt><dd>${esc(story.category)}</dd></div><div><dt>Format</dt><dd>Interactive presentation</dd></div></dl>${PREVIEW_ONLY || HOSTED_TEST || story.access === "demo" ? '<button class="button inline-primary" data-inline-play>Play presentation</button>' : ""}${!PREVIEW_ONLY ? '<button class="button inline-primary" data-inline-use>Use this template</button>' : ""}<p class="inline-note">${PREVIEW_ONLY ? "Free to explore. No sign-in. Payments are disabled." : HOSTED_TEST ? "Save your own version and launch it for free during testing." : "Make this story your own, then publish with Studio."}</p></div><div class="inline-controls"><button data-inline-copy class="inline-control">Copy story link</button><div class="inline-pagination"><button data-inline-neighbour="${prev?.id || ""}" class="inline-control" aria-label="Previous story" ${prev ? "" : "disabled"}>Previous</button><button data-inline-neighbour="${next?.id || ""}" class="inline-control" aria-label="Next story" ${next ? "" : "disabled"}>Next</button><button data-inline-close class="inline-control inline-close" aria-label="Close expanded story">Close <span aria-hidden="true">×</span></button></div></div></section>`;
+  return `<section class="story-card expanded-story" tabindex="-1" role="region" aria-label="${esc(story.title)} overview" style="--card:${theme.color};--ink:${theme.ink}"><div class="inline-story-main"><div class="eyebrow">${String(index + 1).padStart(2, "0")} / ${esc(story.type)}</div><div class="inline-story-heading">${storyArtwork(story, index)}<h2>${esc(story.title)}</h2><p>${esc(story.category)} · ${story.slideCount} slides · ${esc(story.duration)}</p></div></div><div class="inline-summary"><h3>Overview</h3><p>${esc(story.description)}</p>${
+    story.question
+      ? `<h3>A question to carry forward</h3><p>${esc(story.question)}</p><p class="story-context">${esc(story.tradition)} · ${esc(story.geography)}</p><p class="story-source"><a href="${esc(story.source.url)}" target="_blank" rel="noopener noreferrer">Read the source</a></p><div class="story-scene-strip" aria-label="Story illustrations">${story.illustrations
+          .slice(1)
+          .map(
+            (art) =>
+              `<img src="${esc(art.src)}" alt="${esc(art.alt)}" width="512" height="512" loading="lazy">`,
+          )
+          .join("")}</div>`
+      : "<h3>The story structure</h3><p>Set the scene. Develop a point of view. Give your audience a clear next step.</p>"
+  }<dl><div><dt>Story type</dt><dd>${esc(story.type)}</dd></div><div><dt>Category</dt><dd>${esc(story.category)}</dd></div><div><dt>Format</dt><dd>Interactive presentation</dd></div></dl><p class="inline-note">${PREVIEW_ONLY ? "Free to explore. No sign-in. Payments are disabled." : HOSTED_TEST ? "Save your own version and launch it for free during testing." : "Make this story your own, then publish with Studio."}</p></div><div class="inline-controls">${PREVIEW_ONLY || HOSTED_TEST || story.access === "demo" ? '<button class="button inline-primary" data-inline-play>Play presentation</button>' : ""}${!PREVIEW_ONLY ? '<button class="button inline-primary" data-inline-use>Use this template</button>' : ""}<button data-inline-copy class="inline-control">Copy story link</button><div class="inline-pagination"><button data-inline-neighbour="${prev?.id || ""}" class="inline-control" aria-label="Previous story" ${prev ? "" : "disabled"}>Previous</button><button data-inline-neighbour="${next?.id || ""}" class="inline-control" aria-label="Next story" ${next ? "" : "disabled"}>Next</button><button data-inline-close class="inline-control inline-close" aria-label="Close expanded story">Close <span aria-hidden="true">×</span></button></div></div></section>`;
 }
 function expandStory(id) {
   const previous = state.expanded;
@@ -336,10 +372,9 @@ function wireActions(root) {
   );
 }
 function showDemo(templateId) {
-  const story =
-    (PREVIEW_ONLY || HOSTED_TEST) && templateId
-      ? state.stories.find((s) => s.id === templateId)
-      : null;
+  const story = templateId
+    ? state.stories.find((s) => s.id === templateId)
+    : null;
   const presentationURL = `/present.html?demo=1${story ? `&template=${encodeURIComponent(story.id)}` : ""}`;
   modal(
     `<div class="modal-eyebrow">THE PUBLIC DEMO / POLYGRAPHIC</div><div class="modal-title"><h2>${story ? esc(story.title) : "A story, in motion."}</h2><a class="button" href="${presentationURL}" target="_blank" rel="noopener">Open presentation</a></div><iframe title="Live POLYGRAPHIC presentation demo" src="${presentationURL}&embed=1" allow="fullscreen" class="demo-frame"></iframe><p class="muted">Click the slides, then use your arrow keys. Esc opens the overview. ${PREVIEW_ONLY ? "This is a read-only preview. Accounts, editing, and payments are disabled." : "Your own story starts with a template."}</p>${PREVIEW_ONLY ? "" : '<button data-action="create" class="button primary">Make it your own</button>'}`,
@@ -353,7 +388,7 @@ function storyDetail(id) {
   const s = state.stories.find((s) => s.id === id),
     theme = TYPES[s.type];
   modal(
-    `<div class="story-detail"><div class="detail-art" style="--card:${theme.color};--ink:${theme.ink}"><span class="eyebrow">${esc(s.type)}</span>${motif(state.stories.indexOf(s))}<h2>${esc(s.title)}</h2><span>${s.slideCount} slides / ${s.duration}</span></div><div class="detail-copy"><div class="eyebrow">A STARTING POINT, MADE YOURS</div><h2>Every great story starts somewhere.</h2><p>${esc(s.description)}</p><dl><div><dt>Story type</dt><dd>${esc(s.type)}</dd></div><div><dt>Category</dt><dd>${esc(s.category)}</dd></div><div><dt>Format</dt><dd>Interactive web presentation</dd></div></dl><button id="use-template" class="button primary">Use this template</button>${s.access === "demo" ? '<button data-action="demo" class="button">Play the live demo</button>' : ""}<p class="small-label">${HOSTED_TEST ? "Create, save and present for free during testing." : "Free to draft. Studio membership to publish and download."}</p></div></div>`,
+    `<div class="story-detail"><div class="detail-art" style="--card:${theme.color};--ink:${theme.ink}"><span class="eyebrow">${esc(s.type)}</span>${storyArtwork(s, state.stories.indexOf(s))}<h2>${esc(s.title)}</h2><span>${s.slideCount} slides / ${s.duration}</span></div><div class="detail-copy"><div class="eyebrow">A STARTING POINT, MADE YOURS</div><h2>Every great story starts somewhere.</h2><p>${esc(s.description)}</p><dl><div><dt>Story type</dt><dd>${esc(s.type)}</dd></div><div><dt>Category</dt><dd>${esc(s.category)}</dd></div><div><dt>Format</dt><dd>Interactive web presentation</dd></div></dl><button id="use-template" class="button primary">Use this template</button>${s.access === "demo" ? '<button data-action="demo" class="button">Play the live demo</button>' : ""}<p class="small-label">${HOSTED_TEST ? "Create, save and present for free during testing." : "Free to draft. Studio membership to publish and download."}</p></div></div>`,
     true,
   );
   $("#use-template").onclick = () => createStory(id);
@@ -872,7 +907,7 @@ function renderSlideEditor() {
   const s = editor.slides[activeSlide],
     theme = TYPES[editor.type];
   $(".slide-editor").innerHTML =
-    `<div class="slide-preview" style="background:${activeSlide % 2 ? "#f6f6f3" : theme.color};color:${activeSlide % 2 ? "#141414" : theme.ink}"><span>${esc(editor.type)} / emgrafica</span><h3>${esc(s.title)}</h3><p>${esc(s.body)}</p></div><label>Slide heading<input id="slide-title" value="${esc(s.title)}" maxlength="180" required></label><label>Slide text<textarea id="slide-body" maxlength="3000">${esc(s.body)}</textarea></label><label>Speaker notes<textarea id="slide-notes" maxlength="5000" placeholder="Only you see these in speaker view.">${esc(s.notes)}</textarea></label><div class="button-row"><button id="move-up" class="button" ${activeSlide === 0 ? "disabled" : ""}>Move earlier</button><button id="move-down" class="button" ${activeSlide === editor.slides.length - 1 ? "disabled" : ""}>Move later</button><button id="remove-slide" class="text-button" ${editor.slides.length <= 2 ? "disabled" : ""}>Remove slide</button></div>`;
+    `<div class="slide-preview" style="background:${activeSlide % 2 ? "#f6f6f3" : theme.color};color:${activeSlide % 2 ? "#141414" : theme.ink}"><span>${esc(editor.type)} / emgrafica</span>${s.illustration ? `<img class="editor-illustration" src="${esc(s.illustration.src)}" alt="${esc(s.illustration.alt)}" width="512" height="512">` : ""}<h3>${esc(s.title)}</h3><p>${esc(s.body)}</p></div>${s.illustration ? '<button id="remove-illustration" class="text-button">Remove illustration from this slide</button>' : ""}<label>Slide heading<input id="slide-title" value="${esc(s.title)}" maxlength="180" required></label><label>Slide text<textarea id="slide-body" maxlength="3000">${esc(s.body)}</textarea></label><label>Speaker notes<textarea id="slide-notes" maxlength="5000" placeholder="Only you see these in speaker view.">${esc(s.notes)}</textarea></label><div class="button-row"><button id="move-up" class="button" ${activeSlide === 0 ? "disabled" : ""}>Move earlier</button><button id="move-down" class="button" ${activeSlide === editor.slides.length - 1 ? "disabled" : ""}>Move later</button><button id="remove-slide" class="text-button" ${editor.slides.length <= 2 ? "disabled" : ""}>Remove slide</button></div>`;
   for (const [id, key] of [
     ["slide-title", "title"],
     ["slide-body", "body"],
@@ -885,6 +920,12 @@ function renderSlideEditor() {
       preview.querySelector("h3").textContent = s.title;
       preview.querySelector("p").textContent = s.body;
       renderSlideList();
+    };
+  if ($("#remove-illustration"))
+    $("#remove-illustration").onclick = () => {
+      delete s.illustration;
+      markDirty();
+      renderSlideEditor();
     };
   const move = (delta) => {
     const target = activeSlide + delta;
@@ -971,6 +1012,11 @@ async function init() {
       type: TYPES[params.get("type")] ? params.get("type") : "All stories",
       category: CATEGORIES.includes(params.get("category"))
         ? params.get("category")
+        : "",
+      collection: ["world", "showcase", "studio"].includes(
+        params.get("collection"),
+      )
+        ? params.get("collection")
         : "",
       search: params.get("q") || "",
       page: !PREVIEW_ONLY && params.get("view") === "mine" ? "mine" : "library",

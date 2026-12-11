@@ -2,7 +2,7 @@ import Reveal from "reveal.js";
 import Notes from "reveal.js/plugin/notes/notes.esm.js";
 import "reveal.js/dist/reveal.css";
 import "./deck.css";
-import { TYPES } from "./theme.js";
+import { slideMarkup } from "../shared/story.js";
 const esc = (v) =>
   String(v ?? "").replace(
     /[&<>"']/g,
@@ -47,13 +47,7 @@ async function init() {
       $("#deck-name").textContent += " · First two slides";
       $("#fullscreen").hidden = true;
     }
-    const theme = TYPES[story.type];
-    $(".slides").innerHTML = story.slides
-      .map(
-        (s, i) =>
-          `<section data-background-color="${i % 2 ? "#f6f6f3" : theme.color}" style="color:${i % 2 ? "#141414" : theme.ink}"><div class="slide-kicker">${esc(story.type)} / emgrafica</div><h1>${esc(s.title)}</h1><p>${esc(s.body).replace(/\n/g, "<br>")}</p><aside class="notes">${esc(s.notes)}</aside></section>`,
-      )
-      .join("");
+    $(".slides").innerHTML = slideMarkup(story);
     const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const deck = new Reveal($(".reveal"), {
       embedded: true,

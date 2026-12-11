@@ -54,6 +54,24 @@ const DB = {
 const { default: worker } = await import(
   new URL("../dist/server/index.js", import.meta.url)
 );
+const STORY_ART = {
+  async get(key) {
+    if (!/^story-art\/[a-z0-9-]+-[123]\.svg$/.test(key)) return null;
+    try {
+      const bytes = await readFile(resolve(root, "public", key));
+      return {
+        body: bytes,
+        arrayBuffer: async () =>
+          bytes.buffer.slice(
+            bytes.byteOffset,
+            bytes.byteOffset + bytes.byteLength,
+          ),
+      };
+    } catch {
+      return null;
+    }
+  },
+};
 const pending = new Set();
 const context = {
   waitUntil(promise) {
@@ -91,7 +109,11 @@ const server = http.createServer(async (req, res) => {
         : {}),
     });
     // Deliberately omit production secrets: local tests do not send real emails.
-    const response = await worker.fetch(request, { DB }, context);
+    const response = await worker.fetch(
+      request,
+      { DB, STORY_ART, STORY_ART_READY: "1" },
+      context,
+    );
     res.writeHead(response.status, Object.fromEntries(response.headers));
     res.end(Buffer.from(await response.arrayBuffer()));
   } catch {
