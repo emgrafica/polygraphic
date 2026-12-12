@@ -56,6 +56,14 @@ console.log(
 );
 try {
   const worker = await fs.readFile("dist/server/index.js");
+  const duplicatedArt = await fs.access("dist/client/story-art").then(
+    () => true,
+    () => false,
+  );
+  if (duplicatedArt)
+    throw Error(
+      "Hosted artwork must be delivered from R2, not duplicated in the deployment archive.",
+    );
   const zipped = gzipSync(worker).length;
   console.log(`Compressed Worker: ${(zipped / 1024 / 1024).toFixed(2)} MiB`);
   if (zipped > 9.5 * 1024 * 1024)

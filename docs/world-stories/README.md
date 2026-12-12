@@ -58,3 +58,5 @@ The transparent edition uses versioned public URLs while preserving the original
 The contour edition preserves native traced compound paths with the even-odd fill rule and uses only XML whitespace compaction. Aggressive geometry optimization was removed after visual checks found lost linework in complex scenes.
 
 The temporary authenticated GET on the artwork upload route returns the stored object SHA-256 and length for independent verification. This avoids mistaking a previous release's static asset response for the current bucket object. The endpoint returns 404 when the upload secret is removed.
+
+Hosted builds remove Vite's redundant `dist/client/story-art` copy after bundling. All source SVGs stay in Git under `public/story-art`, while deployed requests and exports read the managed bucket. This prevents a second static copy shadowing the Worker artwork route and keeps the expanded hosting archive below the platform limit.

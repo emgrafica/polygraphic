@@ -78,6 +78,8 @@ await bundle({
     },
   ],
 });
+// Artwork is served from R2; do not duplicate it in the bounded hosting archive.
+await rm("dist/client/story-art", { recursive: true, force: true });
 await mkdir("dist/.openai", { recursive: true });
 await cp(".openai/hosting.json", "dist/.openai/hosting.json");
 console.log(
