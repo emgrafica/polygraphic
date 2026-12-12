@@ -1,3 +1,4 @@
+import { storySharing, copyStoryLink } from "./story-sharing.js";
 import "./style.css";
 import { createLibraryGrid, libraryLayout } from "./library-grid.js";
 import { TYPES, CATEGORIES } from "./theme.js";
@@ -291,11 +292,14 @@ function renderLibrary(keepExpanded = false) {
     else if (button.hasAttribute("data-inline-use"))
       createStory(state.expanded);
     else if (button.hasAttribute("data-inline-copy")) {
-      try {
-        await navigator.clipboard.writeText(location.href);
+      if (await copyStoryLink(button.dataset.shareUrl)) {
         toast("Story link copied.");
-      } catch {
-        toast("Copy this page’s address to share the story.");
+      } else {
+        modal(
+          `<div class="modal-eyebrow">SHARE THIS STORY</div><h2>Copy story link</h2><p>Select and copy this public link.</p><label>Story link<input id="story-share-url" type="url" readonly value="${esc(button.dataset.shareUrl)}"></label>`,
+        );
+        $("#story-share-url").focus();
+        $("#story-share-url").select();
       }
     }
   };
@@ -346,7 +350,7 @@ function inlineStory(story, index, filtered) {
           )
           .join("")}</div>`
       : "<h3>The story structure</h3><p>Set the scene. Develop a point of view. Give your audience a clear next step.</p>"
-  }<dl><div><dt>Story type</dt><dd>${esc(story.type)}</dd></div><div><dt>Category</dt><dd>${esc(story.category)}</dd></div><div><dt>Format</dt><dd>Interactive presentation</dd></div></dl><p class="inline-note">${PREVIEW_ONLY ? "Free to explore. No sign-in. Payments are disabled." : HOSTED_TEST ? "Save your own version and launch it for free during testing." : "Make this story your own, then publish with Studio."}</p></div><div class="inline-controls">${PREVIEW_ONLY || HOSTED_TEST || story.access === "demo" ? '<button class="button inline-primary" data-inline-play>Play presentation</button>' : ""}${!PREVIEW_ONLY ? '<button class="button inline-primary" data-inline-use>Use this template</button>' : ""}<button data-inline-copy class="inline-control">Copy story link</button><div class="inline-pagination"><button data-inline-neighbour="${prev?.id || ""}" class="inline-control" aria-label="Previous story" ${prev ? "" : "disabled"}>Previous</button><button data-inline-neighbour="${next?.id || ""}" class="inline-control" aria-label="Next story" ${next ? "" : "disabled"}>Next</button><button data-inline-close class="inline-control inline-close" aria-label="Close expanded story">Close <span aria-hidden="true">×</span></button></div></div></section>`;
+  }<dl><div><dt>Story type</dt><dd>${esc(story.type)}</dd></div><div><dt>Category</dt><dd>${esc(story.category)}</dd></div><div><dt>Format</dt><dd>Interactive presentation</dd></div></dl><p class="inline-note">${PREVIEW_ONLY ? "Free to explore. No sign-in. Payments are disabled." : HOSTED_TEST ? "Save your own version and launch it for free during testing." : "Make this story your own, then publish with Studio."}</p></div><div class="inline-controls"><div class="inline-actions">${PREVIEW_ONLY || HOSTED_TEST || story.access === "demo" ? '<button class="button inline-primary" data-inline-play>Play presentation</button>' : ""}${!PREVIEW_ONLY ? '<button class="button inline-primary" data-inline-use>Use this template</button>' : ""}</div>${storySharing(story)}<div class="inline-pagination"><button data-inline-neighbour="${prev?.id || ""}" class="inline-control" aria-label="Previous story" ${prev ? "" : "disabled"}>Previous</button><button data-inline-neighbour="${next?.id || ""}" class="inline-control" aria-label="Next story" ${next ? "" : "disabled"}>Next</button><button data-inline-close class="inline-control inline-close" aria-label="Close expanded story">Close <span aria-hidden="true">×</span></button></div></div></section>`;
 }
 function expandStory(id) {
   const previous = state.expanded;
@@ -1027,6 +1031,14 @@ async function init() {
         : null,
     };
     shell();
+    if (state.page === "library" && state.expanded) {
+      requestAnimationFrame(() => {
+        if ($("#modal").open) return;
+        const selected = document.querySelector(".expanded-story");
+        selected?.focus({ preventScroll: true });
+        selected?.scrollIntoView({ block: "start" });
+      });
+    }
     if (HOSTED_TEST && authKind) showEmailLink(authKind, authToken);
     if (HOSTED_TEST && account.linkedDrafts > 0)
       toast(

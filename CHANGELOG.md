@@ -37,3 +37,8 @@ The retained Node server and static preview are alternative implementations, not
 - Replace paper-backed, cropped compositions with freestanding SVG vignettes whose edges follow complete figures, foliage and story objects.
 - Remove opaque illustration panels and rounded image frames across the library, editor and reveal.js slides; preserve the story-card layout.
 - Version artwork URLs, retain old saved-story references through aliases and enforce transparent ink-only assets at upload and release checks.
+
+## Story sharing
+
+- Add LinkedIn, X, Facebook, WhatsApp, email and copy-link actions to every expanded library card, matching Expo's platform set and outlined icons.
+- Share canonical story permalinks with the correct title, accessible labels, keyboard focus and responsive controls.
