@@ -1,3 +1,11 @@
+import {
+  languageControls,
+  initPreferences,
+  language,
+  languageOptions,
+  setLanguage,
+  t,
+} from "./preferences.js";
 import { storySharing, copyStoryLink } from "./story-sharing.js";
 import "./style.css";
 import { createLibraryGrid, libraryLayout } from "./library-grid.js";
@@ -36,6 +44,41 @@ let state = {
   expanded: null,
 };
 let libraryGrid = null;
+let originalLibrary = [],
+  translationRequest = 0;
+window.addEventListener("polygraphic:language", () => applyLibraryLanguage());
+async function applyLibraryLanguage() {
+  const request = ++translationRequest,
+    lang = language();
+  if (!state.translationReady && lang !== "en") return;
+  try {
+    if (lang !== "en") toast("Translating the library…");
+    const stories =
+      lang === "en"
+        ? originalLibrary
+        : (await api("/api/library?lang=" + lang)).stories;
+    if (request !== translationRequest) return;
+    state.stories = stories;
+    state.contentLanguage = lang;
+    if (state.page === "library") {
+      libraryGrid?.destroy();
+      libraryGrid = null;
+      $("#story-grid").innerHTML = "";
+      renderLibrary(true);
+    }
+  } catch (error) {
+    toast(error.message);
+  }
+}
+function showTranslation() {
+  modal(
+    `<div class="modal-eyebrow">POLYGRAPHIC / DEEPL</div><h2>${t("Translate story")}</h2><p>Choose the language for the public library and live presentations. Your original story stays intact.</p><label>${t("Language")}<select id="story-language">${languageOptions()}</select></label>${!state.translationReady ? `<p class="translation-note">${t("Story translation is not available yet. Original story text is shown.")}</p>` : ""}<button id="apply-story-language" class="button primary" ${state.translationReady ? "" : "disabled"}>Translate and view</button>`,
+  );
+  $("#apply-story-language").onclick = () => {
+    setLanguage($("#story-language").value);
+    closeModal();
+  };
+}
 let editor = null,
   activeSlide = 0,
   dirty = false,
@@ -99,7 +142,7 @@ window.addEventListener("beforeunload", (event) => {
 });
 
 function header() {
-  return `<header class="header"><a class="wordmark" href="/" aria-label="POLYGRAPHIC home"><span>POLYGRAPHIC<small>by emgrafica</small></span></a><nav aria-label="Main navigation"><button data-page="library" class="nav-link ${state.page === "library" ? "active" : ""}">Library</button><button data-action="how" class="nav-link">How it works</button><button data-action="membership" class="nav-link">Membership</button><button data-page="mine" class="nav-link ${state.page === "mine" ? "active" : ""}">My stories</button></nav>${HOSTED_TEST && !state.user?.account ? accountSignInLink("Sign in").replace("button primary", "header-signin") : ""}<button data-action="create" class="button primary">${icons.plus} Create a story</button><button data-action="account" class="account-button" aria-label="${state.user ? "Your account" : "Sign in"}"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></button></header>`;
+  return `<header class="header"><a class="wordmark" href="/" aria-label="POLYGRAPHIC home"><span>POLYGRAPHIC<small>by emgrafica</small></span></a><nav aria-label="Main navigation"><button data-page="library" class="nav-link ${state.page === "library" ? "active" : ""}">Library</button><button data-action="how" class="nav-link">How it works</button><button data-action="membership" class="nav-link">Membership</button><button data-page="mine" class="nav-link ${state.page === "mine" ? "active" : ""}">My stories</button></nav>${HOSTED_TEST && !state.user?.account ? accountSignInLink("Sign in").replace("button primary", "header-signin") : ""}<button data-action="create" class="button primary">${icons.plus} Create a story</button><button data-action="account" class="account-button" aria-label="${state.user ? "Your account" : "Sign in"}"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></button></header>${languageControls()}`;
 }
 function accountSignInLink(label = "Sign in with email") {
   return `<button class="button primary" data-action="account">${label}</button>`;
@@ -113,7 +156,7 @@ function shell() {
   libraryGrid?.destroy();
   libraryGrid = null;
   $("#app").innerHTML =
-    `${header()}<main id="main">${state.page === "library" ? `<section class="hero"><div><div class="eyebrow"><span class="red-rule"></span>A LIBRARY OF POSSIBILITIES</div><h1>Stories worth telling<span class="title-dot">.</span></h1></div><div class="hero-aside"><span class="edition">A new chapter in digital storytelling</span><p>Find your narrative. Make it your own.<br>Turn a presentation into an experience.</p><button class="demo-link" data-action="demo"><span class="play-circle">${icons.play}</span> Take the live demo <span class="small-label">No sign-up needed</span></button></div></section><section aria-label="Story library" class="library"><div class="library-heading"><h2>The story library <span>${state.stories.length.toString().padStart(2, "0")}</span></h2><p>A starting point for your next great story.</p></div><div class="type-filters" aria-label="Story types"></div><div class="tools"><label class="search">${icons.search}<input id="search" type="search" placeholder="Find a story, idea, or keyword…" aria-label="Filter by keyword"></label><div class="select-wrap collection"><select id="collection" aria-label="Filter by collection"><option value="">All collections</option><option value="world">World stories</option><option value="showcase">16 presentation examples</option><option value="studio">Studio templates</option></select></div><div class="select-wrap"><select id="category" aria-label="Filter by category"><option value="">All categories</option>${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></div><div class="select-wrap sort"><select id="sort" aria-label="Sort stories"><option value="featured">Featured first</option><option value="az">Title: A–Z</option><option value="short">Shortest first</option></select></div><div class="view-toggle" aria-label="Display style"><button data-view="grid" class="icon-button" aria-label="Grid view">${icons.grid}</button><button data-view="list" class="icon-button" aria-label="List view">${icons.list}</button></div></div><div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><button id="clear" class="text-button" hidden>Clear filters</button><span class="colour-note"><i></i> Colour coded by story type</span></div><div class="library-grid-shell"><div id="story-grid" class="story-grid"></div></div><div id="library-empty" class="empty" hidden><h3>No stories found.</h3><p>Try a different keyword, story type, or category.</p><button class="button" id="reset-empty">Reset filters</button></div></section><section class="closing"><span class="eyebrow">FROM IDEA TO AUDIENCE</span><h2>Your story.<br>Your stage.</h2><div><p>Build with intention. Present with confidence.<br>Beautiful, interactive stories, ready for the web.</p><button data-action="create" class="button primary">Create your first story</button><span class="small-label">Start with a free draft. Publish with Studio.</span></div></section>` : `<section class="my-stories"><div class="eyebrow">YOUR CREATIVE SPACE</div><div class="page-title"><h1>My stories<span class="title-dot">.</span></h1><button data-action="create" class="button primary">${icons.plus} New story</button></div><p>From a first thought to a finished presentation.</p><div id="my-content"></div></section>`}</main><footer><a class="footer-brand" href="/">POLYGRAPHIC <span>/ emgrafica</span></a><p>A little structure. A lot of possibility.</p><a href="mailto:studio@emgrafica.com">Let’s talk</a><span>© ${new Date().getFullYear()} emgrafica</span></footer>`;
+    `${header()}<main id="main">${state.page === "library" ? `<section class="hero"><div><div class="eyebrow"><span class="red-rule"></span>A LIBRARY OF POSSIBILITIES</div><h1>Stories worth telling<span class="title-dot">.</span></h1></div><div class="hero-aside"><span class="edition">A new chapter in digital storytelling</span><p>Find your narrative. Make it your own.<br>Turn a presentation into an experience.</p><button class="demo-link" data-action="demo"><span class="play-circle">${icons.play}</span> Take the live demo <span class="small-label">No sign-up needed</span></button></div></section><section aria-label="Story library" class="library"><div class="library-heading"><h2>The story library <span>${state.stories.length.toString().padStart(2, "0")}</span></h2><p>A starting point for your next great story.</p></div><p class="translation-note" data-translation-status hidden></p><div class="type-filters" aria-label="Story types"></div><div class="tools"><label class="search">${icons.search}<input id="search" type="search" placeholder="Find a story, idea, or keyword…" aria-label="Filter by keyword"></label><div class="select-wrap collection"><select id="collection" aria-label="Filter by collection"><option value="">All collections</option><option value="world">World stories</option><option value="showcase">16 presentation examples</option><option value="studio">Studio templates</option></select></div><div class="select-wrap"><select id="category" aria-label="Filter by category"><option value="">All categories</option>${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></div><div class="select-wrap sort"><select id="sort" aria-label="Sort stories"><option value="featured">Featured first</option><option value="az">Title: A–Z</option><option value="short">Shortest first</option></select></div><div class="view-toggle" aria-label="Display style"><button data-view="grid" class="icon-button" aria-label="Grid view">${icons.grid}</button><button data-view="list" class="icon-button" aria-label="List view">${icons.list}</button></div></div><div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><button id="clear" class="text-button" hidden>Clear filters</button><span class="colour-note"><i></i> Colour coded by story type</span></div><div class="library-grid-shell"><div id="story-grid" class="story-grid"></div></div><div id="library-empty" class="empty" hidden><h3>No stories found.</h3><p>Try a different keyword, story type, or category.</p><button class="button" id="reset-empty">Reset filters</button></div></section><section class="closing"><span class="eyebrow">FROM IDEA TO AUDIENCE</span><h2>Your story.<br>Your stage.</h2><div><p>Build with intention. Present with confidence.<br>Beautiful, interactive stories, ready for the web.</p><button data-action="create" class="button primary">Create your first story</button><span class="small-label">Start with a free draft. Publish with Studio.</span></div></section>` : `<section class="my-stories"><div class="eyebrow">YOUR CREATIVE SPACE</div><div class="page-title"><h1>My stories<span class="title-dot">.</span></h1><button data-action="create" class="button primary">${icons.plus} New story</button></div><p>From a first thought to a finished presentation.</p><div id="my-content"></div></section>`}</main><footer><a class="footer-brand" href="/">POLYGRAPHIC <span>/ emgrafica</span></a><p>A little structure. A lot of possibility.</p><button class="cookie-settings" data-cookie-settings>Cookie settings</button><a href="mailto:studio@emgrafica.com">Let’s talk</a><span>© ${new Date().getFullYear()} emgrafica</span></footer>`;
   $("#app")
     .querySelectorAll("[data-page]")
     .forEach((b) => (b.onclick = () => navigate(b.dataset.page)));
@@ -122,9 +165,9 @@ function shell() {
     const note = document.querySelector(".closing .small-label");
     if (note)
       note.textContent =
-        "Create, save and present for free during testing. Stripe is disabled.";
+        "€10 / month · Free during testing. Payments are disabled.";
     const membership = document.querySelector('nav [data-action="membership"]');
-    if (membership) membership.textContent = "Test access";
+    if (membership) membership.textContent = "€10 / month";
     const workspace = document.querySelector(".account-button");
     if (workspace)
       workspace.setAttribute(
@@ -208,6 +251,9 @@ function motif(index) {
 }
 function renderLibrary(keepExpanded = false) {
   const grid = $("#story-grid");
+  grid.lang = state.contentLanguage || "en";
+  const translationStatus = $("[data-translation-status]");
+  translationStatus.dataset.ready = String(Boolean(state.translationReady));
   if (!keepExpanded) state.expanded = null;
   const types = ["All stories", ...Object.keys(TYPES)];
   if (!$(".type-filters").children.length)
@@ -289,6 +335,7 @@ function renderLibrary(keepExpanded = false) {
     else if (button.hasAttribute("data-inline-neighbour"))
       expandStory(button.dataset.inlineNeighbour);
     else if (button.hasAttribute("data-inline-play")) showDemo(state.expanded);
+    else if (button.hasAttribute("data-inline-translate")) showTranslation();
     else if (button.hasAttribute("data-inline-use"))
       createStory(state.expanded);
     else if (button.hasAttribute("data-inline-copy")) {
@@ -350,7 +397,7 @@ function inlineStory(story, index, filtered) {
           )
           .join("")}</div>`
       : "<h3>The story structure</h3><p>Set the scene. Develop a point of view. Give your audience a clear next step.</p>"
-  }<dl><div><dt>Story type</dt><dd>${esc(story.type)}</dd></div><div><dt>Category</dt><dd>${esc(story.category)}</dd></div><div><dt>Format</dt><dd>Interactive presentation</dd></div></dl><p class="inline-note">${PREVIEW_ONLY ? "Free to explore. No sign-in. Payments are disabled." : HOSTED_TEST ? "Save your own version and launch it for free during testing." : "Make this story your own, then publish with Studio."}</p></div><div class="inline-controls"><div class="inline-actions">${PREVIEW_ONLY || HOSTED_TEST || story.access === "demo" ? '<button class="button inline-primary" data-inline-play>Play presentation</button>' : ""}${!PREVIEW_ONLY ? '<button class="button inline-primary" data-inline-use>Use this template</button>' : ""}</div>${storySharing(story)}<div class="inline-pagination"><button data-inline-neighbour="${prev?.id || ""}" class="inline-control" aria-label="Previous story" ${prev ? "" : "disabled"}>Previous</button><button data-inline-neighbour="${next?.id || ""}" class="inline-control" aria-label="Next story" ${next ? "" : "disabled"}>Next</button><button data-inline-close class="inline-control inline-close" aria-label="Close expanded story">Close <span aria-hidden="true">×</span></button></div></div></section>`;
+  }<dl><div><dt>Story type</dt><dd>${esc(story.type)}</dd></div><div><dt>Category</dt><dd>${esc(story.category)}</dd></div><div><dt>Format</dt><dd>Interactive presentation</dd></div></dl><p class="inline-note">${PREVIEW_ONLY ? "Free to explore. No sign-in. Payments are disabled." : HOSTED_TEST ? "Save your own version and launch it for free during testing." : "Make this story your own, then publish with Studio."}</p></div><div class="inline-controls"><div class="inline-actions">${PREVIEW_ONLY || HOSTED_TEST || story.access === "demo" ? `<button class="button inline-primary" data-inline-play>Play presentation</button>` : ""}${!PREVIEW_ONLY ? `<button class="button inline-primary" data-inline-use>Use this template</button>` : ""}<button class="button inline-primary" data-inline-translate>Translate story</button></div>${storySharing(story)}<div class="inline-pagination"><button data-inline-neighbour="${prev?.id || ""}" class="inline-control" aria-label="Previous story" ${prev ? "" : "disabled"}>Previous</button><button data-inline-neighbour="${next?.id || ""}" class="inline-control" aria-label="Next story" ${next ? "" : "disabled"}>Next</button><button data-inline-close class="inline-control inline-close" aria-label="Close expanded story">Close <span aria-hidden="true">×</span></button></div></div></section>`;
 }
 function expandStory(id) {
   const previous = state.expanded;
@@ -379,7 +426,7 @@ function showDemo(templateId) {
   const story = templateId
     ? state.stories.find((s) => s.id === templateId)
     : null;
-  const presentationURL = `/present.html?demo=1${story ? `&template=${encodeURIComponent(story.id)}` : ""}`;
+  const presentationURL = `/present.html?demo=1&lang=${language()}${story ? `&template=${encodeURIComponent(story.id)}` : ""}`;
   modal(
     `<div class="modal-eyebrow">THE PUBLIC DEMO / POLYGRAPHIC</div><div class="modal-title"><h2>${story ? esc(story.title) : "A story, in motion."}</h2><a class="button" href="${presentationURL}" target="_blank" rel="noopener">Open presentation</a></div><iframe title="Live POLYGRAPHIC presentation demo" src="${presentationURL}&embed=1" allow="fullscreen" class="demo-frame"></iframe><p class="muted">Click the slides, then use your arrow keys. Esc opens the overview. ${PREVIEW_ONLY ? "This is a read-only preview. Accounts, editing, and payments are disabled." : "Your own story starts with a template."}</p>${PREVIEW_ONLY ? "" : '<button data-action="create" class="button primary">Make it your own</button>'}`,
     true,
@@ -419,7 +466,7 @@ function showHow() {
 function showMembership() {
   if (HOSTED_TEST) {
     modal(
-      '<div class="modal-eyebrow">TEST ACCESS</div><h2>Create. Save. Present.</h2><p class="muted">Story creation, editing, full presentations and project downloads are free while we test. Stripe is disabled.</p><p>Sign in with email to sync your private stories across browsers and devices. You can also try editing in a browser workspace without signing in. The library and demo remain public.</p><button class="button primary" data-action="create">Create a story</button>',
+      '<div class="modal-eyebrow">POLYGRAPHIC MEMBERSHIP</div><h2>Your words. Any audience.</h2><p class="membership-amount">€10 / month</p><p>A simple home for the spoken and written word. Create your story repository, shape your narrative and present it online.</p><p class="muted">Story creation, editing, full presentations and project downloads are free while we test. Stripe is disabled.</p><p>Sign in with email to sync your private stories across browsers and devices. You can also try editing in a browser workspace without signing in. The library and demo remain public.</p><button class="button primary" data-action="create">Create a story</button>',
     );
     wireActions($("#modal"));
     return;
@@ -707,7 +754,10 @@ async function createStory(templateId) {
   try {
     const story = await api("/api/stories", {
       method: "POST",
-      body: JSON.stringify({ templateId }),
+      body: JSON.stringify({
+        templateId,
+        lang: state.translationReady ? language() : "en",
+      }),
     });
     openEditor(story);
   } catch (e) {
@@ -784,6 +834,40 @@ function drawEditor() {
       )}</select></label><label>Category<select id="edit-category">${CATEGORIES.map((c) => `<option ${c === editor.category ? "selected" : ""}>${c}</option>`).join("")}</select></label><label class="description-field">Description<textarea id="edit-description" maxlength="500">${esc(editor.description)}</textarea></label></div><div class="editor-body"><aside class="slide-list" aria-label="Slides"></aside><div class="slide-editor"></div></div><div class="editor-footer"><p id="save-status" role="status">Changes are saved only when you choose Save.</p><div class="button-row"><button id="preview-story" class="button">Preview draft</button><button id="publish-story" class="button primary">Publish story</button><button id="download-story" class="button">Download project</button></div></div><p class="form-error" id="editor-error" role="alert"></p>`,
     true,
   );
+  const translationTools = document.createElement("section");
+  translationTools.className = "draft-translation";
+  translationTools.innerHTML = `<h3>${t("Translate story")}</h3><div class="translation-tools"><label>${t("Language")} <select id="draft-language">${languageOptions()}</select></label><button id="translate-draft" class="button" ${state.translationReady ? "" : "disabled"}>Translate draft</button></div><p class="small-label">${state.translationReady ? "Text and speaker notes are sent to DeepL when you choose Translate draft. Review the translation before saving. Your saved version stays unchanged until you save." : t("Story translation is not available yet. Original story text is shown.")}</p><p id="translation-error" role="status"></p>`;
+  $(".editor-meta").after(translationTools);
+  $("#translate-draft").onclick = async () => {
+    const button = $("#translate-draft"),
+      before = editVersion,
+      storyId = editor.id;
+    button.disabled = true;
+    $("#translation-error").textContent = "Translating…";
+    try {
+      const translated = await api(`/api/stories/${storyId}/translate`, {
+        method: "POST",
+        body: JSON.stringify({
+          target: $("#draft-language").value,
+          content: editor,
+        }),
+      });
+      if (!$("#translate-draft") || editor.id !== storyId) return;
+      if (editVersion !== before)
+        throw new Error(
+          "You edited the story during translation. Your edits are safe. Translate again when ready.",
+        );
+      editor = { ...editor, ...translated, revision: editor.revision };
+      markDirty();
+      drawEditor();
+      toast("Translation ready to review. Save changes to keep it.");
+    } catch (error) {
+      if ($("#translation-error"))
+        $("#translation-error").textContent = error.message;
+    } finally {
+      if (button.isConnected) button.disabled = !state.translationReady;
+    }
+  };
   const updateMeta = () => {
     editor.title = $("#edit-title").value;
     editor.type = $("#edit-type").value;
@@ -1006,6 +1090,7 @@ async function init() {
       api("/api/config"),
     ]);
     const params = new URLSearchParams(location.search);
+    originalLibrary = library.stories;
     state = {
       ...state,
       stories: library.stories,
@@ -1013,6 +1098,8 @@ async function init() {
       billingReady: config.billingReady,
       testing: config.testing === true,
       emailReady: config.emailReady === true,
+      translationReady: config.translationReady === true,
+      contentLanguage: "en",
       type: TYPES[params.get("type")] ? params.get("type") : "All stories",
       category: CATEGORIES.includes(params.get("category"))
         ? params.get("category")
@@ -1031,6 +1118,8 @@ async function init() {
         : null,
     };
     shell();
+    initPreferences();
+    if (language() !== "en") void applyLibraryLanguage();
     if (state.page === "library" && state.expanded) {
       requestAnimationFrame(() => {
         if ($("#modal").open) return;

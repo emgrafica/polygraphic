@@ -76,7 +76,13 @@ export function validateStory(input) {
       notes: s.notes?.trim() || "",
     };
   });
+  if (
+    input.language !== undefined &&
+    !["en", "fr", "de", "es", "pt", "it"].includes(input.language)
+  )
+    invalid("Choose an available story language.");
   return {
+    ...(input.language ? { language: input.language } : {}),
     title: input.title.trim(),
     description: input.description.trim(),
     type: input.type,

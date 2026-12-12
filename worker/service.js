@@ -1,3 +1,8 @@
+import {
+  translateContent,
+  translationReady,
+  targetLanguage,
+} from "./translation.js";
 import { illustrationStorageKey } from "../shared/illustration-paths.js";
 import { catalogueReady } from "./story-art.js";
 import { stories } from "../src/content.js";
@@ -89,21 +94,34 @@ export function createService(
           browserWorkspace: true,
           accounts: true,
           emailReady: mailReady(env),
+          translationReady: translationReady(env),
+          translationProvider: "DeepL",
+          membershipPrice: { amount: 10, currency: "EUR", interval: "month" },
         });
-      if (path === "/api/library" && method === "GET")
-        return json({
-          stories: catalogue.map(({ slides, ...s }) => ({
-            ...s,
-            slideCount: slides.length,
-          })),
-        });
+      if (path === "/api/library" && method === "GET") {
+        const lang = targetLanguage(url.searchParams.get("lang"));
+        let summaries = catalogue.map(({ slides, ...s }) => ({
+          ...s,
+          slideCount: slides.length,
+        }));
+        if (lang !== "en")
+          summaries = await translateContent(summaries, lang, env, {
+            publicCache: true,
+          });
+        return json({ stories: summaries, language: lang });
+      }
       if (path === "/api/demo" && method === "GET") {
         const templateId = url.searchParams.get("template");
         const story = templateId
           ? catalogue.find((s) => s.id === templateId)
           : catalogue[0];
         if (!story) fail(404, "This library story is not available.");
-        return json(story);
+        const lang = targetLanguage(url.searchParams.get("lang"));
+        return json(
+          lang === "en"
+            ? story
+            : await translateContent(story, lang, env, { publicCache: true }),
+        );
       }
       const shared = path.match(/^\/api\/public\/([\w-]+)$/);
       if (shared && method === "GET") {
@@ -113,7 +131,15 @@ export function createService(
           .bind(shared[1])
           .first();
         if (!row) fail(404, "This presentation is not available.");
-        return json(JSON.parse(row.content));
+        const content = JSON.parse(row.content);
+        const lang = targetLanguage(
+          url.searchParams.get("lang") || content.language,
+        );
+        return json(
+          lang === (content.language || "en")
+            ? content
+            : await translateContent(content, lang, env),
+        );
       }
       if (path.startsWith("/api/auth/") && method === "POST") {
         const result = await emailAuth(
@@ -254,8 +280,13 @@ export function createService(
       }
       if (path === "/api/stories" && method === "POST") {
         const input = await body(request),
-          template = catalogue.find((s) => s.id === input?.templateId),
-          content = validateStory(template || input);
+          template = catalogue.find((s) => s.id === input?.templateId);
+        const lang = targetLanguage(input.lang);
+        const content = validateStory(
+          template && lang !== "en"
+            ? await translateContent(template, lang, env, { publicCache: true })
+            : template || input,
+        );
         const count = await env.DB.prepare(
           `SELECT COUNT(*) AS count FROM story_drafts WHERE ${scope}`,
         )
@@ -290,7 +321,7 @@ export function createService(
         );
       }
       const match = path.match(
-        /^\/api\/(stories|preview)\/([\w-]+)(?:\/(publish|download))?$/,
+        /^\/api\/(stories|preview)\/([\w-]+)(?:\/(publish|download|translate))?$/,
       );
       if (match) {
         const row = await env.DB.prepare(
@@ -301,8 +332,16 @@ export function createService(
         if (!row) fail(404, "Story not found.");
         const content = JSON.parse(row.content),
           action = match[3];
-        if (match[1] === "preview" && !action && method === "GET")
-          return json({ ...content, previewLimited: false });
+        if (match[1] === "preview" && !action && method === "GET") {
+          const lang = targetLanguage(
+            url.searchParams.get("lang") || content.language,
+          );
+          const translated =
+            lang === (content.language || "en")
+              ? content
+              : await translateContent(content, lang, env);
+          return json({ ...translated, previewLimited: false });
+        }
         if (match[1] !== "stories") fail(404, "Not found.");
         if (!action && method === "GET")
           return json({
@@ -348,6 +387,21 @@ export function createService(
             .run();
           return json({ ok: true });
         }
+        if (action === "translate" && method === "POST") {
+          const input = await body(request);
+          const source = validateStory(input.content || content);
+          const translated = await translateContent(
+            source,
+            targetLanguage(input.target),
+            env,
+          );
+          return json({
+            ...translated,
+            id: row.id,
+            revision: row.revision,
+            published: !!row.published,
+          });
+        }
         if (action === "publish" && method === "POST") {
           await env.DB.prepare(
             `UPDATE story_drafts SET published=1 WHERE id=? AND ${scope}`,
@@ -359,7 +413,7 @@ export function createService(
         if (action === "download" && method === "GET") {
           const files = {
             "index.html": strToU8(
-              `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(content.title)}</title><link rel="stylesheet" href="reveal.css"><link rel="stylesheet" href="deck.css"></head><body class="standalone"><div class="reveal"><div class="slides">${slideMarkup(content, { assetPrefix: "." })}</div></div><script src="reveal.js"></script><script src="notes.js"></script><script>Reveal.initialize({width:1280,height:720,margin:0.08,center:false,hash:true,slideNumber:'c/t',plugins:[RevealNotes],transition:'slide'});</script></body></html>`,
+              `<!doctype html><html lang="${content.language || "en"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(content.title)}</title><link rel="stylesheet" href="reveal.css"><link rel="stylesheet" href="deck.css"></head><body class="standalone"><div class="reveal"><div class="slides">${slideMarkup(content, { assetPrefix: "." })}</div></div><script src="reveal.js"></script><script src="notes.js"></script><script>Reveal.initialize({width:1280,height:720,margin:0.08,center:false,hash:true,slideNumber:'c/t',plugins:[RevealNotes],transition:'slide'});</script></body></html>`,
             ),
             "README.txt": strToU8(
               "POLYGRAPHIC / emgrafica\nOpen index.html to present. Arrow keys navigate; F opens full screen; Esc shows overview; S opens speaker notes.\nIncludes reveal.js under its MIT license.\nContact studio@emgrafica.com\n",

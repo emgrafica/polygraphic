@@ -1,3 +1,4 @@
+import { language, languageOptions, initPreferences } from "./preferences.js";
 import Reveal from "reveal.js";
 import Notes from "reveal.js/plugin/notes/notes.esm.js";
 import "reveal.js/dist/reveal.css";
@@ -20,7 +21,29 @@ function $(s) {
 $("#fullscreen").onclick = () => document.documentElement.requestFullscreen?.();
 async function init() {
   try {
-    const endpoint =
+    const config = await fetch("/api/config")
+      .then((r) => r.json())
+      .catch(() => ({ translationReady: false }));
+    const selected =
+      params.get("lang") || (!params.has("preview") ? language() : "en");
+    const lang = config.translationReady ? selected : "en";
+    if (!embedded) {
+      const picker = document.createElement("label");
+      picker.className = "presentation-language";
+      picker.innerHTML = `Language <select id="presentation-language" aria-label="Presentation language">${languageOptions(lang)}</select>`;
+      $("#fullscreen").before(picker);
+      $("#presentation-language").disabled = !config.translationReady;
+      $("#presentation-language").title = config.translationReady
+        ? "Translate presentation with DeepL"
+        : "Story translation is not available yet.";
+      $("#presentation-language").onchange = (event) => {
+        const url = new URL(location.href);
+        url.searchParams.set("lang", event.target.value);
+        location.href = url.href;
+      };
+      initPreferences();
+    }
+    let endpoint =
       import.meta.env.VITE_PREVIEW_ONLY === "true"
         ? params.has("template")
           ? `/preview/templates/${encodeURIComponent(params.get("template"))}.json`
@@ -33,8 +56,25 @@ async function init() {
                 params.has("template")
               ? `/api/demo?template=${encodeURIComponent(params.get("template"))}`
               : "/api/demo";
-    const response = await fetch(endpoint),
-      story = await response.json();
+    const originalEndpoint = endpoint;
+    if (lang !== "en" || (config.translationReady && params.has("lang")))
+      endpoint +=
+        (endpoint.includes("?") ? "&" : "?") +
+        "lang=" +
+        encodeURIComponent(lang);
+    let response = await fetch(endpoint);
+    if (!response.ok && endpoint !== originalEndpoint) {
+      response = await fetch(originalEndpoint);
+      if (!embedded) {
+        const notice = document.createElement("p");
+        notice.className = "presentation-translation-status";
+        notice.setAttribute("role", "status");
+        notice.textContent =
+          "Translation is unavailable. Showing the original story.";
+        document.body.append(notice);
+      }
+    }
+    const story = await response.json();
     if (!response.ok) throw new Error(story.error);
     document.title = `${story.title} — POLYGRAPHIC`;
     $("#deck-name").textContent = story.title;
@@ -48,6 +88,7 @@ async function init() {
       $("#fullscreen").hidden = true;
     }
     $(".slides").innerHTML = slideMarkup(story);
+    $(".slides").lang = story.language || "en";
     const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const deck = new Reveal($(".reveal"), {
       embedded: true,

@@ -42,3 +42,10 @@ The retained Node server and static preview are alternative implementations, not
 
 - Add LinkedIn, X, Facebook, WhatsApp, email and copy-link actions to every expanded library card, matching Expo's platform set and outlined icons.
 - Share canonical story permalinks with the correct title, accessible labels, keyboard focus and responsive controls.
+
+### Language, cookie declaration and proposed membership
+
+- Display the proposed €10/month membership while preserving free test access and disabled Stripe.
+- Add a prominent browser-aware selector for six core interface languages.
+- Add an IISA cookie declaration with necessary-only and optional language-memory choices, withdrawal and 180-day expiry.
+- Preserve authored stories in their original language; connect DeepL for library, draft and presentation translation, gated by the server-side API key. Add durable usage ceilings and cache only public editorial translations.
