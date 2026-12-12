@@ -286,6 +286,20 @@ test("SVG bucket bootstrap hides unready examples and upload is temporary, bound
   );
   assert.equal((await upload("x".repeat(4 * 1024 * 1024 + 1))).status, 413);
   assert.equal((await upload(svg)).status, 204);
+  const audit = await storyArtResponse(
+    new Request("https://polygraphic.app/_studio" + source, {
+      headers: { Authorization: "Bearer test-token" },
+    }),
+    env,
+  );
+  assert.equal(audit.status, 200);
+  const integrity = await audit.json();
+  const { createHash } = await import("node:crypto");
+  assert.equal(
+    integrity.sha256,
+    createHash("sha256").update(svg).digest("hex"),
+  );
+  assert.equal(integrity.bytes, Buffer.byteLength(svg));
   const served = await storyArtResponse(
     new Request("https://polygraphic.app" + source),
     env,

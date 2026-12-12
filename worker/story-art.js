@@ -53,6 +53,24 @@ export async function storyArtResponse(request, env) {
         `Bearer ${env.POLY_STORY_ART_UPLOAD_TOKEN}`
     )
       return new Response("Not found", { status: 404 });
+    if (request.method === "GET") {
+      const object = await env.STORY_ART.get(illustrationStorageKey(assetPath));
+      if (!object) return new Response("Not found", { status: 404 });
+      const bytes = await new Response(object.body).arrayBuffer();
+      const hash = new Uint8Array(await crypto.subtle.digest("SHA-256", bytes));
+      const sha256 = [...hash]
+        .map((n) => n.toString(16).padStart(2, "0"))
+        .join("");
+      return new Response(
+        JSON.stringify({ src: assetPath, bytes: bytes.byteLength, sha256 }),
+        {
+          headers: {
+            "Content-Type": "application/json",
+            "Cache-Control": "no-store",
+          },
+        },
+      );
+    }
     if (request.method !== "PUT")
       return new Response("Method not allowed", { status: 405 });
     const chunks = [];
