@@ -76,6 +76,9 @@ async function init() {
     }
     const story = await response.json();
     if (!response.ok) throw new Error(story.error);
+    const displayedLanguage = story.language || "en";
+    if ($("#presentation-language"))
+      $("#presentation-language").value = displayedLanguage;
     document.title = `${story.title} — POLYGRAPHIC`;
     $("#deck-name").textContent = story.title;
     if (import.meta.env.VITE_HOSTED_TEST === "true" && params.has("preview")) {
@@ -88,7 +91,7 @@ async function init() {
       $("#fullscreen").hidden = true;
     }
     $(".slides").innerHTML = slideMarkup(story);
-    $(".slides").lang = story.language || "en";
+    $(".slides").lang = displayedLanguage;
     const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const deck = new Reveal($(".reveal"), {
       embedded: true,

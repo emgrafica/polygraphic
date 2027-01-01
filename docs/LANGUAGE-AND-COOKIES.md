@@ -18,7 +18,7 @@ Public editorial catalogue translations are cached in D1 by source-content hash 
 
 Usage reservations are durable and conservative: failed requests still count toward the application allowance. Defaults are 250,000 characters/day and 500,000/month across the site, configurable through `DEEPL_DAILY_CHARACTER_LIMIT` and `DEEPL_MONTHLY_CHARACTER_LIMIT`. Cached public material does not consume another reservation. These are application limits; DeepL also applies its own plan quotas and billing. Provider errors are sanitised, requests time out, and the library/original demo remain usable when translation is unavailable.
 
-Live-provider validation is pending the owner's DeepL API key. Automated tests use a provider stub to verify request shaping, public caching, private-draft isolation, usage ceilings and safe errors; they do not prove live translation quality.
+Live DeepL validation passed using a private test story: English title, description, slide text and speaker notes translated to French, saved successfully, survived a full editor reload, and launched as a two-slide reveal.js presentation. The presentation selector now reflects the loaded story’s saved language, including after a translation failure falls back to original content. Automated tests additionally use a provider stub for request shaping, public caching, private-draft isolation, usage ceilings and safe errors. Translation quality still requires editorial review before customer publication.
 
 ## Cookie declaration
 

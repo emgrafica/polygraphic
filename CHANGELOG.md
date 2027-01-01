@@ -49,3 +49,9 @@ The retained Node server and static preview are alternative implementations, not
 - Add a prominent browser-aware selector for six core interface languages.
 - Add an IISA cookie declaration with necessary-only and optional language-memory choices, withdrawal and 180-day expiry.
 - Preserve authored stories in their original language; connect DeepL for library, draft and presentation translation, gated by the server-side API key. Add durable usage ceilings and cache only public editorial translations.
+
+### DeepL activation and saved-story presentation language
+
+- Activated DeepL through production secret configuration and verified live French translation, persistence and presentation launch, including speaker notes.
+- Show the actual loaded story language in the presentation selector, so a saved French story opens with Français selected and can be translated back to English.
+- Preserve the public library and live demo; Stripe remains disabled.
