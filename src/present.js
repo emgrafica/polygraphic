@@ -1,4 +1,10 @@
-import { language, languageOptions, initPreferences } from "./preferences.js";
+import {
+  language,
+  languageOptions,
+  initPreferences,
+  setLanguage,
+  t,
+} from "./preferences.js";
 import Reveal from "reveal.js";
 import Notes from "reveal.js/plugin/notes/notes.esm.js";
 import "reveal.js/dist/reveal.css";
@@ -25,7 +31,7 @@ async function init() {
       .then((r) => r.json())
       .catch(() => ({ translationReady: false }));
     const selected =
-      params.get("lang") || (!params.has("preview") ? language() : "en");
+      !params.has("preview") || params.has("lang") ? language() : "en";
     const lang = config.translationReady ? selected : "en";
     if (!embedded) {
       const picker = document.createElement("label");
@@ -39,6 +45,7 @@ async function init() {
       $("#presentation-language").onchange = (event) => {
         const url = new URL(location.href);
         url.searchParams.set("lang", event.target.value);
+        setLanguage(event.target.value, { updateUrl: false });
         location.href = url.href;
       };
       initPreferences();
@@ -62,15 +69,24 @@ async function init() {
         (endpoint.includes("?") ? "&" : "?") +
         "lang=" +
         encodeURIComponent(lang);
-    let response = await fetch(endpoint);
-    if (!response.ok && endpoint !== originalEndpoint) {
+    let response;
+    try {
+      response = await fetch(endpoint);
+    } catch {
+      if (endpoint === originalEndpoint)
+        throw new Error(
+          t("Translation is unavailable. Showing the original story."),
+        );
+    }
+    if (!response?.ok && endpoint !== originalEndpoint) {
       response = await fetch(originalEndpoint);
       if (!embedded) {
         const notice = document.createElement("p");
         notice.className = "presentation-translation-status";
         notice.setAttribute("role", "status");
-        notice.textContent =
-          "Translation is unavailable. Showing the original story.";
+        notice.textContent = t(
+          "Translation is unavailable. Showing the original story.",
+        );
         document.body.append(notice);
       }
     }
@@ -79,6 +95,8 @@ async function init() {
     const displayedLanguage = story.language || "en";
     if ($("#presentation-language"))
       $("#presentation-language").value = displayedLanguage;
+    if (!embedded && !params.has("preview"))
+      $(".present-bar a").href = `/?lang=${language()}`;
     document.title = `${story.title} — POLYGRAPHIC`;
     $("#deck-name").textContent = story.title;
     if (import.meta.env.VITE_HOSTED_TEST === "true" && params.has("preview")) {
@@ -109,6 +127,14 @@ async function init() {
       help: true,
     });
     await deck.initialize();
+    const labels = {
+      ".navigate-right": "Next slide",
+      ".navigate-left": "Previous slide",
+      ".navigate-up": "Previous slide",
+      ".navigate-down": "Next slide",
+    };
+    for (const [selector, label] of Object.entries(labels))
+      $(selector)?.setAttribute("aria-label", t(label));
   } catch (error) {
     $(".reveal").hidden = true;
     $("#presentation-error").innerHTML =

@@ -75,7 +75,8 @@ export async function translateContent(
       }
     }
   }
-  const characters = texts.reduce((sum, text) => sum + text.length, 0);
+  const uniqueTexts = [...new Set(texts)];
+  const characters = uniqueTexts.reduce((sum, text) => sum + text.length, 0);
   const configured = Number(env.DEEPL_DAILY_CHARACTER_LIMIT || 250000);
   const limit =
     Number.isSafeInteger(configured) && configured > 0 ? configured : 250000;
@@ -165,7 +166,7 @@ export async function translateContent(
     bytes = 0;
   };
   try {
-    for (const text of texts) {
+    for (const text of uniqueTexts) {
       const size = new TextEncoder().encode(JSON.stringify(text)).length;
       if (batch.length === 50 || bytes + size > 100000) await send();
       batch.push(text);
@@ -179,12 +180,14 @@ export async function translateContent(
       "Translation is temporarily unavailable. Your original story is safe.",
     );
   }
-  translated.forEach((value, i) => (refs[i][0][refs[i][1]] = value));
+  const bySource = new Map(uniqueTexts.map((text, i) => [text, translated[i]]));
+  const expanded = texts.map((text) => bySource.get(text));
+  expanded.forEach((value, i) => (refs[i][0][refs[i][1]] = value));
   if (key)
     await env.DB.prepare(
       "INSERT OR REPLACE INTO story_translations(cache_key,content,created) VALUES(?,?,?)",
     )
-      .bind(key, JSON.stringify(translated), Date.now())
+      .bind(key, JSON.stringify(expanded), Date.now())
       .run();
   return output;
 }

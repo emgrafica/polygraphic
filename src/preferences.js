@@ -1,44 +1,34 @@
 import "./preferences.css";
-import { messages } from "./locales.js";
 import { escape } from "../shared/story.js";
-export const languages = {
-  en: "English",
-  fr: "Français",
-  de: "Deutsch",
-  es: "Español",
-  pt: "Português",
-  it: "Italiano",
-};
-const preferenceKey = "polygraphic_language";
-const cookieKey = "polygraphic_cookie_choice";
+import {
+  languages,
+  languageName,
+  chooseLanguage,
+  supportedLanguage,
+  translateUI,
+} from "../shared/language.js";
+export { languages, languageName };
+const preferenceKey = "polygraphic_language",
+  cookieKey = "polygraphic_cookie_choice";
 let choice = document.cookie
-  .split("; ")
+  .split(";")
+  .map((v) => v.trim())
   .find((v) => v.startsWith(cookieKey + "="))
   ?.split("=")[1];
 if (!["language", "necessary"].includes(choice)) choice = undefined;
 let remembered;
 try {
   if (choice === "language") remembered = localStorage.getItem(preferenceKey);
-} catch {
-  /* Storage may be blocked. */
-}
+} catch {}
 const browserLanguages = navigator.languages?.length
   ? navigator.languages
   : [navigator.language || "en"];
-const supported = (value) =>
-  String(value || "")
-    .toLowerCase()
-    .split("-")[0];
 const requested = new URLSearchParams(location.search).get("lang");
-let current = Object.hasOwn(languages, requested)
-  ? requested
-  : Object.hasOwn(languages, remembered)
-    ? remembered
-    : browserLanguages
-        .map(supported)
-        .find((l) => Object.hasOwn(languages, l)) || "en";
+let current = chooseLanguage({ requested, remembered, browserLanguages });
+let explicit = Boolean(supportedLanguage(requested));
 export const language = () => current;
-export const t = (value) => messages[current]?.[value] || value;
+export const hasExplicitLanguage = () => explicit;
+export const t = (key, values) => translateUI(key, current, values);
 export function languageOptions(selected = current) {
   return Object.entries(languages)
     .map(
@@ -48,11 +38,12 @@ export function languageOptions(selected = current) {
     .join("");
 }
 export function languageControls() {
-  return `<div class="language-bar"><div class="language-picker"><label for="site-language">Language</label><select id="site-language" aria-label="Language">${languageOptions()}</select><span class="language-origin">Browser language: ${escape(browserLanguages[0])}</span></div><button class="membership-price" data-action="membership">€10 / month <span>· Free during testing. Payments are disabled.</span></button></div>`;
+  return `<div class="language-bar"><div class="language-picker"><label for="site-language" data-i18n="Language">Language</label><select id="site-language" aria-label="Language">${languageOptions()}</select><span class="language-origin" data-browser-language></span></div><button class="membership-price" data-action="membership">€10 / month <span>· <span>Free during testing. Payments are disabled.</span></span></button></div>`;
 }
-const originals = new WeakMap();
+const originals = new WeakMap(),
+  originalAttributes = new WeakMap();
 const protectedContent =
-  ".story-grid,.draft-row,.slide-preview,.slide-list,.editor-header h2,.slides,#deck-name,input,textarea,script,style,svg,[data-no-translate]";
+  ".story-grid,.draft-row,.slide-preview,.slide-list,.editor-header h2,.slides,#deck-name,input,textarea,script,style,svg,[data-no-translate],[data-i18n],[data-browser-language]";
 export function translateInterface(root = document.body) {
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {
@@ -62,32 +53,57 @@ export function translateInterface(root = document.body) {
       !node.parentElement.closest(".inline-controls")
     )
       continue;
-    const previous = originals.get(node);
-    const original =
-      previous && node.nodeValue === previous.rendered
-        ? previous.original
-        : node.nodeValue;
+    const previous = originals.get(node),
+      original =
+        previous && node.nodeValue === previous.rendered
+          ? previous.original
+          : node.nodeValue;
     const trimmed = original.trim();
+    if (!trimmed) continue;
     if (
       node.parentElement?.tagName === "OPTION" &&
       !node.parentElement.hasAttribute("value")
     )
       node.parentElement.value = trimmed;
-    const translated = t(trimmed);
-    const rendered = original.replace(trimmed, translated);
+    const rendered = original.replace(trimmed, t(trimmed));
     originals.set(node, { original, rendered });
     if (node.nodeValue !== rendered) node.nodeValue = rendered;
+  }
+  const elements = [
+    ...(root.matches?.(
+      "[data-i18n],[data-browser-language],[aria-label],[title],[placeholder]",
+    )
+      ? [root]
+      : []),
+    ...root.querySelectorAll(
+      "[data-i18n],[data-browser-language],[aria-label],[title],[placeholder]",
+    ),
+  ];
+  for (const el of elements) {
+    if (el.hasAttribute("data-i18n")) {
+      const value = t(el.dataset.i18n);
+      if (el.textContent !== value) el.textContent = value;
+    }
+    if (el.hasAttribute("data-browser-language")) {
+      const value = t("Browser language") + ": " + browserLanguages[0];
+      if (el.textContent !== value) el.textContent = value;
+    }
+    const attributes = originalAttributes.get(el) || {};
+    for (const name of ["aria-label", "title", "placeholder"]) {
+      if (!el.hasAttribute(name)) continue;
+      const value = el.getAttribute(name),
+        previous = attributes[name],
+        original =
+          previous && value === previous.rendered ? previous.original : value;
+      const rendered = t(original);
+      attributes[name] = { original, rendered };
+      if (value !== rendered) el.setAttribute(name, rendered);
+    }
+    originalAttributes.set(el, attributes);
   }
   document.documentElement.lang = current;
   document.querySelectorAll(".inline-controls").forEach((el) => {
     el.lang = current;
-  });
-  document.querySelectorAll("[data-translation-status]").forEach((el) => {
-    el.hidden = current === "en" || el.dataset.ready === "true";
-    const message = t(
-      "Story translation is not available yet. Original story text is shown.",
-    );
-    if (el.textContent !== message) el.textContent = message;
   });
   document.querySelectorAll("#site-language").forEach((el) => {
     el.value = current;
@@ -97,24 +113,23 @@ function savePreference() {
   try {
     if (choice === "language") localStorage.setItem(preferenceKey, current);
     else localStorage.removeItem(preferenceKey);
-  } catch {
-    /* Language still works for this visit. */
-  }
+  } catch {}
 }
-export function setLanguage(code) {
-  if (!Object.hasOwn(languages, code)) return;
-  current = code;
+export function setLanguage(code, { updateUrl = true } = {}) {
+  const next = supportedLanguage(code);
+  if (!next) return;
+  current = next;
+  explicit = true;
   savePreference();
+  if (updateUrl) {
+    const url = new URL(location.href);
+    url.searchParams.set("lang", current);
+    history.replaceState(null, "", url);
+  }
+  document.querySelectorAll("a.wordmark,a.footer-brand").forEach((el) => {
+    el.href = "/?lang=" + current;
+  });
   translateInterface();
-  document
-    .querySelectorAll(".language-origin")
-    .forEach(
-      (el) =>
-        (el.textContent = `${t("Browser language")}: ${browserLanguages[0]}`),
-    );
-  document
-    .querySelectorAll(".language-picker label")
-    .forEach((el) => (el.textContent = t("Language")));
   window.dispatchEvent(
     new CustomEvent("polygraphic:language", { detail: current }),
   );
@@ -125,7 +140,7 @@ function declareCookies() {
   panel.id = "cookie-declaration";
   panel.className = "cookie-declaration";
   panel.setAttribute("aria-label", t("Cookie declaration"));
-  panel.innerHTML = `<div><span class="eyebrow">POLYGRAPHIC / ${escape(t("Cookie declaration"))}</span><h2>${t("Your language, your choice.")}</h2><p>${t("We use essential cookies for sign-in and saved drafts. We read your browser’s language preference to choose the interface language. No advertising or analytics cookies are used.")}</p><p>${t("Choose whether to remember your selected language on this device. You can change this at any time in Cookie settings.")}</p><details><summary>${t("Cookie declaration")}</summary><div class="cookie-details"><p><strong>story_workspace</strong> — browser draft workspace, up to 365 days. <strong>polygraphic_session</strong> — signed-in session, up to 7 days. Both are essential, secure on HTTPS and inaccessible to page scripts.</p><p><strong>polygraphic_cookie_choice</strong> — your cookie choice, 180 days. <strong>polygraphic_language</strong> — optional language preference in local storage; removed when you choose Necessary only or when your choice expires. No advertising, analytics or social tracking scripts are installed. Social platforms receive your selected story link only when you follow a share link.</p><p>Browser language comes from the browser’s language setting, not another website’s cookies. Contact: <a href="mailto:studio@emgrafica.com">studio@emgrafica.com</a>.</p></div></details></div><div class="cookie-actions"><button class="button" data-cookies="necessary">${t("Necessary only")}</button><button class="button" data-cookies="language">${t("Remember my language")}</button></div>`;
+  panel.innerHTML = `<div><span class="eyebrow">POLYGRAPHIC / ${escape(t("Cookie declaration"))}</span><h2>${t("Your language, your choice.")}</h2><p>${t("We use essential cookies for sign-in and saved drafts. We read your browser’s language preference to choose the interface language. No advertising or analytics cookies are used.")}</p><p>${t("Choose whether to remember your selected language on this device. You can change this at any time in Cookie settings.")}</p><details><summary>${t("Cookie declaration")}</summary><div class="cookie-details"><p><strong>story_workspace</strong> — ${t("Draft access, up to 365 days.")} <strong>polygraphic_session</strong> — ${t("Sign-in, up to 7 days.")} ${t("Essential cookies, Secure on HTTPS and HttpOnly.")}</p><p><strong>polygraphic_cookie_choice</strong> — ${t("Your cookie choice, 180 days.")} <strong>polygraphic_language</strong> — ${t("Optional language preference in local storage. Removed when you choose Necessary only or when your choice expires.")}</p><p>${t("No advertising, analytics or social tracking scripts are installed. Social platforms receive your selected story link only when you follow a share link.")}</p><p>${t("Browser language comes from the browser’s language setting, not another website’s cookies.")} ${t("Contact")}: <a href="mailto:studio@emgrafica.com">studio@emgrafica.com</a>.</p></div></details></div><div class="cookie-actions"><button class="button" data-cookies="necessary">${t("Necessary only")}</button><button class="button" data-cookies="language">${t("Remember my language")}</button></div>`;
   panel.querySelectorAll("[data-cookies]").forEach(
     (button) =>
       (button.onclick = () => {

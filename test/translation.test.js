@@ -222,3 +222,51 @@ test("private translation enforces story ownership and origin, and leaves saved 
     db.close();
   }
 });
+
+test("repeated catalogue captions are translated and charged once, then expanded into every reference", async () => {
+  const db = await database();
+  try {
+    const env = { DB: adapter(db), DEEPL_API_KEY: "test:fx" };
+    const repeated = {
+      ...story,
+      title: "Repeated",
+      description: "Repeated",
+      slides: [
+        { title: "Repeated", body: "Repeated", notes: "Repeated" },
+        { title: "Repeated", body: "Repeated", notes: "Repeated" },
+      ],
+    };
+    let calls = 0;
+    const fetcher = async (url, options) => {
+      calls++;
+      const input = JSON.parse(options.body);
+      assert.deepEqual(input.text, ["Repeated"]);
+      return Response.json({ translations: [{ text: "Répété" }] });
+    };
+    const result = await translateContent(repeated, "fr", env, {
+      publicCache: true,
+      fetcher,
+    });
+    assert.equal(result.title, "Répété");
+    assert.equal(result.description, "Répété");
+    assert.equal(result.slides[1].notes, "Répété");
+    assert.equal(
+      db
+        .prepare(
+          "SELECT characters FROM translation_usage WHERE day NOT LIKE 'month:%'",
+        )
+        .get().characters,
+      "Repeated".length,
+    );
+    assert.deepEqual(
+      await translateContent(repeated, "fr", env, {
+        publicCache: true,
+        fetcher,
+      }),
+      result,
+    );
+    assert.equal(calls, 1);
+  } finally {
+    db.close();
+  }
+});

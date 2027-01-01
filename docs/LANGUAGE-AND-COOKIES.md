@@ -36,3 +36,11 @@ Authentication cookies remain HttpOnly, SameSite=Lax and Secure on HTTPS. The de
 ## Validation
 
 Browser QA covers all six share destinations, canonical direct links, successful copy fallback, pagination, accented titles, 320px layout, both grid variants, language switching, remembered-language reload, withdrawal and necessary-only reload. Existing account, ownership, saving, presentation and artwork tests remain applicable.
+
+## Six-language public regression checks
+
+The public library and live demo support `en`, `fr`, `de`, `es`, `pt` and `it`. Regional browser locales (including `en-GB`, `fr-FR`, `de-DE`, `es-ES`, `pt-BR` and `it-IT`) resolve to these supported languages. An explicit `?lang=` choice takes priority, followed by a remembered choice if language persistence was accepted, then the first supported browser preference. Unsupported preferences fall back to English.
+
+Manual switches update the language URL so filtering, reloads and navigation retain the choice. Translated filter labels keep their canonical values. The public catalogue reports loading or translation failure without relabelling untranslated story text as translated. UI controls still switch language if the provider is unavailable. Repeated source strings are sent once per translation request and expanded back into all their original positions; public-cache keys and contents remain compatible with existing cached translations.
+
+Validation includes the unauthenticated catalogue and six-slide Lion and Mouse demo in all six languages, browser-language simulation, manual switching, consented preference reload/withdrawal, locale-aware filtering and 320px layouts. Live machine translations should still receive editorial review before customer publication.

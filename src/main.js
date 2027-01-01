@@ -1,5 +1,7 @@
 import {
   languageControls,
+  hasExplicitLanguage,
+  languageName,
   initPreferences,
   language,
   languageOptions,
@@ -46,17 +48,50 @@ let state = {
 let libraryGrid = null;
 let originalLibrary = [],
   translationRequest = 0;
+const libraryTranslations = new Map();
+function contentLanguageStatus(kind = "ready") {
+  state.translationStatus = kind;
+  const note = $("[data-translation-status]");
+  if (!note) return;
+  note.hidden = kind === "ready";
+  note.lang = language();
+  note.textContent =
+    kind === "loading"
+      ? t("Translating the library…")
+      : t("Translation unavailable. Stories shown in {language}.", {
+          language: languageName(state.contentLanguage || "en", language()),
+        });
+  note.setAttribute("role", "status");
+  note.setAttribute("aria-live", "polite");
+  $("#story-grid")?.setAttribute("aria-busy", String(kind === "loading"));
+}
 window.addEventListener("polygraphic:language", () => applyLibraryLanguage());
 async function applyLibraryLanguage() {
   const request = ++translationRequest,
     lang = language();
-  if (!state.translationReady && lang !== "en") return;
+  if (state.page === "library" && libraryGrid) {
+    libraryGrid.destroy();
+    libraryGrid = null;
+    $("#story-grid").innerHTML = "";
+    renderLibrary(true);
+  }
+  if (!state.translationReady && lang !== "en") {
+    contentLanguageStatus("error");
+    return;
+  }
+  contentLanguageStatus(lang === "en" ? "ready" : "loading");
   try {
-    if (lang !== "en") toast("Translating the library…");
+    if (lang !== "en" && !libraryTranslations.has(lang)) {
+      const pending = api("/api/library?lang=" + lang)
+        .then((data) => data.stories)
+        .catch((error) => {
+          libraryTranslations.delete(lang);
+          throw error;
+        });
+      libraryTranslations.set(lang, pending);
+    }
     const stories =
-      lang === "en"
-        ? originalLibrary
-        : (await api("/api/library?lang=" + lang)).stories;
+      lang === "en" ? originalLibrary : await libraryTranslations.get(lang);
     if (request !== translationRequest) return;
     state.stories = stories;
     state.contentLanguage = lang;
@@ -66,8 +101,12 @@ async function applyLibraryLanguage() {
       $("#story-grid").innerHTML = "";
       renderLibrary(true);
     }
+    contentLanguageStatus("ready");
   } catch (error) {
-    toast(error.message);
+    if (request === translationRequest) {
+      contentLanguageStatus("error");
+      toast(error.message);
+    }
   }
 }
 function showTranslation() {
@@ -142,7 +181,7 @@ window.addEventListener("beforeunload", (event) => {
 });
 
 function header() {
-  return `<header class="header"><a class="wordmark" href="/" aria-label="POLYGRAPHIC home"><span>POLYGRAPHIC<small>by emgrafica</small></span></a><nav aria-label="Main navigation"><button data-page="library" class="nav-link ${state.page === "library" ? "active" : ""}">Library</button><button data-action="how" class="nav-link">How it works</button><button data-action="membership" class="nav-link">Membership</button><button data-page="mine" class="nav-link ${state.page === "mine" ? "active" : ""}">My stories</button></nav>${HOSTED_TEST && !state.user?.account ? accountSignInLink("Sign in").replace("button primary", "header-signin") : ""}<button data-action="create" class="button primary">${icons.plus} Create a story</button><button data-action="account" class="account-button" aria-label="${state.user ? "Your account" : "Sign in"}"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></button></header>${languageControls()}`;
+  return `<header class="header"><a class="wordmark" href="/${hasExplicitLanguage() ? "?lang=" + language() : ""}" aria-label="POLYGRAPHIC home"><span>POLYGRAPHIC<small>by emgrafica</small></span></a><nav aria-label="Main navigation"><button data-page="library" class="nav-link ${state.page === "library" ? "active" : ""}">Library</button><button data-action="how" class="nav-link">How it works</button><button data-action="membership" class="nav-link">Membership</button><button data-page="mine" class="nav-link ${state.page === "mine" ? "active" : ""}">My stories</button></nav>${HOSTED_TEST && !state.user?.account ? accountSignInLink("Sign in").replace("button primary", "header-signin") : ""}<button data-action="create" class="button primary">${icons.plus} Create a story</button><button data-action="account" class="account-button" aria-label="${state.user ? "Your account" : "Sign in"}"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></button></header>${languageControls()}`;
 }
 function accountSignInLink(label = "Sign in with email") {
   return `<button class="button primary" data-action="account">${label}</button>`;
@@ -156,7 +195,7 @@ function shell() {
   libraryGrid?.destroy();
   libraryGrid = null;
   $("#app").innerHTML =
-    `${header()}<main id="main">${state.page === "library" ? `<section class="hero"><div><div class="eyebrow"><span class="red-rule"></span>A LIBRARY OF POSSIBILITIES</div><h1>Stories worth telling<span class="title-dot">.</span></h1></div><div class="hero-aside"><span class="edition">A new chapter in digital storytelling</span><p>Find your narrative. Make it your own.<br>Turn a presentation into an experience.</p><button class="demo-link" data-action="demo"><span class="play-circle">${icons.play}</span> Take the live demo <span class="small-label">No sign-up needed</span></button></div></section><section aria-label="Story library" class="library"><div class="library-heading"><h2>The story library <span>${state.stories.length.toString().padStart(2, "0")}</span></h2><p>A starting point for your next great story.</p></div><p class="translation-note" data-translation-status hidden></p><div class="type-filters" aria-label="Story types"></div><div class="tools"><label class="search">${icons.search}<input id="search" type="search" placeholder="Find a story, idea, or keyword…" aria-label="Filter by keyword"></label><div class="select-wrap collection"><select id="collection" aria-label="Filter by collection"><option value="">All collections</option><option value="world">World stories</option><option value="showcase">16 presentation examples</option><option value="studio">Studio templates</option></select></div><div class="select-wrap"><select id="category" aria-label="Filter by category"><option value="">All categories</option>${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></div><div class="select-wrap sort"><select id="sort" aria-label="Sort stories"><option value="featured">Featured first</option><option value="az">Title: A–Z</option><option value="short">Shortest first</option></select></div><div class="view-toggle" aria-label="Display style"><button data-view="grid" class="icon-button" aria-label="Grid view">${icons.grid}</button><button data-view="list" class="icon-button" aria-label="List view">${icons.list}</button></div></div><div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><button id="clear" class="text-button" hidden>Clear filters</button><span class="colour-note"><i></i> Colour coded by story type</span></div><div class="library-grid-shell"><div id="story-grid" class="story-grid"></div></div><div id="library-empty" class="empty" hidden><h3>No stories found.</h3><p>Try a different keyword, story type, or category.</p><button class="button" id="reset-empty">Reset filters</button></div></section><section class="closing"><span class="eyebrow">FROM IDEA TO AUDIENCE</span><h2>Your story.<br>Your stage.</h2><div><p>Build with intention. Present with confidence.<br>Beautiful, interactive stories, ready for the web.</p><button data-action="create" class="button primary">Create your first story</button><span class="small-label">Start with a free draft. Publish with Studio.</span></div></section>` : `<section class="my-stories"><div class="eyebrow">YOUR CREATIVE SPACE</div><div class="page-title"><h1>My stories<span class="title-dot">.</span></h1><button data-action="create" class="button primary">${icons.plus} New story</button></div><p>From a first thought to a finished presentation.</p><div id="my-content"></div></section>`}</main><footer><a class="footer-brand" href="/">POLYGRAPHIC <span>/ emgrafica</span></a><p>A little structure. A lot of possibility.</p><button class="cookie-settings" data-cookie-settings>Cookie settings</button><a href="mailto:studio@emgrafica.com">Let’s talk</a><span>© ${new Date().getFullYear()} emgrafica</span></footer>`;
+    `${header()}<main id="main">${state.page === "library" ? `<section class="hero"><div><div class="eyebrow"><span class="red-rule"></span>A LIBRARY OF POSSIBILITIES</div><h1>Stories worth telling<span class="title-dot">.</span></h1></div><div class="hero-aside"><span class="edition">A new chapter in digital storytelling</span><p>Find your narrative. Make it your own.<br>Turn a presentation into an experience.</p><button class="demo-link" data-action="demo"><span class="play-circle">${icons.play}</span> Take the live demo <span class="small-label">No sign-up needed</span></button></div></section><section aria-label="Story library" class="library"><div class="library-heading"><h2>The story library <span>${state.stories.length.toString().padStart(2, "0")}</span></h2><p>A starting point for your next great story.</p></div><p class="translation-note" data-translation-status hidden></p><div class="type-filters" aria-label="Story types"></div><div class="tools"><label class="search">${icons.search}<input id="search" type="search" placeholder="Find a story, idea, or keyword…" aria-label="Filter by keyword"></label><div class="select-wrap collection"><select id="collection" aria-label="Filter by collection"><option value="">All collections</option><option value="world">World stories</option><option value="showcase">16 presentation examples</option><option value="studio">Studio templates</option></select></div><div class="select-wrap"><select id="category" aria-label="Filter by category"><option value="">All categories</option>${CATEGORIES.map((c) => `<option>${c}</option>`).join("")}</select></div><div class="select-wrap sort"><select id="sort" aria-label="Sort stories"><option value="featured">Featured first</option><option value="az">Title: A–Z</option><option value="short">Shortest first</option></select></div><div class="view-toggle" aria-label="Display style"><button data-view="grid" class="icon-button" aria-label="Grid view">${icons.grid}</button><button data-view="list" class="icon-button" aria-label="List view">${icons.list}</button></div></div><div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><button id="clear" class="text-button" hidden>Clear filters</button><span class="colour-note"><i></i> Colour coded by story type</span></div><div class="library-grid-shell"><div id="story-grid" class="story-grid"></div></div><div id="library-empty" class="empty" hidden><h3>No stories found.</h3><p>Try a different keyword, story type, or category.</p><button class="button" id="reset-empty">Reset filters</button></div></section><section class="closing"><span class="eyebrow">FROM IDEA TO AUDIENCE</span><h2>Your story.<br>Your stage.</h2><div><p>Build with intention. Present with confidence.<br>Beautiful, interactive stories, ready for the web.</p><button data-action="create" class="button primary">Create your first story</button><span class="small-label">Start with a free draft. Publish with Studio.</span></div></section>` : `<section class="my-stories"><div class="eyebrow">YOUR CREATIVE SPACE</div><div class="page-title"><h1>My stories<span class="title-dot">.</span></h1><button data-action="create" class="button primary">${icons.plus} New story</button></div><p>From a first thought to a finished presentation.</p><div id="my-content"></div></section>`}</main><footer><a class="footer-brand" href="/${hasExplicitLanguage() ? "?lang=" + language() : ""}">POLYGRAPHIC <span>/ emgrafica</span></a><p>A little structure. A lot of possibility.</p><button class="cookie-settings" data-cookie-settings>Cookie settings</button><a href="mailto:studio@emgrafica.com">Let’s talk</a><span>© ${new Date().getFullYear()} emgrafica</span></footer>`;
   $("#app")
     .querySelectorAll("[data-page]")
     .forEach((b) => (b.onclick = () => navigate(b.dataset.page)));
@@ -237,7 +276,10 @@ function shell() {
 }
 function navigate(page) {
   state.page = page;
-  history.replaceState(null, "", page === "mine" ? "/?view=mine" : "/");
+  const params = new URLSearchParams();
+  if (page === "mine") params.set("view", "mine");
+  if (hasExplicitLanguage()) params.set("lang", language());
+  history.replaceState(null, "", "/" + (params.size ? "?" + params : ""));
   shell();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
@@ -253,7 +295,7 @@ function renderLibrary(keepExpanded = false) {
   const grid = $("#story-grid");
   grid.lang = state.contentLanguage || "en";
   const translationStatus = $("[data-translation-status]");
-  translationStatus.dataset.ready = String(Boolean(state.translationReady));
+  contentLanguageStatus(state.translationStatus || "ready");
   if (!keepExpanded) state.expanded = null;
   const types = ["All stories", ...Object.keys(TYPES)];
   if (!$(".type-filters").children.length)
@@ -293,20 +335,28 @@ function renderLibrary(keepExpanded = false) {
             : !s.sampleKind)) &&
       (!query ||
         normaliseSearch(
-          `${s.title} ${s.description} ${s.category} ${s.type} ${s.geography || ""} ${s.tradition || ""} ${(s.themes || []).join(" ")} ${(s.characters || []).join(" ")}`,
+          `${s.title} ${s.description} ${s.category} ${t(s.category)} ${s.type} ${t(s.type)} ${s.geography || ""} ${s.tradition || ""} ${(s.themes || []).join(" ")} ${(s.characters || []).join(" ")}`,
         ).includes(query)),
   );
   filtered.sort(
     state.sort === "az"
-      ? (a, b) => a.title.localeCompare(b.title)
+      ? (a, b) => a.title.localeCompare(b.title, language())
       : state.sort === "short"
         ? (a, b) => parseInt(a.duration) - parseInt(b.duration)
         : (a, b) => Number(b.featured) - Number(a.featured),
   );
   if (!filtered.some((story) => story.id === state.expanded))
     state.expanded = null;
-  $("#result-count").textContent =
-    `${filtered.length} ${filtered.length === 1 ? "story" : "stories"}${query ? ` matching “${state.search}”` : " to explore"}`;
+  $("#result-count").textContent = t(
+    query
+      ? filtered.length === 1
+        ? "{count} story matching “{query}”"
+        : "{count} stories matching “{query}”"
+      : filtered.length === 1
+        ? "{count} story to explore"
+        : "{count} stories to explore",
+    { count: filtered.length, query: state.search },
+  );
   $("#clear").hidden = !(
     state.type !== "All stories" ||
     state.category ||
@@ -340,7 +390,7 @@ function renderLibrary(keepExpanded = false) {
       createStory(state.expanded);
     else if (button.hasAttribute("data-inline-copy")) {
       if (await copyStoryLink(button.dataset.shareUrl)) {
-        toast("Story link copied.");
+        toast(t("Story link copied."));
       } else {
         modal(
           `<div class="modal-eyebrow">SHARE THIS STORY</div><h2>Copy story link</h2><p>Select and copy this public link.</p><label>Story link<input id="story-share-url" type="url" readonly value="${esc(button.dataset.shareUrl)}"></label>`,
@@ -369,6 +419,7 @@ function renderLibrary(keepExpanded = false) {
     }
   };
   const params = new URLSearchParams();
+  if (hasExplicitLanguage()) params.set("lang", language());
   if (libraryLayout === "b") params.set("layout", "b");
   if (state.type !== "All stories") params.set("type", state.type);
   if (state.category) params.set("category", state.category);
@@ -379,25 +430,32 @@ function renderLibrary(keepExpanded = false) {
 }
 function libraryCard(s) {
   const theme = TYPES[s.type],
-    index = state.stories.indexOf(s);
-  return `<button class="story-card" data-story="${s.id}" aria-expanded="false" style="--card:${theme.color};--ink:${theme.ink};--art-filter:${theme.ink === "#ffffff" ? "invert(1)" : "none"}" aria-label="Explore ${esc(s.title)}"><span class="card-top"><span>${String(index + 1).padStart(2, "0")} / ${esc(s.category)}</span><span class="card-badge">${s.sampleKind === "presentation-example" ? "Presentation example" : s.sampleKind === "world-story" ? "World story" : s.access === "demo" ? "Live demo" : "Story template"}</span></span>${storyArtwork(s, index)}<span class="card-title">${esc(s.title)}</span><span class="card-description">${esc(s.description)}</span><span class="card-bottom"><span>${esc(s.type)}</span><span>${s.slideCount} slides <span class="divider">/</span> ${esc(s.duration)}</span></span><span class="card-hover">Explore story ${icons.plus}</span></button>`;
+    index = state.stories.indexOf(s),
+    badge =
+      s.sampleKind === "presentation-example"
+        ? "Presentation example"
+        : s.sampleKind === "world-story"
+          ? "World story"
+          : s.access === "demo"
+            ? "Live demo"
+            : "Story template";
+  return `<button class="story-card" data-story="${s.id}" aria-expanded="false" style="--card:${theme.color};--ink:${theme.ink};--art-filter:${theme.ink === "#ffffff" ? "invert(1)" : "none"}" aria-label="${esc(t("Explore {title}", { title: s.title }))}"><span class="card-top"><span>${String(index + 1).padStart(2, "0")} / ${esc(t(s.category))}</span><span class="card-badge">${esc(t(badge))}</span></span>${storyArtwork(s, index)}<span class="card-title">${esc(s.title)}</span><span class="card-description">${esc(s.description)}</span><span class="card-bottom"><span>${esc(t(s.type))}</span><span>${esc(t("{count} slides", { count: s.slideCount }))} <span class="divider">/</span> ${esc(s.duration)}</span></span><span class="card-hover">${esc(t("Explore story"))} ${icons.plus}</span></button>`;
 }
 function inlineStory(story, index, filtered) {
   const theme = TYPES[story.type],
     position = filtered.findIndex((s) => s.id === story.id),
     prev = filtered[(position - 1 + filtered.length) % filtered.length],
     next = filtered[(position + 1) % filtered.length];
-  return `<section class="story-card expanded-story" tabindex="-1" role="region" aria-label="${esc(story.title)} overview" style="--card:${theme.color};--ink:${theme.ink};--art-filter:${theme.ink === "#ffffff" ? "invert(1)" : "none"}"><div class="inline-story-main"><div class="eyebrow">${String(index + 1).padStart(2, "0")} / ${esc(story.type)}</div><div class="inline-story-heading">${storyArtwork(story, index)}<h2>${esc(story.title)}</h2><p>${esc(story.category)} · ${story.slideCount} slides · ${esc(story.duration)}</p></div></div><div class="inline-summary"><h3>Overview</h3><p>${esc(story.description)}</p>${
-    story.question
-      ? `<h3>A question to carry forward</h3><p>${esc(story.question)}</p><p class="story-context">${esc(story.tradition)} · ${esc(story.geography)}</p><p class="story-source"><a href="${esc(story.source.url)}" target="_blank" rel="noopener noreferrer">Read the source</a></p><div class="story-scene-strip" aria-label="Story illustrations">${story.illustrations
-          .slice(1)
-          .map(
-            (art) =>
-              `<img src="${esc(art.src)}" alt="${esc(art.alt)}" width="512" height="512" loading="lazy">`,
-          )
-          .join("")}</div>`
-      : "<h3>The story structure</h3><p>Set the scene. Develop a point of view. Give your audience a clear next step.</p>"
-  }<dl><div><dt>Story type</dt><dd>${esc(story.type)}</dd></div><div><dt>Category</dt><dd>${esc(story.category)}</dd></div><div><dt>Format</dt><dd>Interactive presentation</dd></div></dl><p class="inline-note">${PREVIEW_ONLY ? "Free to explore. No sign-in. Payments are disabled." : HOSTED_TEST ? "Save your own version and launch it for free during testing." : "Make this story your own, then publish with Studio."}</p></div><div class="inline-controls"><div class="inline-actions">${PREVIEW_ONLY || HOSTED_TEST || story.access === "demo" ? `<button class="button inline-primary" data-inline-play>Play presentation</button>` : ""}${!PREVIEW_ONLY ? `<button class="button inline-primary" data-inline-use>Use this template</button>` : ""}<button class="button inline-primary" data-inline-translate>Translate story</button></div>${storySharing(story)}<div class="inline-pagination"><button data-inline-neighbour="${prev?.id || ""}" class="inline-control" aria-label="Previous story" ${prev ? "" : "disabled"}>Previous</button><button data-inline-neighbour="${next?.id || ""}" class="inline-control" aria-label="Next story" ${next ? "" : "disabled"}>Next</button><button data-inline-close class="inline-control inline-close" aria-label="Close expanded story">Close <span aria-hidden="true">×</span></button></div></div></section>`;
+  const context = story.question
+    ? `<h3>${t("A question to carry forward")}</h3><p>${esc(story.question)}</p><p class="story-context">${esc(story.tradition)} · ${esc(story.geography)}</p><p class="story-source"><a href="${esc(story.source.url)}" target="_blank" rel="noopener noreferrer">${t("Read the source")}</a></p><div class="story-scene-strip" aria-label="${t("Story illustrations")}">${story.illustrations
+        .slice(1)
+        .map(
+          (art) =>
+            `<img src="${esc(art.src)}" alt="${esc(art.alt)}" width="512" height="512" loading="lazy">`,
+        )
+        .join("")}</div>`
+    : `<h3>${t("The story structure")}</h3><p>${t("Set the scene. Develop a point of view. Give your audience a clear next step.")}</p>`;
+  return `<section class="story-card expanded-story" tabindex="-1" role="region" aria-label="${esc(t("{title} overview", { title: story.title }))}" style="--card:${theme.color};--ink:${theme.ink};--art-filter:${theme.ink === "#ffffff" ? "invert(1)" : "none"}"><div class="inline-story-main"><div class="eyebrow">${String(index + 1).padStart(2, "0")} / ${esc(t(story.type))}</div><div class="inline-story-heading">${storyArtwork(story, index)}<h2>${esc(story.title)}</h2><p>${esc(t(story.category))} · ${esc(t("{count} slides", { count: story.slideCount }))} · ${esc(story.duration)}</p></div></div><div class="inline-summary"><h3>${t("Overview")}</h3><p>${esc(story.description)}</p>${context}<dl><div><dt>${t("Story type")}</dt><dd>${esc(t(story.type))}</dd></div><div><dt>${t("Category")}</dt><dd>${esc(t(story.category))}</dd></div><div><dt>${t("Format")}</dt><dd>${t("Interactive presentation")}</dd></div></dl><p class="inline-note">${t(PREVIEW_ONLY ? "Free to explore. No sign-in. Payments are disabled." : HOSTED_TEST ? "Save your own version and launch it for free during testing." : "Make this story your own, then publish with Studio.")}</p></div><div class="inline-controls"><div class="inline-actions">${PREVIEW_ONLY || HOSTED_TEST || story.access === "demo" ? '<button class="button inline-primary" data-inline-play>Play presentation</button>' : ""}${!PREVIEW_ONLY ? '<button class="button inline-primary" data-inline-use>Use this template</button>' : ""}<button class="button inline-primary" data-inline-translate>Translate story</button></div>${storySharing(story)}<div class="inline-pagination"><button data-inline-neighbour="${prev?.id || ""}" class="inline-control" aria-label="Previous story" ${prev ? "" : "disabled"}>Previous</button><button data-inline-neighbour="${next?.id || ""}" class="inline-control" aria-label="Next story" ${next ? "" : "disabled"}>Next</button><button data-inline-close class="inline-control inline-close" aria-label="Close expanded story">Close <span aria-hidden="true">×</span></button></div></div></section>`;
 }
 function expandStory(id) {
   const previous = state.expanded;
@@ -428,7 +486,7 @@ function showDemo(templateId) {
     : null;
   const presentationURL = `/present.html?demo=1&lang=${language()}${story ? `&template=${encodeURIComponent(story.id)}` : ""}`;
   modal(
-    `<div class="modal-eyebrow">THE PUBLIC DEMO / POLYGRAPHIC</div><div class="modal-title"><h2>${story ? esc(story.title) : "A story, in motion."}</h2><a class="button" href="${presentationURL}" target="_blank" rel="noopener">Open presentation</a></div><iframe title="Live POLYGRAPHIC presentation demo" src="${presentationURL}&embed=1" allow="fullscreen" class="demo-frame"></iframe><p class="muted">Click the slides, then use your arrow keys. Esc opens the overview. ${PREVIEW_ONLY ? "This is a read-only preview. Accounts, editing, and payments are disabled." : "Your own story starts with a template."}</p>${PREVIEW_ONLY ? "" : '<button data-action="create" class="button primary">Make it your own</button>'}`,
+    `<div class="modal-eyebrow">THE PUBLIC DEMO / POLYGRAPHIC</div><div class="modal-title"><h2 data-no-translate>${story ? esc(story.title) : esc(t("A story, in motion."))}</h2><a class="button" href="${presentationURL}" target="_blank" rel="noopener">Open presentation</a></div><iframe title="Live POLYGRAPHIC presentation demo" src="${presentationURL}&embed=1" allow="fullscreen" class="demo-frame"></iframe><p class="muted">${t(PREVIEW_ONLY ? "This is a read-only preview. Accounts, editing, and payments are disabled." : "Click the slides, then use your arrow keys. Esc opens the overview. Your own story starts with a template.")}</p>${PREVIEW_ONLY ? "" : '<button data-action="create" class="button primary">Make it your own</button>'}`,
     true,
   );
   wireActions($("#modal"));

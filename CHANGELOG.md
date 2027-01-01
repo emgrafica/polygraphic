@@ -55,3 +55,11 @@ The retained Node server and static preview are alternative implementations, not
 - Activated DeepL through production secret configuration and verified live French translation, persistence and presentation launch, including speaker notes.
 - Show the actual loaded story language in the presentation selector, so a saved French story opens with Français selected and can be translated back to English.
 - Preserve the public library and live demo; Stripe remains disabled.
+
+### Public library and demo language consistency
+
+- Preserve explicit language choices through filtering, reloads and navigation; normalize browser and link locales to all six supported languages.
+- Localize public taxonomy, counts, search/filter labels, expanded cards, sharing controls, cookie details and presentation navigation.
+- Show a persistent loading/error state and retain the actual source language if translation fails. Refresh interface controls even when a story translation is unavailable.
+- Deduplicate repeated text before DeepL requests and usage reservations while preserving existing public translation caches.
+- Allow the narrow mobile header to wrap longer translated create-story labels.

@@ -1,3 +1,4 @@
+import { t } from "./preferences.js";
 import { escape } from "../shared/story.js";
 
 // Public library links stay independent of filters, layout and browser workspace state.
@@ -48,7 +49,7 @@ export function storySharing(story) {
       `mailto:?subject=${title}&body=${encodeURIComponent(`${story.title}\n\n${url}`)}`,
     ],
   ];
-  return `<nav class="story-share" aria-label="Share this story">${links.map(([name, label, href]) => `<a class="story-share-control" href="${escape(href)}"${name !== "email" ? ' target="_blank" rel="noopener noreferrer"' : ""} title="Share via ${label}" aria-label="Share via ${label}${name !== "email" ? " (opens in a new tab)" : ""}">${icon(name)}</a>`).join("")}<button type="button" class="story-share-control" data-inline-copy data-share-url="${escape(url)}" title="Copy story link" aria-label="Copy story link">${icon("copy")}</button></nav>`;
+  return `<nav class="story-share" aria-label="${escape(t("Share this story"))}">${links.map(([name, label, href]) => `<a class="story-share-control" href="${escape(href)}"${name !== "email" ? ' target="_blank" rel="noopener noreferrer"' : ""} title="${escape(name === "email" ? t("Share via email") : t("Share via {network}", { network: label }))}" aria-label="${escape(name === "email" ? t("Share via email") : t("Share via {network}", { network: label }) + " (" + t("opens in a new tab") + ")")}">${icon(name)}</a>`).join("")}<button type="button" class="story-share-control" data-inline-copy data-share-url="${escape(url)}" title="${escape(t("Copy story link"))}" aria-label="${escape(t("Copy story link"))}">${icon("copy")}</button></nav>`;
 }
 
 export async function copyStoryLink(url) {
