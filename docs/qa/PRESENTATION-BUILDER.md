@@ -15,7 +15,7 @@ Tested the compiled Worker and an independently served extracted ZIP using Chrom
 | Journey | Result |
 | --- | --- |
 | Public demo without authentication | Loads original six-slide demo and presentation tools |
-| Alt-click title, click again | Zooms to 2× and returns |
+| Alt-click title, press Escape | Zooms to 2× and returns |
 | Presentation tools → Search | Official search field opens |
 | New story → Presentation → Review → Start writing | Saves chosen moon theme and fade transition; opens editor |
 | Reopen editor/settings | Moon theme and settings retained |
@@ -27,6 +27,8 @@ Tested the compiled Worker and an independently served extracted ZIP using Chrom
 | Print mode | Four slides generate four `.pdf-page` containers; no print job submitted |
 | German presentation tools | Localised toolbar and menu labels display correctly |
 | Story editor at 390px viewport | Document width and scroll width both 390px; modal 370px; settings fit |
+
+Post-deployment checks passed on polygraphic.app for Alt-click zoom, Escape to return, slide search and the public feature reference. All six public language API checks passed (136 stories and six demo slides each), Stripe remained disabled, and the live-session table was verified in the hosted database.
 
 All temporary viewport overrides were cleared. Browser popup creation for speaker notes was not observable through the in-app browser; the official Notes plugin is enabled and its open action was exercised without a logged error, but a separate speaker window still needs a normal browser with popups permitted. Fullscreen and real print-dialog output depend on the browser/user gesture and are not represented as automated exports.
 
