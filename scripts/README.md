@@ -5,3 +5,5 @@
 - `build-preview.mjs`: produces a read-only static library/demo preview using `VITE_PREVIEW_ONLY=true` and static template JSON. It is not the live product.
 
 All build output goes to ignored `dist/`. Rebuild the correct mode immediately before use. Local data belongs in ignored `data/`, never Git. Production database changes are managed by the hosting workflow; running the local adapter does not modify production D1.
+
+- `check-presentation-builder.mjs`: with the compiled Worker running on localhost:4318, creates an isolated original story, verifies persisted settings, and extracts its independent presentation export to `/private/tmp/polygraphic-export-qa`. Uses no production credentials.

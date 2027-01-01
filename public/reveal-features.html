@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Presentation features — POLYGRAPHIC</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/reveal-features.css" />
+  </head>
+  <body>
+    <header>
+      <a href="/">POLYGRAPHIC <span>/ emgrafica</span></a
+      ><a href="/?view=mine">My stories</a>
+    </header>
+    <main>
+      <p class="eyebrow">YOUR STORY. YOUR STAGE.</p>
+      <h1>A little structure.<br />A lot of possibility.</h1>
+      <section class="intro">
+        <h2>Presentation settings, made simple.</h2>
+        <p>
+          Create a story, choose your presentation settings, then start writing.
+          Reopen <strong>Presentation settings · Studio</strong> in your editor
+          at any time. Beginner controls appear first; advanced controls open
+          when you need them.
+        </p>
+        <p>
+          <strong>Studio · €10/month when payments launch.</strong> Everything
+          is available free during testing. The library and demo remain public.
+          Stripe is disabled.
+        </p>
+        <a class="button" href="/?view=mine">Open my stories</a>
+      </section>
+      <h2>The full feature reference.</h2>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>How to use it</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">HTML &amp; Markdown</th>
+              <td>
+                Per-slide format; local file import; safe inline HTML and
+                Markdown. External Markdown files are imported as text instead
+                of fetched silently at presentation time.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Horizontal &amp; vertical slides</th>
+              <td>
+                Horizontal by default. Toggle “Nest below previous horizontal
+                slide”; consecutive nested slides join the same stack. The first
+                slide remains horizontal.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Internal linking &amp; states</th>
+              <td>
+                Slide link `#/2/1`; named `data-state` values and stable
+                `slide-N` IDs. Custom CSS/JS responding to states can be added
+                to an independently hosted export. Hosted stories do not execute
+                arbitrary author scripts or styles.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">RTL</th>
+              <td>
+                Presentation settings switch. Independent of story translation.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Themes &amp; CSS variables</th>
+              <td>
+                POLYGRAPHIC plus 14 bundled reveal.js themes. Font, accent,
+                canvas and margin controls. Exported CSS can be customised
+                further.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Layout helpers</th>
+              <td>
+                Per-slide layout selector plus safe HTML classes: `r-stack`,
+                `r-hstack`, `r-vstack`, `r-fit-text`, `r-stretch`. Layer/stack
+                children in HTML for the desired composition.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Rich backgrounds</th>
+              <td>
+                Colour, validated gradient, HTTPS/site image, repeat tiling,
+                video and sandboxed iframe fields. GIF images work through the
+                image field.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Parallax</th>
+              <td>
+                Advanced settings: image URL and dimensions, e.g. `2400px
+                1200px`.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Media &amp; lazy loading</th>
+              <td>
+                Per-slide image/audio/video/iframe URL and type. Uses
+                `data-src`; audio/video require user playback. External media
+                remains dependent on its provider and browser policies.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Slide/background transitions</th>
+              <td>Separate global selectors, speed, per-slide override.</td>
+            </tr>
+            <tr>
+              <th scope="row">Fragments</th>
+              <td>
+                Global switch/effect; per-slide paragraph reveal; safe HTML
+                supports `.fragment` and `data-fragment-index`.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Auto-Animate</th>
+              <td>
+                Global switch; generated headings/body have matching IDs. HTML
+                supports custom `data-id`.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Speaker view</th>
+              <td>
+                Official Notes plugin; S or Presentation tools. Serve over
+                HTTP(S) and allow the popup. Notes excluded from
+                audience-session responses.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Overview &amp; pause</th>
+              <td>
+                Independent switches; Esc/O and B/period; toolbar buttons.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Navigation controls</th>
+              <td>
+                Arrows, progress, slide-number formats, touch, keyboard, direct
+                hash links, order and control placement. F/fullscreen remains
+                browser controlled.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Auto-slide &amp; looping</th>
+              <td>
+                Timer in milliseconds (0 off), stop on interaction, loop switch.
+                Reduced motion disables auto-advance and transitions at runtime.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Custom keyboard bindings</th>
+              <td>
+                Keycode-to-action JSON map. Only documented Reveal actions are
+                accepted. Arbitrary JS functions are available in your
+                independently hosted export, not executed from customer story
+                data.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">PDF export</th>
+              <td>
+                Presentation tools → Print / Save PDF. This first loads
+                `print-pdf`; choose the same command again or the browser&#x27;s
+                Print command to open the print dialogue. Fragment-per-page
+                switch is saved.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Code highlighting</th>
+              <td>
+                Official Highlight plugin; HTML `&lt;pre&gt;&lt;code
+                class=&quot;language-javascript&quot;
+                data-line-numbers=&quot;1|2-4&quot;&gt;…&lt;/code&gt;&lt;/pre&gt;`
+                or Markdown fenced code with line ranges.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Maths</th>
+              <td>
+                Official KaTeX variant of RevealMath, with pinned local KaTeX
+                assets and fonts. Use `\\(x^2\\)` or `$$...$$`; safe MathML
+                markup also passes through for native browser rendering. MathJax
+                2/3 are free alternatives but are not bundled in this release.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Search &amp; zoom</th>
+              <td>
+                Both enabled by default; optional per story; Ctrl+Shift+F and
+                Alt-click/Ctrl-click.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">JS API &amp; events</th>
+              <td>
+                The deck instance is exposed as `window.Reveal`. Standard events
+                and Reveal postMessage API remain enabled; author-provided JS is
+                not evaluated on the shared service.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Multiplex / audience follow</th>
+              <td>
+                Start audience session in editor, explicitly confirm sharing;
+                open the presenter and send the audience URL. Session lasts 24
+                hours, one active session per story, can be stopped earlier.
+                Only the story owner can control it. Sessions are hosted
+                features; independent exports do not include a live server.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Scroll view</th>
+              <td>Essentials → Presentation style → scroll.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <section class="licence">
+        <h2>Free technology.<br />Your own stories.</h2>
+        <p>
+          reveal.js core and all six official bundled plugins are MIT-licensed
+          and free for commercial self-hosting. There are no reveal.js paid
+          feature tiers or licence keys. Preserve the supplied copyright and
+          licence notices. Slides.com and training courses are separate
+          products.
+        </p>
+        <p>
+          Dependencies have their own open-source licences: Highlight.js
+          (BSD-3-Clause), Marked and KaTeX (MIT), theme fonts (SIL OFL), and
+          DOMPurify (Apache-2.0/MPL-2.0). External content and hosting services
+          have their own terms.
+        </p>
+        <p>
+          Multiplex is a separate MIT project requiring Socket.io hosting.
+          POLYGRAPHIC instead provides audience-follow sessions using its own
+          service, with approximately 1.5-second synchronisation intervals.
+        </p>
+        <p>
+          <a href="https://revealjs.com/plugins/">Official plugin reference</a>
+          ·
+          <a href="https://github.com/hakimel/reveal.js/blob/5.2.1/LICENSE"
+            >MIT licence</a
+          >
+          ·
+          <a
+            href="https://github.com/emgrafica/polygraphic/blob/main/docs/PRESENTATION-BUILDER.md"
+            >Technical documentation</a
+          >
+        </p>
+      </section>
+    </main>
+    <footer>POLYGRAPHIC / emgrafica · studio@emgrafica.com</footer>
+  </body>
+</html>

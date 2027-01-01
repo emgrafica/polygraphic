@@ -6,6 +6,10 @@ A story library and online presentation studio by emgrafica.
 
 **Live product:** [polygraphic.app](https://polygraphic.app) · **Source:** [emgrafica/polygraphic](https://github.com/emgrafica/polygraphic) · **Support:** [studio@emgrafica.com](mailto:studio@emgrafica.com)
 
+## Presentation builder
+
+New stories use a guided Story → Presentation → Review setup. Every story has editable presentation settings, all six official reveal.js plugins, themes, motion, vertical slides, safe HTML/Markdown, speaker tools and independent exports. Hosted audience sessions let viewers follow a presenter across devices. See [settings and licensing](docs/PRESENTATION-BUILDER.md) or the [public feature reference](https://polygraphic.app/reveal-features.html). Studio tools remain free during testing; Stripe is disabled.
+
 ## What this version does
 
 - Public, searchable story library with category/type filters, sorting, grid/list views and animated in-place expansion. Responsive layout A is the default; fixed-tile layout B remains available at `?layout=b` (see [layout options](docs/LAYOUT-OPTIONS.md)).

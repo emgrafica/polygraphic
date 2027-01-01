@@ -1,5 +1,13 @@
 # Changelog
 
+## Presentation builder and official plugins
+
+- Add guided per-story presentation setup and editable essentials/advanced settings.
+- Enable all six official plugins, self-host maths, and add themes, authored HTML/Markdown, fragments, vertical slides, backgrounds/media, keyboard actions and PDF tools.
+- Keep standalone exports aligned with the hosted player and include dependency notices.
+- Add expiring, owner-controlled audience-follow sessions with private notes redacted.
+- Keep the library/demo public and Stripe disabled.
+
 ## Illustrated world-story library — 11 December 2026
 
 - Added 124 screened world-story profiles and 16 featured presentation examples; retained 12 studio templates. Held profiles and unreviewed research headings remain excluded.

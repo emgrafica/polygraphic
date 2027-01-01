@@ -6,6 +6,7 @@ import {
 import { illustrationStorageKey } from "../shared/illustration-paths.js";
 import { catalogueReady } from "./story-art.js";
 import { stories } from "../src/content.js";
+import { standaloneHTML } from "../shared/export.js";
 import { validateStory, slideMarkup, escape } from "../shared/story.js";
 import { zipSync, strToU8 } from "fflate";
 import { accountIdentity } from "./identity.js";
@@ -122,6 +123,23 @@ export function createService(
             ? story
             : await translateContent(story, lang, env, { publicCache: true }),
         );
+      }
+      const liveMatch = path.match(/^\/api\/live\/([a-f0-9-]{36})$/);
+      if (liveMatch && method === "GET") {
+        const row = await env.DB.prepare(
+          "SELECT l.state,l.expires,l.updated,d.content FROM story_live_sessions l JOIN story_drafts d ON d.id=l.story_id WHERE l.id=? AND l.expires>?",
+        )
+          .bind(liveMatch[1], Date.now())
+          .first();
+        if (!row) fail(404, "This audience session has ended.");
+        const content = JSON.parse(row.content);
+        content.slides.forEach((s) => (s.notes = ""));
+        return json({
+          state: JSON.parse(row.state),
+          expires: row.expires,
+          updated: row.updated,
+          ...(url.searchParams.has("state") ? {} : { story: content }),
+        });
       }
       const shared = path.match(/^\/api\/public\/([\w-]+)$/);
       if (shared && method === "GET") {
@@ -262,6 +280,39 @@ export function createService(
         ? "workspace_id IN (SELECT id FROM story_workspaces WHERE account_id=?)"
         : "workspace_id IN (SELECT id FROM story_workspaces WHERE id=? AND account_id IS NULL)";
       const scopeKey = account?.id || workspace.id;
+      if (liveMatch && ["PUT", "DELETE"].includes(method)) {
+        const owner = await env.DB.prepare(
+          `SELECT l.id FROM story_live_sessions l JOIN story_drafts d ON d.id=l.story_id WHERE l.id=? AND d.${scope} AND l.expires>?`,
+        )
+          .bind(liveMatch[1], scopeKey, Date.now())
+          .first();
+        if (!owner) fail(404, "This audience session has ended.");
+        if (method === "DELETE") {
+          await env.DB.prepare(
+            "UPDATE story_live_sessions SET expires=0 WHERE id=?",
+          )
+            .bind(liveMatch[1])
+            .run();
+          return json({ stopped: true });
+        }
+        const input = await body(request),
+          state = {};
+        for (const [k, min, max] of [
+          ["indexh", 0, 39],
+          ["indexv", 0, 39],
+          ["indexf", -1, 200],
+        ]) {
+          if (!Number.isInteger(input[k]) || input[k] < min || input[k] > max)
+            fail(400, "Choose a valid slide state.");
+          state[k] = input[k];
+        }
+        await env.DB.prepare(
+          "UPDATE story_live_sessions SET state=?,updated=? WHERE id=?",
+        )
+          .bind(JSON.stringify(state), Date.now(), liveMatch[1])
+          .run();
+        return json({ ok: true });
+      }
       if (path === "/api/stories" && method === "GET") {
         const rows = await env.DB.prepare(
           `SELECT * FROM story_drafts WHERE ${scope} ORDER BY updated DESC`,
@@ -321,7 +372,7 @@ export function createService(
         );
       }
       const match = path.match(
-        /^\/api\/(stories|preview)\/([\w-]+)(?:\/(publish|download|translate))?$/,
+        /^\/api\/(stories|preview)\/([\w-]+)(?:\/(publish|download|translate|live))?$/,
       );
       if (match) {
         const row = await env.DB.prepare(
@@ -402,6 +453,26 @@ export function createService(
             published: !!row.published,
           });
         }
+        if (action === "live" && method === "POST") {
+          const id = crypto.randomUUID(),
+            now = Date.now();
+          // One active session per story bounds storage and avoids conflicting presenters.
+          const prior = await env.DB.prepare(
+            "SELECT id FROM story_live_sessions WHERE story_id=?",
+          )
+            .bind(row.id)
+            .all();
+          for (const old of prior.results)
+            await env.DB.prepare("DELETE FROM story_live_sessions WHERE id=?")
+              .bind(old.id)
+              .run();
+          await env.DB.prepare(
+            "INSERT INTO story_live_sessions(id,story_id,expires,updated) VALUES(?,?,?,?)",
+          )
+            .bind(id, row.id, now + 86400000, now)
+            .run();
+          return json({ id, expires: now + 86400000 });
+        }
         if (action === "publish" && method === "POST") {
           await env.DB.prepare(
             `UPDATE story_drafts SET published=1 WHERE id=? AND ${scope}`,
@@ -413,14 +484,17 @@ export function createService(
         if (action === "download" && method === "GET") {
           const files = {
             "index.html": strToU8(
-              `<!doctype html><html lang="${content.language || "en"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(content.title)}</title><link rel="stylesheet" href="reveal.css"><link rel="stylesheet" href="deck.css"></head><body class="standalone"><div class="reveal"><div class="slides">${slideMarkup(content, { assetPrefix: "." })}</div></div><script src="reveal.js"></script><script src="notes.js"></script><script>Reveal.initialize({width:1280,height:720,margin:0.08,center:false,hash:true,slideNumber:'c/t',plugins:[RevealNotes],transition:'slide'});</script></body></html>`,
+              standaloneHTML(content, projectAssets["player-template.html"]),
             ),
             "README.txt": strToU8(
-              "POLYGRAPHIC / emgrafica\nOpen index.html to present. Arrow keys navigate; F opens full screen; Esc shows overview; S opens speaker notes.\nIncludes reveal.js under its MIT license.\nContact studio@emgrafica.com\n",
+              "POLYGRAPHIC / emgrafica\nServe this folder over HTTP, for example: npx serve . Then open the local URL. Arrow keys navigate; F opens full screen; Esc shows overview; S opens speaker notes. Use Presentation tools for search and PDF export. All settings are saved per story. Do not open via file://; browser modules require HTTP.\nIncludes reveal.js under its MIT license.\nContact studio@emgrafica.com\n",
             ),
           };
           for (const [name, text] of Object.entries(projectAssets))
-            files[name] = strToU8(text);
+            if (name !== "player-template.html")
+              files[name] = text.base64
+                ? Uint8Array.from(atob(text.body), (c) => c.charCodeAt(0))
+                : strToU8(text);
           for (const slide of content.slides) {
             if (slide.illustration) {
               const src = slide.illustration.src;

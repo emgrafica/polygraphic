@@ -44,7 +44,7 @@ export default {
     response.headers.set("Referrer-Policy", "no-referrer");
     response.headers.set(
       "Content-Security-Policy",
-      `default-src 'self'; script-src 'self' ${speakerHashes}; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'`,
+      `default-src 'self'; script-src 'self' ${speakerHashes}; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'`,
     );
     return response;
   },

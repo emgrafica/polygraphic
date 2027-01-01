@@ -2,10 +2,11 @@ import {
   canonicalIllustrationPath,
   illustrationPaths,
 } from "../shared/illustration-paths.js";
+import { standaloneHTML } from "../shared/export.js";
 import http from "node:http";
 import { DatabaseSync } from "node:sqlite";
 import { randomUUID, randomBytes, createHash } from "node:crypto";
-import { readFile, mkdir } from "node:fs/promises";
+import { readFile, mkdir, readdir } from "node:fs/promises";
 import { dirname, resolve, extname, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import Stripe from "stripe";
@@ -412,7 +413,13 @@ export async function createApp(options = {}) {
             const theme = await readFile(resolve(ROOT, "src/deck.css"), "utf8");
             const files = {
               "index.html": strToU8(
-                `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(content.title)}</title><link rel="stylesheet" href="reveal.css"><link rel="stylesheet" href="deck.css"></head><body class="standalone"><div class="reveal"><div class="slides">${slideMarkup(content, { assetPrefix: "." })}</div></div><script src="reveal.js"></script><script src="notes.js"></script><script>Reveal.initialize({width:1280,height:720,margin:0.08,center:false,hash:true,slideNumber:'c/t',plugins:[RevealNotes],transition:'slide'});</script></body></html>`,
+                standaloneHTML(
+                  content,
+                  await readFile(
+                    resolve(ROOT, "dist/client/export.html"),
+                    "utf8",
+                  ),
+                ),
               ),
               "deck.css": strToU8(theme),
               "README.txt": strToU8(
@@ -428,6 +435,30 @@ export async function createApp(options = {}) {
               files[name] = new Uint8Array(
                 await readFile(resolve(ROOT, "node_modules/reveal.js", file)),
               );
+            async function addAssets(dir, prefix) {
+              for (const e of await readdir(dir, { withFileTypes: true })) {
+                const path = resolve(dir, e.name),
+                  key = prefix + "/" + e.name;
+                if (e.isDirectory()) await addAssets(path, key);
+                else files[key] = new Uint8Array(await readFile(path));
+              }
+            }
+            await addAssets(resolve(ROOT, "dist/client/assets"), "assets");
+            await addAssets(resolve(ROOT, "dist/client/vendor"), "vendor");
+            await addAssets(resolve(ROOT, "dist/client/licenses"), "licenses");
+            for (const [name, path] of [
+              ["LICENSE.katex.txt", "node_modules/katex/LICENSE"],
+              ["LICENSE.dompurify.txt", "node_modules/dompurify/LICENSE"],
+              [
+                "LICENSE.league-gothic.txt",
+                "node_modules/reveal.js/dist/theme/fonts/league-gothic/LICENSE",
+              ],
+              [
+                "LICENSE.source-sans-pro.txt",
+                "node_modules/reveal.js/dist/theme/fonts/source-sans-pro/LICENSE",
+              ],
+            ])
+              files[name] = new Uint8Array(await readFile(resolve(ROOT, path)));
             for (const slide of content.slides) {
               if (slide.illustration) {
                 const key = slide.illustration.src.slice(1);

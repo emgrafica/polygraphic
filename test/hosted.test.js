@@ -38,6 +38,8 @@ test("hosted drafts are durable, browser-private, editable and free during testi
     STRIPE_SECRET_KEY: "must-not-enable-billing",
   };
   let handler = createService({
+    "player-template.html":
+      '<html lang="en"><script type="application/json" id="story-data">{}</script></html>',
     "reveal.js": "test runtime",
     "deck.css": "test theme",
     "LICENSE.reveal.txt": "MIT",
@@ -148,6 +150,8 @@ test("hosted drafts are durable, browser-private, editable and free during testi
         409,
       );
       handler = createService({
+        "player-template.html":
+          '<html lang="en"><script type="application/json" id="story-data">{}</script></html>',
         "reveal.js": "test runtime",
         "deck.css": "test theme",
         "LICENSE.reveal.txt": "MIT",
@@ -178,6 +182,130 @@ test("hosted drafts are durable, browser-private, editable and free during testi
       const files = unzipSync(new Uint8Array(await exported.arrayBuffer()));
       assert.match(strFromU8(files["index.html"]), /My opening slide/);
       assert.ok(files["LICENSE.reveal.txt"]);
+    },
+  );
+  await t.test(
+    "presentation settings survive save, restart and export; live sessions isolate ownership and notes",
+    async () => {
+      const saved = await (
+        await call(`/api/stories/${id}`, { cookie: cookieA })
+      ).json();
+      const changed = {
+        ...saved,
+        presentation: {
+          theme: "moon",
+          transition: "zoom",
+          zoom: true,
+          search: true,
+          rtl: true,
+          autoSlide: 5000,
+        },
+        slides: saved.slides.map((s, i) => ({
+          ...s,
+          settings: { format: "text", vertical: i === 1, fragment: true },
+          notes: "Presenter only",
+        })),
+      };
+      const updated = await (
+        await call(`/api/stories/${id}`, {
+          method: "PUT",
+          cookie: cookieA,
+          body: changed,
+        })
+      ).json();
+      assert.equal(updated.presentation.theme, "moon");
+      handler = createService({
+        "player-template.html":
+          '<html><script type="application/json" id="story-data">{}</script></html>',
+        "LICENSE.reveal.txt": "MIT",
+      });
+      const reloaded = await (
+        await call(`/api/stories/${id}`, { cookie: cookieA })
+      ).json();
+      assert.equal(reloaded.presentation.autoSlide, 5000);
+      assert.equal(reloaded.slides[1].settings.vertical, true);
+      const session = await (
+        await call(`/api/stories/${id}/live`, {
+          method: "POST",
+          cookie: cookieA,
+        })
+      ).json();
+      assert.match(session.id, /^[a-f0-9-]{36}$/);
+      assert.equal(
+        (
+          await call(`/api/stories/${id}/live`, {
+            method: "POST",
+            cookie: cookieB,
+          })
+        ).status,
+        404,
+      );
+      const audience = await (await call("/api/live/" + session.id)).json();
+      assert.equal(audience.story.title, reloaded.title);
+      assert.ok(audience.story.slides.every((s) => s.notes === ""));
+      assert.equal(
+        (
+          await call("/api/live/" + session.id, {
+            method: "PUT",
+            cookie: cookieB,
+            body: { indexh: 1, indexv: 0, indexf: -1 },
+          })
+        ).status,
+        404,
+      );
+      assert.equal(
+        (
+          await call("/api/live/" + session.id, {
+            method: "PUT",
+            cookie: cookieA,
+            body: { indexh: 1, indexv: 0, indexf: -1 },
+          })
+        ).status,
+        200,
+      );
+      assert.equal(
+        (
+          await call("/api/live/" + session.id, {
+            method: "PUT",
+            cookie: cookieA,
+            body: { indexh: 999, indexv: 0, indexf: -1 },
+          })
+        ).status,
+        400,
+      );
+      const state = await (
+        await call("/api/live/" + session.id + "?state=1")
+      ).json();
+      assert.equal(state.state.indexh, 1);
+      assert.equal(state.story, undefined);
+      assert.equal(
+        (
+          await call("/api/live/" + session.id, {
+            method: "DELETE",
+            cookie: cookieA,
+          })
+        ).status,
+        200,
+      );
+      assert.equal((await call("/api/live/" + session.id)).status, 404);
+      const next = await (
+        await call(`/api/stories/${id}/live`, {
+          method: "POST",
+          cookie: cookieA,
+        })
+      ).json();
+      db.prepare("UPDATE story_live_sessions SET expires=0 WHERE id=?").run(
+        next.id,
+      );
+      assert.equal((await call("/api/live/" + next.id)).status, 404);
+      const reset = await (
+        await call(`/api/stories/${id}`, { cookie: cookieA })
+      ).json();
+      await call(`/api/stories/${id}`, {
+        method: "PUT",
+        cookie: cookieA,
+        body: { ...reset, presentation: {} },
+      });
     },
   );
   await t.test(

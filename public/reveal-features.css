@@ -1,0 +1,124 @@
+:root {
+  font:
+    18px/1.5 "Helvetica Neue",
+    Helvetica,
+    Arial,
+    sans-serif;
+  color: #141414;
+  background: #f6f6f3;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+header,
+footer {
+  padding: 24px 5vw;
+  border-bottom: 1px solid #bbb;
+  display: flex;
+  justify-content: space-between;
+}
+a {
+  color: inherit;
+}
+header a {
+  text-decoration: none;
+  font-weight: 600;
+}
+header span {
+  font-weight: 400;
+}
+main {
+  max-width: 1280px;
+  margin: auto;
+  padding: 64px 5vw;
+}
+.eyebrow {
+  font-size: 14px;
+  letter-spacing: 0.07em;
+}
+h1 {
+  font-size: clamp(44px, 7vw, 100px);
+  line-height: 1;
+  letter-spacing: -0.06em;
+  font-weight: 600;
+  margin: 36px 0 64px;
+}
+h2 {
+  font-size: clamp(28px, 4vw, 48px);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+}
+.intro,
+.licence {
+  padding: 32px;
+  border-radius: 24px;
+  margin: 40px 0;
+  background: #ffe23e;
+}
+.licence {
+  background: #a9d8f4;
+}
+.intro p,
+.licence p {
+  max-width: 850px;
+}
+.button {
+  display: inline-block;
+  background: #141414;
+  color: white;
+  text-decoration: none;
+  padding: 14px 22px;
+  border-radius: 24px;
+  margin: 12px 0;
+}
+.table-scroll {
+  overflow: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 16px;
+  text-align: left;
+}
+th,
+td {
+  padding: 22px 18px;
+  border-bottom: 1px solid #bbb;
+  vertical-align: top;
+}
+th {
+  width: 26%;
+}
+thead {
+  background: #f04c38;
+}
+footer {
+  border-top: 1px solid #bbb;
+  font-size: 14px;
+}
+@media (max-width: 600px) {
+  main {
+    padding-top: 32px;
+  }
+  header {
+    font-size: 14px;
+  }
+  header span {
+    display: none;
+  }
+  .intro,
+  .licence {
+    padding: 22px;
+  }
+  th,
+  td {
+    padding: 16px 8px;
+  }
+  table {
+    min-width: 540px;
+  }
+}

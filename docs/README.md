@@ -21,3 +21,6 @@ The [Node service README](../server/README.md) describes the retained server opt
 Runtime secrets, database contents, bearer links and customer account information must stay outside these documents and Git.
 
 - [Library layout options](LAYOUT-OPTIONS.md): selected A, retained B, selection rationale and illustration correction.
+
+- [Presentation builder, full feature map and licensing](PRESENTATION-BUILDER.md)
+- [Presentation builder QA](qa/PRESENTATION-BUILDER.md)

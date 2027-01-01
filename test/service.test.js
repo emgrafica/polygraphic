@@ -276,7 +276,7 @@ test("accounts, story ownership, publishing paywall, signed billing and exports"
       ])
         assert.ok(files[f]);
       const html = strFromU8(files["index.html"]);
-      assert.match(html, /&lt;script&gt;/);
+      assert.match(html, /\\u003cscript\\u003e/);
       assert.doesNotMatch(html, /<script>alert/);
       assert.doesNotMatch(html, /https:\/\/cdn/);
     },

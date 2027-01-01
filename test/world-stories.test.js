@@ -122,7 +122,12 @@ test("illustrated templates survive saving, service restart, public sharing and 
         ).toString("utf8"),
       };
     let api = createService(
-      { "reveal.js": "test runtime", "deck.css": "test style" },
+      {
+        "player-template.html":
+          '<html lang="en"><div class="slides"></div><script type="application/json" id="story-data">{}</script></html>',
+        "reveal.js": "test runtime",
+        "deck.css": "test style",
+      },
       {},
     );
     const call = (path, { method = "GET", cookie, body } = {}) =>
@@ -178,7 +183,12 @@ test("illustrated templates survive saving, service restart, public sharing and 
     });
     assert.equal(saved.status, 200);
     api = createService(
-      { "reveal.js": "test runtime", "deck.css": "test style" },
+      {
+        "player-template.html":
+          '<html lang="en"><div class="slides"></div><script type="application/json" id="story-data">{}</script></html>',
+        "reveal.js": "test runtime",
+        "deck.css": "test style",
+      },
       {},
     );
     const preview = await (

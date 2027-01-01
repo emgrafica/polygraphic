@@ -1,3 +1,4 @@
+import { connectLive } from "./live-presentation.js";
 import {
   language,
   languageOptions,
@@ -5,11 +6,7 @@ import {
   setLanguage,
   t,
 } from "./preferences.js";
-import Reveal from "reveal.js";
-import Notes from "reveal.js/plugin/notes/notes.esm.js";
-import "reveal.js/dist/reveal.css";
-import "./deck.css";
-import { slideMarkup } from "../shared/story.js";
+import { createDeck, addPresentationTools } from "./deck-runtime.js";
 const esc = (v) =>
   String(v ?? "").replace(
     /[&<>"']/g,
@@ -63,8 +60,13 @@ async function init() {
                 params.has("template")
               ? `/api/demo?template=${encodeURIComponent(params.get("template"))}`
               : "/api/demo";
+    if (params.has("live"))
+      endpoint = "/api/live/" + encodeURIComponent(params.get("live"));
     const originalEndpoint = endpoint;
-    if (lang !== "en" || (config.translationReady && params.has("lang")))
+    if (
+      !params.has("live") &&
+      (lang !== "en" || (config.translationReady && params.has("lang")))
+    )
       endpoint +=
         (endpoint.includes("?") ? "&" : "?") +
         "lang=" +
@@ -90,8 +92,9 @@ async function init() {
         document.body.append(notice);
       }
     }
-    const story = await response.json();
-    if (!response.ok) throw new Error(story.error);
+    const payload = await response.json();
+    const story = params.has("live") ? payload.story : payload;
+    if (!response.ok) throw new Error(payload.error);
     const displayedLanguage = story.language || "en";
     if ($("#presentation-language"))
       $("#presentation-language").value = displayedLanguage;
@@ -108,25 +111,16 @@ async function init() {
       $("#deck-name").textContent += " · First two slides";
       $("#fullscreen").hidden = true;
     }
-    $(".slides").innerHTML = slideMarkup(story);
-    $(".slides").lang = displayedLanguage;
-    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const deck = new Reveal($(".reveal"), {
-      embedded: true,
-      hash: !embedded,
-      keyboardCondition: embedded ? "focused" : null,
-      slideNumber: "c/t",
-      transition: reduced ? "none" : "slide",
-      width: 1280,
-      height: 720,
-      margin: 0.08,
-      plugins: [Notes],
-      controls: true,
-      progress: true,
-      center: false,
-      help: true,
-    });
-    await deck.initialize();
+    const { deck, settings } = await createDeck(story, { embedded });
+    document.querySelector(".slides").lang = displayedLanguage;
+    if (!embedded) addPresentationTools(deck, settings);
+    if (params.has("live")) {
+      if ($("#presentation-language"))
+        $("#presentation-language").disabled = true;
+      connectLive(deck, { session: params.get("live") });
+    }
+    if (params.has("host"))
+      connectLive(deck, { session: params.get("host"), host: true });
     const labels = {
       ".navigate-right": "Next slide",
       ".navigate-left": "Previous slide",

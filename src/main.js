@@ -1,4 +1,11 @@
 import {
+  settingsMarkup,
+  bindSettings,
+  slideSettingsMarkup,
+  bindSlideSettings,
+} from "./presentation-settings.js";
+import "./presentation-settings.css";
+import {
   languageControls,
   hasExplicitLanguage,
   languageName,
@@ -801,7 +808,7 @@ async function createStory(templateId) {
           method: "POST",
           body: JSON.stringify(input),
         });
-        openEditor(story);
+        openPresentationBuilder(story);
       } catch (error) {
         form.querySelector(".form-error").textContent = error.message;
         form.querySelector("button").disabled = false;
@@ -817,7 +824,7 @@ async function createStory(templateId) {
         lang: state.translationReady ? language() : "en",
       }),
     });
-    openEditor(story);
+    openPresentationBuilder(story);
   } catch (e) {
     toast(e.message);
   }
@@ -872,6 +879,45 @@ async function renderMine() {
     container.innerHTML = `<p role="alert">${esc(e.message)}</p>`;
   }
 }
+function openPresentationBuilder(story) {
+  let value = story.presentation,
+    step = 2;
+  const draw = () => {
+    modal(
+      `<div class="builder-wizard"><div class="eyebrow">CREATE A POLYGRAPHIC</div><nav class="wizard-steps" aria-label="Creation progress"><span>1 · Story ✓</span><span ${step === 2 ? 'aria-current="step"' : ""}>2 · Presentation ${step === 3 ? "✓" : ""}</span><span ${step === 3 ? 'aria-current="step"' : ""}>3 · Review</span></nav><h2>${step === 2 ? "Set your stage." : "Ready to make it yours."}</h2>${step === 2 ? '<div id="wizard-settings">' + settingsMarkup(value) + "</div>" : `<p><strong>${esc(story.title)}</strong></p><p>Your presentation settings are ready. Next, write your slides, add speaker notes and launch a private preview. You can edit every setting later.</p><p>Visual theme: ${esc(value?.theme || "polygraphic")} · Transition: ${esc(value?.transition || "slide")}</p>`}<p class="form-error" role="alert"></p><div class="button-row"><button id="wizard-back" class="button">${step === 2 ? "Use recommended settings" : "Back to settings"}</button><button id="wizard-next" class="button primary">${step === 2 ? "Review setup" : "Start writing"}</button></div></div>`,
+      true,
+    );
+    if (step === 2)
+      bindSettings($("#wizard-settings"), value, (v) => (value = v));
+    $("#wizard-back").onclick = () => {
+      if (step === 2) {
+        openEditor(story);
+        return;
+      }
+      step = 2;
+      draw();
+    };
+    $("#wizard-next").onclick = async () => {
+      if (step === 2) {
+        step = 3;
+        draw();
+        return;
+      }
+      $("#wizard-next").disabled = true;
+      try {
+        const saved = await api(`/api/stories/${story.id}`, {
+          method: "PUT",
+          body: JSON.stringify({ ...story, presentation: value }),
+        });
+        openEditor(saved);
+      } catch (e) {
+        $(".builder-wizard .form-error").textContent = e.message;
+        $("#wizard-next").disabled = false;
+      }
+    };
+  };
+  draw();
+}
 function openEditor(story) {
   editor = structuredClone(story);
   activeSlide = 0;
@@ -891,6 +937,22 @@ function drawEditor() {
         "",
       )}</select></label><label>Category<select id="edit-category">${CATEGORIES.map((c) => `<option ${c === editor.category ? "selected" : ""}>${c}</option>`).join("")}</select></label><label class="description-field">Description<textarea id="edit-description" maxlength="500">${esc(editor.description)}</textarea></label></div><div class="editor-body"><aside class="slide-list" aria-label="Slides"></aside><div class="slide-editor"></div></div><div class="editor-footer"><p id="save-status" role="status">Changes are saved only when you choose Save.</p><div class="button-row"><button id="preview-story" class="button">Preview draft</button><button id="publish-story" class="button primary">Publish story</button><button id="download-story" class="button">Download project</button></div></div><p class="form-error" id="editor-error" role="alert"></p>`,
     true,
+  );
+  const settingsPanel = document.createElement("details");
+  settingsPanel.id = "story-presentation-settings";
+  settingsPanel.className = "story-presentation-settings";
+  settingsPanel.innerHTML =
+    '<summary>Presentation settings · Studio</summary><div id="editor-presentation-settings">' +
+    settingsMarkup(editor.presentation) +
+    "</div>";
+  $(".editor-meta").after(settingsPanel);
+  bindSettings(
+    $("#editor-presentation-settings"),
+    editor.presentation,
+    (value) => {
+      editor.presentation = value;
+      markDirty();
+    },
   );
   const translationTools = document.createElement("section");
   translationTools.className = "draft-translation";
@@ -949,6 +1011,48 @@ function drawEditor() {
         location.href = `/present.html?preview=${editor.id}`;
     };
     $("#publish-story").textContent = "Publish public link";
+  }
+  if (HOSTED_TEST) {
+    const live = document.createElement("button");
+    live.id = "start-live";
+    live.className = "button";
+    live.textContent = "Start audience session";
+    $(".editor-footer .button-row").append(live);
+    live.onclick = () => {
+      const dialog = document.createElement("dialog");
+      dialog.className = "live-confirm";
+      dialog.innerHTML =
+        '<h2>Present together.</h2><p>Anyone with the audience link can view this story and follow your slides for 24 hours. Speaker notes stay private. Stripe is disabled during testing.</p><div class="button-row"><button class="button" data-cancel>Cancel</button><button class="button primary" data-start>Start session</button></div><p role="alert"></p>';
+      document.body.append(dialog);
+      dialog.showModal();
+      dialog.querySelector("[data-cancel]").onclick = () => dialog.remove();
+      dialog.querySelector("[data-start]").onclick = async () => {
+        try {
+          if (!(await saveEditor())) return;
+          const session = await api(`/api/stories/${editor.id}/live`, {
+            method: "POST",
+          });
+          dialog.innerHTML =
+            '<h2>Your audience link.</h2><label>Share this link<input readonly id="audience-url"></label><p>This link expires in 24 hours. Keep the presenter window open to lead.</p><div class="button-row"><a class="button primary" id="lead-session" target="_blank" rel="noopener">Open presenter</a><button class="button" data-stop>Stop session</button><button class="button" data-close>Close</button></div>';
+          dialog.querySelector("#audience-url").value =
+            location.origin + "/present.html?live=" + session.id;
+          dialog.querySelector("#lead-session").href =
+            "/present.html?preview=" + editor.id + "&host=" + session.id;
+          dialog.querySelector("[data-stop]").onclick = async () => {
+            try {
+              await api("/api/live/" + session.id, { method: "DELETE" });
+              dialog.remove();
+              toast("Audience session stopped.");
+            } catch (e) {
+              toast(e.message);
+            }
+          };
+          dialog.querySelector("[data-close]").onclick = () => dialog.remove();
+        } catch (e) {
+          dialog.querySelector('[role="alert"]').textContent = e.message;
+        }
+      };
+    };
   }
   $("#preview-story").onclick = async () => {
     if (await saveEditor()) {
@@ -1054,6 +1158,45 @@ function renderSlideEditor() {
     theme = TYPES[editor.type];
   $(".slide-editor").innerHTML =
     `<div class="slide-preview" style="background:${activeSlide % 2 ? "#f6f6f3" : theme.color};color:${activeSlide % 2 ? "#141414" : theme.ink};--art-filter:${activeSlide % 2 || theme.ink !== "#ffffff" ? "none" : "invert(1)"}"><span>${esc(editor.type)} / emgrafica</span>${s.illustration ? `<img class="editor-illustration" src="${esc(s.illustration.src)}" alt="${esc(s.illustration.alt)}" width="512" height="512">` : ""}<h3>${esc(s.title)}</h3><p>${esc(s.body)}</p></div>${s.illustration ? '<button id="remove-illustration" class="text-button">Remove illustration from this slide</button>' : ""}<label>Slide heading<input id="slide-title" value="${esc(s.title)}" maxlength="180" required></label><label>Slide text<textarea id="slide-body" maxlength="3000">${esc(s.body)}</textarea></label><label>Speaker notes<textarea id="slide-notes" maxlength="5000" placeholder="Only you see these in speaker view.">${esc(s.notes)}</textarea></label><div class="button-row"><button id="move-up" class="button" ${activeSlide === 0 ? "disabled" : ""}>Move earlier</button><button id="move-down" class="button" ${activeSlide === editor.slides.length - 1 ? "disabled" : ""}>Move later</button><button id="remove-slide" class="text-button" ${editor.slides.length <= 2 ? "disabled" : ""}>Remove slide</button></div>`;
+  const advanced = document.createElement("div");
+  advanced.className = "slide-settings-panel";
+  advanced.innerHTML = slideSettingsMarkup(s.settings);
+  $(".slide-editor").append(advanced);
+  bindSlideSettings(advanced, s.settings, (value) => {
+    s.settings = value;
+    markDirty();
+  });
+  const imported = document.createElement("label");
+  imported.textContent = "Import slide text (Markdown / HTML / plain text)";
+  const file = document.createElement("input");
+  file.type = "file";
+  file.accept = ".md,.markdown,.html,.txt";
+  imported.append(file);
+  advanced.append(imported);
+  file.onchange = async () => {
+    const f = file.files[0];
+    if (!f) return;
+    if (f.size > 12000) {
+      toast("Choose a text file below 12 KB.");
+      return;
+    }
+    const text = await f.text();
+    if (text.length > 3000) {
+      toast("Keep slide content below 3,000 characters.");
+      return;
+    }
+    s.body = text;
+    s.settings = {
+      ...s.settings,
+      format: /\.html$/i.test(f.name)
+        ? "html"
+        : /\.md$|\.markdown$/i.test(f.name)
+          ? "markdown"
+          : "text",
+    };
+    markDirty();
+    renderSlideEditor();
+  };
   for (const [id, key] of [
     ["slide-title", "title"],
     ["slide-body", "body"],

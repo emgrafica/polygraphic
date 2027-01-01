@@ -194,3 +194,151 @@ body.embedded > .reveal {
 body.standalone > .reveal {
   height: 100dvh;
 }
+
+/* Shared by the hosted player and the independent project export. */
+.reveal {
+  --r-main-font: var(--poly-font, Helvetica Neue), Helvetica, Arial, sans-serif;
+  --r-link-color: var(--poly-accent, #f04c38);
+  font-family: var(--r-main-font);
+}
+.reveal .vertical-stack {
+  padding: 0 !important;
+}
+.reveal .story-media {
+  max-width: 90%;
+  max-height: 300px;
+  object-fit: contain;
+}
+.reveal .authored-content {
+  font-size: 28px;
+  line-height: 1.4;
+}
+.reveal .authored-content h2,
+.reveal .authored-content h3 {
+  font-size: 40px;
+}
+.reveal .authored-content pre {
+  font-size: 22px;
+  line-height: 1.4;
+  max-height: 360px;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+.reveal .authored-content li {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+body[data-theme]:not([data-theme="polygraphic"]) .reveal h1 {
+  font-family: var(--r-heading-font);
+  color: var(--r-heading-color);
+}
+body[data-theme]:not([data-theme="polygraphic"]) {
+  background: var(--r-background-color, #f6f6f3);
+  color: var(--r-main-color, #141414);
+}
+body[data-theme]:not([data-theme="polygraphic"]) .reveal {
+  color: var(--r-main-color, #141414);
+}
+.present-tools {
+  position: relative;
+  font-size: 14px;
+}
+.present-tools summary {
+  cursor: pointer;
+  padding: 9px 12px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.present-tool-menu {
+  position: absolute;
+  z-index: 100;
+  right: 0;
+  top: 44px;
+  width: 260px;
+  background: #f6f6f3;
+  color: #141414;
+  border: 1px solid #aaa;
+  padding: 14px;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px #0002;
+}
+.present-tool-menu button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-bottom: 8px;
+}
+.present-tool-menu p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.present-bar {
+  gap: 12px;
+  position: relative;
+  z-index: 50;
+}
+.present-bar #deck-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.present-bar > button {
+  white-space: nowrap;
+}
+.live-status {
+  position: fixed;
+  bottom: 18px;
+  left: 18px;
+  z-index: 40;
+  background: #ffe23e;
+  color: #141414;
+  padding: 9px 14px;
+  border-radius: 16px;
+  font:
+    14px Helvetica,
+    Arial,
+    sans-serif;
+}
+.live-status button {
+  font: inherit;
+  margin-left: 12px;
+}
+@media (max-width: 600px) {
+  .present-bar {
+    padding: 0 10px;
+    gap: 8px;
+  }
+  .present-tools summary {
+    font-size: 0;
+  }
+  .present-tools summary::after {
+    content: "Tools";
+    font-size: 14px;
+  }
+  .presentation-language {
+    max-width: 105px;
+  }
+  .present-bar a {
+    font-size: 12px;
+  }
+  .present-bar button {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .presentation-language select {
+    max-width: 90px;
+  }
+}
+@media print {
+  .present-tools,
+  .live-status {
+    display: none !important;
+  }
+  .reveal .slides section {
+    break-after: auto;
+  }
+  .reveal .authored-content {
+    overflow: visible !important;
+  }
+}

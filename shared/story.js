@@ -1,3 +1,4 @@
+import { presentationSettings, slideSettings } from "./presentation.js";
 import { translateUI } from "./language.js";
 import { TYPES, CATEGORIES } from "../src/theme.js";
 export const escape = (value) =>
@@ -72,6 +73,7 @@ export function validateStory(input) {
             },
           }
         : {}),
+      settings: slideSettings(s.settings),
       title: s.title.trim(),
       body: s.body.trim(),
       notes: s.notes?.trim() || "",
@@ -84,6 +86,7 @@ export function validateStory(input) {
     invalid("Choose an available story language.");
   return {
     ...(input.language ? { language: input.language } : {}),
+    presentation: presentationSettings(input.presentation),
     title: input.title.trim(),
     description: input.description.trim(),
     type: input.type,
@@ -92,11 +95,72 @@ export function validateStory(input) {
   };
 }
 export function slideMarkup(story, { assetPrefix = "" } = {}) {
-  const theme = TYPES[story.type];
-  return story.slides
-    .map((s, i) => {
-      const art = validIllustration(s.illustration) ? s.illustration : null;
-      return `<section class="${art ? "illustrated-slide" : "text-slide"}" data-background-color="${i % 2 ? "#f6f6f3" : theme.color}" style="color:${i % 2 ? "#141414" : theme.ink};--art-filter:${i % 2 || theme.ink !== "#ffffff" ? "none" : "invert(1)"}"><div class="slide-kicker">${escape(translateUI(story.type, story.language || "en"))} / emgrafica</div><div class="slide-layout"><div class="slide-copy"><h1>${escape(s.title)}</h1><p>${escape(s.body).replace(/\n/g, "<br>")}</p></div>${art ? `<figure class="slide-figure"><img src="${escape(assetPrefix + art.src)}" alt="${escape(art.alt)}" width="512" height="512"><figcaption>${escape(art.caption || "")}</figcaption></figure>` : ""}</div><aside class="notes">${escape(s.notes || "")}</aside></section>`;
-    })
+  const theme = TYPES[story.type],
+    p = presentationSettings(story.presentation);
+  const render = (s, i) => {
+    const art = validIllustration(s.illustration) ? s.illustration : null,
+      o = slideSettings(s.settings);
+    const attrs = {
+      id: `slide-${i + 1}`,
+      "data-state": o.state,
+      "data-transition": o.transition,
+    };
+    if (p.theme === "polygraphic")
+      attrs["data-background-color"] = i % 2 ? "#f6f6f3" : theme.color;
+    if (o.backgroundColor) attrs["data-background-color"] = o.backgroundColor;
+    if (o.backgroundGradient)
+      attrs["data-background-gradient"] = o.backgroundGradient;
+    if (o.backgroundImage) {
+      attrs["data-background-image"] = o.backgroundImage;
+      if (o.backgroundRepeat) {
+        attrs["data-background-repeat"] = "repeat";
+        attrs["data-background-size"] = "auto";
+      }
+    }
+    if (o.backgroundVideo) attrs["data-background-video"] = o.backgroundVideo;
+    if (o.backgroundIframe) {
+      attrs["data-background-iframe"] = o.backgroundIframe;
+      attrs["data-background-interactive"] = "";
+    }
+    if (p.autoAnimate) attrs["data-auto-animate"] = "";
+    const attributes = Object.entries(attrs)
+      .filter(([, v]) => v !== undefined)
+      .map(([k, v]) => `${k}="${escape(v)}"`)
+      .join(" ");
+    const ink =
+      p.theme === "polygraphic"
+        ? `color:${i % 2 ? "#141414" : theme.ink};`
+        : "";
+    const body =
+      o.format === "text"
+        ? s.body
+            .split(/\n\s*\n/)
+            .map(
+              (text, j) =>
+                `<p ${o.fragment && p.fragments ? `class="fragment ${p.fragmentEffect}" data-fragment-index="${j}"` : ""}>${escape(text).replace(/\n/g, "<br>")}</p>`,
+            )
+            .join("")
+        : `<div class="authored-content" data-format="${o.format}">${escape(s.body)}</div>`;
+    const media = o.mediaURL
+      ? o.mediaType === "image"
+        ? `<img class="story-media" data-src="${escape(o.mediaURL)}" alt="${escape(s.title)}">`
+        : o.mediaType === "iframe"
+          ? `<iframe class="story-media" data-src="${escape(o.mediaURL)}" title="${escape(s.title)}" sandbox="allow-scripts allow-presentation" referrerpolicy="no-referrer" allow="fullscreen"></iframe>`
+          : `<${o.mediaType} class="story-media" data-src="${escape(o.mediaURL)}" controls preload="none"></${o.mediaType}>`
+      : "";
+    return `<section ${attributes} class="${art ? "illustrated-slide" : "text-slide"}" style="${ink}--art-filter:${i % 2 || theme.ink !== "#ffffff" ? "none" : "invert(1)"}"><div class="slide-kicker">${escape(translateUI(story.type, story.language || "en"))} / emgrafica</div><div class="slide-layout"><div class="slide-copy ${o.layout === "default" ? "" : o.layout}"><h1 data-id="heading">${escape(s.title)}</h1><div data-id="body">${body}</div>${o.link ? `<a href="${escape(o.link)}">${escape(translateUI("Next slide", story.language || "en"))}</a>` : ""}${media}</div>${art ? `<figure class="slide-figure"><img src="${escape(assetPrefix + art.src)}" alt="${escape(art.alt)}" width="512" height="512"><figcaption>${escape(art.caption || "")}</figcaption></figure>` : ""}</div><aside class="notes">${escape(s.notes || "")}</aside></section>`;
+  };
+  const groups = [];
+  story.slides.forEach((s, i) => {
+    if (slideSettings(s.settings).vertical && groups.length)
+      groups[groups.length - 1].push(render(s, i));
+    else groups.push([render(s, i)]);
+  });
+  return groups
+    .map((g) =>
+      g.length > 1
+        ? `<section class="vertical-stack">${g.join("")}</section>`
+        : g[0],
+    )
     .join("");
 }
