@@ -77,9 +77,9 @@ export async function translateContent(
   }
   const uniqueTexts = [...new Set(texts)];
   const characters = uniqueTexts.reduce((sum, text) => sum + text.length, 0);
-  const configured = Number(env.DEEPL_DAILY_CHARACTER_LIMIT || 250000);
+  const configured = Number(env.DEEPL_DAILY_CHARACTER_LIMIT || 400000);
   const limit =
-    Number.isSafeInteger(configured) && configured > 0 ? configured : 250000;
+    Number.isSafeInteger(configured) && configured > 0 ? configured : 400000;
   if (characters > limit)
     throw error(
       429,

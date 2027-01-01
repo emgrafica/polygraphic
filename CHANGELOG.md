@@ -63,3 +63,7 @@ The retained Node server and static preview are alternative implementations, not
 - Show a persistent loading/error state and retain the actual source language if translation fails. Refresh interface controls even when a story translation is unavailable.
 - Deduplicate repeated text before DeepL requests and usage reservations while preserving existing public translation caches.
 - Allow the narrow mobile header to wrap longer translated create-story labels.
+
+- Verified all six live catalogue/demo translations and browser-language/manual-switch journeys; recorded results in `docs/qa/PUBLIC-LANGUAGES.md`. Fixed German closing-headline overflow at 320px.
+
+- Size the daily translation allowance for the full six-language catalogue while keeping the existing monthly ceiling.
