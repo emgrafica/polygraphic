@@ -4816,8 +4816,8 @@
       ]
     },
     {
-      "id": "knowledge-hypernormalisation-and-alexei-yurchak",
-      "title": "Hypernormalisation and Alexei Yurchak",
+      "id": "knowledge-normalising-a-failing-system",
+      "title": "Normalising a failing system: Alexei Yurchak",
       "domain_id": "media-and-culture",
       "thinkers": [
         "Alexei Yurchak"
@@ -4840,14 +4840,6 @@
           "title": "Everything Was Forever, Until It Was No More: The Last Soviet Generation",
           "url": "https://press.princeton.edu/books/paperback/9780691284484/everything-was-forever-until-it-was-no-more",
           "verification": "Opened reference; inspected returned extract and separately inspected its indexed summary on 2027-01-02. This was not full-page or full-work verification. Publisher synopsis rejects simple official/unofficial and belief/disbelief binaries.",
-          "sourceRights": "reference-only; no source text or media reproduced",
-          "verificationMethod": "opened-extract-and-indexed-summary",
-          "accessedAt": "2027-01-02"
-        },
-        {
-          "title": "HyperNormalisation | BBC | 2016 | ACMI collection",
-          "url": "https://www.acmi.net.au/works/105004--hypernormalisation/",
-          "verification": "Opened reference; inspected returned extract and separately inspected its indexed summary on 2027-01-02. This was not full-page or full-work verification. Museum catalogue verifies film identity; catalogue synopsis cannot verify whole documentary argument.",
           "sourceRights": "reference-only; no source text or media reproduced",
           "verificationMethod": "opened-extract-and-indexed-summary",
           "accessedAt": "2027-01-02"
@@ -4885,19 +4877,19 @@
           "notes": "The analogy is limited, not evidential."
         },
         {
-          "title": "Separate later adaptations",
-          "body": "Curtis’s film borrows the term for a wider argument. That interpretation is distinct from Yurchak’s anthropology and needs its own historical evidence.",
-          "notes": "No film narrative is endorsed here."
+          "title": "Keep the interpretation bounded",
+          "body": "A familiar public ritual can coexist with changing relationships and purposes. Yurchak’s historical account challenges a simple split between sincere belief and pretence; it does not establish one explanation for every institution.",
+          "notes": "Ask what evidence supports the interpretation in this particular setting. The fictional association is an analogy, not historical evidence."
         },
         {
           "title": "Reflect and investigate",
-          "body": "Which observations would distinguish empty ritual from meaningful participation? Consult the publisher’s account of Yurchak and ACMI’s catalogue solely for the film’s identity.",
+          "body": "Which observations would distinguish empty ritual from meaningful participation? Consult Yurchak’s study for the historical and ethnographic context, then test the limits of the invented analogy.",
           "notes": "Source trail: linked references below."
         }
       ],
-      "wordCount": 200,
+      "wordCount": 155,
       "cardDescription": "Yurchak explores how official ritual and changing meanings coexisted in Soviet life.",
-      "candidateTitle": "Hypernormalisation and Alexei Yurchak",
+      "candidateTitle": "Normalising a failing system: Alexei Yurchak",
       "domain": "Media, culture & interpretation",
       "reviewedAt": "2027-01-02",
       "reviewer": "POLYGRAPHIC automated editorial research review",
@@ -5014,11 +5006,11 @@
       ]
     },
     {
-      "id": "knowledge-critical-reading-of-adam-curtis-documentaries",
-      "title": "Critical reading of Adam Curtis documentaries",
+      "id": "knowledge-critical-reading-of-audiovisual-arguments",
+      "title": "Critical reading of audiovisual arguments",
       "domain_id": "media-and-culture",
       "decision": "held",
-      "reason": "Interview and catalogue establish authorship and format but no complete authorised documentary was examined. Broad film analysis and supplied causal interpretations remain unverified claims.",
+      "reason": "A general media-literacy reference supports the research direction, but no bounded original lesson or specific audiovisual case has been verified. Keep unpublished pending a focused scope and evidence review.",
       "knowledgeForm": "unresolved editorial candidate",
       "evidenceStatus": "insufficient-evidence",
       "themes": [
@@ -5026,26 +5018,16 @@
         "evidence",
         "interpretation"
       ],
-      "thinkers": [
-        "Adam Curtis"
-      ],
+      "thinkers": [],
       "geography": "Unresolved pending bounded scope",
       "period": "Unresolved pending bounded scope",
       "sources": [
         {
-          "title": "“Culture is a smokescreen”: Adam Curtis on why art has lost its way",
-          "url": "https://www.bfi.org.uk/sight-and-sound/interviews/adam-curtis-cant-get-your-out-head-art-lost-way",
-          "verification": "Opened reference; inspected returned extract and separately inspected its indexed summary on 2027-01-02. This was not full-page or full-work verification. Interview describes filmmaking and interpretations; not independent proof of causal historical narratives.",
+          "title": "Media and Information Literacy — UNESCO",
+          "url": "https://www.unesco.org/en/media-information-literacy",
+          "verification": "Opened the UNESCO public overview on 2027-01-02. It describes critical engagement with information and media-literacy skills; it does not verify a specific audiovisual argument or finished lesson.",
           "sourceRights": "reference-only; no source text or media reproduced",
-          "verificationMethod": "opened-extract-and-indexed-summary",
-          "accessedAt": "2027-01-02"
-        },
-        {
-          "title": "HyperNormalisation | BBC | 2016 | ACMI collection",
-          "url": "https://www.acmi.net.au/works/105004--hypernormalisation/",
-          "verification": "Opened reference; inspected returned extract and separately inspected its indexed summary on 2027-01-02. This was not full-page or full-work verification. Museum catalogue verifies film identity; catalogue synopsis cannot verify whole documentary argument.",
-          "sourceRights": "reference-only; no source text or media reproduced",
-          "verificationMethod": "opened-extract-and-indexed-summary",
+          "verificationMethod": "opened-page-extract",
           "accessedAt": "2027-01-02"
         }
       ],
@@ -5059,7 +5041,7 @@
         ]
       },
       "slides": [],
-      "candidateTitle": "Critical reading of Adam Curtis documentaries",
+      "candidateTitle": "Critical reading of audiovisual arguments",
       "domain": "Media, culture & interpretation",
       "reviewedAt": "2027-01-02",
       "reviewer": "POLYGRAPHIC automated editorial research review",
@@ -12160,7 +12142,7 @@
       "verification": "Opened reference; inspected returned extract and separately inspected its indexed summary on 2027-01-02. This was not full-page or full-work verification. Publisher synopsis rejects simple official/unofficial and belief/disbelief binaries.",
       "sourceRights": "reference-only; no source text or media reproduced",
       "candidateIds": [
-        "knowledge-hypernormalisation-and-alexei-yurchak"
+        "knowledge-normalising-a-failing-system"
       ],
       "accessDate": "2027-01-02",
       "finding": "Publisher synopsis rejects simple official/unofficial and belief/disbelief binaries.",
@@ -12176,31 +12158,6 @@
       ],
       "accessDate": "2027-01-02",
       "finding": "Scholarly chapter identifies Hill, Thornley and circulation through Wilson; broader manufactured-conspiracy thesis not established.",
-      "verificationMethod": "opened-extract-and-indexed-summary"
-    },
-    {
-      "title": "“Culture is a smokescreen”: Adam Curtis on why art has lost its way",
-      "url": "https://www.bfi.org.uk/sight-and-sound/interviews/adam-curtis-cant-get-your-out-head-art-lost-way",
-      "verification": "Opened reference; inspected returned extract and separately inspected its indexed summary on 2027-01-02. This was not full-page or full-work verification. Interview describes filmmaking and interpretations; not independent proof of causal historical narratives.",
-      "sourceRights": "reference-only; no source text or media reproduced",
-      "candidateIds": [
-        "knowledge-critical-reading-of-adam-curtis-documentaries"
-      ],
-      "accessDate": "2027-01-02",
-      "finding": "Interview describes filmmaking and interpretations; not independent proof of causal historical narratives.",
-      "verificationMethod": "opened-extract-and-indexed-summary"
-    },
-    {
-      "title": "HyperNormalisation | BBC | 2016 | ACMI collection",
-      "url": "https://www.acmi.net.au/works/105004--hypernormalisation/",
-      "verification": "Opened reference; inspected returned extract and separately inspected its indexed summary on 2027-01-02. This was not full-page or full-work verification. Museum catalogue verifies film identity; catalogue synopsis cannot verify whole documentary argument.",
-      "sourceRights": "reference-only; no source text or media reproduced",
-      "candidateIds": [
-        "knowledge-hypernormalisation-and-alexei-yurchak",
-        "knowledge-critical-reading-of-adam-curtis-documentaries"
-      ],
-      "accessDate": "2027-01-02",
-      "finding": "Museum catalogue verifies film identity; catalogue synopsis cannot verify whole documentary argument.",
       "verificationMethod": "opened-extract-and-indexed-summary"
     },
     {
@@ -13222,6 +13179,17 @@
       "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-religion/",
       "verification": "Inspected museum discussion of fragmentary, mediated evidence and multiple source contexts; not a single timeless nature ethic.",
       "accessedAt": "2027-01-02"
+    },
+    {
+      "title": "Media and Information Literacy — UNESCO",
+      "url": "https://www.unesco.org/en/media-information-literacy",
+      "verification": "Opened the UNESCO public overview on 2027-01-02. It describes critical engagement with information and media-literacy skills; it does not verify a specific audiovisual argument or finished lesson.",
+      "sourceRights": "reference-only; no source text or media reproduced",
+      "verificationMethod": "opened-page-extract",
+      "accessedAt": "2027-01-02",
+      "candidateIds": [
+        "knowledge-critical-reading-of-audiovisual-arguments"
+      ]
     }
   ]
 }

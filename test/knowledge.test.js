@@ -18,6 +18,29 @@ const ledger = JSON.parse(
     new URL("../research/knowledge/review-ledger.json", import.meta.url),
   ),
 );
+test("the institutional-ritual lesson uses its independent academic source and media analysis stays held", () => {
+  const story = knowledgeStories.find(
+    (s) => s.id === "knowledge-normalising-a-failing-system",
+  );
+  assert.equal(story.title, "Normalising a failing system: Alexei Yurchak");
+  assert.deepEqual(story.knowledge.thinkers, ["Alexei Yurchak"]);
+  assert.equal(story.sources.length, 1);
+  assert.match(story.sources[0].url, /^https:\/\/press\.princeton\.edu\//);
+  assert.match(story.sources[0].title, /^Everything Was Forever/);
+  assert.equal(story.slides[4].title, "Keep the interpretation bounded");
+  assert.match(story.slides[5].notes, /Everything Was Forever/);
+  assert.deepEqual(story.aliases, [story.title]);
+  const held = ledger.items.find(
+    (s) => s.id === "knowledge-critical-reading-of-audiovisual-arguments",
+  );
+  assert.equal(held.decision, "held");
+  assert.equal(held.slides.length, 0);
+  assert.deepEqual(held.thinkers, []);
+  assert.equal(
+    held.sources[0].url,
+    "https://www.unesco.org/en/media-information-literacy",
+  );
+});
 test("all 139 candidates have explicit decisions; only 114 original approved decks ship", () => {
   assert.equal(ledger.items.length, 139);
   assert.equal(new Set(ledger.items.map((r) => r.id)).size, 139);
@@ -177,7 +200,7 @@ test("offline research database matches the reviewed ledger and contains no cust
       db.prepare("SELECT COUNT(*) AS n FROM held_candidates").get().n,
       25,
     );
-    assert.equal(db.prepare("SELECT COUNT(*) AS n FROM sources").get().n, 141);
+    assert.equal(db.prepare("SELECT COUNT(*) AS n FROM sources").get().n, 140);
     assert.equal(db.prepare("SELECT COUNT(*) AS n FROM slides").get().n, 684);
     const source = await readFile(
       new URL("../research/knowledge/review-ledger.json", import.meta.url),

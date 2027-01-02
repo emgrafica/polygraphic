@@ -9440,7 +9440,7 @@ export const knowledgeStories = [
     }
   },
   {
-    "id": "knowledge-hypernormalisation-and-alexei-yurchak",
+    "id": "knowledge-normalising-a-failing-system",
     "presentation": {
       "theme": "polygraphic",
       "transition": "slide",
@@ -9483,7 +9483,7 @@ export const knowledgeStories = [
       "accent": "#f04c38",
       "keyboardBindings": {}
     },
-    "title": "Hypernormalisation and Alexei Yurchak",
+    "title": "Normalising a failing system: Alexei Yurchak",
     "description": "Yurchak explores how official ritual and changing meanings coexisted in Soviet life.",
     "type": "Culture & critique",
     "category": "Society",
@@ -9549,9 +9549,9 @@ export const knowledgeStories = [
           "backgroundRepeat": false,
           "mediaType": "image"
         },
-        "title": "Separate later adaptations",
-        "body": "Curtis’s film borrows the term for a wider argument. That interpretation is distinct from Yurchak’s anthropology and needs its own historical evidence.",
-        "notes": "No film narrative is endorsed here."
+        "title": "Keep the interpretation bounded",
+        "body": "A familiar public ritual can coexist with changing relationships and purposes. Yurchak’s historical account challenges a simple split between sincere belief and pretence; it does not establish one explanation for every institution.",
+        "notes": "Ask what evidence supports the interpretation in this particular setting. The fictional association is an analogy, not historical evidence."
       },
       {
         "settings": {
@@ -9563,8 +9563,8 @@ export const knowledgeStories = [
           "mediaType": "image"
         },
         "title": "Reflect and investigate",
-        "body": "Which observations would distinguish empty ritual from meaningful participation? Consult the publisher’s account of Yurchak and ACMI’s catalogue solely for the film’s identity.",
-        "notes": "Source trail: linked references below.\n\nOriginal POLYGRAPHIC explanation and invented illustration. Linked sources retain separate rights; no source text or media is republished.\nEverything Was Forever, Until It Was No More: The Last Soviet Generation — https://press.princeton.edu/books/paperback/9780691284484/everything-was-forever-until-it-was-no-more\nHyperNormalisation | BBC | 2016 | ACMI collection — https://www.acmi.net.au/works/105004--hypernormalisation/"
+        "body": "Which observations would distinguish empty ritual from meaningful participation? Consult Yurchak’s study for the historical and ethnographic context, then test the limits of the invented analogy.",
+        "notes": "Source trail: linked references below.\n\nOriginal POLYGRAPHIC explanation and invented illustration. Linked sources retain separate rights; no source text or media is republished.\nEverything Was Forever, Until It Was No More: The Last Soviet Generation — https://press.princeton.edu/books/paperback/9780691284484/everything-was-forever-until-it-was-no-more"
       }
     ],
     "duration": "4 min",
@@ -9572,7 +9572,7 @@ export const knowledgeStories = [
     "access": "demo",
     "sampleKind": "knowledge-story",
     "aliases": [
-      "Hypernormalisation and Alexei Yurchak"
+      "Normalising a failing system: Alexei Yurchak"
     ],
     "collection": "ideas-theories-wisdom",
     "geography": "Global",
@@ -9588,16 +9588,12 @@ export const knowledgeStories = [
     "source": {
       "title": "Everything Was Forever, Until It Was No More: The Last Soviet Generation",
       "url": "https://press.princeton.edu/books/paperback/9780691284484/everything-was-forever-until-it-was-no-more",
-      "locator": "Hypernormalisation and Alexei Yurchak"
+      "locator": "Normalising a failing system: Alexei Yurchak"
     },
     "sources": [
       {
         "title": "Everything Was Forever, Until It Was No More: The Last Soviet Generation",
         "url": "https://press.princeton.edu/books/paperback/9780691284484/everything-was-forever-until-it-was-no-more"
-      },
-      {
-        "title": "HyperNormalisation | BBC | 2016 | ACMI collection",
-        "url": "https://www.acmi.net.au/works/105004--hypernormalisation/"
       }
     ],
     "illustrations": [],

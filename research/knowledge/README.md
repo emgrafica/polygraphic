@@ -18,10 +18,10 @@ The full research ledger and database contain held headings for editorial tracki
 
 ## Files
 
-- `candidate-registry.json`: immutable mapping of the 139 initial candidate IDs to their original headings/domains.
+- `candidate-registry.json`: current mapping of the 139 research candidates to their editorial headings/domains.
 - `review-ledger.json`: all dispositions, explicit scopes, references and original approved slide texts.
 - `compendium.sqlite3`: queryable research database with 139 candidates, sources, facets, full-text search and 684 slides. No customer data.
-- `EDITORIAL-SPECIFICATION.md`: the brief prepared before this review. Read together with this completed disposition report.
+- `EDITORIAL-SPECIFICATION.md`: the maintained editorial brief. Read together with this completed disposition report.
 - `proposed-taxonomy.json`: initial proposal; live facets are implemented in `shared/library-facets.js` with canonical values from the reviewed records.
 - `../../content/knowledge/publication-manifest.json`: approved ID allowlist and release counts.
 - `../../src/knowledge-stories.js`: generated public module, containing only approved original stories.

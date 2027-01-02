@@ -6,7 +6,7 @@ This document structures the supplied content-development brief. It is an editor
 
 Create a distinct **Ideas, Theories & Wisdom** collection alongside POLYGRAPHIC's existing myths, legends and literary stories. Help readers recognise assumptions, examine evidence, consider alternatives and apply ideas thoughtfully. Use short, engaging narratives without presenting every model as a universal truth or every ethical tradition as a single unified doctrine.
 
-The initial inventory contains **139 research seeds in 13 domains**, with **34 named thinkers** to research. These are starting points, not a claim to enumerate all human knowledge. Every seed is held and unpublished. Some will become several stories; others may merge, be renamed, or remain held after research.
+The initial inventory contains **139 research seeds in 13 domains**, with **33 named thinkers** to research. These are starting points, not a claim to enumerate all human knowledge. Every seed is held and unpublished. Some will become several stories; others may merge, be renamed, or remain held after research.
 
 ## Domains
 
@@ -57,11 +57,9 @@ Keep these distinctions visible:
 
 For politically or philosophically contested material, identify whose interpretation is being described and include substantial alternative readings. Separate a thinker's own argument, later applications, a filmmaker's interpretation and POLYGRAPHIC's editorial assessment.
 
-## The Adam Curtis material
+## Critical reading of audiovisual arguments
 
-Treat the supplied references to The Trap, Pandora's Box, All Watched Over by Machines of Loving Grace, The Century of the Self, The Power of Nightmares, HyperNormalisation and Can't Get You Out of My Head as a research trail.
-
-Before using an assertion, verify the episode, contributor, context and relationship claimed. Check original writings and reputable scholarship rather than making the documentary the sole authority. Distinguish an on-screen argument from a settled account of a person or school. Do not copy film scripts, narration, stills, footage, music or distinctive sequences into the product without a separate reuse basis.
+Study how narration, editing and juxtaposition can shape an argument. Before using a historical or causal assertion, check primary writings and reputable scholarship. Distinguish an audiovisual interpretation from an independently supported account. No scripts, narration, stills, footage, music or expressive sequences are authorised for reuse by this brief.
 
 ## Rights and reuse
 
@@ -147,7 +145,7 @@ Approval must be an explicit record in the content manifest; a build must never 
 
 ## Files in this preparation
 
-- `research-inventory.json`: 139 held seeds, 34 thinkers, source-document fingerprint and empty source/slide fields.
+- `research-inventory.json`: 139 held seeds, 33 thinkers, source-document fingerprint and empty source/slide fields.
 - `research-inventory.sqlite`: searchable/queryable research-seed table and metadata, separate from the existing world-story database.
 - `taxonomy.json`: proposed facets and controlled values.
 - `EDITORIAL-SPECIFICATION.md`: this editorial brief.

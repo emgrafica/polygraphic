@@ -270,3 +270,158 @@ test("repeated catalogue captions are translated and charged once, then expanded
     db.close();
   }
 });
+
+test("editorial cache carryover translates changed fields only and removes obsolete public rows", async () => {
+  const { knowledgeStories } = await import("../src/knowledge-stories.js");
+  const plans = JSON.parse(
+    await readFile(
+      new URL("../worker/public-cache-carryovers.json", import.meta.url),
+      "utf8",
+    ),
+  );
+  for (const [index, content] of [
+    knowledgeStories.map(({ slides, ...s }) => ({
+      ...s,
+      slideCount: slides.length,
+    })),
+    knowledgeStories.find(
+      (s) => s.id === "knowledge-normalising-a-failing-system",
+    ),
+  ].entries()) {
+    const db = await database();
+    try {
+      const plan = plans[index],
+        previous = Array.from(
+          { length: plan.previousLength },
+          (_, i) => `Cached translation ${i}`,
+        );
+      db.prepare("INSERT INTO story_translations VALUES(?,?,?)").run(
+        plan.keys.fr.from,
+        JSON.stringify(previous),
+        Date.now(),
+      );
+      const calls = [];
+      const options = {
+        publicCache: true,
+        fetcher: async (url, options) => {
+          const input = JSON.parse(options.body);
+          calls.push(...input.text);
+          return Response.json({
+            translations: input.text.map((text) => ({
+              text: "New translation " + text,
+            })),
+          });
+        },
+      };
+      const result = await translateContent(
+        content,
+        "fr",
+        { DB: adapter(db), DEEPL_API_KEY: "test:fx" },
+        options,
+      );
+      assert.equal(calls.length, plan.indices.filter((i) => i < 0).length);
+      const updated = JSON.parse(
+        db
+          .prepare("SELECT content FROM story_translations WHERE cache_key=?")
+          .get(plan.keys.fr.to).content,
+      );
+      plan.indices.forEach((oldIndex, i) => {
+        if (oldIndex >= 0) assert.equal(updated[i], previous[oldIndex]);
+        else assert.match(updated[i], /^New translation /);
+      });
+      assert.equal(
+        db
+          .prepare("SELECT content FROM story_translations WHERE cache_key=?")
+          .get(plan.keys.fr.from),
+        undefined,
+      );
+      assert.equal(
+        (Array.isArray(result)
+          ? result.find(
+              (s) => s.id === "knowledge-normalising-a-failing-system",
+            )
+          : result
+        ).title,
+        "New translation Normalising a failing system: Alexei Yurchak",
+      );
+      const before = calls.length;
+      await translateContent(
+        content,
+        "fr",
+        { DB: adapter(db), DEEPL_API_KEY: "test:fx" },
+        options,
+      );
+      assert.equal(calls.length, before);
+      const charged = db
+        .prepare(
+          "SELECT characters FROM translation_usage WHERE day NOT LIKE 'month:%'",
+        )
+        .get().characters;
+      assert.equal(
+        charged,
+        calls.reduce((sum, text) => sum + text.length, 0),
+      );
+      // The exact same editorial text submitted privately must never use shared carryover.
+      await translateContent(
+        content,
+        "fr",
+        { DB: adapter(db), DEEPL_API_KEY: "test:fx" },
+        { ...options, publicCache: false },
+      );
+      assert.ok(calls.length > before);
+      assert.equal(
+        db.prepare("SELECT count(*) n FROM story_translations").get().n,
+        1,
+      );
+    } finally {
+      db.close();
+    }
+  }
+});
+
+test("failed replacement translation retains the previous cache until a clean replacement is saved", async () => {
+  const { knowledgeStories } = await import("../src/knowledge-stories.js");
+  const [plan] = JSON.parse(
+    await readFile(
+      new URL("../worker/public-cache-carryovers.json", import.meta.url),
+      "utf8",
+    ),
+  );
+  const content = knowledgeStories.map(({ slides, ...s }) => ({
+    ...s,
+    slideCount: slides.length,
+  }));
+  const db = await database();
+  try {
+    db.prepare("INSERT INTO story_translations VALUES(?,?,?)").run(
+      plan.keys.fr.from,
+      JSON.stringify(Array(plan.previousLength).fill("Cached")),
+      Date.now(),
+    );
+    await assert.rejects(
+      translateContent(
+        content,
+        "fr",
+        { DB: adapter(db), DEEPL_API_KEY: "test:fx" },
+        {
+          publicCache: true,
+          fetcher: async () => new Response("", { status: 503 }),
+        },
+      ),
+      { status: 503 },
+    );
+    assert.ok(
+      db
+        .prepare("SELECT content FROM story_translations WHERE cache_key=?")
+        .get(plan.keys.fr.from),
+    );
+    assert.equal(
+      db
+        .prepare("SELECT content FROM story_translations WHERE cache_key=?")
+        .get(plan.keys.fr.to),
+      undefined,
+    );
+  } finally {
+    db.close();
+  }
+});

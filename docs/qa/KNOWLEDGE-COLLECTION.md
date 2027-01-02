@@ -4,7 +4,7 @@
 
 - 139 candidate IDs have explicit research, scope and reuse decisions, dated 2 January 2027.
 - 114 original six-slide lessons are approved; 25 are held with reasons and no slides for publication.
-- The research SQLite compendium matches the JSON ledger: 139 candidates, 114 approved, 25 held, 141 consulted source URLs and 684 slides. A hash links the database to the ledger. It contains no customer accounts or drafts.
+- The research SQLite compendium matches the JSON ledger: 139 candidates, 114 approved, 25 held, 140 consulted source URLs and 684 slides. A hash links the database to the ledger. It contains no customer accounts or drafts.
 - New source prose, modern translations, poems, quotations, source images/diagrams and film material are not imported. Approval is limited to the specific original explanation and invented example, not worldwide public-domain clearance of linked works.
 - Held records and the research database are absent from live assets and catalogue endpoints. The public GitHub research directory retains their headings for editorial tracking.
 
@@ -37,3 +37,11 @@ The same script defaults to polygraphic.app for post-deployment checks. It is un
 The existing 136-entry narrative catalogue remains its own public translation cache group. The new knowledge summaries use a separate group, preserving the already warmed narrative cache rather than charging to translate it again. Concise authored card descriptions reduce preview text and translation costs; full explanations remain in the slides. Canonical facets and source citations are never overwritten by translation.
 
 Stripe remains hard-disabled and both the library and demo remain public. No production D1 schema migration, account-policy change or new provider credential is required. Private story translations remain outside the shared public cache.
+
+## Editorial reference cleanup
+
+The current source tree and preparation research copies have been checked for the removed filmmaker/documentary references, including speaker notes, aliases, source URLs and the decoded SQLite data. The research database was rebuilt, rather than editing rows in place, to avoid retaining superseded content in unused pages. The revised institutional-ritual lesson retains the independently sourced anthropological concepts; general audiovisual analysis remains held and unpublished. The 139/114/25 candidate decisions and 684-slide publication count are unchanged; there are now 140 consulted source URLs.
+
+All 57 tests pass, including cache carryover, removal of obsolete public cache rows, failed-replacement recovery and private-translation isolation. The compiled Worker passes the complete unauthenticated release check: 250 public entries, 114 knowledge decks, 25 blocked held IDs and billing disabled. The renamed expanded card, its single academic citation and advancing public presentation were also verified in the local browser preview.
+
+`worker/public-cache-carryovers.json` stores only opaque cache hashes and mappings for exact unchanged English strings. A content-hash match is required before reusing a prior translation; modified fields are sent to DeepL. The previous row is removed only after the clean replacement is stored. The release warms the revised catalogue and lesson in all five translated locales to complete retirement of these obsolete public rows without retranslating the whole collection. Customer drafts and private accounts are not modified.

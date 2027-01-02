@@ -1,4 +1,5 @@
 // DeepL credentials and all provider requests stay in the Worker.
+import cacheCarryovers from "./public-cache-carryovers.json" with { type: "json" };
 export const translationLanguages = ["en", "fr", "de", "es", "pt", "it"];
 export const translationReady = (env) => Boolean(env.DEEPL_API_KEY);
 const error = (status, message) =>
@@ -61,6 +62,23 @@ export async function translateContent(
   const key = publicCache
     ? await digest(JSON.stringify({ version: 1, target, texts }))
     : null;
+  // Carry over only exact, unchanged editorial strings. The manifest contains
+  // hashes and source-index mappings, never the superseded source text.
+  const carryover = key
+    ? cacheCarryovers.find((group) => group.keys[target]?.to === key)
+    : null;
+  const previousKey = carryover?.keys[target].from;
+  const removePrevious = async () => {
+    if (previousKey)
+      await env.DB.prepare("DELETE FROM story_translations WHERE cache_key=?")
+        .bind(previousKey)
+        .run();
+  };
+  const valid = (value, length) =>
+    Array.isArray(value) &&
+    value.length === length &&
+    value.every((text) => typeof text === "string");
+  const bySource = new Map();
   if (key) {
     const cached = await env.DB.prepare(
       "SELECT content FROM story_translations WHERE cache_key=?",
@@ -69,13 +87,38 @@ export async function translateContent(
       .first();
     if (cached && cached.content) {
       const translated = JSON.parse(cached.content);
-      if (translated.length === refs.length) {
+      if (valid(translated, refs.length)) {
         translated.forEach((value, i) => (refs[i][0][refs[i][1]] = value));
+        await removePrevious();
         return output;
       }
     }
+    if (carryover && carryover.indices.length === texts.length) {
+      const previous = await env.DB.prepare(
+        "SELECT content FROM story_translations WHERE cache_key=?",
+      )
+        .bind(previousKey)
+        .first();
+      if (previous?.content) {
+        let translated;
+        try {
+          translated = JSON.parse(previous.content);
+        } catch {
+          /* Regenerate malformed cache data. */
+        }
+        if (valid(translated, carryover.previousLength))
+          carryover.indices.forEach((oldIndex, index) => {
+            if (
+              Number.isInteger(oldIndex) &&
+              oldIndex >= 0 &&
+              oldIndex < translated.length
+            )
+              bySource.set(texts[index], translated[oldIndex]);
+          });
+      }
+    }
   }
-  const uniqueTexts = [...new Set(texts)];
+  const uniqueTexts = [...new Set(texts)].filter((text) => !bySource.has(text));
   const characters = uniqueTexts.reduce((sum, text) => sum + text.length, 0);
   const configured = Number(env.DEEPL_DAILY_CHARACTER_LIMIT || 400000);
   const limit =
@@ -180,7 +223,7 @@ export async function translateContent(
       "Translation is temporarily unavailable. Your original story is safe.",
     );
   }
-  const bySource = new Map(uniqueTexts.map((text, i) => [text, translated[i]]));
+  uniqueTexts.forEach((text, i) => bySource.set(text, translated[i]));
   const expanded = texts.map((text) => bySource.get(text));
   expanded.forEach((value, i) => (refs[i][0][refs[i][1]] = value));
   if (key)
@@ -189,5 +232,6 @@ export async function translateContent(
     )
       .bind(key, JSON.stringify(expanded), Date.now())
       .run();
+  await removePrevious();
   return output;
 }

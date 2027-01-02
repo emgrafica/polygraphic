@@ -1,5 +1,13 @@
 # Changelog
 
+## Editorial reference cleanup
+
+- Remove named filmmaker and documentary references from current stories, speaker notes, research records and editorial specifications.
+- Retain the institutional-ritual lesson as “Normalising a failing system: Alexei Yurchak”, supported by the academic book citation. Keep the general audiovisual-analysis candidate held.
+- Rebuild the research database and publication manifest; preserve 114 approved knowledge stories and 25 holds.
+- Reuse unchanged public translations by verified source-index mappings, translate edited fields and delete superseded cache rows after successful replacement. Private translations remain isolated.
+- Keep the library/demo public and Stripe disabled.
+
 ## Ideas, Theories & Wisdom
 
 - Review all 139 knowledge candidates; publish 114 original six-slide introductions and retain 25 explicit holds.
