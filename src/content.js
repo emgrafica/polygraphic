@@ -1,3 +1,4 @@
+import { knowledgeStories } from "./knowledge-stories.js";
 import { worldStories } from "./world-stories.js";
 import { TYPES, CATEGORIES } from "./theme.js";
 export { TYPES, CATEGORIES };
@@ -215,4 +216,4 @@ const studioStories = rows.map(
   }),
 );
 
-export const stories = [...worldStories, ...studioStories];
+export const stories = [...worldStories, ...studioStories, ...knowledgeStories];

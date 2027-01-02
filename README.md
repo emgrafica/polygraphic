@@ -81,3 +81,9 @@ The illustrated world-story library uses 372 freestanding, transparent SVG illus
 Expanded library cards include Expo-style LinkedIn, X, Facebook, WhatsApp, email and copy-link controls. Each action shares the public story permalink on `polygraphic.app`, independent of the current search, filters or layout.
 
 POLYGRAPHIC's planned membership is €10/month; payments remain disabled during testing. The visible language selector detects the browser preference and provides six core interface locales. The on-brand cookie declaration offers necessary-only storage or optional language persistence. DeepL story/presentation translation is activated through a server-side secret. Draft translations can be reviewed before saving; the presentation language selector follows the saved story language. See [Language, cookies and membership](docs/LANGUAGE-AND-COOKIES.md).
+
+## Ideas, Theories & Wisdom
+
+The knowledge collection adds **114 original six-slide introductions** with subject, knowledge-form, evidence/perspective, thinker, region, period and theme facets. The research edition records **139 reviewed candidates, 25 holds, 141 consulted source URLs and 684 new slides**. All 250 public library entries remain available without signing in. Filters combine OR within a group and AND across groups, with live counts, removable chips and shareable URLs.
+
+See the [research and reuse decisions](research/knowledge/README.md), [queryable SQLite compendium](research/knowledge/compendium.sqlite3), and [approved publication manifest](content/knowledge/publication-manifest.json). Source references retain their own rights; the published lessons are original explanations and invented illustrations, not copies of protected books, translations, films or media. Held research is excluded from all public app endpoints. Stripe remains disabled.

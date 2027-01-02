@@ -1,0 +1,839 @@
+{
+  "count": 139,
+  "candidates": [
+    {
+      "id": "knowledge-general-systems-theory",
+      "title": "General systems theory",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-cybernetics-and-feedback",
+      "title": "Cybernetics and feedback",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-complex-adaptive-systems",
+      "title": "Complex adaptive systems",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-chaos-and-sensitive-dependence",
+      "title": "Chaos and sensitive dependence",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-the-butterfly-effect",
+      "title": "The butterfly effect",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-nonlinear-dynamics",
+      "title": "Nonlinear dynamics",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-non-equilibrium-thermodynamics",
+      "title": "Non-equilibrium thermodynamics",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-catastrophe-theory",
+      "title": "Catastrophe theory",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-critical-phenomena-and-tipping-points",
+      "title": "Critical phenomena and tipping points",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-information-theory",
+      "title": "Information theory",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-network-science",
+      "title": "Network science",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-fractal-geometry",
+      "title": "Fractal geometry",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-computational-complexity-an-introduction",
+      "title": "Computational complexity: an introduction",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-automata-and-formal-languages",
+      "title": "Automata and formal languages",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-descriptive-complexity-an-introduction",
+      "title": "Descriptive complexity: an introduction",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-organisational-complexity",
+      "title": "Organisational complexity",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-ecosystems-and-the-balance-of-nature-metaphor",
+      "title": "Ecosystems and the balance-of-nature metaphor",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-spaceship-earth",
+      "title": "Spaceship Earth",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-evolutionary-biology",
+      "title": "Evolutionary biology",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-the-selfish-gene-perspective",
+      "title": "The selfish-gene perspective",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-kin-selection-and-cooperation",
+      "title": "Kin selection and cooperation",
+      "domain_id": "systems-and-complexity",
+      "domain": "Systems, complexity & nature"
+    },
+    {
+      "id": "knowledge-game-theory",
+      "title": "Game theory",
+      "domain_id": "strategy-and-cooperation",
+      "domain": "Strategy, cooperation & collective action"
+    },
+    {
+      "id": "knowledge-nash-equilibrium",
+      "title": "Nash equilibrium",
+      "domain_id": "strategy-and-cooperation",
+      "domain": "Strategy, cooperation & collective action"
+    },
+    {
+      "id": "knowledge-stag-hunt-and-the-hunter-s-dilemma",
+      "title": "Stag hunt and the hunter’s dilemma",
+      "domain_id": "strategy-and-cooperation",
+      "domain": "Strategy, cooperation & collective action"
+    },
+    {
+      "id": "knowledge-prisoner-s-dilemma",
+      "title": "Prisoner’s dilemma",
+      "domain_id": "strategy-and-cooperation",
+      "domain": "Strategy, cooperation & collective action"
+    },
+    {
+      "id": "knowledge-repeated-games-and-trust",
+      "title": "Repeated games and trust",
+      "domain_id": "strategy-and-cooperation",
+      "domain": "Strategy, cooperation & collective action"
+    },
+    {
+      "id": "knowledge-evolutionary-game-theory",
+      "title": "Evolutionary game theory",
+      "domain_id": "strategy-and-cooperation",
+      "domain": "Strategy, cooperation & collective action"
+    },
+    {
+      "id": "knowledge-public-goods-and-free-riding",
+      "title": "Public goods and free riding",
+      "domain_id": "strategy-and-cooperation",
+      "domain": "Strategy, cooperation & collective action"
+    },
+    {
+      "id": "knowledge-the-commons-and-collective-stewardship",
+      "title": "The commons and collective stewardship",
+      "domain_id": "strategy-and-cooperation",
+      "domain": "Strategy, cooperation & collective action"
+    },
+    {
+      "id": "knowledge-coordination-failures",
+      "title": "Coordination failures",
+      "domain_id": "strategy-and-cooperation",
+      "domain": "Strategy, cooperation & collective action"
+    },
+    {
+      "id": "knowledge-zero-sum-and-positive-sum-thinking",
+      "title": "Zero-sum and positive-sum thinking",
+      "domain_id": "strategy-and-cooperation",
+      "domain": "Strategy, cooperation & collective action"
+    },
+    {
+      "id": "knowledge-occam-s-razor",
+      "title": "Occam’s razor",
+      "domain_id": "critical-thinking",
+      "domain": "Reasoning, evidence & critical thinking"
+    },
+    {
+      "id": "knowledge-hitchens-s-razor",
+      "title": "Hitchens’s razor",
+      "domain_id": "critical-thinking",
+      "domain": "Reasoning, evidence & critical thinking"
+    },
+    {
+      "id": "knowledge-burden-of-proof",
+      "title": "Burden of proof",
+      "domain_id": "critical-thinking",
+      "domain": "Reasoning, evidence & critical thinking"
+    },
+    {
+      "id": "knowledge-correlation-and-causation",
+      "title": "Correlation and causation",
+      "domain_id": "critical-thinking",
+      "domain": "Reasoning, evidence & critical thinking"
+    },
+    {
+      "id": "knowledge-falsifiability-and-the-limits-of-testing",
+      "title": "Falsifiability and the limits of testing",
+      "domain_id": "critical-thinking",
+      "domain": "Reasoning, evidence & critical thinking"
+    },
+    {
+      "id": "knowledge-models-and-their-assumptions",
+      "title": "Models and their assumptions",
+      "domain_id": "critical-thinking",
+      "domain": "Reasoning, evidence & critical thinking"
+    },
+    {
+      "id": "knowledge-uncertainty-and-intellectual-humility",
+      "title": "Uncertainty and intellectual humility",
+      "domain_id": "critical-thinking",
+      "domain": "Reasoning, evidence & critical thinking"
+    },
+    {
+      "id": "knowledge-confirmation-bias",
+      "title": "Confirmation bias",
+      "domain_id": "critical-thinking",
+      "domain": "Reasoning, evidence & critical thinking"
+    },
+    {
+      "id": "knowledge-fallacies-and-charitable-interpretation",
+      "title": "Fallacies and charitable interpretation",
+      "domain_id": "critical-thinking",
+      "domain": "Reasoning, evidence & critical thinking"
+    },
+    {
+      "id": "knowledge-formal-proof-and-empirical-evidence",
+      "title": "Formal proof and empirical evidence",
+      "domain_id": "critical-thinking",
+      "domain": "Reasoning, evidence & critical thinking"
+    },
+    {
+      "id": "knowledge-g-del-s-ontological-argument",
+      "title": "Gödel’s ontological argument",
+      "domain_id": "critical-thinking",
+      "domain": "Reasoning, evidence & critical thinking"
+    },
+    {
+      "id": "knowledge-psychoanalysis-and-the-unconscious",
+      "title": "Psychoanalysis and the unconscious",
+      "domain_id": "mind-and-behaviour",
+      "domain": "Mind, behaviour & human agency"
+    },
+    {
+      "id": "knowledge-freud-claims-influence-and-criticism",
+      "title": "Freud: claims, influence and criticism",
+      "domain_id": "mind-and-behaviour",
+      "domain": "Mind, behaviour & human agency"
+    },
+    {
+      "id": "knowledge-anna-freud-and-psychoanalytic-development",
+      "title": "Anna Freud and psychoanalytic development",
+      "domain_id": "mind-and-behaviour",
+      "domain": "Mind, behaviour & human agency"
+    },
+    {
+      "id": "knowledge-edward-bernays-and-public-relations",
+      "title": "Edward Bernays and public relations",
+      "domain_id": "mind-and-behaviour",
+      "domain": "Mind, behaviour & human agency"
+    },
+    {
+      "id": "knowledge-behaviourism-and-operant-conditioning",
+      "title": "Behaviourism and operant conditioning",
+      "domain_id": "mind-and-behaviour",
+      "domain": "Mind, behaviour & human agency"
+    },
+    {
+      "id": "knowledge-b-f-skinner-and-behavioural-design",
+      "title": "B. F. Skinner and behavioural design",
+      "domain_id": "mind-and-behaviour",
+      "domain": "Mind, behaviour & human agency"
+    },
+    {
+      "id": "knowledge-r-d-laing-and-the-divided-self",
+      "title": "R. D. Laing and the divided self",
+      "domain_id": "mind-and-behaviour",
+      "domain": "Mind, behaviour & human agency"
+    },
+    {
+      "id": "knowledge-eliza-and-the-projection-of-understanding",
+      "title": "ELIZA and the projection of understanding",
+      "domain_id": "mind-and-behaviour",
+      "domain": "Mind, behaviour & human agency"
+    },
+    {
+      "id": "knowledge-joseph-weizenbaum-and-responsibility",
+      "title": "Joseph Weizenbaum and responsibility",
+      "domain_id": "mind-and-behaviour",
+      "domain": "Mind, behaviour & human agency"
+    },
+    {
+      "id": "knowledge-mirroring-and-computational-psychology",
+      "title": "Mirroring and computational psychology",
+      "domain_id": "mind-and-behaviour",
+      "domain": "Mind, behaviour & human agency"
+    },
+    {
+      "id": "knowledge-marshall-mcluhan-and-media-environments",
+      "title": "Marshall McLuhan and media environments",
+      "domain_id": "media-and-culture",
+      "domain": "Media, culture & interpretation"
+    },
+    {
+      "id": "knowledge-fredric-jameson-and-postmodern-culture",
+      "title": "Fredric Jameson and postmodern culture",
+      "domain_id": "media-and-culture",
+      "domain": "Media, culture & interpretation"
+    },
+    {
+      "id": "knowledge-jean-fran-ois-lyotard-and-narratives-of-knowledge",
+      "title": "Jean-François Lyotard and narratives of knowledge",
+      "domain_id": "media-and-culture",
+      "domain": "Media, culture & interpretation"
+    },
+    {
+      "id": "knowledge-michel-foucault-and-power-knowledge",
+      "title": "Michel Foucault and power/knowledge",
+      "domain_id": "media-and-culture",
+      "domain": "Media, culture & interpretation"
+    },
+    {
+      "id": "knowledge-hypernormalisation-and-alexei-yurchak",
+      "title": "Hypernormalisation and Alexei Yurchak",
+      "domain_id": "media-and-culture",
+      "domain": "Media, culture & interpretation"
+    },
+    {
+      "id": "knowledge-discordianism-and-manufactured-conspiracy",
+      "title": "Discordianism and manufactured conspiracy",
+      "domain_id": "media-and-culture",
+      "domain": "Media, culture & interpretation"
+    },
+    {
+      "id": "knowledge-representation-spectacle-and-public-attention",
+      "title": "Representation, spectacle and public attention",
+      "domain_id": "media-and-culture",
+      "domain": "Media, culture & interpretation"
+    },
+    {
+      "id": "knowledge-critical-reading-of-adam-curtis-documentaries",
+      "title": "Critical reading of Adam Curtis documentaries",
+      "domain_id": "media-and-culture",
+      "domain": "Media, culture & interpretation"
+    },
+    {
+      "id": "knowledge-karl-marx-and-historical-materialism",
+      "title": "Karl Marx and historical materialism",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-public-choice-theory",
+      "title": "Public choice theory",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-james-m-buchanan-and-institutional-incentives",
+      "title": "James M. Buchanan and institutional incentives",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-objectivism-and-ayn-rand",
+      "title": "Objectivism and Ayn Rand",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-techno-utopianism",
+      "title": "Techno-utopianism",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-technocracy",
+      "title": "Technocracy",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-managerialism-and-the-rule-of-metrics",
+      "title": "Managerialism and the rule of metrics",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-neoconservatism-and-its-critics",
+      "title": "Neoconservatism and its critics",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-leo-strauss-philosophy-interpretation-and-dispute",
+      "title": "Leo Strauss: philosophy, interpretation and dispute",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-the-politics-of-fear",
+      "title": "The politics of fear",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-non-linear-warfare-and-political-confusion",
+      "title": "Non-linear warfare and political confusion",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-vladislav-surkov-claims-and-contested-interpretations",
+      "title": "Vladislav Surkov: claims and contested interpretations",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-markets-regulation-and-social-trust",
+      "title": "Markets, regulation and social trust",
+      "domain_id": "political-economy",
+      "domain": "Political economy, institutions & power"
+    },
+    {
+      "id": "knowledge-pre-socratic-approaches-to-nature",
+      "title": "Pre-Socratic approaches to nature",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-socrates-and-the-examined-life",
+      "title": "Socrates and the examined life",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-plato-and-philosophical-dialogue",
+      "title": "Plato and philosophical dialogue",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-aristotle-and-practical-wisdom",
+      "title": "Aristotle and practical wisdom",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-epicurean-accounts-of-a-good-life",
+      "title": "Epicurean accounts of a good life",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-stoic-ethics-and-responsibility",
+      "title": "Stoic ethics and responsibility",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-ancient-scepticism",
+      "title": "Ancient scepticism",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-cynicism-and-conventions",
+      "title": "Cynicism and conventions",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-greek-philosophy-in-medieval-transmission",
+      "title": "Greek philosophy in medieval transmission",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-humanism-and-the-renaissance",
+      "title": "Humanism and the Renaissance",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-enlightenment-and-public-reason",
+      "title": "Enlightenment and public reason",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-existentialism-and-responsibility",
+      "title": "Existentialism and responsibility",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-phenomenology-and-experience",
+      "title": "Phenomenology and experience",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-modern-and-contemporary-ethics",
+      "title": "Modern and contemporary ethics",
+      "domain_id": "greek-and-western-philosophy",
+      "domain": "Greek philosophy and later philosophical traditions"
+    },
+    {
+      "id": "knowledge-galileo-and-evidence",
+      "title": "Galileo and evidence",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-richard-feynman-and-scientific-integrity",
+      "title": "Richard Feynman and scientific integrity",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-stephen-hawking-and-explaining-cosmology",
+      "title": "Stephen Hawking and explaining cosmology",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-carl-sagan-and-critical-wonder",
+      "title": "Carl Sagan and critical wonder",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-norbert-wiener-and-the-responsibilities-of-control",
+      "title": "Norbert Wiener and the responsibilities of control",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-jay-forrester-and-system-dynamics",
+      "title": "Jay Forrester and system dynamics",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-murray-gell-mann-and-complexity",
+      "title": "Murray Gell-Mann and complexity",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-arthur-tansley-and-the-ecosystem-concept",
+      "title": "Arthur Tansley and the ecosystem concept",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-howard-odum-and-ecological-systems",
+      "title": "Howard Odum and ecological systems",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-w-d-hamilton-and-evolutionary-explanations",
+      "title": "W. D. Hamilton and evolutionary explanations",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-richard-dawkins-and-evolutionary-metaphors",
+      "title": "Richard Dawkins and evolutionary metaphors",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-neutrinos-scientific-speculation-and-reactor-safeguards",
+      "title": "Neutrinos: scientific speculation and reactor safeguards",
+      "domain_id": "scientific-worldviews",
+      "domain": "Scientific worldviews & public understanding"
+    },
+    {
+      "id": "knowledge-william-blake-imagination-and-social-criticism",
+      "title": "William Blake: imagination and social criticism",
+      "domain_id": "poetry-and-imagination",
+      "domain": "Poetry, imagination & moral attention"
+    },
+    {
+      "id": "knowledge-wilfred-owen-witness-and-the-human-costs-of-war",
+      "title": "Wilfred Owen: witness and the human costs of war",
+      "domain_id": "poetry-and-imagination",
+      "domain": "Poetry, imagination & moral attention"
+    },
+    {
+      "id": "knowledge-poetry-as-a-lens-for-ethical-attention",
+      "title": "Poetry as a lens for ethical attention",
+      "domain_id": "poetry-and-imagination",
+      "domain": "Poetry, imagination & moral attention"
+    },
+    {
+      "id": "knowledge-sumerian-ethical-and-social-ideas",
+      "title": "Sumerian ethical and social ideas",
+      "domain_id": "ancient-civilisations",
+      "domain": "Ancient civilisations & historical ideas"
+    },
+    {
+      "id": "knowledge-mesopotamian-accounts-of-order-and-obligation",
+      "title": "Mesopotamian accounts of order and obligation",
+      "domain_id": "ancient-civilisations",
+      "domain": "Ancient civilisations & historical ideas"
+    },
+    {
+      "id": "knowledge-ancient-egyptian-ethical-and-cosmological-ideas",
+      "title": "Ancient Egyptian ethical and cosmological ideas",
+      "domain_id": "ancient-civilisations",
+      "domain": "Ancient civilisations & historical ideas"
+    },
+    {
+      "id": "knowledge-minoan-evidence-and-the-limits-of-reconstruction",
+      "title": "Minoan evidence and the limits of reconstruction",
+      "domain_id": "ancient-civilisations",
+      "domain": "Ancient civilisations & historical ideas"
+    },
+    {
+      "id": "knowledge-mesoamerican-philosophical-and-cosmological-traditions",
+      "title": "Mesoamerican philosophical and cosmological traditions",
+      "domain_id": "ancient-civilisations",
+      "domain": "Ancient civilisations & historical ideas"
+    },
+    {
+      "id": "knowledge-indian-philosophical-traditions-a-plural-introduction",
+      "title": "Indian philosophical traditions: a plural introduction",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-buddhist-approaches-to-compassion-and-suffering",
+      "title": "Buddhist approaches to compassion and suffering",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-jain-approaches-to-nonviolence",
+      "title": "Jain approaches to nonviolence",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-hindu-traditions-of-duty-care-and-inquiry",
+      "title": "Hindu traditions of duty, care and inquiry",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-sikh-traditions-of-service-and-equality",
+      "title": "Sikh traditions of service and equality",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-chinese-philosophical-traditions-a-plural-introduction",
+      "title": "Chinese philosophical traditions: a plural introduction",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-confucian-approaches-to-reciprocity-and-cultivation",
+      "title": "Confucian approaches to reciprocity and cultivation",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-daoist-approaches-to-action-and-nature",
+      "title": "Daoist approaches to action and nature",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-mohist-accounts-of-concern-and-collective-life",
+      "title": "Mohist accounts of concern and collective life",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-japanese-philosophical-traditions-a-plural-introduction",
+      "title": "Japanese philosophical traditions: a plural introduction",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-zen-traditions-and-attention",
+      "title": "Zen traditions and attention",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-shinto-traditions-and-relationships-with-place",
+      "title": "Shinto traditions and relationships with place",
+      "domain_id": "asian-philosophies",
+      "domain": "Indian, Chinese & Japanese philosophical traditions"
+    },
+    {
+      "id": "knowledge-jewish-traditions-of-justice-and-responsibility",
+      "title": "Jewish traditions of justice and responsibility",
+      "domain_id": "faith-and-ethical-life",
+      "domain": "Faith, spirituality & ethical life"
+    },
+    {
+      "id": "knowledge-christian-traditions-of-compassion-and-neighbourliness",
+      "title": "Christian traditions of compassion and neighbourliness",
+      "domain_id": "faith-and-ethical-life",
+      "domain": "Faith, spirituality & ethical life"
+    },
+    {
+      "id": "knowledge-islamic-traditions-of-mercy-and-charitable-obligation",
+      "title": "Islamic traditions of mercy and charitable obligation",
+      "domain_id": "faith-and-ethical-life",
+      "domain": "Faith, spirituality & ethical life"
+    },
+    {
+      "id": "knowledge-abrahamic-traditions-shared-concerns-and-real-differences",
+      "title": "Abrahamic traditions: shared concerns and real differences",
+      "domain_id": "faith-and-ethical-life",
+      "domain": "Faith, spirituality & ethical life"
+    },
+    {
+      "id": "knowledge-religious-and-secular-accounts-of-altruism",
+      "title": "Religious and secular accounts of altruism",
+      "domain_id": "faith-and-ethical-life",
+      "domain": "Faith, spirituality & ethical life"
+    },
+    {
+      "id": "knowledge-the-golden-rule-and-its-variations",
+      "title": "The Golden Rule and its variations",
+      "domain_id": "faith-and-ethical-life",
+      "domain": "Faith, spirituality & ethical life"
+    },
+    {
+      "id": "knowledge-care-for-strangers",
+      "title": "Care for strangers",
+      "domain_id": "faith-and-ethical-life",
+      "domain": "Faith, spirituality & ethical life"
+    },
+    {
+      "id": "knowledge-forgiveness-accountability-and-repair",
+      "title": "Forgiveness, accountability and repair",
+      "domain_id": "faith-and-ethical-life",
+      "domain": "Faith, spirituality & ethical life"
+    },
+    {
+      "id": "knowledge-norse-traditions-and-human-relationships-with-nature",
+      "title": "Norse traditions and human relationships with nature",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    },
+    {
+      "id": "knowledge-aboriginal-australian-traditions-community-specific-research",
+      "title": "Aboriginal Australian traditions: community-specific research",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    },
+    {
+      "id": "knowledge-torres-strait-islander-traditions-community-specific-research",
+      "title": "Torres Strait Islander traditions: community-specific research",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    },
+    {
+      "id": "knowledge-pacific-island-traditions-community-specific-research",
+      "title": "Pacific Island traditions: community-specific research",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    },
+    {
+      "id": "knowledge-m-ori-traditions-community-specific-research",
+      "title": "Māori traditions: community-specific research",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    },
+    {
+      "id": "knowledge-polynesian-traditions-community-specific-research",
+      "title": "Polynesian traditions: community-specific research",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    },
+    {
+      "id": "knowledge-melanesian-traditions-community-specific-research",
+      "title": "Melanesian traditions: community-specific research",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    },
+    {
+      "id": "knowledge-micronesian-traditions-community-specific-research",
+      "title": "Micronesian traditions: community-specific research",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    },
+    {
+      "id": "knowledge-african-philosophical-traditions-community-specific-research",
+      "title": "African philosophical traditions: community-specific research",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    },
+    {
+      "id": "knowledge-south-american-indigenous-traditions-community-specific-research",
+      "title": "South American Indigenous traditions: community-specific research",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    },
+    {
+      "id": "knowledge-north-american-indigenous-traditions-community-specific-research",
+      "title": "North American Indigenous traditions: community-specific research",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    },
+    {
+      "id": "knowledge-relationships-with-animals-and-place-comparative-questions",
+      "title": "Relationships with animals and place: comparative questions",
+      "domain_id": "living-traditions-and-place",
+      "domain": "Living traditions, place & reciprocal responsibility"
+    }
+  ]
+}

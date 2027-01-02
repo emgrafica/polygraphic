@@ -24,3 +24,5 @@ Runtime secrets, database contents, bearer links and customer account informatio
 
 - [Presentation builder, full feature map and licensing](PRESENTATION-BUILDER.md)
 - [Presentation builder QA](qa/PRESENTATION-BUILDER.md)
+- [Knowledge research and reuse decisions](../research/knowledge/README.md)
+- [Knowledge collection QA](qa/KNOWLEDGE-COLLECTION.md)

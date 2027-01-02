@@ -1,5 +1,13 @@
 # Changelog
 
+## Ideas, Theories & Wisdom
+
+- Review all 139 knowledge candidates; publish 114 original six-slide introductions and retain 25 explicit holds.
+- Add seven combinable library facets, counts, chips, thinker/alias search and URL persistence.
+- Record references, scope, reuse exclusions and held reasons in a queryable research compendium.
+- Preserve the existing narrative translation cache when adding the independent knowledge collection.
+- Keep the library/demo public and Stripe disabled.
+
 ## Presentation builder and official plugins
 
 - Add guided per-story presentation setup and editable essentials/advanced settings.

@@ -1,3 +1,4 @@
+import { stories } from "../src/content.js";
 import test from "node:test";
 import assert from "node:assert/strict";
 import http from "node:http";
@@ -65,7 +66,7 @@ test("accounts, story ownership, publishing paywall, signed billing and exports"
       const r = await req("/api/library");
       const d = await r.json();
       assert.equal(r.status, 200);
-      assert.equal(d.stories.length, 136);
+      assert.equal(d.stories.length, stories.length);
       assert.equal(d.stories[0].slides, undefined);
       assert.equal((await (await req("/api/demo")).json()).slides.length, 6);
       assert.equal((await req("/api/stories")).status, 401);

@@ -1,4 +1,5 @@
 import "./build-world-stories.mjs";
+import "./build-knowledge-stories.mjs";
 import { build as viteBuild } from "vite";
 import { build as bundle } from "esbuild";
 import { readFile, readdir, mkdir, cp, rm } from "node:fs/promises";

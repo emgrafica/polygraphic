@@ -1,3 +1,5 @@
+import { stories } from "../src/content.js";
+import { knowledgeStories } from "../src/knowledge-stories.js";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { worldStories } from "../src/world-stories.js";
@@ -253,7 +255,7 @@ test("SVG bucket bootstrap hides unready examples and upload is temporary, bound
   let library = await (
     await api(new Request("https://polygraphic.app/api/library"), env)
   ).json();
-  assert.equal(library.stories.length, 12);
+  assert.equal(library.stories.length, 12 + knowledgeStories.length);
   assert.equal(
     (
       await api(
@@ -269,7 +271,7 @@ test("SVG bucket bootstrap hides unready examples and upload is temporary, bound
   library = await (
     await api(new Request("https://polygraphic.app/api/library"), env)
   ).json();
-  assert.equal(library.stories.length, 136);
+  assert.equal(library.stories.length, stories.length);
   const upload = (body, token = "test-token", path = source) =>
     storyArtResponse(
       new Request("https://polygraphic.app/_studio" + path, {

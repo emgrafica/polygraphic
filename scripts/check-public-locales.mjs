@@ -1,3 +1,4 @@
+import { stories } from "../src/content.js";
 import assert from "node:assert/strict";
 const base = process.argv[2] || "https://polygraphic.app";
 const template = "world-the-lion-and-the-mouse";
@@ -20,7 +21,7 @@ const results = [];
 for (const lang of ["en", "fr", "de", "es", "pt", "it"]) {
   const library = await read("/api/library?lang=" + lang);
   const demo = await read("/api/demo?template=" + template + "&lang=" + lang);
-  assert.equal(library.data.stories.length, 136);
+  assert.equal(library.data.stories.length, stories.length);
   assert.equal(demo.data.slides.length, 6);
   assert.equal(demo.data.id, template);
   assert.equal(library.data.language, lang);

@@ -1,3 +1,4 @@
+import { knowledgeMessages } from "./knowledge-locales.js";
 export const messages = {
   fr: {
     Library: "Bibliothèque",
@@ -1034,4 +1035,7 @@ const presentationMessages = {
   },
 };
 for (const [locale, strings] of Object.entries(presentationMessages))
+  Object.assign(messages[locale], strings);
+
+for (const [locale, strings] of Object.entries(knowledgeMessages))
   Object.assign(messages[locale], strings);

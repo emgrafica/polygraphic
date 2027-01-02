@@ -1,4 +1,12 @@
 export const TYPES = {
+  "Science & systems": { color: "#00B9FF", ink: "#141414", label: "Science" },
+  "Thinking tools": { color: "#FFA408", ink: "#141414", label: "Thinking" },
+  "Philosophy & wisdom": {
+    color: "#FFE23E",
+    ink: "#141414",
+    label: "Philosophy",
+  },
+  "Culture & critique": { color: "#E63600", ink: "#000000", label: "Critique" },
   "Myths & legends": { color: "#045AE6", ink: "#ffffff", label: "Myth" },
   "Fables & wisdom": { color: "#00CDE6", ink: "#141414", label: "Wisdom" },
   "Fairy tales": { color: "#FFA408", ink: "#141414", label: "Fairy tale" },
@@ -26,4 +34,8 @@ export const CATEGORIES = [
   "Technology",
   "Culture",
   "Sustainability",
+  "Science",
+  "Philosophy",
+  "Ethics",
+  "Society",
 ];

@@ -105,10 +105,24 @@ export function createService(
           ...s,
           slideCount: slides.length,
         }));
-        if (lang !== "en")
-          summaries = await translateContent(summaries, lang, env, {
+        if (lang !== "en") {
+          // Preserve the existing narrative cache when adding an independent collection.
+          const legacy = summaries.filter(
+            (s) => s.sampleKind !== "knowledge-story",
+          );
+          const knowledge = summaries.filter(
+            (s) => s.sampleKind === "knowledge-story",
+          );
+          const translated = await translateContent(legacy, lang, env, {
             publicCache: true,
           });
+          const newIdeas = knowledge.length
+            ? await translateContent(knowledge, lang, env, {
+                publicCache: true,
+              })
+            : [];
+          summaries = [...translated, ...newIdeas];
+        }
         return json({ stories: summaries, language: lang });
       }
       if (path === "/api/demo" && method === "GET") {
