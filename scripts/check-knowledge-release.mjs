@@ -16,6 +16,7 @@ async function read(path, status = 200) {
 const config = await read("/api/config");
 assert.equal(config.billingReady, false);
 const library = await read("/api/library");
+const requireArtwork = process.argv.includes("--artwork");
 assert.equal(library.stories.length, 250);
 const collection = library.stories.filter(
   (s) => s.sampleKind === "knowledge-story",
@@ -35,6 +36,24 @@ await Promise.all(
       const story = await read("/api/demo?template=" + r.id);
       assert.equal(story.id, r.id);
       assert.equal(story.slides.length, 6);
+      if (requireArtwork) {
+        assert.equal(story.illustrations.length, 3);
+        assert.equal(
+          new Set(
+            story.slides
+              .filter((s) => s.illustration)
+              .map((s) => s.illustration.src),
+          ).size,
+          3,
+        );
+        for (const art of story.illustrations) {
+          const response = await fetch(new URL(art.src, base), {
+            method: "HEAD",
+          });
+          assert.equal(response.status, 200, art.src);
+          assert.match(response.headers.get("content-type"), /image\/svg\+xml/);
+        }
+      }
       assert.ok(story.sources.every((s) => /^https?:\/\//.test(s.url)));
       passed++;
     }
@@ -56,5 +75,6 @@ console.log(
     heldBlocked: held.length,
     researchFilesPublic: false,
     billingReady: false,
+    ...(requireArtwork ? { knowledgeIllustrations: 342 } : {}),
   }),
 );

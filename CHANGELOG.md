@@ -1,5 +1,13 @@
 # Changelog
 
+## Historically contextualised knowledge illustrations
+
+- Add three original, transparent pen-and-ink SVGs to each of the 114 approved Ideas, Theories & Wisdom stories: 342 illustrations in total.
+- Dress anonymous figures and select tools/materials for a documented formative setting. Record later reception and multiple-origin limits separately in the illustration-context research file.
+- Add artwork to library cards, expanded galleries, three reveal.js slides per story and saved/exported customer copies.
+- Supply accessibility descriptions in all six languages while preserving the warmed DeepL narrative caches.
+- Stage and hash-verify the new artwork in managed storage before activation; retain the public library/demo and disabled Stripe routes.
+
 ## Editorial reference cleanup
 
 - Remove named filmmaker and documentary references from current stories, speaker notes, research records and editorial specifications.

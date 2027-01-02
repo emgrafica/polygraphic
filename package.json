@@ -17,7 +17,8 @@
     "format": "prettier --write .",
     "dev:hosted": "npm run build:hosted && node scripts/dev-hosted.mjs",
     "content:build": "node scripts/build-world-stories.mjs",
-    "content:verify": "node scripts/verify-world-stories.mjs"
+    "content:verify": "node scripts/verify-world-stories.mjs",
+    "knowledge:verify": "node scripts/verify-knowledge-art.mjs"
   },
   "dependencies": {
     "@noble/hashes": "^2.5.0",

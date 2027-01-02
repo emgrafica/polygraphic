@@ -21,6 +21,7 @@ The full research ledger and database contain held headings for editorial tracki
 - `candidate-registry.json`: current mapping of the 139 research candidates to their editorial headings/domains.
 - `review-ledger.json`: all dispositions, explicit scopes, references and original approved slide texts.
 - `compendium.sqlite3`: queryable research database with 139 candidates, sources, facets, full-text search and 684 slides. No customer data.
+- `illustration-contexts.json`: 114 selected historical settings, source references, origin/reception limits and descriptions of the three original scenes per approved lesson. These artwork references supplement the conceptual research ledger.
 - `EDITORIAL-SPECIFICATION.md`: the maintained editorial brief. Read together with this completed disposition report.
 - `proposed-taxonomy.json`: initial proposal; live facets are implemented in `shared/library-facets.js` with canonical values from the reviewed records.
 - `../../content/knowledge/publication-manifest.json`: approved ID allowlist and release counts.
@@ -42,3 +43,5 @@ WHERE candidate_search MATCH 'cooperation';
 ```
 
 The SQLite file is an offline research artefact. The app serves its generated allowlisted module; no production database migration, customer account change or payment activation is needed for this release.
+
+The illustrated edition adds 342 original, transparent pen-and-ink SVGs only to approved lessons. It preserves the conceptual source notes and 25 holds. The separate [illustration guide](../../docs/KNOWLEDGE-ILLUSTRATIONS.md) explains period choices, accessibility languages and the managed-storage rollout.

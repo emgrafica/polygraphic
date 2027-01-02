@@ -1,5 +1,6 @@
 // DeepL credentials and all provider requests stay in the Worker.
 import cacheCarryovers from "./public-cache-carryovers.json" with { type: "json" };
+import { localizeKnowledgeArtwork } from "../shared/knowledge-art-language.js";
 export const translationLanguages = ["en", "fr", "de", "es", "pt", "it"];
 export const translationReady = (env) => Boolean(env.DEEPL_API_KEY);
 const error = (status, message) =>
@@ -48,15 +49,21 @@ export async function translateContent(
     add(item, "caption");
   };
   for (const story of Array.isArray(output) ? output : [output]) {
+    // Editorial illustration descriptions have authored locale dictionaries.
+    // Keep established narrative cache keys and DeepL usage unchanged when
+    // adding artwork. Customers' own illustrations still follow normal translation.
+    const authoredArt = publicCache && story.sampleKind === "knowledge-story";
     story.language = target;
     ["title", "description", "question", "geography", "tradition"].forEach(
       (key) => add(story, key),
     );
-    art(story.cover);
-    story.illustrations?.forEach(art);
+    if (!authoredArt) {
+      art(story.cover);
+      story.illustrations?.forEach(art);
+    }
     story.slides?.forEach((slide) => {
       ["title", "body", "notes"].forEach((key) => add(slide, key));
-      art(slide.illustration);
+      if (!authoredArt) art(slide.illustration);
     });
   }
   const key = publicCache
@@ -90,7 +97,7 @@ export async function translateContent(
       if (valid(translated, refs.length)) {
         translated.forEach((value, i) => (refs[i][0][refs[i][1]] = value));
         await removePrevious();
-        return output;
+        return publicCache ? localizeKnowledgeArtwork(output, target) : output;
       }
     }
     if (carryover && carryover.indices.length === texts.length) {
@@ -233,5 +240,5 @@ export async function translateContent(
       .bind(key, JSON.stringify(expanded), Date.now())
       .run();
   await removePrevious();
-  return output;
+  return publicCache ? localizeKnowledgeArtwork(output, target) : output;
 }

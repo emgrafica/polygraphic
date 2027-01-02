@@ -1,0 +1,4138 @@
+{
+  "edition": "1.0",
+  "scope": "Formative settings for imagined original illustrations. Dates and places identify the selected context, not a claim that every tradition has a single origin. Figures are anonymous; no source artwork is copied.",
+  "stories": [
+    {
+      "story_id": "knowledge-general-systems-theory",
+      "title": "General systems theory",
+      "period": "1940s",
+      "place": "Central Europe",
+      "context": "Central Europe, 1940s. Clothing and material culture: wool waistcoats, collared shirts, ties, long trousers and leather lace-up shoes.",
+      "origin_note": "The chosen setting follows Bertalanffy’s early general-systems programme, not an assertion that connected thinking began in the twentieth century.",
+      "sources": [
+        {
+          "title": "Bertalanffy Center for the Study of Systems Science — Systems Science and Philosophy",
+          "url": "https://www.bcsss.org/programs/systems-science-and-philosophy/?amp="
+        },
+        {
+          "title": "NASA My NASA Data — Systems Thinking About the Earth System",
+          "url": "https://mynasadata.larc.nasa.gov/basic-page/systems-thinking-about-earth-system"
+        },
+        {
+          "title": "Bertalanffy bibliography, BCSSS",
+          "url": "https://www.bcsss.org/wp-content/uploads/Bertalanffy_Publications_alphanumerical_BCSSS.pdf"
+        }
+      ],
+      "clothing_and_material_culture": "Central Europe, 1940s. Clothing and material culture: wool waistcoats, collared shirts, ties, long trousers and leather lace-up shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a fern, 1940s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a mechanical clock and spare cogs, 1940s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a fern, 1940s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-cybernetics-and-feedback",
+      "title": "Cybernetics and feedback",
+      "period": "1940s",
+      "place": "Cambridge, Massachusetts, United States",
+      "context": "Cambridge, Massachusetts, United States, 1940s. Clothing and material culture: 1940s work shirts with rolled sleeves, wool trousers, practical skirts and leather shoes.",
+      "origin_note": "The modern cybernetics programme was consolidated around Wiener’s 1948 book; governors and feedback mechanisms have older histories.",
+      "sources": [
+        {
+          "title": "The Open University — Machines, minds and computers",
+          "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=4109&printable=1"
+        },
+        {
+          "title": "NASA My NASA Data — Systems Thinking About the Earth System",
+          "url": "https://mynasadata.larc.nasa.gov/basic-page/systems-thinking-about-earth-system"
+        },
+        {
+          "title": "Cybernetics, MIT Press",
+          "url": "https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/"
+        }
+      ],
+      "clothing_and_material_culture": "Cambridge, Massachusetts, United States, 1940s. Clothing and material culture: 1940s work shirts with rolled sleeves, wool trousers, practical skirts and leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a mechanical governor and coiled wire, 1940s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a ventilated drying cupboard, 1940s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a fan and fabric samples, 1940s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-complex-adaptive-systems",
+      "title": "Complex adaptive systems",
+      "period": "1980s",
+      "place": "Santa Fe, New Mexico, United States",
+      "context": "Santa Fe, New Mexico, United States, 1980s. Clothing and material culture: 1980s collared casual shirts, cardigans, straight trousers, modest knee-length skirts and ordinary shoes.",
+      "origin_note": "The Santa Fe Institute was founded in 1984 as a formative institutional setting for complex adaptive systems; this is not a claim that adaptation originated there.",
+      "sources": [
+        {
+          "title": "University of Waterloo — What are complex systems?",
+          "url": "https://uwaterloo.ca/complexity-innovation/about/what-are-complex-systems"
+        },
+        {
+          "title": "Grégoire Nicolis and Catherine Rouvas-Nicolis — Complex systems, Scholarpedia 2(11):1473 (2007)",
+          "url": "https://www.scholarpedia.org/article/Complex_systems"
+        },
+        {
+          "title": "Santa Fe Institute overview",
+          "url": "https://www.santafe.edu/about/overview"
+        }
+      ],
+      "clothing_and_material_culture": "Santa Fe, New Mexico, United States, 1980s. Clothing and material culture: 1980s collared casual shirts, cardigans, straight trousers, modest knee-length skirts and ordinary shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with ants on a fallen branch, 1980s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a shared worktable and stools, 1980s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with birds, 1980s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-chaos-and-sensitive-dependence",
+      "title": "Chaos and sensitive dependence",
+      "period": "1960s",
+      "place": "Cambridge, Massachusetts, United States",
+      "context": "Cambridge, Massachusetts, United States, 1960s. Clothing and material culture: 1960s plain collared shirts, narrow ties, cardigans, straight trousers and low leather shoes.",
+      "origin_note": "The scene follows Lorenz’s early-1960s meteorological modelling; the broader history of nonlinear dynamics and sensitivity includes earlier work.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Chaos",
+          "url": "https://plato.stanford.edu/entries/chaos/"
+        },
+        {
+          "title": "Grégoire Nicolis and Catherine Rouvas-Nicolis — Complex systems, Scholarpedia 2(11):1473 (2007)",
+          "url": "https://www.scholarpedia.org/article/Complex_systems"
+        },
+        {
+          "title": "Lorenz and the butterfly effect, American Physical Society",
+          "url": "https://www.aps.org/apsnews/2003/01/lorenz-butterfly-effect-1961"
+        }
+      ],
+      "clothing_and_material_culture": "Cambridge, Massachusetts, United States, 1960s. Clothing and material culture: 1960s plain collared shirts, narrow ties, cardigans, straight trousers and low leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a glass laboratory vessel, 1960s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a suspended double pendulum, 1960s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with curling paper output strips, 1960s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-the-butterfly-effect",
+      "title": "The butterfly effect",
+      "period": "1960s",
+      "place": "Cambridge, Massachusetts, United States",
+      "context": "Cambridge, Massachusetts, United States, 1960s. Clothing and material culture: 1960s shirts, narrow ties, cardigans, straight trousers and low leather shoes.",
+      "origin_note": "Lorenz’s 1961 modelling discovery and later butterfly metaphor provide the selected context; the butterfly is a metaphor, not proof of one insect causing a particular storm.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Chaos",
+          "url": "https://plato.stanford.edu/entries/chaos/"
+        },
+        {
+          "title": "IPCC — AR6 Working Group I, Chapter 1: Framing, Context and Methods",
+          "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-1/"
+        },
+        {
+          "title": "Lorenz and the butterfly effect, American Physical Society",
+          "url": "https://www.aps.org/apsnews/2003/01/lorenz-butterfly-effect-1961"
+        }
+      ],
+      "clothing_and_material_culture": "Cambridge, Massachusetts, United States, 1960s. Clothing and material culture: 1960s shirts, narrow ties, cardigans, straight trousers and low leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a butterfly and weather instrument, 1960s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with curling paper output strips, 1960s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with two thermometers and a butterfly, 1960s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-nonlinear-dynamics",
+      "title": "Nonlinear dynamics",
+      "period": "1890s",
+      "place": "France",
+      "context": "France, 1890s. Clothing and material culture: late-nineteenth-century frock coats, waistcoats, high collars, long skirts and lace-up shoes.",
+      "origin_note": "A nineteenth-century mathematical-mechanics setting acknowledges work preceding modern chaos research; it does not pretend the field has one founding event.",
+      "sources": [
+        {
+          "title": "Grégoire Nicolis and Catherine Rouvas-Nicolis — Complex systems, Scholarpedia 2(11):1473 (2007)",
+          "url": "https://www.scholarpedia.org/article/Complex_systems"
+        },
+        {
+          "title": "Ilya Prigogine — Nobel Lecture: Time, Structure and Fluctuations",
+          "url": "https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf"
+        },
+        {
+          "title": "Perspectives of Nonlinear Dynamics, Cambridge University Press",
+          "url": "https://www.cambridge.org/core/books/abs/perspectives-of-nonlinear-dynamics/in-the-beginning/DC8C6CD2952B4E7D465DEAF41BA0AB57"
+        }
+      ],
+      "clothing_and_material_culture": "France, 1890s. Clothing and material culture: late-nineteenth-century frock coats, waistcoats, high collars, long skirts and lace-up shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a suspended double pendulum, 1890s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a music stand and rehearsal notes, 1890s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a spring-loaded lever, 1890s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-non-equilibrium-thermodynamics",
+      "title": "Non-equilibrium thermodynamics",
+      "period": "1930s",
+      "place": "Europe and the United States",
+      "context": "International thermodynamics research, 1930s. Laboratory coats over shirts, ties, long trousers or calf-length skirts and sensible leather shoes.",
+      "origin_note": "The selected era follows Onsager’s1931 reciprocal-relations work at Brown University in Providence, Rhode Island. The anonymous laboratory vignettes are period reconstructions, not depictions of Onsager or his workplace. Prigogine’s later far-from-equilibrium work extends this history.",
+      "sources": [
+        {
+          "title": "Ilya Prigogine — Nobel Lecture: Time, Structure and Fluctuations",
+          "url": "https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf"
+        },
+        {
+          "title": "Onsager Nobel lecture",
+          "url": "https://www.nobelprize.org/uploads/2018/06/onsager-lecture.pdf"
+        },
+        {
+          "title": "Lars Onsager papers, AIP archival catalogue",
+          "url": "https://history.aip.org/catalog/icos/1488.html"
+        }
+      ],
+      "clothing_and_material_culture": "International thermodynamics research, 1930s. Laboratory coats over shirts, ties, long trousers or calf-length skirts and sensible leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with glass vessels and measuring instruments, 1930s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a glass laboratory vessel, 1930s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a glass laboratory vessel, 1930s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-catastrophe-theory",
+      "title": "Catastrophe theory",
+      "period": "1960s",
+      "place": "France",
+      "context": "France, 1960s. Clothing and material culture: 1960s plain shirts, knitted pullovers, straight trousers, knee-length skirts and leather shoes.",
+      "origin_note": "Thom developed catastrophe theory in the 1960s; these are illustrative physical analogies rather than fitted mathematical models.",
+      "sources": [
+        {
+          "title": "Eric W. Weisstein — Catastrophe Theory, MathWorld",
+          "url": "https://mathworld.wolfram.com/CatastropheTheory.html"
+        },
+        {
+          "title": "Catastrophe theory, Exploratorium",
+          "url": "https://annex.exploratorium.edu/complexity/CompLexicon/catastrophe.html"
+        }
+      ],
+      "clothing_and_material_culture": "France, 1960s. Clothing and material culture: 1960s plain shirts, knitted pullovers, straight trousers, knee-length skirts and leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a flexible spring strip, 1960s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a flexible spring strip, 1960s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with two curved spring shapes, 1960s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-critical-phenomena-and-tipping-points",
+      "title": "Critical phenomena and tipping points",
+      "period": "1870s",
+      "place": "The Netherlands",
+      "context": "The Netherlands, 1870s. Clothing and material culture: 1870s frock coats, waistcoats, high-necked dresses, long skirts and lace-up shoes.",
+      "origin_note": "The chosen context is nineteenth-century work on critical behaviour in fluids, including van der Waals’s 1873 work; ecological tipping points are later applications and not claimed to begin here.",
+      "sources": [
+        {
+          "title": "IPCC — AR6 Working Group I, Chapter 1: Framing, Context and Methods",
+          "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-1/"
+        },
+        {
+          "title": "Eric W. Weisstein — Catastrophe Theory, MathWorld",
+          "url": "https://mathworld.wolfram.com/CatastropheTheory.html"
+        },
+        {
+          "title": "Van der Waals biography, Royal Netherlands Academy",
+          "url": "https://dwc.knaw.nl/wp-content/berkelbio/60.vanderwaals.pdf"
+        }
+      ],
+      "clothing_and_material_culture": "The Netherlands, 1870s. Clothing and material culture: 1870s frock coats, waistcoats, high-necked dresses, long skirts and lace-up shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a glass laboratory vessel, 1870s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a sheep and sparse grass, 1870s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with glass vessels and measuring instruments, 1870s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-information-theory",
+      "title": "Information theory",
+      "period": "1940s",
+      "place": "Bell Labs, United States",
+      "context": "Bell Labs’1940s research culture in the United States. Shirts, ties, belted trousers, modest practical dresses and leather shoes.",
+      "origin_note": "Shannon’s mathematical theory was published in1948, with acknowledged earlier communication-engineering precursors. His formative wartime and1948 research was based at Bell Labs in Manhattan; these anonymous illustrations reconstruct the broader institution’s period material culture, not a particular office.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Information",
+          "url": "https://plato.stanford.edu/entries/information/"
+        },
+        {
+          "title": "Shannon 1948 publication record, Max Planck Institute",
+          "url": "https://www.mpi.nl/publications/item2383162/mathematical-theory-communication"
+        },
+        {
+          "title": "A Man in a Hurry: Claude Shannon’s New York Years, IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/a-man-in-a-hurry-claude-shannons-new-york-years"
+        }
+      ],
+      "clothing_and_material_culture": "Bell Labs’1940s research culture in the United States. Shirts, ties, belted trousers, modest practical dresses and leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a telegraph key and telephone receiver, 1940s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with four mechanical indicator flags, 1940s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a telephone handset and paper tape, 1940s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-network-science",
+      "title": "Network science",
+      "period": "1730s",
+      "place": "Königsberg, Prussia",
+      "context": "Königsberg, Prussia, 1730s. Clothing and material culture: 1730s long coats, waistcoats, knee breeches, stockings, low buckle shoes and long full skirts.",
+      "origin_note": "Euler’s 1736 bridge analysis is a formative graph-theory precursor to modern network science, not a claim that all network science was invented in eighteenth-century Königsberg.",
+      "sources": [
+        {
+          "title": "Albert-László Barabási — Network Science, Chapter 2: Graph Theory",
+          "url": "https://www.networksciencebook.com/chapter/2"
+        },
+        {
+          "title": "From bridges to networks, Plus Mathematics",
+          "url": "https://plus.maths.org/bridges-networks-0"
+        }
+      ],
+      "clothing_and_material_culture": "Königsberg, Prussia, 1730s. Clothing and material culture: 1730s long coats, waistcoats, knee breeches, stockings, low buckle shoes and long full skirts.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a wooden model of bridges and islands, 1730s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with garments linked by cords, 1730s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with cords joining several bundles, 1730s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-fractal-geometry",
+      "title": "Fractal geometry",
+      "period": "1970s",
+      "place": "Yorktown Heights, New York, United States",
+      "context": "Yorktown Heights, New York, United States, 1970s. Clothing and material culture: 1970s collared shirts, knitted vests, slightly flared trousers, simple blouses and ordinary leather shoes.",
+      "origin_note": "The name fractal was coined by Mandelbrot in 1975; earlier mathematical constructions and studies of roughness are explicitly acknowledged.",
+      "sources": [
+        {
+          "title": "Eric W. Weisstein — Self-Similarity, MathWorld",
+          "url": "https://mathworld.wolfram.com/Self-Similarity.html"
+        },
+        {
+          "title": "IEEE Technology Navigator — Fractals",
+          "url": "https://technav.ieee.org/topic/fractals/"
+        },
+        {
+          "title": "A Radical Mind, PBS interview with Mandelbrot",
+          "url": "https://www.pbs.org/wgbh/nova/fractals/mandelbrot.html"
+        }
+      ],
+      "clothing_and_material_culture": "Yorktown Heights, New York, United States, 1970s. Clothing and material culture: 1970s collared shirts, knitted vests, slightly flared trousers, simple blouses and ordinary leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a fern, 1970s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a recursively folded paper border, 1970s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a rough stone and measuring tools, 1970s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-computational-complexity-an-introduction",
+      "title": "Computational complexity: an introduction",
+      "period": "1960s",
+      "place": "Schenectady, New York, United States",
+      "context": "Schenectady, New York, United States, 1960s. Clothing and material culture: 1960s collared shirts, narrow ties, cardigans, straight trousers, knee-length skirts and practical shoes.",
+      "origin_note": "The illustration follows the 1965 Hartmanis–Stearns resource-classification era, while acknowledging earlier computability and algorithmic work.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Computational Complexity Theory",
+          "url": "https://plato.stanford.edu/entries/computational-complexity/"
+        },
+        {
+          "title": "Hartmanis oral history, Engineering and Technology History Wiki",
+          "url": "https://ethw.org/Oral-History%3AJuris_Hartmanis"
+        }
+      ],
+      "clothing_and_material_culture": "Schenectady, New York, United States, 1960s. Clothing and material culture: 1960s collared shirts, narrow ties, cardigans, straight trousers, knee-length skirts and practical shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with an early computer console and paper tape, 1960s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with paper cards, 1960s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with punched cards and a mechanical counter, 1960s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-automata-and-formal-languages",
+      "title": "Automata and formal languages",
+      "period": "1950s",
+      "place": "North American research laboratory",
+      "context": "North American research laboratory, 1950s. Clothing and material culture: 1950s shirts, narrow ties, knitted cardigans, straight trousers, calf-length skirts and practical shoes.",
+      "origin_note": "The 1950s are a formative era for formal-language and finite-automaton theory; earlier logical-machine work remains an important precursor.",
+      "sources": [
+        {
+          "title": "Michael Sipser — MIT 18.404J Lecture 1: Introduction, Finite Automata, Regular Expressions",
+          "url": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/b4d9bf1573dccea21bee82cfba4224d4_MIT18_404f20_lec1.pdf"
+        },
+        {
+          "title": "Formal-language history, Stanford speech and language processing chapter",
+          "url": "https://web.stanford.edu/class/linguist238/1.pdf"
+        }
+      ],
+      "clothing_and_material_culture": "North American research laboratory, 1950s. Clothing and material culture: 1950s shirts, narrow ties, knitted cardigans, straight trousers, calf-length skirts and practical shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with an electromechanical stepping switch, 1950s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with small unmarked tokens, 1950s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with an electromechanical stepping switch, 1950s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-descriptive-complexity-an-introduction",
+      "title": "Descriptive complexity: an introduction",
+      "period": "1970s",
+      "place": "United States",
+      "context": "United States, 1970s. Clothing and material culture: 1970s collared shirts, knitted vests, slightly flared trousers, simple blouses and low shoes.",
+      "origin_note": "The chosen context follows Fagin’s 1974 connection between logical expression and complexity, without illustrating or extending mathematical results.",
+      "sources": [
+        {
+          "title": "Neil Immerman — Descriptive Complexity, University of Massachusetts Amherst",
+          "url": "https://people.cs.umass.edu/~immerman/descriptiveComplexity.html"
+        }
+      ],
+      "clothing_and_material_culture": "United States, 1970s. Clothing and material culture: 1970s collared shirts, knitted vests, slightly flared trousers, simple blouses and low shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with paper cards, 1970s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with workshop tools, 1970s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with sorting trays and paper cards, 1970s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-organisational-complexity",
+      "title": "Organisational complexity",
+      "period": "1960s",
+      "place": "United States",
+      "context": "United States, 1960s. Clothing and material culture: 1960s collared shirts, rolled sleeves, narrow ties, simple blouses, straight trousers and ordinary shoes.",
+      "origin_note": "This is a representative setting for mid-twentieth-century organisation and systems research, not a claim that complex organisations first existed then.",
+      "sources": [
+        {
+          "title": "University of Waterloo — What are complex systems?",
+          "url": "https://uwaterloo.ca/complexity-innovation/about/what-are-complex-systems"
+        },
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/"
+        }
+      ],
+      "clothing_and_material_culture": "United States, 1960s. Clothing and material culture: 1960s collared shirts, rolled sleeves, narrow ties, simple blouses, straight trousers and ordinary shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with an equipment crate, cable and stage light, 1960s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a sculpture plinth, crate and lamp, 1960s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with cords joining several bundles, 1960s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-ecosystems-and-the-balance-of-nature-metaphor",
+      "title": "Ecosystems and the balance-of-nature metaphor",
+      "period": "1930s",
+      "place": "Britain",
+      "context": "Britain, 1930s. Clothing and material culture: 1930s wool field jackets, collared shirts, long trousers or practical calf-length skirts and walking boots.",
+      "origin_note": "Tansley introduced the ecosystem term in 1935; ecological observation and arguments about balance have much older histories.",
+      "sources": [
+        {
+          "title": "Kevin McCann, Alan Hastings and Gary R. Huxel — Weak trophic interactions and the balance of nature. Nature 395, 794–798 (1998)",
+          "url": "https://www.nature.com/articles/27427"
+        },
+        {
+          "title": "SAGE / Public Understanding of Science — Ambiguous, circular and polysemous: students’ definitions of the “balance of nature” metaphor",
+          "url": "https://journals.sagepub.com/doi/10.1177/0963662505063022"
+        },
+        {
+          "title": "History of Ecological Sciences, Part 59",
+          "url": "https://wildlife.onlinelibrary.wiley.com/doi/10.1002/bes2.1337"
+        }
+      ],
+      "clothing_and_material_culture": "Britain, 1930s. Clothing and material culture: 1930s wool field jackets, collared shirts, long trousers or practical calf-length skirts and walking boots.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with plants and exposed soil, 1930s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a small wall shading plants, 1930s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a leaf, beetle and clod of soil, 1930s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-spaceship-earth",
+      "title": "Spaceship Earth",
+      "period": "1960s",
+      "place": "United States",
+      "context": "United States, 1960s. Clothing and material culture: 1960s collared shirts, cardigans, straight trousers, simple knee-length skirts and low shoes.",
+      "origin_note": "The setting follows Boulding’s 1966 economic argument; the wider spaceship metaphor had other contributors and earlier uses.",
+      "sources": [
+        {
+          "title": "Kenneth E. Boulding — Earth as a Space Ship, Quaker Institute for the Future archive",
+          "url": "https://quakerinstitute.org/history/earth-as-a-space-ship/"
+        },
+        {
+          "title": "NASA My NASA Data — Systems Thinking About the Earth System",
+          "url": "https://mynasadata.larc.nasa.gov/basic-page/systems-thinking-about-earth-system"
+        },
+        {
+          "title": "Boulding, The Economics of the Coming Spaceship Earth, historical text record",
+          "url": "https://library.snls.org.sz/Encyclopedia%20of%20the%20Earth/editors.eol.org/eoearth/wiki/Spaceship_Earth.html"
+        }
+      ],
+      "clothing_and_material_culture": "United States, 1960s. Clothing and material culture: 1960s collared shirts, cardigans, straight trousers, simple knee-length skirts and low shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a globe, reusable cups and washing bowl, 1960s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with reusable cups and a washing tub, 1960s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a repaired cup and reusable utensils, 1960s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-evolutionary-biology",
+      "title": "Evolutionary biology",
+      "period": "1850s",
+      "place": "Britain",
+      "context": "Britain, 1850s. Clothing and material culture: 1850s frock coats, waistcoats, cravats, long skirts and sturdy lace-up boots.",
+      "origin_note": "The setting acknowledges the Darwin–Wallace presentation of natural selection in 1858 and Darwin’s 1859 book; evolutionary thought has earlier histories.",
+      "sources": [
+        {
+          "title": "UC Museum of Paleontology, Berkeley — Evolution 101",
+          "url": "https://evolution.berkeley.edu/evolution-101/"
+        },
+        {
+          "title": "About Darwin, Darwin Correspondence Project",
+          "url": "https://www.darwinproject.ac.uk/about-darwin"
+        }
+      ],
+      "clothing_and_material_culture": "Britain, 1850s. Clothing and material culture: 1850s frock coats, waistcoats, cravats, long skirts and sturdy lace-up boots.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with seed pods, 1850s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with seedlings in clay pots, 1850s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a feather, seed pod and twig, 1850s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-the-selfish-gene-perspective",
+      "title": "The selfish-gene perspective",
+      "period": "1960s",
+      "place": "Britain",
+      "context": "Britain, 1960s. Clothing and material culture: 1960s plain collared shirts, pullovers, straight trousers, practical skirts and walking shoes.",
+      "origin_note": "The gene-centred perspective developed through population genetics and work including Williams in 1966; the later named popular book is not treated as the origin of genetics.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Units and Levels of Selection",
+          "url": "https://plato.stanford.edu/entries/selection-units/"
+        },
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Biological Altruism",
+          "url": "https://plato.stanford.edu/entries/altruism-biological/"
+        }
+      ],
+      "clothing_and_material_culture": "Britain, 1960s. Clothing and material culture: 1960s plain collared shirts, pullovers, straight trousers, practical skirts and walking shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with birds tending a nest, 1960s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with two birds’ nests on branches, 1960s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with seed pods, 1960s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-kin-selection-and-cooperation",
+      "title": "Kin selection and cooperation",
+      "period": "1960s",
+      "place": "Britain",
+      "context": "Britain, 1960s. Clothing and material culture: 1960s field jackets, collared shirts, straight trousers, practical skirts and walking boots.",
+      "origin_note": "The selected context is Hamilton’s early-1960s inclusive-fitness work and the 1964 kin-selection terminology; earlier discussions of social evolution are acknowledged.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Biological Altruism",
+          "url": "https://plato.stanford.edu/entries/altruism-biological/"
+        },
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Units and Levels of Selection",
+          "url": "https://plato.stanford.edu/entries/selection-units/"
+        },
+        {
+          "title": "Kin Selection, Oxford Research Encyclopedia",
+          "url": "https://academic.oup.com/reference/62344/reference-article-abstract/574487832"
+        }
+      ],
+      "clothing_and_material_culture": "Britain, 1960s. Clothing and material culture: 1960s field jackets, collared shirts, straight trousers, practical skirts and walking boots.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with birds, 1960s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with birds tending a nest, 1960s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with birds, 1960s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-game-theory",
+      "title": "Game theory",
+      "period": "1940s",
+      "place": "Princeton, New Jersey, United States",
+      "context": "Princeton, New Jersey, United States, 1940s. Clothing and material culture: 1940s suits or wool skirts, shirts, ties, cardigans and leather shoes.",
+      "origin_note": "The illustrated context follows the general mathematical formulation published by von Neumann and Morgenstern in 1944; strategic reasoning and mathematical precursors are older.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Game Theory",
+          "url": "https://plato.stanford.edu/entries/game-theory/"
+        },
+        {
+          "title": "Martin Shubik — The Paradox of Competition: Power, Markets and Money, Cowles Foundation discussion paper 2118",
+          "url": "https://cowles.yale.edu/sites/default/files/2022-09/d2118-r.pdf"
+        }
+      ],
+      "clothing_and_material_culture": "Princeton, New Jersey, United States, 1940s. Clothing and material culture: 1940s suits or wool skirts, shirts, ties, cardigans and leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with game counters on a small table, 1940s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a small printing press and paper, 1940s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with game counters on a small table, 1940s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-nash-equilibrium",
+      "title": "Nash equilibrium",
+      "period": "1950s",
+      "place": "Princeton, New Jersey, United States",
+      "context": "Princeton, New Jersey, United States, 1950s. Clothing and material culture: 1950s plain shirts, narrow ties, cardigans, straight trousers, calf-length skirts and leather shoes.",
+      "origin_note": "The selected setting follows Nash’s 1950–1951 non-cooperative equilibrium papers, without presenting the illustration as a particular documented meeting.",
+      "sources": [
+        {
+          "title": "Internet Encyclopedia of Philosophy — Game Theory",
+          "url": "https://iep.utm.edu/game-th/"
+        },
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Game Theory",
+          "url": "https://plato.stanford.edu/entries/game-theory/"
+        },
+        {
+          "title": "Royal Swedish Academy scientific background, 2005",
+          "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf"
+        }
+      ],
+      "clothing_and_material_culture": "Princeton, New Jersey, United States, 1950s. Clothing and material culture: 1950s plain shirts, narrow ties, cardigans, straight trousers, calf-length skirts and leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with game counters on a small table, 1950s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with wide and narrow exhibition stands, 1950s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with game counters on a small table, 1950s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-prisoner-s-dilemma",
+      "title": "Prisoner’s dilemma",
+      "period": "1950s",
+      "place": "Santa Monica, California, United States",
+      "context": "Santa Monica, California, United States, 1950s. Clothing and material culture: 1950s collared shirts, narrow ties, rolled sleeves, straight trousers, calf-length skirts and leather shoes.",
+      "origin_note": "The underlying game was developed around 1949–1950 at RAND and subsequently given its familiar illustrative narrative; the art uses the lesson’s original workshop analogy.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Prisoner’s Dilemma",
+          "url": "https://plato.stanford.edu/entries/prisoner-dilemma/"
+        },
+        {
+          "title": "Prisoner’s dilemma, Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/PrisonersDilemma.html"
+        }
+      ],
+      "clothing_and_material_culture": "Santa Monica, California, United States, 1950s. Clothing and material culture: 1950s collared shirts, narrow ties, rolled sleeves, straight trousers, calf-length skirts and leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with workshop tools, 1950s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with small workshop machines, 1950s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with workshop tools, 1950s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-repeated-games-and-trust",
+      "title": "Repeated games and trust",
+      "period": "1950s",
+      "place": "United States",
+      "context": "United States, 1950s. Clothing and material culture: 1950s cardigans, collared shirts, narrow ties, straight trousers, calf-length skirts and practical shoes.",
+      "origin_note": "The illustration uses the early repeated-game research era, while trust, reciprocity and repeated exchange have much older histories.",
+      "sources": [
+        {
+          "title": "Ben Polak — Open Yale Courses ECON 159, Lecture 21: Repeated Games: Cooperation vs. the End Game",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-21"
+        }
+      ],
+      "clothing_and_material_culture": "United States, 1950s. Clothing and material culture: 1950s cardigans, collared shirts, narrow ties, straight trousers, calf-length skirts and practical shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a portable lamp, 1950s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a portable lamp, 1950s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a cable being repaired, 1950s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-evolutionary-game-theory",
+      "title": "Evolutionary game theory",
+      "period": "1970s",
+      "place": "Britain",
+      "context": "Britain, 1970s. Clothing and material culture: 1970s collared shirts, pullovers, field trousers, practical blouses and walking shoes.",
+      "origin_note": "Modern evolutionary game theory is associated with Maynard Smith and Price’s 1973 work, with acknowledged earlier precursors.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Evolutionary Game Theory",
+          "url": "https://plato.stanford.edu/entries/game-evolutionary/"
+        },
+        {
+          "title": "Evolutionary game theory, Cambridge handbook",
+          "url": "https://www.cambridge.org/core/books/abs/new-handbook-of-mathematical-psychology/evolutionary-game-theory/9BBFFB5817649F6130C05807A4374964"
+        }
+      ],
+      "clothing_and_material_culture": "Britain, 1970s. Clothing and material culture: 1970s collared shirts, pullovers, field trousers, practical blouses and walking shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with birds, 1970s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with small unmarked tokens, 1970s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with birds, 1970s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-public-goods-and-free-riding",
+      "title": "Public goods and free riding",
+      "period": "1960s",
+      "place": "United States",
+      "context": "United States, 1960s. Clothing and material culture: 1960s collared work shirts, cardigans, straight trousers, simple knee-length skirts and sensible shoes.",
+      "origin_note": "The selected setting follows Olson’s 1965 collective-action analysis; public goods and unequal contribution have older histories.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — The Free Rider Problem",
+          "url": "https://plato.stanford.edu/entries/free-rider/"
+        },
+        {
+          "title": "The Logic of Collective Action, Bibliothèque nationale de France record",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb33121643j"
+        }
+      ],
+      "clothing_and_material_culture": "United States, 1960s. Clothing and material culture: 1960s collared work shirts, cardigans, straight trousers, simple knee-length skirts and sensible shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with coins and a rolled public leaflet, 1960s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with free leaflets and a hand press, 1960s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a coin purse and leaflets, 1960s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-the-commons-and-collective-stewardship",
+      "title": "The commons and collective stewardship",
+      "period": "1980s",
+      "place": "United States",
+      "context": "United States, 1980s. Clothing and material culture: 1980s plain shirts, cardigans, work trousers, practical skirts, aprons and low shoes.",
+      "origin_note": "The scene follows the late-twentieth-century institutional work associated with Ostrom, not the invention of community stewardship, which has diverse older traditions.",
+      "sources": [
+        {
+          "title": "Royal Swedish Academy of Sciences — Economic Governance: The Scientific Background to the 2009 Prize, popular information",
+          "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2009.pdf"
+        }
+      ],
+      "clothing_and_material_culture": "United States, 1980s. Clothing and material culture: 1980s plain shirts, cardigans, work trousers, practical skirts, aprons and low shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a shared dye vat and cloth samples, 1980s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a shared dye vat and cloth samples, 1980s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a shared dye vat and cloth samples, 1980s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-coordination-failures",
+      "title": "Coordination failures",
+      "period": "1960s",
+      "place": "United States",
+      "context": "United States, 1960s. Clothing and material culture: 1960s shirts, cardigans, straight trousers, knee-length skirts and practical leather shoes.",
+      "origin_note": "The selected context is mid-twentieth-century strategic coordination research; shared conventions and coordination problems are far older.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — The Free Rider Problem",
+          "url": "https://plato.stanford.edu/entries/free-rider/"
+        },
+        {
+          "title": "Internet Encyclopedia of Philosophy — Game Theory",
+          "url": "https://iep.utm.edu/game-th/"
+        }
+      ],
+      "clothing_and_material_culture": "United States, 1960s. Clothing and material culture: 1960s shirts, cardigans, straight trousers, knee-length skirts and practical leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with paper cards, 1960s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with an open catalogue drawer and cards, 1960s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with paper cards, 1960s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-zero-sum-and-positive-sum-thinking",
+      "title": "Zero-sum and positive-sum thinking",
+      "period": "1940s",
+      "place": "Princeton, New Jersey, United States",
+      "context": "Princeton, New Jersey, United States, 1940s. Clothing and material culture: 1940s jackets, shirts, ties, work trousers, modest skirts and leather shoes.",
+      "origin_note": "The setting follows modern mathematical game theory’s 1944 formulation while retaining a distinction between fixed-total models and potentially variable gains.",
+      "sources": [
+        {
+          "title": "Martin Shubik — The Paradox of Competition: Power, Markets and Money, Cowles Foundation discussion paper 2118",
+          "url": "https://cowles.yale.edu/sites/default/files/2022-09/d2118-r.pdf"
+        },
+        {
+          "title": "Von Neumann books, MacTutor",
+          "url": "https://mathshistory.st-andrews.ac.uk//Extras/Von_Neumann_books/"
+        }
+      ],
+      "clothing_and_material_culture": "Princeton, New Jersey, United States, 1940s. Clothing and material culture: 1940s jackets, shirts, ties, work trousers, modest skirts and leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with portable gallery lights and handcarts, 1940s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a shared handcart carrying lamps, 1940s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two 1940s figures compare wooden game counters at a small round table."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-occam-s-razor",
+      "title": "Occam’s razor",
+      "period": "1320s",
+      "place": "England",
+      "context": "England, 1320s. Clothing and material culture: plain fourteenth-century wool robes, hoods or cowls, simple belts and leather turnshoes; no modern spectacles.",
+      "origin_note": "William of Ockham’s fourteenth-century context supplies the visual period; principles of parsimony have earlier and later forms.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Simplicity",
+          "url": "https://plato.stanford.edu/entries/simplicity/"
+        }
+      ],
+      "clothing_and_material_culture": "England, 1320s. Clothing and material culture: plain fourteenth-century wool robes, hoods or cowls, simple belts and leather turnshoes; no modern spectacles.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with parchment bundles and a balance, 1320s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two medieval English figures compare a simple parchment account with extra scrolls."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with simple and ornate wooden keys, 1320s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-burden-of-proof",
+      "title": "Burden of proof",
+      "period": "fourth century BCE",
+      "place": "Athens, ancient Greece",
+      "context": "Athens, ancient Greece, fourth century BCE. Clothing and material culture: plain chitons, draped himatia and simple sandals; women in unpatterned peploi where present; no Roman togas.",
+      "origin_note": "Classical dialectical argument is a formative context for allocating argumentative responsibilities; no single birthplace or inventor is asserted for burden of proof.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Informal Logic",
+          "url": "https://plato.stanford.edu/entries/logic-informal/"
+        },
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Fallacies",
+          "url": "https://plato.stanford.edu/entries/fallacies/"
+        }
+      ],
+      "clothing_and_material_culture": "Athens, ancient Greece, fourth century BCE. Clothing and material culture: plain chitons, draped himatia and simple sandals; women in unpatterned peploi where present; no Roman togas.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a clay storage jar, fourth century BCE."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with an intact vessel and broken sherds, fourth century BCE."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with an unmarked wax tablet, fourth century BCE."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-correlation-and-causation",
+      "title": "Correlation and causation",
+      "period": "1890s",
+      "place": "Britain",
+      "context": "Britain, 1890s. Clothing and material culture: 1890s waistcoats, high-collared shirts, jackets, long skirts and lace-up shoes.",
+      "origin_note": "The selected setting is late-nineteenth-century statistical formalisation of correlation; questions about causation and association are much older and modern causal models came later.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Probabilistic Causation",
+          "url": "https://plato.stanford.edu/entries/causation-probabilistic/"
+        },
+        {
+          "title": "Chronology for 1890–1900, MacTutor History of Mathematics",
+          "url": "https://mathshistory.st-andrews.ac.uk//Chronology/27/"
+        }
+      ],
+      "clothing_and_material_culture": "Britain, 1890s. Clothing and material culture: 1890s waistcoats, high-collared shirts, jackets, long skirts and lace-up shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a coffee pot and tally records, 1890s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with workshop tools, 1890s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a coffee cup and workshop tools, 1890s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-falsifiability-and-the-limits-of-testing",
+      "title": "Falsifiability and the limits of testing",
+      "period": "1930s",
+      "place": "Vienna, Austria",
+      "context": "Vienna, Austria, 1930s. Clothing and material culture: 1930s suits, plain shirts and ties, wool skirts, cardigans and leather shoes.",
+      "origin_note": "The scene follows Popper’s early account of critical testing around the 1934 publication context; it does not claim that testing began then.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Karl Popper",
+          "url": "https://plato.stanford.edu/entries/popper/"
+        },
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/"
+        }
+      ],
+      "clothing_and_material_culture": "Vienna, Austria, 1930s. Clothing and material culture: 1930s suits, plain shirts and ties, wool skirts, cardigans and leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a wrapped test parcel, 1930s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a clay vessel inside an opened parcel, 1930s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a measuring rod and packing insert, 1930s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-models-and-their-assumptions",
+      "title": "Models and their assumptions",
+      "period": "seventeenth century",
+      "place": "Northern Italy",
+      "context": "Northern Italy, seventeenth century. Clothing and material culture: plain seventeenth-century doublets, breeches, stockings, long work skirts and leather shoes; no powdered wigs.",
+      "origin_note": "Early modern mathematical and physical modelling supplies a defensible formative context, not a unique invention date for models or simplification.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/"
+        },
+        {
+          "title": "Galileo Galilei, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/galileo/"
+        }
+      ],
+      "clothing_and_material_culture": "Northern Italy, seventeenth century. Clothing and material culture: plain seventeenth-century doublets, breeches, stockings, long work skirts and leather shoes; no powdered wigs.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with an inclined plane and wooden sphere, seventeenth century."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Seventeenth-century Italian investigators examine a simple wooden bridge model."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a rough stone and measuring tools, seventeenth century."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-uncertainty-and-intellectual-humility",
+      "title": "Uncertainty and intellectual humility",
+      "period": "fifth century BCE",
+      "place": "Athens, ancient Greece",
+      "context": "Athens, ancient Greece, fifth century BCE. Clothing and material culture: plain chitons, draped himatia and simple sandals; no laurels or Roman togas.",
+      "origin_note": "Socratic questioning is one formative context for acknowledging intellectual limits; humility also has distinct histories in other philosophical and religious traditions.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Modesty and Humility",
+          "url": "https://plato.stanford.edu/entries/modesty-humility/"
+        },
+        {
+          "title": "Wisdom, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/archives/spr2024/entries/wisdom/"
+        },
+        {
+          "title": "Socrates, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/socrates/"
+        }
+      ],
+      "clothing_and_material_culture": "Athens, ancient Greece, fifth century BCE. Clothing and material culture: plain chitons, draped himatia and simple sandals; no laurels or Roman togas.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a clay object under examination, fifth century BCE."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with an intact vessel and broken sherds, fifth century BCE."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with workshop tools, fifth century BCE."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-confirmation-bias",
+      "title": "Confirmation bias",
+      "period": "1960s",
+      "place": "London, Britain",
+      "context": "London, Britain, 1960s. Clothing and material culture: 1960s cardigans, collared shirts, straight trousers, knee-length skirts and low leather shoes.",
+      "origin_note": "The chosen period follows Wason’s 1960 hypothesis-testing work, a formative experimental setting for the modern discussion of confirmation bias.",
+      "sources": [
+        {
+          "title": "American Psychological Association — APA Dictionary of Psychology: confirmation bias",
+          "url": "https://dictionary.apa.org/confirmation-bias?campaignid=70161000001Msst&vid=1000013"
+        },
+        {
+          "title": "Wason’s 1960 experiment and later interpretations, ScienceDirect topic overview",
+          "url": "https://www.sciencedirect.com/topics/psychology/confirmation-bias"
+        }
+      ],
+      "clothing_and_material_culture": "London, Britain, 1960s. Clothing and material culture: 1960s cardigans, collared shirts, straight trousers, knee-length skirts and low leather shoes.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with paper cards, 1960s."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with a portable lamp, 1960s."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with paper cards, 1960s."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-fallacies-and-charitable-interpretation",
+      "title": "Fallacies and charitable interpretation",
+      "period": "fourth century BCE",
+      "place": "Athens, ancient Greece",
+      "context": "Athens, ancient Greece, fourth century BCE. Clothing and material culture: plain chitons, draped himatia, simple sandals and restrained hair; no Roman togas or fantasy armour.",
+      "origin_note": "Aristotle’s treatment of sophistical arguments is a formative source for fallacy study; the charitable-interpretation emphasis is a later methodological development, not assigned wholesale to antiquity.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Fallacies",
+          "url": "https://plato.stanford.edu/entries/fallacies/"
+        },
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Informal Logic",
+          "url": "https://plato.stanford.edu/entries/logic-informal/"
+        },
+        {
+          "title": "Aristotle’s Logic, Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/aristotle-logic/"
+        }
+      ],
+      "clothing_and_material_culture": "Athens, ancient Greece, fourth century BCE. Clothing and material culture: plain chitons, draped himatia, simple sandals and restrained hair; no Roman togas or fantasy armour.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Period scene with a small sculpture and low plinth, fourth century BCE."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Period scene with workshop tools, fourth century BCE."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Period scene with a portable lamp, fourth century BCE."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-formal-proof-and-empirical-evidence",
+      "title": "Formal proof and empirical evidence",
+      "period": "c. 300 BCE",
+      "place": "Alexandria, Hellenistic Egypt",
+      "context": "Greek chiton tunics, draped himation cloaks, leather sandals; papyrus rolls, reed pens and counting stones",
+      "origin_note": "Euclidean mathematical culture supplies one formative setting for deductive proof. Observation and mathematics have many earlier and later histories; the lesson does not claim a unique invention of reasoning here.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Philosophy of Mathematics, section 5.4 Mathematical Proof",
+          "url": "https://plato.stanford.edu/entries/philosophy-mathematics/"
+        },
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Probabilistic Causation",
+          "url": "https://plato.stanford.edu/entries/causation-probabilistic/"
+        },
+        {
+          "title": "Euclid biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+        },
+        {
+          "title": "Ancient Greek dress — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/ancient-greek-dress"
+        }
+      ],
+      "clothing_and_material_culture": "Greek chiton tunics, draped himation cloaks, leather sandals; papyrus rolls, reed pens and counting stones",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Mathematicians compare a papyrus diagram and counting stones."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Learners count the contents of four wicker baskets."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A Greek artisan measures a wooden crate with a ruler."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-g-del-s-ontological-argument",
+      "title": "Gödel’s ontological argument",
+      "period": "c. 1970",
+      "place": "Princeton, United States",
+      "context": "wool suit or cardigan, collared shirt, narrow tie, full trousers and leather shoes; paper notebooks and fountain pens",
+      "origin_note": "The surviving ontological-proof manuscript is dated 1970. Its modern modal-logic context is distinct from medieval ontological arguments.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Ontological Arguments, section 9 Gödel",
+          "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+        },
+        {
+          "title": "Kurt Gödel bibliography",
+          "url": "https://plato.stanford.edu/entries/goedel/"
+        }
+      ],
+      "clothing_and_material_culture": "wool suit or cardigan, collared shirt, narrow tie, full trousers and leather shoes; paper notebooks and fountain pens",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A logician compares two open notebooks."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two scholars examine a chain of wooden blocks."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A reader considers two notebooks beside a desk lamp."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-psychoanalysis-and-the-unconscious",
+      "title": "Psychoanalysis and the unconscious",
+      "period": "c. 1900",
+      "place": "Vienna, Austria",
+      "context": "late-Habsburg dark wool three-piece suits, high-collared long dresses, lace-up shoes; upholstered chairs, pocket notebook and fountain pen",
+      "origin_note": "Late-nineteenth-century Viennese psychoanalysis is the historical context of the theoretical family described. This illustration offers no diagnosis or treatment advice.",
+      "sources": [
+        {
+          "title": "Sigmund Freud (1856–1939)",
+          "url": "https://iep.utm.edu/freud/"
+        },
+        {
+          "title": "1.2 History of Psychology - Psychology",
+          "url": "https://openstax.org/books/psychology/pages/1-2-history-of-psychology"
+        }
+      ],
+      "clothing_and_material_culture": "late-Habsburg dark wool three-piece suits, high-collared long dresses, lace-up shoes; upholstered chairs, pocket notebook and fountain pen",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Two adults in Viennese period clothing converse in chairs."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A woman considers an unopened letter beside a travel bag."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A reader compares a diary and a household account book."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-freud-claims-influence-and-criticism",
+      "title": "Freud: claims, influence and criticism",
+      "period": "c. 1920",
+      "place": "Vienna, Austria",
+      "context": "early-1920s suits, waistcoats, ankle-length dresses and practical lace-up shoes; bound notebooks and a small rehearsal stool",
+      "origin_note": "The mature structural model belongs to the early twentieth century. The images distinguish interpretation and cultural influence from evidence.",
+      "sources": [
+        {
+          "title": "Sigmund Freud (1856–1939)",
+          "url": "https://iep.utm.edu/freud/"
+        },
+        {
+          "title": "1.2 History of Psychology - Psychology",
+          "url": "https://openstax.org/books/psychology/pages/1-2-history-of-psychology"
+        }
+      ],
+      "clothing_and_material_culture": "early-1920s suits, waistcoats, ankle-length dresses and practical lace-up shoes; bound notebooks and a small rehearsal stool",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A 1920s reader stands with a notebook beside a complete small table."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Theatre performers discuss a script during rehearsal."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two scholars compare notes in open books."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-anna-freud-and-psychoanalytic-development",
+      "title": "Anna Freud and psychoanalytic development",
+      "period": "c. 1927",
+      "place": "Vienna, Austria",
+      "context": "late-1920s simple dresses, cardigans and low practical shoes; children in knitted pullovers, shorts or simple dresses; wooden toys and paper observation books",
+      "origin_note": "The 1927 introduction to child psychoanalysis and the Viennese progressive-education context provide the formative setting. The nursery is fictional, not a reconstruction; later London nurseries extended this observational work.",
+      "sources": [
+        {
+          "title": "Our History | Anna Freud",
+          "url": "https://www.annafreud.org/about/our-history/"
+        },
+        {
+          "title": "Anna Freud’s Later Work - Freud Museum London",
+          "url": "https://www.freud.org.uk/schools/resources/anna-freud-life-and-work/later-work/"
+        }
+      ],
+      "clothing_and_material_culture": "late-1920s simple dresses, cardigans and low practical shoes; children in knitted pullovers, shorts or simple dresses; wooden toys and paper observation books",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A nursery caregiver observes children playing with blocks."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A caregiver records a child's changing participation in play."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two caregivers compare observation books beside wooden toys."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-edward-bernays-and-public-relations",
+      "title": "Edward Bernays and public relations",
+      "period": "c. 1928",
+      "place": "New York, United States",
+      "context": "1920s wool suits, waistcoats, ties, cloche hats or practical skirts and blouses; manual typewriter, news sheets and filing folders",
+      "origin_note": "The selected source includes a 1928 debate about sponsorship disclosure. The scene depicts a fictional publicity office rather than an actual campaign.",
+      "sources": [
+        {
+          "title": "Edward L. Bernays papers, 1777-1994",
+          "url": "https://www.loc.gov/item/mm78012534/"
+        },
+        {
+          "title": "Correspondence About \"This Business of Propaganda\" and the Ethics of Public Relations.",
+          "url": "https://www.loc.gov/item/mss12534_15/"
+        },
+        {
+          "title": "Housing the Edward L. Bernays Scrapbooks in the Manuscript Division | Guardians of Memory",
+          "url": "https://blogs.loc.gov/preservation/2022/11/housing-bernays-scrapbooks/"
+        }
+      ],
+      "clothing_and_material_culture": "1920s wool suits, waistcoats, ties, cloche hats or practical skirts and blouses; manual typewriter, news sheets and filing folders",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A 1920s editor examines a news sheet at a typewriter."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A reader compares a furniture report and sponsorship letter."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Three readers exchange different newspapers."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-behaviourism-and-operant-conditioning",
+      "title": "Behaviourism and operant conditioning",
+      "period": "c. 1938",
+      "place": "Cambridge, Massachusetts, United States",
+      "context": "1930s lab coats over collared shirts and wool trousers or simple skirts; mechanical counters, paper charts and a small tabletop response apparatus",
+      "origin_note": "The laboratory context recalls the formative experimental study of operant conditioning. The artwork does not depict distressing animal experiments.",
+      "sources": [
+        {
+          "title": "6.3 Operant Conditioning - Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+        },
+        {
+          "title": "1.2 History of Psychology - Psychology",
+          "url": "https://openstax.org/books/psychology/pages/1-2-history-of-psychology"
+        }
+      ],
+      "clothing_and_material_culture": "1930s lab coats over collared shirts and wool trousers or simple skirts; mechanical counters, paper charts and a small tabletop response apparatus",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A researcher studies a mechanical counter and paper record."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Volunteers solve wooden puzzles while attempts are recorded."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Researchers compare paper records and matching puzzle sets."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-b-f-skinner-and-behavioural-design",
+      "title": "B. F. Skinner and behavioural design",
+      "period": "c. 1950",
+      "place": "Massachusetts, United States",
+      "context": "mid-century tailored jackets, knitted cardigans, collared shirts, calf-length skirts and full trousers; paper forms and wooden library furniture",
+      "origin_note": "Mid-century behavioural design is shown through a fictional library, reflecting the lesson’s distinction between measured effects and ethical choices.",
+      "sources": [
+        {
+          "title": "1.2 History of Psychology - Psychology",
+          "url": "https://openstax.org/books/psychology/pages/1-2-history-of-psychology"
+        },
+        {
+          "title": "6.3 Operant Conditioning - Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+        }
+      ],
+      "clothing_and_material_culture": "mid-century tailored jackets, knitted cardigans, collared shirts, calf-length skirts and full trousers; paper forms and wooden library furniture",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A 1950s librarian with a notebook stands beside a complete book trolley."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Library workers move a returns table nearer a visitor."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A librarian listens to readers while checking a ledger."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-r-d-laing-and-the-divided-self",
+      "title": "R. D. Laing and the divided self",
+      "period": "c. 1960",
+      "place": "London, United Kingdom",
+      "context": "1960s wool suits, narrow ties, cardigans, knee-length skirts and plain shoes; personal diaries, paper institution logs and simple chairs",
+      "origin_note": "The selected date follows the 1960 publication of The Divided Self. Listening and archival comparison avoid romanticising distress or reducing a person to a label.",
+      "sources": [
+        {
+          "title": "University of Glasgow - R. D. Laing Collection",
+          "url": "https://www.gla.ac.uk/myglasgow/archivespecialcollections/discover/specialcollectionsa-z/rdlaingcollection/"
+        },
+        {
+          "title": "University of Glasgow :: World Changing:: Notable People",
+          "url": "https://worldchanging.glasgow.ac.uk/notable-people/?id=53"
+        }
+      ],
+      "clothing_and_material_culture": "1960s wool suits, narrow ties, cardigans, knee-length skirts and plain shoes; personal diaries, paper institution logs and simple chairs",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Two adults sit at equal height in attentive conversation."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Students compare a personal diary and an institutional log."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A 1960s reader pauses beside books and papers on a small table."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-eliza-and-the-projection-of-understanding",
+      "title": "ELIZA and the projection of understanding",
+      "period": "1964–1966",
+      "place": "MIT, Cambridge, Massachusetts, United States",
+      "context": "1960s shirts, narrow ties, cardigans, full trousers and modest skirts; electric typewriter-style paper terminal, paper output, cables and a complete equipment stand",
+      "origin_note": "The Weizenbaum Institute dates ELIZA’s development to 1964–1966. A paper terminal is appropriate; no laptop, smartphone or modern chat window appears.",
+      "sources": [
+        {
+          "title": "ELIZA—A Computer Program For the Study of Natural Language Communication Between Man and Machine",
+          "url": "https://logic.stanford.edu/complaw/readings/eliza.pdf"
+        },
+        {
+          "title": "ELIZA: Weizenbaum Institut",
+          "url": "https://www.weizenbaum-institut.de/w-100/exhibition-eliza/"
+        }
+      ],
+      "clothing_and_material_culture": "1960s shirts, narrow ties, cardigans, full trousers and modest skirts; electric typewriter-style paper terminal, paper output, cables and a complete equipment stand",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A 1960s user types at a paper-output terminal."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two visitors react differently to the same terminal response."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A researcher checks a paper response against a separate checklist."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-joseph-weizenbaum-and-responsibility",
+      "title": "Joseph Weizenbaum and responsibility",
+      "period": "c. 1976",
+      "place": "Cambridge, Massachusetts, United States",
+      "context": "1970s corduroy jackets, knitted pullovers, collared shirts, wider full trousers and low shoes; early terminal, line-printer paper and file folders",
+      "origin_note": "The 1970s setting follows the development of Weizenbaum’s public arguments about computing and judgment. It is an invented institutional decision scene.",
+      "sources": [
+        {
+          "title": "ELIZA: Weizenbaum Institut",
+          "url": "https://www.weizenbaum-institut.de/w-100/exhibition-eliza/"
+        },
+        {
+          "title": "ELIZA—A Computer Program For the Study of Natural Language Communication Between Man and Machine",
+          "url": "https://logic.stanford.edu/complaw/readings/eliza.pdf"
+        }
+      ],
+      "clothing_and_material_culture": "1970s corduroy jackets, knitted pullovers, collared shirts, wider full trousers and low shoes; early terminal, line-printer paper and file folders",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A scholar pauses between a computer terminal and a visitor's file."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two 1970s readers compare paper documents at a small round table."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Adults examine applications, procedures and a computer printout."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-marshall-mcluhan-and-media-environments",
+      "title": "Marshall McLuhan and media environments",
+      "period": "c. 1964",
+      "place": "Toronto, Canada",
+      "context": "early-1960s tailored jackets, narrow ties, cardigans and below-knee skirts; newspapers, tabletop radio and rounded-cabinet television",
+      "origin_note": "The selected period is the formative media-environment discussion around Understanding Media. Whole period devices are objects within the vignette, not framing panels.",
+      "sources": [
+        {
+          "title": "HERBERT MARSHALL McLUHAN (1911-1980) | RPO",
+          "url": "https://rpo.library.utoronto.ca/content/herbert-marshall-mcluhan-1911-1980"
+        },
+        {
+          "title": "Commonly Asked Questions about McLuhan – The Estate of Marshall McLuhan",
+          "url": "https://marshallmcluhan.com/common-questions/"
+        }
+      ],
+      "clothing_and_material_culture": "early-1960s tailored jackets, narrow ties, cardigans and below-knee skirts; newspapers, tabletop radio and rounded-cabinet television",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "People compare a newspaper, radio and rounded-cabinet television."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Cooperative members compare a paper notice and a radio."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Three readers attend to different media around one table."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-jean-fran-ois-lyotard-and-narratives-of-knowledge",
+      "title": "Jean-François Lyotard and narratives of knowledge",
+      "period": "c. 1979",
+      "place": "France and Quebec",
+      "context": "late-1970s jackets, roll-neck sweaters, modest blouses, flared trousers and practical skirts; typed research reports, bound books and filing cards",
+      "origin_note": "The Postmodern Condition was commissioned for a Quebec universities council and published in 1979. The illustration shows a fictional funding conversation, not an actual meeting.",
+      "sources": [
+        {
+          "title": "Jean François Lyotard",
+          "url": "https://plato.stanford.edu/entries/lyotard/"
+        },
+        {
+          "title": "Techno-Utopia and Techno-Apocalypse in Global Capitalism",
+          "url": "https://www.cambridge.org/core/elements/abs/technoutopia-and-technoapocalypse-in-global-capitalism/F89E6C3AED596CEB50DD3C2E5B21CE46"
+        }
+      ],
+      "clothing_and_material_culture": "late-1970s jackets, roll-neck sweaters, modest blouses, flared trousers and practical skirts; typed research reports, bound books and filing cards",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Scholars compare notebooks, books and a typed report."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A librarian presents handwritten language records to administrators."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Researchers make room for different bundles of evidence."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-michel-foucault-and-power-knowledge",
+      "title": "Michel Foucault and power/knowledge",
+      "period": "c. 1975",
+      "place": "Paris, France",
+      "context": "1970s roll-neck sweaters, plain jackets, wide trousers, knee-length skirts and leather shoes; paper files, index cards and an examination desk",
+      "origin_note": "The setting follows the mid-1970s genealogical account of institutions and knowledge. Images use ordinary records, not caricatures of imprisonment or suffering.",
+      "sources": [
+        {
+          "title": "Michel Foucault",
+          "url": "https://plato.stanford.edu/entries/foucault/"
+        },
+        {
+          "title": "TECHNOCRACY | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/technocracy"
+        }
+      ],
+      "clothing_and_material_culture": "1970s roll-neck sweaters, plain jackets, wide trousers, knee-length skirts and leather shoes; paper files, index cards and an examination desk",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A researcher examines an index and paper files."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "An administrator times learners choosing wooden tasks."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Researchers inspect older papers beneath a chart."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-normalising-a-failing-system",
+      "title": "Normalising a failing system: Alexei Yurchak",
+      "period": "c. 1970",
+      "place": "Late Soviet Union",
+      "context": "plain wool suits, knit cardigans, collared shirts, knee-length dresses and practical shoes; paper agendas, plain wooden chairs and an ordinary book-lending shelf",
+      "origin_note": "The 1950s–1980s is the historical subject of the anthropological study, not its publication era. Anonymous people and ordinary meeting/lending activities form an invented illustration rather than a reconstruction of a particular event.",
+      "sources": [
+        {
+          "title": "Everything Was Forever, Until It Was No More: The Last Soviet Generation",
+          "url": "https://press.princeton.edu/books/paperback/9780691284484/everything-was-forever-until-it-was-no-more"
+        }
+      ],
+      "clothing_and_material_culture": "plain wool suits, knit cardigans, collared shirts, knee-length dresses and practical shoes; paper agendas, plain wooden chairs and an ordinary book-lending shelf",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Three association members read an agenda and exchange a book."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Members exchange borrowed books beside a ceremonial lectern."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Readers reorganise books while retaining a familiar agenda."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-karl-marx-and-historical-materialism",
+      "title": "Karl Marx and historical materialism",
+      "period": "c. 1848",
+      "place": "Western Europe",
+      "context": "Victorian wool frock coats, waistcoats, long work aprons, full skirts, caps and lace-up boots; hand tools, bound ledgers and paper petitions",
+      "origin_note": "The mid-nineteenth-century development of historical materialism in industrial Europe supplies the context. Anonymous workers and readers illustrate relationships, not a likeness or actual political event.",
+      "sources": [
+        {
+          "title": "Karl Marx",
+          "url": "https://plato.stanford.edu/entries/marx/"
+        },
+        {
+          "title": "Historical Materialism",
+          "url": "https://www.cambridge.org/core/books/abs/karl-marx/historical-materialism/450709ADA1EB1B70FFBD0058CBDC15C0"
+        }
+      ],
+      "clothing_and_material_culture": "Victorian wool frock coats, waistcoats, long work aprons, full skirts, caps and lace-up boots; hand tools, bound ledgers and paper petitions",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A Victorian scholar and worker examine a ledger and hand tools."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Workers consider shared tools and an ownership ledger."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A worker and reader compare a petition with a workshop ledger."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-public-choice-theory",
+      "title": "Public choice theory",
+      "period": "c. 1962",
+      "place": "Virginia, United States",
+      "context": "early-1960s suits and narrow ties, cardigans and below-knee skirts; paper ballots, budget ledgers and municipal engineering drawings",
+      "origin_note": "The early-1960s setting corresponds to the formative public-choice programme. The council and fountain are invented examples, not claims about a particular municipality.",
+      "sources": [
+        {
+          "title": "What is public choice theory? | UBS Nobel Perspectives",
+          "url": "https://www.ubs.com/global/en/our-firm/what-we-do/our-brand/nobel-perspectives/laureates/political-economy/what-is-public-choice-theory.html"
+        },
+        {
+          "title": "James M. Buchanan | National Endowment for the Humanities",
+          "url": "https://www.neh.gov/about/awards/national-humanities-medals/james-m-buchanan"
+        }
+      ],
+      "clothing_and_material_culture": "early-1960s suits and narrow ties, cardigans and below-knee skirts; paper ballots, budget ledgers and municipal engineering drawings",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Economists compare voting rules and a budget ledger."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two committee members compare a water-basin model, old pipe and budget ledger."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Residents weigh maintenance plans and future costs."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-james-m-buchanan-and-institutional-incentives",
+      "title": "James M. Buchanan and institutional incentives",
+      "period": "c. 1962",
+      "place": "Virginia, United States",
+      "context": "early-1960s jackets, knitted pullovers, ties, full trousers and simple below-knee dresses; written rules, paper voting slips and garden hand tools",
+      "origin_note": "Constitutional political economy distinguishes choices of rules from choices under rules. A fictional cooperative makes this visible without treating its members as uniformly selfish.",
+      "sources": [
+        {
+          "title": "James M. Buchanan | National Endowment for the Humanities",
+          "url": "https://www.neh.gov/about/awards/national-humanities-medals/james-m-buchanan"
+        },
+        {
+          "title": "What is public choice theory? | UBS Nobel Perspectives",
+          "url": "https://www.ubs.com/global/en/our-firm/what-we-do/our-brand/nobel-perspectives/laureates/political-economy/what-is-public-choice-theory.html"
+        }
+      ],
+      "clothing_and_material_culture": "early-1960s jackets, knitted pullovers, ties, full trousers and simple below-knee dresses; written rules, paper voting slips and garden hand tools",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Cooperative members discuss voting rules around a garden table."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Gardeners consider voting rules before a greenhouse proposal."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Members listen to a dissenter before casting votes."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-objectivism-and-ayn-rand",
+      "title": "Objectivism and Ayn Rand",
+      "period": "c. 1957",
+      "place": "New York, United States",
+      "context": "1950s tailored suits, fitted blouses, calf-length skirts and full trousers; drafting board, fountain pen and paper contracts",
+      "origin_note": "The 1950s setting reflects the mature public presentation of Objectivism. The woman designer is an invented character rather than a portrait of the author.",
+      "sources": [
+        {
+          "title": "Ayn Rand",
+          "url": "https://plato.stanford.edu/entries/ayn-rand/"
+        },
+        {
+          "title": "What is public choice theory? | UBS Nobel Perspectives",
+          "url": "https://www.ubs.com/global/en/our-firm/what-we-do/our-brand/nobel-perspectives/laureates/political-economy/what-is-public-choice-theory.html"
+        }
+      ],
+      "clothing_and_material_culture": "1950s tailored suits, fitted blouses, calf-length skirts and full trousers; drafting board, fountain pen and paper contracts",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A 1950s woman designer considers a contract beside her drafting easel."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A 1950s designer and colleague consider a workshop model and paper contract."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two adults discuss constraints at a drafting table."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-techno-utopianism",
+      "title": "Techno-utopianism",
+      "period": "c. 1620s",
+      "place": "England",
+      "context": "early-Stuart doublets, modest ruffs or falling collars, breeches, stockings, long skirts and leather shoes; hand tools, mechanical models and paper plans",
+      "origin_note": "Early-modern technological utopian writing supplies a formative context. This is one lineage, not the claim that all technological optimism began in England.",
+      "sources": [
+        {
+          "title": "Techno-Utopia and Techno-Apocalypse in Global Capitalism",
+          "url": "https://www.cambridge.org/core/elements/abs/technoutopia-and-technoapocalypse-in-global-capitalism/F89E6C3AED596CEB50DD3C2E5B21CE46"
+        },
+        {
+          "title": "HERBERT MARSHALL McLUHAN (1911-1980) | RPO",
+          "url": "https://rpo.library.utoronto.ca/content/herbert-marshall-mcluhan-1911-1980"
+        },
+        {
+          "title": "Philosophy of Technology",
+          "url": "https://plato.stanford.edu/entries/technology/"
+        }
+      ],
+      "clothing_and_material_culture": "early-Stuart doublets, modest ruffs or falling collars, breeches, stockings, long skirts and leather shoes; hand tools, mechanical models and paper plans",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Early-modern inquirers examine a waterwheel and glass vessel."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "An inventor's model meets a resident's practical concern."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Townspeople compare an ideal town model with maintenance tools."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-technocracy",
+      "title": "Technocracy",
+      "period": "c. 1919",
+      "place": "United States",
+      "context": "late-1910s wool suits, waistcoats, long work coats, ankle-length skirts and lace-up shoes; slide rules, engineering paper plans and mechanical gauges",
+      "origin_note": "The term technocracy is conventionally traced to 1919; expert governance has earlier histories. The selected scene concerns the distinction between technical estimates and public values.",
+      "sources": [
+        {
+          "title": "TECHNOCRACY | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/technocracy"
+        },
+        {
+          "title": "Michel Foucault",
+          "url": "https://plato.stanford.edu/entries/foucault/"
+        },
+        {
+          "title": "Technocracy etymology",
+          "url": "https://www.etymonline.com/word/technocracy"
+        }
+      ],
+      "clothing_and_material_culture": "late-1910s wool suits, waistcoats, long work coats, ankle-length skirts and lace-up shoes; slide rules, engineering paper plans and mechanical gauges",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A 1910s engineer studies a flood-barrier plan and sluice model."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Engineers explain a barrier model to concerned residents."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A resident and engineer compare plans and household concerns."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-managerialism-and-the-rule-of-metrics",
+      "title": "Managerialism and the rule of metrics",
+      "period": "c. 1911",
+      "place": "United States",
+      "context": "early-twentieth-century waistcoats, work aprons, collared blouses, long skirts and lace-up boots; mechanical stopwatch, ledger and hand repair tools",
+      "origin_note": "Scientific management is a formative source of quantified work measurement. The contemporary critique discussed in the lesson is not misattributed to this earlier scene.",
+      "sources": [
+        {
+          "title": "The Tyranny of Metrics | Princeton University Press",
+          "url": "https://press.princeton.edu/books/hardcover/9780691174952/the-tyranny-of-metrics"
+        },
+        {
+          "title": "6.3 Operant Conditioning - Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+        },
+        {
+          "title": "The principles of scientific management — Smithsonian",
+          "url": "https://www.si.edu/object/principles-scientific-management-frederick-winslow-taylor%3Asiris_sil_1100089"
+        }
+      ],
+      "clothing_and_material_culture": "early-twentieth-century waistcoats, work aprons, collared blouses, long skirts and lace-up boots; mechanical stopwatch, ledger and hand repair tools",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A manager holds a stopwatch beside a repair worker."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Repairers choose between quick jobs and a difficult clock."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A returning customer presents a faulty object beside a repair ledger."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-leo-strauss-philosophy-interpretation-and-dispute",
+      "title": "Leo Strauss: philosophy, interpretation and dispute",
+      "period": "c. 1950",
+      "place": "Chicago, United States",
+      "context": "mid-century wool suits, cardigans, narrow ties, full trousers and calf-length skirts; clothbound books, pencils and library reading desks",
+      "origin_note": "The modern interpretive debate is situated in a mid-century seminar rather than depicting the ancient subjects of the books as if they were the modern author.",
+      "sources": [
+        {
+          "title": "Leo Strauss",
+          "url": "https://plato.stanford.edu/entries/strauss-leo/"
+        },
+        {
+          "title": "Jean François Lyotard",
+          "url": "https://plato.stanford.edu/entries/lyotard/"
+        }
+      ],
+      "clothing_and_material_culture": "mid-century wool suits, cardigans, narrow ties, full trousers and calf-length skirts; clothbound books, pencils and library reading desks",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Three mid-century readers discuss a book around a small round table."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Readers point to different passages while a third listens."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A mid-century reader compares an ancient-style clay lamp and a modern book."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-the-politics-of-fear",
+      "title": "The politics of fear",
+      "period": "c. 1651",
+      "place": "England",
+      "context": "mid-seventeenth-century plain wool coats, falling collars, breeches, stockings, simple coifs and long dresses; paper flood reports and lanterns",
+      "origin_note": "Fear and political order have many lineages. This selected early-modern setting reflects Hobbes’s seventeenth-century political context, while the published lesson also cites contemporary research.",
+      "sources": [
+        {
+          "title": "Anxiety and Democratic Citizenship",
+          "url": "https://www.cambridge.org/core/books/anxious-politics/anxiety-and-democratic-citizenship/67224B9ABBF192EDCD8B8538783F12C2"
+        },
+        {
+          "title": "The Fear of Fear in Political Theory",
+          "url": "https://www.cambridge.org/core/books/abs/for-against-together/fear-of-fear-in-political-theory/C46C6FD0798DBDEB20B1CD78B49183D0"
+        },
+        {
+          "title": "Hobbes’s Moral and Political Philosophy",
+          "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+        }
+      ],
+      "clothing_and_material_culture": "mid-seventeenth-century plain wool coats, falling collars, breeches, stockings, simple coifs and long dresses; paper flood reports and lanterns",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Early-modern townspeople compare conflicting flood reports."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Townspeople respond differently to a flood-barrier model."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A reader sets aside alarming news to hear a neighbour."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-markets-regulation-and-social-trust",
+      "title": "Markets, regulation and social trust",
+      "period": "c. 1776",
+      "place": "Scotland",
+      "context": "eighteenth-century wool coats, waistcoats, breeches, stockings, caps, long gowns and working aprons; balance scales, ledgers and hand-crafted goods",
+      "origin_note": "The Scottish Enlightenment supplies one formative moral-philosophical context for markets and trust. The lesson’s contemporary institutional evidence is not projected into a claim of unique origin.",
+      "sources": [
+        {
+          "title": "Why trust is important in business and finance: OECD Business and Finance Outlook 2019",
+          "url": "https://www.oecd.org/en/publications/oecd-business-and-finance-outlook-2019_af784794-en/full-report/component-3.html"
+        },
+        {
+          "title": "Strengthening trust: Going Digital: Shaping Policies, Improving Lives",
+          "url": "https://www.oecd.org/en/publications/going-digital-shaping-policies-improving-lives_9789264312012-en/full-report/component-12.html"
+        },
+        {
+          "title": "Adam Smith’s Moral and Political Philosophy",
+          "url": "https://plato.stanford.edu/entries/smith-moral-political/"
+        }
+      ],
+      "clothing_and_material_culture": "eighteenth-century wool coats, waistcoats, breeches, stockings, caps, long gowns and working aprons; balance scales, ledgers and hand-crafted goods",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An eighteenth-century merchant and customer inspect a kettle and scales."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A customer returns a damaged kettle to its maker."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Three adults agree a repair beside a ledger and scales."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-pre-socratic-approaches-to-nature",
+      "title": "Pre-Socratic approaches to nature",
+      "period": "c. fifth century BCE",
+      "place": "Greek-speaking eastern Mediterranean",
+      "context": "plain chiton tunics, draped wool himation cloaks and leather sandals; clay jars, reed pens and unlettered papyrus",
+      "origin_note": "The Greek-speaking eastern Mediterranean is a formative setting for the particular Presocratic tradition introduced. It is not a universal beginning of natural explanation.",
+      "sources": [
+        {
+          "title": "Presocratic Philosophy",
+          "url": "https://plato.stanford.edu/entries/presocratics/"
+        },
+        {
+          "title": "Ancient Greek dress — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/ancient-greek-dress"
+        }
+      ],
+      "clothing_and_material_culture": "plain chiton tunics, draped wool himation cloaks and leather sandals; clay jars, reed pens and unlettered papyrus",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Greek inquirers compare clear and muddy water."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Villagers offer competing explanations for a muddy stream."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A Greek reader compares papyrus rolls beside a water vessel."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-socrates-and-the-examined-life",
+      "title": "Socrates and the examined life",
+      "period": "c. 420 BCE",
+      "place": "Athens, Greece",
+      "context": "Athenian chiton tunics, himation cloaks and leather sandals; wax tablets, reed pens and simple stools",
+      "origin_note": "Fifth-century Athens is the setting of the Socratic questioning tradition. All figures are invented and no scene claims to recover an actual conversation.",
+      "sources": [
+        {
+          "title": "Socrates",
+          "url": "https://plato.stanford.edu/entries/socrates/"
+        },
+        {
+          "title": "Ancient Greek dress — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/ancient-greek-dress"
+        }
+      ],
+      "clothing_and_material_culture": "Athenian chiton tunics, himation cloaks and leather sandals; wax tablets, reed pens and simple stools",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Athenians question a claim in a conversational circle."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Greek interlocutors consider access across uneven stepping stones."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "An Athenian revises a wax tablet after a companion's objection."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-plato-and-philosophical-dialogue",
+      "title": "Plato and philosophical dialogue",
+      "period": "c. 370 BCE",
+      "place": "Athens, Greece",
+      "context": "classical Greek chitons, draped himation cloaks and leather sandals; papyrus rolls, reed pens and low wooden stools",
+      "origin_note": "Fourth-century Athens is the context of Plato’s dialogues. The figures are anonymous fictional speakers, not an illustration copied from a later famous painting.",
+      "sources": [
+        {
+          "title": "Plato",
+          "url": "https://plato.stanford.edu/entries/plato/"
+        },
+        {
+          "title": "Ancient Greek dress — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/ancient-greek-dress"
+        }
+      ],
+      "clothing_and_material_culture": "classical Greek chitons, draped himation cloaks and leather sandals; papyrus rolls, reed pens and low wooden stools",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Greek readers debate around a papyrus roll."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A Greek speaker's house model receives a listener's challenge."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "An objection turns a discussion among Greek interlocutors."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-aristotle-and-practical-wisdom",
+      "title": "Aristotle and practical wisdom",
+      "period": "c. 340 BCE",
+      "place": "Athens, Greece",
+      "context": "classical Greek tunics, himation cloaks and simple leather sandals; reed pipes, small lyre, wax tablets and stools",
+      "origin_note": "The setting reflects Aristotle’s fourth-century ethical context. A fictional music lesson illustrates situated judgment and does not reenact a biographical anecdote.",
+      "sources": [
+        {
+          "title": "Aristotle’s Ethics",
+          "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+        },
+        {
+          "title": "Ancient Greek dress — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/ancient-greek-dress"
+        }
+      ],
+      "clothing_and_material_culture": "classical Greek tunics, himation cloaks and simple leather sandals; reed pipes, small lyre, wax tablets and stools",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A Greek teacher sits beside a learner holding a lyre."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A teacher offers a calm correction during a lyre lesson."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Greek adults compare an abstract plan with a learner's lyre."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-epicurean-accounts-of-a-good-life",
+      "title": "Epicurean accounts of a good life",
+      "period": "c. 300 BCE",
+      "place": "Athens, Greece",
+      "context": "Hellenistic chiton tunics, himation cloaks and sandals; earthenware bowls, bread, olives and a simple low table",
+      "origin_note": "The early Hellenistic setting follows the Epicurean school. Friendship and modest needs are illustrated without copying historical iconography or implying that simplicity solves every injustice.",
+      "sources": [
+        {
+          "title": "Epicurus",
+          "url": "https://plato.stanford.edu/entries/epicurus/"
+        },
+        {
+          "title": "Ancient Greek dress — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/ancient-greek-dress"
+        }
+      ],
+      "clothing_and_material_culture": "Hellenistic chiton tunics, himation cloaks and sandals; earthenware bowls, bread, olives and a simple low table",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Greek friends share bread, olives and water."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A Greek host compares a simple meal with costly display."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Friends listen to a concern beside a simple meal."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-stoic-ethics-and-responsibility",
+      "title": "Stoic ethics and responsibility",
+      "period": "c. 300 BCE",
+      "place": "Athens, Greece",
+      "context": "Hellenistic chiton tunics, draped wool cloaks and leather sandals; walking staffs, clay cups and plain stools",
+      "origin_note": "The selected setting follows the early Stoic school in Athens; the tradition developed over later centuries too. Period-compatible assistance replaces the lesson’s modern train example.",
+      "sources": [
+        {
+          "title": "Stoicism",
+          "url": "https://plato.stanford.edu/entries/stoicism/"
+        },
+        {
+          "title": "Ancient Greek dress — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/ancient-greek-dress"
+        }
+      ],
+      "clothing_and_material_culture": "Hellenistic chiton tunics, draped wool cloaks and leather sandals; walking staffs, clay cups and plain stools",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Stoic learners discuss beside a plain clay cup."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A Greek traveller helps gather another person's dropped goods."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Greek neighbours share work and help an older person."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-ancient-scepticism",
+      "title": "Ancient scepticism",
+      "period": "c. third century BCE",
+      "place": "Hellenistic Greece",
+      "context": "Hellenistic Greek chiton tunics, himation cloaks and leather sandals; wax tablets, papyrus rolls and simple stools",
+      "origin_note": "The early Hellenistic period is the formative context for Academic and Pyrrhonian skeptical movements. The lesson also discusses later written testimony; anonymous early inquirers do not reproduce a claimed historical encounter.",
+      "sources": [
+        {
+          "title": "Ancient Skepticism",
+          "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+        },
+        {
+          "title": "Ancient Greek dress — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/ancient-greek-dress"
+        }
+      ],
+      "clothing_and_material_culture": "Hellenistic Greek chiton tunics, himation cloaks and leather sandals; wax tablets, papyrus rolls and simple stools",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Ancient inquirers examine one wooden object from different sides."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Reviewers debate a bridge model while another records their standards."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A Hellenistic reader compares two papyrus rolls beside a small table."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-cynicism-and-conventions",
+      "title": "Cynicism and conventions",
+      "period": "c. 330 BCE",
+      "place": "Athens and Corinth, Greece",
+      "context": "plain worn chiton tunics, rough himation cloaks, sandals or bare feet; walking staffs, cloth bags and repaired clay cups",
+      "origin_note": "The fourth-century Cynic context includes men and women challenging convention. Figures are invented; memorable later anecdotes are not depicted as secure biography.",
+      "sources": [
+        {
+          "title": "Cynics",
+          "url": "https://iep.utm.edu/cynics/"
+        },
+        {
+          "title": "Ancient Greek dress — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/ancient-greek-dress"
+        }
+      ],
+      "clothing_and_material_culture": "plain worn chiton tunics, rough himation cloaks, sandals or bare feet; walking staffs, cloth bags and repaired clay cups",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A woman philosopher in a rough Greek cloak challenges conventions."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A guest brings a repaired cup to a Greek feast."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Greek interlocutors compare a small bag and a basket of ornaments."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-greek-philosophy-in-medieval-transmission",
+      "title": "Greek philosophy in medieval transmission",
+      "period": "c. ninth century CE",
+      "place": "Baghdad, Abbasid world",
+      "context": "long loose layered tunics and robes, cloth headwraps and simple leather slippers; reed pens, paper manuscripts, small inkpots and low bookstands",
+      "origin_note": "The ninth-century Arabic translation movement, including Syriac and Greek sources, provides the lesson’s bounded setting. This does not claim one religion or city exclusively preserved philosophy.",
+      "sources": [
+        {
+          "title": "Greek Sources in Arabic and Islamic Philosophy",
+          "url": "https://plato.stanford.edu/entries/arabic-islamic-greek/"
+        }
+      ],
+      "clothing_and_material_culture": "long loose layered tunics and robes, cloth headwraps and simple leather slippers; reed pens, paper manuscripts, small inkpots and low bookstands",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Abbasid-era scholars compare manuscripts on low bookstands."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Translators discuss a word choice while a scribe prepares paper."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "An Abbasid-era scholar arranges manuscripts on a small table."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-humanism-and-the-renaissance",
+      "title": "Humanism and the Renaissance",
+      "period": "c. 1400–1430",
+      "place": "Florence, Italy",
+      "context": "early-fifteenth-century Florentine long gowns, fitted doublets, hose, soft caps and leather shoes; paper codices, quill pens and small civic models",
+      "origin_note": "The illustration uses the Renaissance practices discussed, not the twentieth-century invention of the historiographical label. The distinction is retained in the lesson.",
+      "sources": [
+        {
+          "title": "Civic Humanism",
+          "url": "https://plato.stanford.edu/entries/humanism-civic/"
+        }
+      ],
+      "clothing_and_material_culture": "early-fifteenth-century Florentine long gowns, fitted doublets, hose, soft caps and leather shoes; paper codices, quill pens and small civic models",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Florentine humanists compare a codex at a writing desk."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Renaissance students connect classical reading with a civic fountain model."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A Florentine reader and craft worker examine an older repaired fountain."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-enlightenment-and-public-reason",
+      "title": "Enlightenment and public reason",
+      "period": "c. 1780",
+      "place": "European Enlightenment reading society",
+      "context": "late-eighteenth-century coats, waistcoats, breeches, stockings, long gowns and practical shoes; printed pamphlets, quill pens and bound books",
+      "origin_note": "An eighteenth-century reading society is one formative context for public reason. Clothing and unequal access belong to that setting; universal participation is not assumed.",
+      "sources": [
+        {
+          "title": "Enlightenment",
+          "url": "https://plato.stanford.edu/entries/enlightenment/"
+        }
+      ],
+      "clothing_and_material_culture": "late-eighteenth-century coats, waistcoats, breeches, stockings, long gowns and practical shoes; printed pamphlets, quill pens and bound books",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An eighteenth-century reading society discusses printed pamphlets."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A woman reader brings an objection to a reading group."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Readers exchange a pamphlet and make room for an empty chair."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-existentialism-and-responsibility",
+      "title": "Existentialism and responsibility",
+      "period": "c. 1945",
+      "place": "Paris, France",
+      "context": "1940s wool coats, plain suits, high-waisted full trousers, knee-length skirts and low shoes; notebooks, fountain pens and a modest café table",
+      "origin_note": "Postwar Paris is a formative context for the particular existentialist movement discussed. The tradition has nineteenth-century and religious antecedents; no portrait is copied.",
+      "sources": [
+        {
+          "title": "Existentialism",
+          "url": "https://plato.stanford.edu/entries/existentialism/"
+        }
+      ],
+      "clothing_and_material_culture": "1940s wool coats, plain suits, high-waisted full trousers, knee-length skirts and low shoes; notebooks, fountain pens and a modest café table",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Postwar Parisian thinkers discuss a choice at a café table."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A 1940s administrator pauses over a neighbour's application."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Adults compare a rules folder with a handwritten proposal."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-phenomenology-and-experience",
+      "title": "Phenomenology and experience",
+      "period": "c. 1910",
+      "place": "Germany",
+      "context": "early-twentieth-century wool suits, waistcoats, long skirts, plain blouses, walking shoes and felt hats; notebooks, fountain pens and walking staffs",
+      "origin_note": "Early-twentieth-century German phenomenology is a formative setting for the discipline. Its later embodied analyses are illustrated through ordinary experience rather than presented as a single founder’s doctrine.",
+      "sources": [
+        {
+          "title": "Phenomenology",
+          "url": "https://plato.stanford.edu/entries/phenomenology/"
+        }
+      ],
+      "clothing_and_material_culture": "early-twentieth-century wool suits, waistcoats, long skirts, plain blouses, walking shoes and felt hats; notebooks, fountain pens and walking staffs",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An early-twentieth-century observer describes a bench and sapling."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Travellers see different possibilities in one railway model."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two period readers compare notebooks and viewpoints."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-modern-and-contemporary-ethics",
+      "title": "Modern and contemporary ethics",
+      "period": "c. 1958–1965",
+      "place": "Oxford, England",
+      "context": "The modern revival of virtue ethics, rather than its ancient beginnings.",
+      "origin_note": "Anscombe’s 1958 intervention is a documented formative moment of this specifically modern comparison. Virtue ethics itself has much earlier Greek and other histories.",
+      "sources": [
+        {
+          "title": "Virtue Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-virtue/"
+        }
+      ],
+      "clothing_and_material_culture": "Everyday late-1950s wool skirts, cardigans, collared shirts, tweed jackets and lace-up shoes; hardback books and fountain pens; no laptops.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A mid-century philosopher reading a book."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two philosophers discussing books at a table."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A courier returning a parcel to a neighbour."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-galileo-and-evidence",
+      "title": "Galileo and evidence",
+      "period": "1609–1610",
+      "place": "Padua and Venice, Italian peninsula",
+      "context": "A formative setting for Galileo’s telescopic observations.",
+      "origin_note": "The 1609 improved spyglass and 1610 publication are documented; the anonymous observer is not a portrait or a reconstruction of a specific night.",
+      "sources": [
+        {
+          "title": "Galileo Galilei",
+          "url": "https://plato.stanford.edu/entries/galileo/"
+        }
+      ],
+      "clothing_and_material_culture": "Early-seventeenth-century doublet, knee breeches, hose, low shoes and simple cloak; long narrow refracting spyglass and bound notebook; no modern telescope mount.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An early astronomer observing through a spyglass."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two observers comparing a pendulum and their notes."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A scholar comparing celestial sketches and a spyglass."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-richard-feynman-and-scientific-integrity",
+      "title": "Richard Feynman and scientific integrity",
+      "period": "1974",
+      "place": "California, United States",
+      "context": "The era of Feynman’s public address on scientific integrity.",
+      "origin_note": "The Caltech source identifies the 1974 address. The garden comparison is the lesson’s invented example, transposed into the same period rather than depicted as a historical experiment.",
+      "sources": [
+        {
+          "title": "Cargo Cult Science",
+          "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm"
+        }
+      ],
+      "clothing_and_material_culture": "1970s open-collared shirt, flared trousers, simple skirt and practical shoes; paper records and analogue measuring tools; no laptops.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A researcher comparing two potted seedlings."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two researchers noticing unequal light on their plants."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A scientist checking results against a notebook."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-stephen-hawking-and-explaining-cosmology",
+      "title": "Stephen Hawking and explaining cosmology",
+      "period": "c. 1970–1975",
+      "place": "Cambridge, England",
+      "context": "The formative period of theoretical work connecting black holes and quantum radiation.",
+      "origin_note": "The Cambridge chronology supports the research context; this vignette represents anonymous mathematical inquiry, not a literal photograph, likeness or claim that radiation was observed.",
+      "sources": [
+        {
+          "title": "Stephen Hawking: Milestones of a life in physics",
+          "url": "https://www.maths.cam.ac.uk/features/node/5"
+        },
+        {
+          "title": "The Origins of the Universe: Black holes and quantum gravity",
+          "url": "https://www.ctc.cam.ac.uk/outreach/origins/black_holes_four.php"
+        }
+      ],
+      "clothing_and_material_culture": "1970s knitwear, collared shirts, straight or gently flared trousers and sensible shoes; chalk, paper and a small abstract sphere model, without readable equations.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A physicist considering a symbolic black-hole model."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two physicists comparing a model with research notes."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A researcher comparing two physical models."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-carl-sagan-and-critical-wonder",
+      "title": "Carl Sagan and critical wonder",
+      "period": "c. 1960–1980",
+      "place": "United States",
+      "context": "An era of planetary science and public scientific communication.",
+      "origin_note": "The museum biography documents Sagan’s 1960 doctorate and later work. The observer remains anonymous; the lights are an invented investigation rather than an alleged sighting.",
+      "sources": [
+        {
+          "title": "Carl Sagan and the Quest for Life in the Universe",
+          "url": "https://www.amnh.org/learn-teach/curriculum-collections/cosmic-horizons-book/carl-sagan-quest-for-life"
+        }
+      ],
+      "clothing_and_material_culture": "Mid-century jackets, 1970s turtleneck, plain trousers and practical shoes; optical telescope, paper sky chart without readable labels and mechanical wristwatch.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An astronomer adjusting a small telescope."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two observers recording the time of an unfamiliar light."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A science communicator discussing a planet model."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-norbert-wiener-and-the-responsibilities-of-control",
+      "title": "Norbert Wiener and the responsibilities of control",
+      "period": "c. 1948–1962",
+      "place": "Massachusetts, United States",
+      "context": "The early period of cybernetics and discussion of responsibility for automated goals.",
+      "origin_note": "The first Cybernetics edition appeared in 1948 and a revised edition in 1961. Anonymous technicians and a library-heating analogy connect period material culture with the lesson, not a claimed historical installation.",
+      "sources": [
+        {
+          "title": "Cybernetics or Control and Communication in the Animal and the Machine",
+          "url": "https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/"
+        },
+        {
+          "title": "Management and the Computer of the Future: News release, March 1962",
+          "url": "https://cdn.libraries.mit.edu/dissemination/diponline/AC0069_NewReleases/NewsRelease_1960/AC0069_1962/AC0069_196203_007.pdf"
+        }
+      ],
+      "clothing_and_material_culture": "Wool suits or work shirts, plain calf-length skirt, leather shoes; analogue dials, thermostatic control, paper records and book stacks; no screens or modern smart devices.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An engineer examining a mechanical controller."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A librarian and student considering a cold reading space."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Engineers considering the people affected by a controller."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-jay-forrester-and-system-dynamics",
+      "title": "Jay Forrester and system dynamics",
+      "period": "c. 1956–1961",
+      "place": "Massachusetts, United States",
+      "context": "The emergence of industrial and system dynamics at MIT.",
+      "origin_note": "The MIT obituary documents Forrester’s move to Sloan in 1956 and development of the field. The shelves and delivery analogy is invented and does not reproduce a published diagram.",
+      "sources": [
+        {
+          "title": "Professor Emeritus Jay Forrester, digital computing and system dynamics pioneer, dies at 98",
+          "url": "https://news.mit.edu/2016/professor-emeritus-jay-forrester-digital-computing-system-dynamics-pioneer-dies-1119"
+        },
+        {
+          "title": "modeling.pdf: System Dynamics Self Study",
+          "url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/resources/modeling/"
+        }
+      ],
+      "clothing_and_material_culture": "Late-1950s business suits, collared work shirts and practical shoes; paper order slips, mechanical adding machine and wooden shelves; no digital dashboards.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A researcher studying an accumulation-and-flow model."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A storekeeper discovering too many delayed deliveries."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two colleagues comparing stock and outstanding orders."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-murray-gell-mann-and-complexity",
+      "title": "Murray Gell-Mann and complexity",
+      "period": "c. 1984–1995",
+      "place": "Santa Fe, New Mexico, United States",
+      "context": "An interdisciplinary research setting around the early Santa Fe Institute.",
+      "origin_note": "The Institute’s memorial records its 1984 foundation. These original researchers and market analogies are not documentary scenes or specific published models.",
+      "sources": [
+        {
+          "title": "In memoriam: Murray Gell-Mann",
+          "url": "https://www.santafe.edu/news-center/news/murray-gell-mann-passes-away-89"
+        }
+      ],
+      "clothing_and_material_culture": "1980s shirts, plain sweaters, trousers, simple skirts and walking shoes; notebooks, wooden models and paper cards.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Researchers comparing arrangements of wooden pieces."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A market steward helping shoppers around a bottleneck."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two researchers studying a sapling at different scales."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-arthur-tansley-and-the-ecosystem-concept",
+      "title": "Arthur Tansley and the ecosystem concept",
+      "period": "1935",
+      "place": "Britain",
+      "context": "The period in which the ecosystem concept was published.",
+      "origin_note": "Tansley’s 1935 paper is the historical anchor; the imaginary pond investigation is not an attributed historical experiment.",
+      "sources": [
+        {
+          "title": "History of Ecological Sciences, Part 59: Niches, Biomes, Ecosystems, and Systems",
+          "url": "https://wildlife.onlinelibrary.wiley.com/doi/10.1002/bes2.1337"
+        },
+        {
+          "title": "History of Ecological Sciences, Part 59",
+          "url": "https://wildlife.onlinelibrary.wiley.com/doi/10.1002/bes2.1337"
+        }
+      ],
+      "clothing_and_material_culture": "1930s field jacket, belted trousers or practical skirt, sturdy shoes, simple collecting jars, dip net and paper notebook.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An ecologist studying water and pond plants."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two fieldworkers examining reeds, soil and water."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A researcher comparing a seedling and its surroundings."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-howard-odum-and-ecological-systems",
+      "title": "Howard Odum and ecological systems",
+      "period": "c. 1950–1957",
+      "place": "Florida, United States",
+      "context": "The Silver Springs period of quantitative systems ecology.",
+      "origin_note": "The University of Florida’s Odum Papers describe 1950s Silver Springs energy-flow research. The vignette is a conservative invented field scene, not an exact apparatus reconstruction.",
+      "sources": [
+        {
+          "title": "Howard T. Odum Papers",
+          "url": "https://findingaids.uflib.ufl.edu/repositories/2/resources/1304"
+        },
+        {
+          "title": "Silver Springs — H. T. Odum and Students, University of Florida",
+          "url": "https://findingaids.uflib.ufl.edu/repositories/2/archival_objects/260514"
+        }
+      ],
+      "clothing_and_material_culture": "1950s rolled-sleeve cotton shirts, high-waisted field trousers, plain sun hat and sturdy shoes; glass sample bottles, analogue meter and bound notebooks.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A field ecologist recording a spring-water sample."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two ecologists comparing inputs that support a plant."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A researcher considering connected aquatic life."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-w-d-hamilton-and-evolutionary-explanations",
+      "title": "W. D. Hamilton and evolutionary explanations",
+      "period": "c. 1964–1970",
+      "place": "Britain",
+      "context": "The formative publication era of Hamilton’s inclusive-fitness work.",
+      "origin_note": "Hamilton’s two 1964 papers are the documented theoretical anchor. The birds illustrate a hypothesis to investigate, not proof from appearance or a moral instruction to humans.",
+      "sources": [
+        {
+          "title": "Biological Altruism",
+          "url": "https://plato.stanford.edu/entries/altruism-biological/"
+        }
+      ],
+      "clothing_and_material_culture": "1960s practical wool jumper, plain field jacket, trousers and walking shoes; binoculars and pencil notebook, no digital equipment.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A biologist observing birds around a nest."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A fieldworker recording birds caring for nestlings."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two biologists questioning their field observations."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-richard-dawkins-and-evolutionary-metaphors",
+      "title": "Richard Dawkins and evolutionary metaphors",
+      "period": "c. 1976–1982",
+      "place": "Oxford, England",
+      "context": "The early period of the gene-centred evolutionary account and debate over its metaphors.",
+      "origin_note": "The scholarly source distinguishes replicators and interacting organisms and cites the 1976 and 1982 publications. This is a new botanical analogy, without anthropomorphic genes or copied cover imagery.",
+      "sources": [
+        {
+          "title": "Units and Levels of Selection",
+          "url": "https://plato.stanford.edu/entries/selection-units/"
+        }
+      ],
+      "clothing_and_material_culture": "1970s corduroy trousers, open-collared shirt, simple skirt and cardigan; hand lens, seed trays and paper notebook.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A biologist studying a seed head with a lens."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A botanist observing seeds and young plants."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two researchers comparing inherited plant traits."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-neutrinos-scientific-speculation-and-reactor-safeguards",
+      "title": "Neutrinos: scientific speculation and reactor safeguards",
+      "period": "c. 1987–1990",
+      "place": "Eastern Europe",
+      "context": "An early documented era of reactor-antineutrino measurement research.",
+      "origin_note": "Historical research records identify Rovno measurements in 1987. The illustration remains non-operational: anonymous people, closed generic instrument, no detector internals, reactor layout, dimensions or operating parameters.",
+      "sources": [
+        {
+          "title": "Nuclear Monitoring with Antineutrinos",
+          "url": "https://physics.aps.org/articles/v7/79"
+        },
+        {
+          "title": "A Method for Monitoring Reactor Neutrinos in the IAEA Safeguards Application",
+          "url": "https://conferences.iaea.org/event/292/contributions/24372/"
+        },
+        {
+          "title": "Historical reactor antineutrino measurement review, indexed thesis record",
+          "url": "https://inspirehep.net/files/c9bf61e71fa69093774332d9283a4639"
+        }
+      ],
+      "clothing_and_material_culture": "Late-1980s plain lab coats, collared shirts, trousers and closed shoes; paper logs and a closed generic cylindrical instrument.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Researchers discussing a closed measuring instrument."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A researcher comparing observations and background records."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two researchers checking a measurement log."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-william-blake-imagination-and-social-criticism",
+      "title": "William Blake: imagination and social criticism",
+      "period": "c. 1789–1794",
+      "place": "London, England",
+      "context": "The period of Blake’s paired Songs collections and social criticism.",
+      "origin_note": "Blake’s biography anchors this eighteenth-century engraver’s environment. All compositions are new: no Blake plate, character design, poem or signature is copied.",
+      "sources": [
+        {
+          "title": "About William Blake",
+          "url": "https://poets.org/poet/william-blake"
+        },
+        {
+          "title": "Poet Artist Prophet: William Blake",
+          "url": "https://blakesociety.org/blake/"
+        }
+      ],
+      "clothing_and_material_culture": "Late-Georgian waistcoats, plain coats, knee breeches, stockings and low shoes; long plain working dress and apron; copperplate tools and small hand press without copied plate designs.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A Georgian engraver pausing over a copperplate."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A shopkeeper and cleaner seeing the same place differently."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two Georgian readers considering different perspectives."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-wilfred-owen-witness-and-the-human-costs-of-war",
+      "title": "Wilfred Owen: witness and the human costs of war",
+      "period": "1917–1918",
+      "place": "Britain and the Western Front",
+      "context": "The First World War period in which Owen’s mature war poetry developed.",
+      "origin_note": "The Oxford account connects military service, hospitalisation and writing. The veteran and community-access scenes are invented, non-graphic and do not reproduce poem imagery or a portrait.",
+      "sources": [
+        {
+          "title": "Intro to WW1 Poetry: Wilfred Owen",
+          "url": "https://war.site.ox.ac.uk/fwwpda/tutorials/intro-ww1-poetry/intro-ww1-poetry-wilfred-owen"
+        }
+      ],
+      "clothing_and_material_culture": "British First World War wool service dress, puttees, lace-up boots and plain greatcoat; civilian 1910s long skirt and coat; period wooden chair or wheelchair with large spoked wheels.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A First World War soldier reflecting with a notebook."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Neighbours discussing access with a returning veteran."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A civilian listening to a veteran’s experience."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-poetry-as-a-lens-for-ethical-attention",
+      "title": "Poetry as a lens for ethical attention",
+      "period": "fourth century BCE",
+      "place": "Classical Athens",
+      "context": "An early documented context for philosophical debate over poetry’s ethical effects.",
+      "origin_note": "The broader debate has ancient and modern forms. Classical ethical criticism is one formative context, not a claim that poetry or moral attention was invented in Greece. The scenes are original analogies.",
+      "sources": [
+        {
+          "title": "Art and Epistemology",
+          "url": "https://iep.utm.edu/art-and-epistemology/"
+        },
+        {
+          "title": "Ethical Criticism of Art",
+          "url": "https://iep.utm.edu/ethical-criticism-of-art/"
+        },
+        {
+          "title": "Ethical Criticism of Art — Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/ethical-criticism-of-art/"
+        }
+      ],
+      "clothing_and_material_culture": "Plain chitons and draped himatia, simple sandals, wax tablets, reed pens and papyrus rolls; no modern bound books or theatrical masks copied from artworks.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An ancient reader noticing a waiting visitor."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two listeners attending to ordinary overlooked objects."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two ancient readers weighing emotion and judgment."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-sumerian-ethical-and-social-ideas",
+      "title": "Sumerian ethical and social ideas",
+      "period": "c. 2600–2000 BCE",
+      "place": "Southern Mesopotamia",
+      "context": "The early Sumerian wisdom-writing tradition and its later scribal transmission.",
+      "origin_note": "The Instructions of Šuruppag survives through a long manuscript history. These are anonymous scribal and household scenes, not portraits of a legendary speaker or copies of a tablet.",
+      "sources": [
+        {
+          "title": "The instructions of Šuruppag — ETCSL, University of Oxford",
+          "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.5.6.1"
+        },
+        {
+          "title": "Sumerian dress — Fashion Institute of Technology",
+          "url": "https://fashionhistory.fitnyc.edu/sumerian/"
+        }
+      ],
+      "clothing_and_material_culture": "Simple wrapped wool garments, modest woven skirts and draped shoulder cloths; reed stylus, small clay tablets, reed baskets and low stools; avoid later Assyrian royal costume.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A Sumerian scribe teaching a younger learner."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A Sumerian craftsperson discussing a repair with an apprentice."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two Sumerian learners questioning written advice."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-mesopotamian-accounts-of-order-and-obligation",
+      "title": "Mesopotamian accounts of order and obligation",
+      "period": "c. 1750 BCE",
+      "place": "Old Babylonian Mesopotamia",
+      "context": "A documented legal-codification era in Babylon.",
+      "origin_note": "The Hammurabi reference anchors one major legal tradition, not the invention of law or a claim that written rules secured equal rights. Anonymous parties illustrate a dispute; no royal stele is copied.",
+      "sources": [
+        {
+          "title": "Babylonian Law — Yale Avalon Project",
+          "url": "https://avalon.law.yale.edu/ancient/hammpre.asp"
+        }
+      ],
+      "clothing_and_material_culture": "Plain wrapped woven robes, simple fringe at hem, headcloth where appropriate, sandals; clay tablets, reed stylus, balance weights and ordinary tools, no later imperial helmets.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A Babylonian scribe recording a workshop dispute."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "An owner and apprentice examining a damaged tool."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Babylonian neighbours comparing goods before a scribe."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-ancient-egyptian-ethical-and-cosmological-ideas",
+      "title": "Ancient Egyptian ethical and cosmological ideas",
+      "period": "c. 2500–2200 BCE",
+      "place": "Old Kingdom Egypt",
+      "context": "An early attested Old Kingdom horizon for maat and the relationship between order and just conduct.",
+      "origin_note": "Maat is attested in the Old Kingdom; this broad late-Old-Kingdom setting uses an early defensible documentary horizon, not an exact invention date. The ordinary scribal scenes are original analogies, not reconstructions of a funerary judgment, a deity or a specific ancient event.",
+      "sources": [
+        {
+          "title": "Maat — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/545360"
+        },
+        {
+          "title": "Maat (deity) — EBSCO Research Starters, Alexandra Uth, 2022",
+          "url": "https://www.ebsco.com/research-starters/religion-and-philosophy/maat-deity/"
+        },
+        {
+          "title": "Dual Maat in the Coffin Texts — Tokihisa Higo, 2018; Old Kingdom textual context",
+          "url": "https://www.jstage.jst.go.jp/article/jorient/60/2/60_157/_article/-char/en"
+        }
+      ],
+      "clothing_and_material_culture": "Simple linen wraps and kilts, plain shoulder cloths, close-cropped hair or modest simple hair, sandals; reed pen, palette, papyrus, small grain baskets and balance.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An Egyptian scribe considering a balance and grain baskets."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Old Kingdom clerks listening beside a rolled papyrus and reed pens."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "An Egyptian steward and worker discussing a grain allocation."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-minoan-evidence-and-the-limits-of-reconstruction",
+      "title": "Minoan evidence and the limits of reconstruction",
+      "period": "c. 1700–1450 BCE",
+      "place": "Bronze Age Crete",
+      "context": "The period of Linear A use in Minoan administrative contexts.",
+      "origin_note": "Linear A is undeciphered, so no complete Minoan ethical system is invented. Anonymous people handle accounting objects; the illustration does not claim to reconstruct beliefs, translate signs or copy an artefact.",
+      "sources": [
+        {
+          "title": "Writing in Bronze Age Crete: Minoan Linear A — Cambridge",
+          "url": "https://www.cambridge.org/core/elements/abs/writing-in-bronze-age-crete/5D5094CF9E6B118C94AD0554E3D9762A"
+        }
+      ],
+      "clothing_and_material_culture": "Conservative plain wrapped linen or wool garments, simple belted tunics, sandals, clay sealings, shallow baskets and undecorated storage jars; no modern fantasy priestess costume.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A Cretan record-keeper examining a clay sealing."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two Cretan craftspeople comparing a tablet and storage jar."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A Cretan learner comparing objects with an older colleague."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-buddhist-approaches-to-compassion-and-suffering",
+      "title": "Buddhist approaches to compassion and suffering",
+      "period": "c. fifth–fourth centuries BCE",
+      "place": "Northern Indian subcontinent",
+      "context": "An early Buddhist ethical setting in the northern Indian region.",
+      "origin_note": "The Buddha’s date is debated; fifth-century BCE is a cautious scholarly anchor, not an exact founding date for every Buddhist tradition. These are anonymous laypeople, not a founder, sacred episode or copied icon.",
+      "sources": [
+        {
+          "title": "Ethics in Indian Buddhism — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/ethics-indian-buddhism/"
+        },
+        {
+          "title": "Buddha — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/buddha/"
+        }
+      ],
+      "clothing_and_material_culture": "Plain wrapped lower garments and unstitched shoulder cloths, simple sandals or bare feet; clay water pot, woven basket and walking staff; no later East Asian monastic costume.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An early Indian traveller offering water to a tired visitor."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two early Indian travellers clarifying a route with twigs."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A traveller noticing and easing another person’s discomfort."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-jain-approaches-to-nonviolence",
+      "title": "Jain approaches to nonviolence",
+      "period": "c. sixth–fifth centuries BCE",
+      "place": "Northern India",
+      "context": "An early historical Jain context associated with Mahavira’s teaching era.",
+      "origin_note": "Jain tradition understands its teachings as much older and recurrent; this is a historical context, not a claim that non-harm or Jainism was invented at one date. Figures are laypeople, not ascetics or sacred teachers.",
+      "sources": [
+        {
+          "title": "Jain Philosophy — Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/jain/"
+        }
+      ],
+      "clothing_and_material_culture": "Plain wrapped lower cloths and shoulder shawls, simple sandals, woven grain baskets and clay pots; no later sect-specific ascetic attributes, modern café equipment or ornate royal dress.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An early Indian grain seller noticing a small beetle."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two early Indian merchants considering their supplies."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A craftsperson moving an insect-bearing leaf out of harm."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-hindu-traditions-of-duty-care-and-inquiry",
+      "title": "Hindu traditions of duty, care and inquiry",
+      "period": "c. 700–400 BCE",
+      "place": "Northern Indian subcontinent",
+      "context": "A late-Vedic and early Upanishadic horizon for inquiry into duty and life.",
+      "origin_note": "Hindu traditions have multiple textual and living histories. This selected early context is not a single founding moment or an illustration of all schools; no deity, sacred quotation or restricted rite is depicted.",
+      "sources": [
+        {
+          "title": "Hindu Philosophy — Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/hindu-ph/"
+        },
+        {
+          "title": "South Asia, 1000 B.C.–1 A.D. — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/pt/toah/ht/04/ssa.html"
+        }
+      ],
+      "clothing_and_material_culture": "Plain unstitched woven lower cloth and shoulder wrap, modest long draped garment, simple sandals; clay pots, small baskets and a low wooden stool; no later temple architecture.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An early Indian teacher discussing responsibilities with learners."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A household discussing shared work and care."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Neighbours sharing practical responsibilities."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-sikh-traditions-of-service-and-equality",
+      "title": "Sikh traditions of service and equality",
+      "period": "c. 1520–1550",
+      "place": "Punjab, South Asia",
+      "context": "The early Sikh communal-service tradition at Kartarpur and its development.",
+      "origin_note": "The historical kitchen context supports a formative Sikh setting. Anonymous lay volunteers are shown; no Guru, sacred portrait or later Khalsa emblems are introduced.",
+      "sources": [
+        {
+          "title": "Beliefs — Sikh Coalition",
+          "url": "https://www.sikhcoalition.org/about-sikhs/beliefs/"
+        },
+        {
+          "title": "Sikh History Museum — Timeline, Kartarpur and langar",
+          "url": "https://sikhhistorymuseum.org/timeline"
+        }
+      ],
+      "clothing_and_material_culture": "Sixteenth-century Punjabi long tunics, loose trousers, simple shawls, modest headcloths and wrapped turbans; plain earthenware pots, low bowls and woven mats; no modern stainless-steel catering equipment.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Early Punjabi volunteers preparing a communal meal."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Punjabi diners sharing a meal at the same level."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Punjabi volunteers sharing the work of washing bowls."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-confucian-approaches-to-reciprocity-and-cultivation",
+      "title": "Confucian approaches to reciprocity and cultivation",
+      "period": "c. fifth century BCE",
+      "place": "Eastern Zhou China",
+      "context": "The early teaching environment associated with Confucius and his followers.",
+      "origin_note": "The source dates Confucius traditionally to 551–479 BCE while warning that early texts contain multiple representations. No recognisable founder portrait or copied ritual performance is depicted.",
+      "sources": [
+        {
+          "title": "Confucius — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/confucius/"
+        },
+        {
+          "title": "Art and Archaeology of Ancient China — Smithsonian, clothing",
+          "url": "https://asia-archive.si.edu/wp-content/uploads/2020/05/Art-and-Archaeology-of-Ancient-China.pdf"
+        }
+      ],
+      "clothing_and_material_culture": "Plain cross-collared belted robes, modest wrapped hair, cloth or leather shoes, bamboo slips and simple low seats; no Qing queue, modern qipao or Japanese kimono.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An early Chinese teacher listening to a learner."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Early Chinese learners making room for a quieter voice."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two early Chinese learners practicing attentive conduct."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-daoist-approaches-to-action-and-nature",
+      "title": "Daoist approaches to action and nature",
+      "period": "c. fourth–third centuries BCE",
+      "place": "Warring States China",
+      "context": "The classical textual horizon of the Laozi and Zhuangzi.",
+      "origin_note": "The Daoism reference places the classical texts in the fifth–third centuries BCE and distinguishes later classifications. This is an invented scene of responsiveness, not a portrait of Laozi or a universal instruction to be passive.",
+      "sources": [
+        {
+          "title": "Daoism — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/daoism/"
+        }
+      ],
+      "clothing_and_material_culture": "Plain cross-collared woven robes, simple belts, wrapped hair and cloth shoes; bamboo, rough stones, baskets and wooden hand tools; no later Daoist ceremonial costume or yin-yang emblems.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An early Chinese wayfarer observing a winding path."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Workers adapting a route around a tree."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A gardener working with the shape of bamboo."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-mohist-accounts-of-concern-and-collective-life",
+      "title": "Mohist accounts of concern and collective life",
+      "period": "c. fifth–fourth centuries BCE",
+      "place": "Warring States China",
+      "context": "The formative period of the Mohist movement.",
+      "origin_note": "The scholarly source places Mozi around 430 BCE and the movement in the Warring States period. Figures are anonymous neighbours and artisans, not a founder portrait or copied historical engineering plan.",
+      "sources": [
+        {
+          "title": "Mohism — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/mohism/"
+        }
+      ],
+      "clothing_and_material_culture": "Simple hemp tunics, belted robes, trousers or leg wraps, modest hair knots and practical cloth shoes; carpenter’s square, baskets, wooden beams and bamboo slips; no later imperial costume.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Early Chinese artisans considering a shared repair."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Neighbours comparing who benefits from two repairs."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Neighbours discussing a repaired communal bench."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-zen-traditions-and-attention",
+      "title": "Zen traditions and attention",
+      "period": "c. seventh–eighth centuries CE",
+      "place": "Tang-period China",
+      "context": "An early documented Chan context, preceding Japanese Zen reception.",
+      "origin_note": "Chan developed through several lineages in China with older Indian Buddhist antecedents. This is a conservative Tang-period setting, not a legendary founder portrait or an assertion of one founding date; Japanese Zen is a later reception.",
+      "sources": [
+        {
+          "title": "Japanese Zen Buddhist Philosophy — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/japanese-zen/"
+        },
+        {
+          "title": "Japanese Zen Buddhist Philosophy — historical Chinese Chan antecedents",
+          "url": "https://plato.stanford.edu/entries/japanese-zen/"
+        }
+      ],
+      "clothing_and_material_culture": "Plain Tang-period cross-collared belted work robes, tied-back sleeves, simple cloth shoes; hand tools, wooden bowl, low stool and plain timber; no Japanese costume, later ceremonial regalia or sacred portrait.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "A medieval Chinese apprentice inspecting a wooden bowl."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Two Chinese craftspeople checking a rough wooden edge."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A Chinese practitioner comparing finished and unfinished bowls."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-shinto-traditions-and-relationships-with-place",
+      "title": "Shinto traditions and relationships with place",
+      "period": "c. eighth century CE",
+      "place": "Nara-period Japan",
+      "context": "An early written-history horizon for relations with kami and particular places.",
+      "origin_note": "Shinto institutional sources describe no founder or single doctrine; eighth-century chronicles are an early documentary anchor rather than a founding date. Show everyday attachment to place, not a reconstructed restricted ceremony.",
+      "sources": [
+        {
+          "title": "What is Shinto? — Jinja Honcho",
+          "url": "https://www.jinjahoncho.or.jp/en/shinto/"
+        },
+        {
+          "title": "About Shinto — Meiji Jingu",
+          "url": "https://www.meijijingu.or.jp/en/about/aboutshinto/"
+        },
+        {
+          "title": "Jinja Honcho — Q&A, eighth-century source texts",
+          "url": "https://www.jinjahoncho.or.jp/en/faq/"
+        }
+      ],
+      "clothing_and_material_culture": "Simple Nara-period cross-collared work garments with narrow sleeves, loose trousers or plain long skirt, cloth belts and straw sandals; woven baskets, rough stones and a naturally ending tree; no later priestly regalia.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Early Japanese residents considering an old tree and its place."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Japanese neighbours listening to knowledge about a place."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two Japanese residents tending a shared place."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-jewish-traditions-of-justice-and-responsibility",
+      "title": "Jewish traditions of justice and responsibility",
+      "period": "c. 200 BCE–200 CE",
+      "place": "Judea and the eastern Mediterranean",
+      "context": "A Second Temple and early rabbinic horizon for developing traditions of tzedakah.",
+      "origin_note": "Justice and help for those in need have earlier biblical roots. Historical scholarship distinguishes the older sense of righteousness from the developing sense of almsgiving; this scene does not place every later rule in the same early century.",
+      "sources": [
+        {
+          "title": "Giving is Justice in Action — My Jewish Learning",
+          "url": "https://www.myjewishlearning.com/article/giving-is-justice-in-action/"
+        },
+        {
+          "title": "Poverty and Charity in Early Judaism — Posen Library",
+          "url": "https://www.posenlibrary.com/guide/poverty-and-charity-early-judaism"
+        },
+        {
+          "title": "Tzedakah: History and Development — My Jewish Learning",
+          "url": "https://www.myjewishlearning.com/article/tzedakah-history-and-development/"
+        }
+      ],
+      "clothing_and_material_culture": "Plain woven tunics, wool mantles, simple headcloths and sandals; baskets, oil jars, grain and small unmarked coins; no modern hats, modern symbols or copied religious art.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Ancient Judean neighbours discussing shared provisions."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Community members jointly deciding how to share supplies."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Neighbours maintaining a reliable shared basket of provisions."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-christian-traditions-of-compassion-and-neighbourliness",
+      "title": "Christian traditions of compassion and neighbourliness",
+      "period": "c. first century CE",
+      "place": "Judea and the eastern Mediterranean",
+      "context": "The formative early Christian horizon of neighbour-love and care.",
+      "origin_note": "This is a fictional lay household scene in the early Christian period, not an illustration of Jesus, a saint, a parable episode or one denomination’s later practice.",
+      "sources": [
+        {
+          "title": "Theological Virtues — Catechism of the Catholic Church",
+          "url": "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.index.html"
+        }
+      ],
+      "clothing_and_material_culture": "Simple linen or wool tunics, loose mantles, headcloths where practical and leather sandals; earthenware bowls, bread basket and water jug; no later church vestments or medieval architecture.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Early Mediterranean neighbours welcoming a traveller."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Early neighbours sharing bread and listening to a newcomer."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Neighbours making practical room for another person."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-islamic-traditions-of-mercy-and-charitable-obligation",
+      "title": "Islamic traditions of mercy and charitable obligation",
+      "period": "c. 630–700 CE",
+      "place": "Western Arabia",
+      "context": "An early Islamic horizon for charitable obligation and community support.",
+      "origin_note": "Seventh-century origins are documented; the scene is a fictional lay exchange, not a reconstruction of revelation, a founder’s life or a religious ruling. No prophet, sacred person, scripture, mosque interior or copied calligraphy is shown.",
+      "sources": [
+        {
+          "title": "Zakat policy — Islamic Relief Worldwide",
+          "url": "https://islamic-relief.org/zakat-policy/"
+        },
+        {
+          "title": "The Birth of Islam — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/the-birth-of-islam"
+        }
+      ],
+      "clothing_and_material_culture": "Plain long woven tunics, mantles, modest wrapped headcloths and sandals; date baskets, clay water jars, simple cloth purses and unlabelled paper or parchment records; no later imperial costume or modern crescents.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Early Arabian neighbours discussing reliable shared support."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Community volunteers discussing the distribution of dates."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "A record-keeper listening while checking provision records."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-abrahamic-traditions-shared-concerns-and-real-differences",
+      "title": "Abrahamic traditions: shared concerns and real differences",
+      "period": "c. seventh–eighth centuries CE",
+      "place": "The Levant and eastern Mediterranean",
+      "context": "An early regional context in which the three traditions coexisted.",
+      "origin_note": "There is no shared founding date for the three traditions. This explicitly comparative setting does not merge their doctrines or claim a particular historical interfaith meeting. Anonymous lay neighbours are not assigned religious identities by stereotyped costume.",
+      "sources": [
+        {
+          "title": "Giving is Justice in Action — My Jewish Learning",
+          "url": "https://www.myjewishlearning.com/article/giving-is-justice-in-action/"
+        },
+        {
+          "title": "Theological Virtues — Catechism of the Catholic Church",
+          "url": "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.index.html"
+        },
+        {
+          "title": "Zakat policy — Islamic Relief Worldwide",
+          "url": "https://islamic-relief.org/zakat-policy/"
+        },
+        {
+          "title": "Byzantium and Islam — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam"
+        },
+        {
+          "title": "Costume Styles — Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/topical-essays/posts/costume-styles"
+        }
+      ],
+      "clothing_and_material_culture": "Plain late-antique regional tunics, wool mantles, simple practical headcloths and sandals; baskets, clay bowls and modest paper or parchment records, no modern faith logos.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Three late-antique neighbours discussing a shared food project."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Neighbours sharing practical tasks without identical gestures."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Neighbours listening to a question about shared provisions."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-religious-and-secular-accounts-of-altruism",
+      "title": "Religious and secular accounts of altruism",
+      "period": "c. 1850–1860",
+      "place": "France",
+      "context": "The nineteenth-century horizon in which altruism became a named modern philosophical term.",
+      "origin_note": "Care for others is far older and occurs across many traditions. The selected mid-nineteenth-century vocabulary context is anchored to Comte’s modern philosophy, not a claim that concern for others began in France or that clothing reveals a person’s religious or secular motives.",
+      "sources": [
+        {
+          "title": "Altruism — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/altruism/"
+        },
+        {
+          "title": "The Principle of Beneficence in Applied Ethics — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/principle-beneficence/"
+        },
+        {
+          "title": "Auguste Comte — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/comte/"
+        }
+      ],
+      "clothing_and_material_culture": "Mid-nineteenth-century plain frock coat or work jacket, long skirt and shawl, waistcoat, practical shoes and modest work cap; cloth grocery baskets and paper records, no modern packaging.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Two nineteenth-century neighbours delivering groceries together."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Neighbours checking whether their offered help is useful."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Neighbours listening to the person receiving their help."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-the-golden-rule-and-its-variations",
+      "title": "The Golden Rule and its variations",
+      "period": "c. fifth century BCE",
+      "place": "Eastern Zhou China",
+      "context": "One early documented setting for reciprocal ethical guidance.",
+      "origin_note": "Versions of reciprocal guidance have several histories. The Confucian horizon is one early context, not an exclusive first invention or a claim that every tradition expresses the same rule. The miniature examples are new, not attributed historical episodes.",
+      "sources": [
+        {
+          "title": "The Golden Rule — Internet Encyclopedia of Philosophy",
+          "url": "https://iep.utm.edu/goldrule/"
+        }
+      ],
+      "clothing_and_material_culture": "Simple cross-collared belted robes, modest hair knots, cloth shoes and bamboo slips; clay cups, woven mats and small ordinary gifts; no later imperial clothing.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Early Chinese neighbours discussing a welcome gift."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Companions listening to a recipient’s different preference."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Two learners considering another person’s circumstances."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-care-for-strangers",
+      "title": "Care for strangers",
+      "period": "c. fourth–third centuries BCE",
+      "place": "The Greek-speaking Mediterranean",
+      "context": "An early philosophical cosmopolitan horizon.",
+      "origin_note": "The source discusses Diogenes and later Stoic developments. Concern for strangers has multiple earlier cultural histories; these original neighbourly scenes are not illustrations of a historical philosopher’s life or the invention of compassion.",
+      "sources": [
+        {
+          "title": "The Principle of Beneficence in Applied Ethics — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/principle-beneficence/"
+        },
+        {
+          "title": "Cosmopolitanism — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+        }
+      ],
+      "clothing_and_material_culture": "Plain Greek chitons, draped cloaks and sandals; traveller’s staff, cloth bundle, ceramic water jug and low wooden stools; no Roman imperial uniforms or modern emergency signs.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "An ancient resident offering water to a traveller."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Ancient neighbours making room for a newcomer."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Residents and a traveller discussing shared resources."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-forgiveness-accountability-and-repair",
+      "title": "Forgiveness, accountability and repair",
+      "period": "c. 1726–1740",
+      "place": "England",
+      "context": "An early modern philosophical discussion of forgiveness and resentment.",
+      "origin_note": "The scholarly source identifies Butler’s 1726 sermons as an important historical analysis. Forgiveness has older religious and cultural histories; the low-stakes repair vignette is not a scene from Butler or a claim about a unique origin.",
+      "sources": [
+        {
+          "title": "Forgiveness — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/forgiveness/"
+        }
+      ],
+      "clothing_and_material_culture": "Early-Georgian plain coats, waistcoats, knee breeches, stockings and low shoes; long plain gown, apron and cap; wooden stool and earthenware household pots.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Georgian neighbours discussing a broken borrowed jug."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "A neighbour offering practical repair without demanding reconciliation."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Club members improving a borrowing process after a mistake."
+        }
+      ]
+    },
+    {
+      "story_id": "knowledge-african-philosophical-traditions-community-specific-research",
+      "title": "Akan ethics through Kwame Gyekye’s interpretation",
+      "period": "c. 1990–1997",
+      "place": "Ghana",
+      "context": "A contemporary philosophical interpretation of Akan ethics and community.",
+      "origin_note": "Gyekye’s modern interpretation is not an ancient pan-African origin story. Everyday Ghanaian community members, rather than a recognisable scholar, royal court or imagined ceremony, illustrate the lesson’s new example.",
+      "sources": [
+        {
+          "title": "African Ethics — Stanford Encyclopedia of Philosophy",
+          "url": "https://plato.stanford.edu/entries/african-ethics/"
+        },
+        {
+          "title": "Tradition and Modernity — Oxford University Press, 1997",
+          "url": "https://academic.oup.com/book/7594"
+        }
+      ],
+      "clothing_and_material_culture": "1990s everyday Ghanaian shirts, plain or modest printed blouse and long skirt, trousers and practical shoes; exercise book, ordinary benches and woven work baskets; no invented sacred emblems or ceremonial regalia.",
+      "scenes": [
+        {
+          "position": 1,
+          "role": "frontispiece",
+          "description": "Ghanaian neighbours listening to a questioning community member."
+        },
+        {
+          "position": 2,
+          "role": "key-scene",
+          "description": "Ghanaian volunteers including a quieter participant."
+        },
+        {
+          "position": 3,
+          "role": "reflection",
+          "description": "Ghanaian neighbours cooperating while discussing a change."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # POLYGRAPHIC
 
-The public library now includes **124 illustrated world stories**, including **16 featured presentation examples**, alongside the original 12 studio templates. Each world story has three original black-and-white pen-and-ink illustrations and a six-slide reveal.js presentation. Held research remains unpublished. See [world-story content and artwork documentation](docs/world-stories/README.md).
+The public library includes **114 illustrated Ideas, Theories & Wisdom lessons**, **124 illustrated world stories** (including **16 featured presentation examples**) and 12 studio templates: **250 stories** in total. Every knowledge lesson and world story has three original, transparent pen-and-ink SVGs and a six-slide reveal.js presentation. Knowledge illustrations use period-appropriate figures and objects from documented formative settings. Held research remains unpublished. See the [knowledge artwork guide](docs/KNOWLEDGE-ILLUSTRATIONS.md) and [world-story documentation](docs/world-stories/README.md).
 
 A story library and online presentation studio by emgrafica.
 

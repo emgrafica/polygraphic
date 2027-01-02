@@ -3,7 +3,28 @@ import assert from "node:assert/strict";
 import { validateStory } from "../shared/story.js";
 const read = async (p) => JSON.parse(await readFile(p, "utf8"));
 const ledger = await read("research/knowledge/review-ledger.json"),
-  registry = await read("research/knowledge/candidate-registry.json");
+  registry = await read("research/knowledge/candidate-registry.json"),
+  artwork = await read("content/knowledge/illustration-manifest.json");
+assert.equal(
+  artwork.assets.length,
+  342,
+  "Complete all 342 period illustrations before publishing.",
+);
+assert.equal(artwork.held_stories_included, 0);
+const artByStory = new Map(),
+  artAlts = {};
+for (const asset of artwork.assets) {
+  assert.ok(asset.transparent && asset.background === null);
+  assert.ok(
+    asset.historical_context.period &&
+      asset.historical_context.place &&
+      asset.historical_context.sources.length,
+  );
+  const group = artByStory.get(asset.story_id) || [];
+  group.push(asset);
+  artByStory.set(asset.story_id, group);
+  artAlts[asset.src] = asset.altByLanguage;
+}
 assert.equal(ledger.items.length, 139);
 assert.equal(registry.candidates.length, 139);
 assert.equal(new Set(ledger.items.map((r) => r.id)).size, 139);
@@ -26,6 +47,22 @@ for (const r of ledger.items) {
   assert.equal(r.rightsReview.status, "approved_for_original_summary");
   assert.equal(r.rightsReview.basis, "original_explanation_of_ideas");
   assert.equal(r.slides.length, 6);
+  const art = artByStory.get(r.id)?.toSorted((a, b) => a.position - b.position);
+  assert.deepEqual(
+    art?.map((a) => a.position),
+    [1, 2, 3],
+    "Three era illustrations required: " + r.id,
+  );
+  const illustration = (index) => {
+    const a = art[index];
+    const caption = `${a.historical_context.period} · ${a.historical_context.place} · Original pen-and-ink illustration · emgrafica`;
+    assert.ok(caption.length <= 200, "Shorten illustration caption: " + a.id);
+    for (const language of ["fr", "de", "es", "pt", "it"])
+      assert.ok(
+        a.altByLanguage[language] && a.altByLanguage[language].length <= 300,
+      );
+    return { src: a.src, alt: a.alt, caption };
+  };
   assert.ok(r.description && r.question);
   assert.ok(
     r.formFacet && r.evidenceFacet && r.periodFacet && r.regionsFacet.length,
@@ -56,6 +93,9 @@ for (const r of ledger.items) {
   const sourceNotes = r.sources.map((s) => `${s.title} — ${s.url}`).join("\n");
   const slides = r.slides.map((s, i) => ({
     ...s,
+    ...([0, 2, 4].includes(i)
+      ? { illustration: illustration({ 0: 0, 2: 1, 4: 2 }[i]) }
+      : {}),
     notes:
       (s.notes || "") +
       (i === 5
@@ -93,7 +133,8 @@ for (const r of ledger.items) {
       locator: r.scope || r.title,
     },
     sources: r.sources.map((s) => ({ title: s.title, url: s.url })),
-    illustrations: [],
+    cover: illustration(0),
+    illustrations: [0, 1, 2].map(illustration),
     knowledge: {
       domain: r.domain,
       domainId: r.domain_id,
@@ -121,11 +162,22 @@ assert.equal(held.length, ledger.held);
 const serialized = JSON.stringify(approved);
 for (const id of held)
   assert.ok(!serialized.includes(id), `Held id leaked: ${id}`);
+for (const id of artByStory.keys())
+  assert.ok(
+    approved.some((s) => s.id === id),
+    "Artwork cannot publish held/unrecognised stories: " + id,
+  );
 await mkdir("content/knowledge", { recursive: true });
 await writeFile(
   "src/knowledge-stories.js",
   "// Generated from explicitly approved original explanations. Held research is excluded.\nexport const knowledgeStories = " +
     JSON.stringify(approved, null, 2) +
+    ";\n",
+);
+await writeFile(
+  "src/knowledge-art-locales.js",
+  "// Authored accessibility translations for approved historical illustrations.\nexport const knowledgeArtAlts = " +
+    JSON.stringify(artAlts, null, 2) +
     ";\n",
 );
 await writeFile(
@@ -138,6 +190,7 @@ await writeFile(
       approved: approved.length,
       held: held.length,
       slides: approved.length * 6,
+      illustrationsRequired: approved.length * 3,
       storyIds: approved.map((s) => s.id),
       rightsScope:
         "Original explanatory text and invented examples only. Linked sources are references, not republished or declared public domain.",

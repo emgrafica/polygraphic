@@ -4,7 +4,7 @@ import {
   targetLanguage,
 } from "./translation.js";
 import { illustrationStorageKey } from "../shared/illustration-paths.js";
-import { catalogueReady } from "./story-art.js";
+import { catalogueReady, availableKnowledgeArtwork } from "./story-art.js";
 import { stories } from "../src/content.js";
 import { standaloneHTML } from "../shared/export.js";
 import { validateStory, slideMarkup, escape } from "../shared/story.js";
@@ -78,9 +78,12 @@ export function createService(
       const url = new URL(request.url),
         path = url.pathname,
         method = request.method;
-      const catalogue = catalogueReady(env)
+      const available = catalogueReady(env)
         ? stories
         : stories.filter((s) => !s.id.startsWith("world-"));
+      const catalogue = available.map((story) =>
+        availableKnowledgeArtwork(story, env),
+      );
       if (path.startsWith("/api/billing/"))
         return json({ error: "Stripe is disabled during testing." }, 403);
       if (

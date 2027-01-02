@@ -50,6 +50,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-general-systems-theory-era-1.svg",
+          "alt": "Period scene with a fern, 1940s.",
+          "caption": "1940s · Central Europe · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -76,6 +81,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-general-systems-theory-era-2.svg",
+          "alt": "Period scene with a mechanical clock and spare cogs, 1940s.",
+          "caption": "1940s · Central Europe · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -102,6 +112,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-general-systems-theory-era-3.svg",
+          "alt": "Period scene with a fern, 1940s.",
+          "caption": "1940s · Central Europe · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -161,7 +176,28 @@ export const knowledgeStories = [
         "url": "https://mynasadata.larc.nasa.gov/basic-page/systems-thinking-about-earth-system"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-general-systems-theory-era-1.svg",
+      "alt": "Period scene with a fern, 1940s.",
+      "caption": "1940s · Central Europe · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-general-systems-theory-era-1.svg",
+        "alt": "Period scene with a fern, 1940s.",
+        "caption": "1940s · Central Europe · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-general-systems-theory-era-2.svg",
+        "alt": "Period scene with a mechanical clock and spare cogs, 1940s.",
+        "caption": "1940s · Central Europe · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-general-systems-theory-era-3.svg",
+        "alt": "Period scene with a fern, 1940s.",
+        "caption": "1940s · Central Europe · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -233,6 +269,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-cybernetics-and-feedback-era-1.svg",
+          "alt": "Period scene with a mechanical governor and coiled wire, 1940s.",
+          "caption": "1940s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -259,6 +300,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-cybernetics-and-feedback-era-2.svg",
+          "alt": "Period scene with a ventilated drying cupboard, 1940s.",
+          "caption": "1940s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -285,6 +331,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-cybernetics-and-feedback-era-3.svg",
+          "alt": "Period scene with a fan and fabric samples, 1940s.",
+          "caption": "1940s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -344,7 +395,28 @@ export const knowledgeStories = [
         "url": "https://mynasadata.larc.nasa.gov/basic-page/systems-thinking-about-earth-system"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-cybernetics-and-feedback-era-1.svg",
+      "alt": "Period scene with a mechanical governor and coiled wire, 1940s.",
+      "caption": "1940s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-cybernetics-and-feedback-era-1.svg",
+        "alt": "Period scene with a mechanical governor and coiled wire, 1940s.",
+        "caption": "1940s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-cybernetics-and-feedback-era-2.svg",
+        "alt": "Period scene with a ventilated drying cupboard, 1940s.",
+        "caption": "1940s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-cybernetics-and-feedback-era-3.svg",
+        "alt": "Period scene with a fan and fabric samples, 1940s.",
+        "caption": "1940s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -416,6 +488,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-complex-adaptive-systems-era-1.svg",
+          "alt": "Period scene with ants on a fallen branch, 1980s.",
+          "caption": "1980s · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -442,6 +519,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-complex-adaptive-systems-era-2.svg",
+          "alt": "Period scene with a shared worktable and stools, 1980s.",
+          "caption": "1980s · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -468,6 +550,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-complex-adaptive-systems-era-3.svg",
+          "alt": "Period scene with birds, 1980s.",
+          "caption": "1980s · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -527,7 +614,28 @@ export const knowledgeStories = [
         "url": "https://www.scholarpedia.org/article/Complex_systems"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-complex-adaptive-systems-era-1.svg",
+      "alt": "Period scene with ants on a fallen branch, 1980s.",
+      "caption": "1980s · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-complex-adaptive-systems-era-1.svg",
+        "alt": "Period scene with ants on a fallen branch, 1980s.",
+        "caption": "1980s · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-complex-adaptive-systems-era-2.svg",
+        "alt": "Period scene with a shared worktable and stools, 1980s.",
+        "caption": "1980s · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-complex-adaptive-systems-era-3.svg",
+        "alt": "Period scene with birds, 1980s.",
+        "caption": "1980s · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -600,6 +708,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-chaos-and-sensitive-dependence-era-1.svg",
+          "alt": "Period scene with a glass laboratory vessel, 1960s.",
+          "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -626,6 +739,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-chaos-and-sensitive-dependence-era-2.svg",
+          "alt": "Period scene with a suspended double pendulum, 1960s.",
+          "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -652,6 +770,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-chaos-and-sensitive-dependence-era-3.svg",
+          "alt": "Period scene with curling paper output strips, 1960s.",
+          "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -711,7 +834,28 @@ export const knowledgeStories = [
         "url": "https://www.scholarpedia.org/article/Complex_systems"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-chaos-and-sensitive-dependence-era-1.svg",
+      "alt": "Period scene with a glass laboratory vessel, 1960s.",
+      "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-chaos-and-sensitive-dependence-era-1.svg",
+        "alt": "Period scene with a glass laboratory vessel, 1960s.",
+        "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-chaos-and-sensitive-dependence-era-2.svg",
+        "alt": "Period scene with a suspended double pendulum, 1960s.",
+        "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-chaos-and-sensitive-dependence-era-3.svg",
+        "alt": "Period scene with curling paper output strips, 1960s.",
+        "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -783,6 +927,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-butterfly-effect-era-1.svg",
+          "alt": "Period scene with a butterfly and weather instrument, 1960s.",
+          "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -809,6 +958,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-butterfly-effect-era-2.svg",
+          "alt": "Period scene with curling paper output strips, 1960s.",
+          "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -835,6 +989,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-butterfly-effect-era-3.svg",
+          "alt": "Period scene with two thermometers and a butterfly, 1960s.",
+          "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -894,7 +1053,28 @@ export const knowledgeStories = [
         "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-1/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-the-butterfly-effect-era-1.svg",
+      "alt": "Period scene with a butterfly and weather instrument, 1960s.",
+      "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-the-butterfly-effect-era-1.svg",
+        "alt": "Period scene with a butterfly and weather instrument, 1960s.",
+        "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-the-butterfly-effect-era-2.svg",
+        "alt": "Period scene with curling paper output strips, 1960s.",
+        "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-the-butterfly-effect-era-3.svg",
+        "alt": "Period scene with two thermometers and a butterfly, 1960s.",
+        "caption": "1960s · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -966,6 +1146,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-nonlinear-dynamics-era-1.svg",
+          "alt": "Period scene with a suspended double pendulum, 1890s.",
+          "caption": "1890s · France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -992,6 +1177,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-nonlinear-dynamics-era-2.svg",
+          "alt": "Period scene with a music stand and rehearsal notes, 1890s.",
+          "caption": "1890s · France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1018,6 +1208,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-nonlinear-dynamics-era-3.svg",
+          "alt": "Period scene with a spring-loaded lever, 1890s.",
+          "caption": "1890s · France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1077,7 +1272,28 @@ export const knowledgeStories = [
         "url": "https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-nonlinear-dynamics-era-1.svg",
+      "alt": "Period scene with a suspended double pendulum, 1890s.",
+      "caption": "1890s · France · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-nonlinear-dynamics-era-1.svg",
+        "alt": "Period scene with a suspended double pendulum, 1890s.",
+        "caption": "1890s · France · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-nonlinear-dynamics-era-2.svg",
+        "alt": "Period scene with a music stand and rehearsal notes, 1890s.",
+        "caption": "1890s · France · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-nonlinear-dynamics-era-3.svg",
+        "alt": "Period scene with a spring-loaded lever, 1890s.",
+        "caption": "1890s · France · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -1147,6 +1363,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-non-equilibrium-thermodynamics-era-1.svg",
+          "alt": "Period scene with glass vessels and measuring instruments, 1930s.",
+          "caption": "1930s · Europe and the United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1173,6 +1394,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-non-equilibrium-thermodynamics-era-2.svg",
+          "alt": "Period scene with a glass laboratory vessel, 1930s.",
+          "caption": "1930s · Europe and the United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1199,6 +1425,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-non-equilibrium-thermodynamics-era-3.svg",
+          "alt": "Period scene with a glass laboratory vessel, 1930s.",
+          "caption": "1930s · Europe and the United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1254,7 +1485,28 @@ export const knowledgeStories = [
         "url": "https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-non-equilibrium-thermodynamics-era-1.svg",
+      "alt": "Period scene with glass vessels and measuring instruments, 1930s.",
+      "caption": "1930s · Europe and the United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-non-equilibrium-thermodynamics-era-1.svg",
+        "alt": "Period scene with glass vessels and measuring instruments, 1930s.",
+        "caption": "1930s · Europe and the United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-non-equilibrium-thermodynamics-era-2.svg",
+        "alt": "Period scene with a glass laboratory vessel, 1930s.",
+        "caption": "1930s · Europe and the United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-non-equilibrium-thermodynamics-era-3.svg",
+        "alt": "Period scene with a glass laboratory vessel, 1930s.",
+        "caption": "1930s · Europe and the United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -1327,6 +1579,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-catastrophe-theory-era-1.svg",
+          "alt": "Period scene with a flexible spring strip, 1960s.",
+          "caption": "1960s · France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1353,6 +1610,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-catastrophe-theory-era-2.svg",
+          "alt": "Period scene with a flexible spring strip, 1960s.",
+          "caption": "1960s · France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1379,6 +1641,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-catastrophe-theory-era-3.svg",
+          "alt": "Period scene with two curved spring shapes, 1960s.",
+          "caption": "1960s · France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1434,7 +1701,28 @@ export const knowledgeStories = [
         "url": "https://mathworld.wolfram.com/CatastropheTheory.html"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-catastrophe-theory-era-1.svg",
+      "alt": "Period scene with a flexible spring strip, 1960s.",
+      "caption": "1960s · France · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-catastrophe-theory-era-1.svg",
+        "alt": "Period scene with a flexible spring strip, 1960s.",
+        "caption": "1960s · France · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-catastrophe-theory-era-2.svg",
+        "alt": "Period scene with a flexible spring strip, 1960s.",
+        "caption": "1960s · France · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-catastrophe-theory-era-3.svg",
+        "alt": "Period scene with two curved spring shapes, 1960s.",
+        "caption": "1960s · France · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -1506,6 +1794,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-critical-phenomena-and-tipping-points-era-1.svg",
+          "alt": "Period scene with a glass laboratory vessel, 1870s.",
+          "caption": "1870s · The Netherlands · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1532,6 +1825,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-critical-phenomena-and-tipping-points-era-2.svg",
+          "alt": "Period scene with a sheep and sparse grass, 1870s.",
+          "caption": "1870s · The Netherlands · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1558,6 +1856,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-critical-phenomena-and-tipping-points-era-3.svg",
+          "alt": "Period scene with glass vessels and measuring instruments, 1870s.",
+          "caption": "1870s · The Netherlands · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1617,7 +1920,28 @@ export const knowledgeStories = [
         "url": "https://mathworld.wolfram.com/CatastropheTheory.html"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-critical-phenomena-and-tipping-points-era-1.svg",
+      "alt": "Period scene with a glass laboratory vessel, 1870s.",
+      "caption": "1870s · The Netherlands · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-critical-phenomena-and-tipping-points-era-1.svg",
+        "alt": "Period scene with a glass laboratory vessel, 1870s.",
+        "caption": "1870s · The Netherlands · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-critical-phenomena-and-tipping-points-era-2.svg",
+        "alt": "Period scene with a sheep and sparse grass, 1870s.",
+        "caption": "1870s · The Netherlands · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-critical-phenomena-and-tipping-points-era-3.svg",
+        "alt": "Period scene with glass vessels and measuring instruments, 1870s.",
+        "caption": "1870s · The Netherlands · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -1687,6 +2011,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-information-theory-era-1.svg",
+          "alt": "Period scene with a telegraph key and telephone receiver, 1940s.",
+          "caption": "1940s · Bell Labs, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1713,6 +2042,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-information-theory-era-2.svg",
+          "alt": "Period scene with four mechanical indicator flags, 1940s.",
+          "caption": "1940s · Bell Labs, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1739,6 +2073,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-information-theory-era-3.svg",
+          "alt": "Period scene with a telephone handset and paper tape, 1940s.",
+          "caption": "1940s · Bell Labs, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1794,7 +2133,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/information/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-information-theory-era-1.svg",
+      "alt": "Period scene with a telegraph key and telephone receiver, 1940s.",
+      "caption": "1940s · Bell Labs, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-information-theory-era-1.svg",
+        "alt": "Period scene with a telegraph key and telephone receiver, 1940s.",
+        "caption": "1940s · Bell Labs, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-information-theory-era-2.svg",
+        "alt": "Period scene with four mechanical indicator flags, 1940s.",
+        "caption": "1940s · Bell Labs, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-information-theory-era-3.svg",
+        "alt": "Period scene with a telephone handset and paper tape, 1940s.",
+        "caption": "1940s · Bell Labs, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -1866,6 +2226,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-network-science-era-1.svg",
+          "alt": "Period scene with a wooden model of bridges and islands, 1730s.",
+          "caption": "1730s · Königsberg, Prussia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1892,6 +2257,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-network-science-era-2.svg",
+          "alt": "Period scene with garments linked by cords, 1730s.",
+          "caption": "1730s · Königsberg, Prussia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1918,6 +2288,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-network-science-era-3.svg",
+          "alt": "Period scene with cords joining several bundles, 1730s.",
+          "caption": "1730s · Königsberg, Prussia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -1973,7 +2348,28 @@ export const knowledgeStories = [
         "url": "https://www.networksciencebook.com/chapter/2"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-network-science-era-1.svg",
+      "alt": "Period scene with a wooden model of bridges and islands, 1730s.",
+      "caption": "1730s · Königsberg, Prussia · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-network-science-era-1.svg",
+        "alt": "Period scene with a wooden model of bridges and islands, 1730s.",
+        "caption": "1730s · Königsberg, Prussia · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-network-science-era-2.svg",
+        "alt": "Period scene with garments linked by cords, 1730s.",
+        "caption": "1730s · Königsberg, Prussia · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-network-science-era-3.svg",
+        "alt": "Period scene with cords joining several bundles, 1730s.",
+        "caption": "1730s · Königsberg, Prussia · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -2045,6 +2441,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-fractal-geometry-era-1.svg",
+          "alt": "Period scene with a fern, 1970s.",
+          "caption": "1970s · Yorktown Heights, New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2071,6 +2472,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-fractal-geometry-era-2.svg",
+          "alt": "Period scene with a recursively folded paper border, 1970s.",
+          "caption": "1970s · Yorktown Heights, New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2097,6 +2503,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-fractal-geometry-era-3.svg",
+          "alt": "Period scene with a rough stone and measuring tools, 1970s.",
+          "caption": "1970s · Yorktown Heights, New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2156,7 +2567,28 @@ export const knowledgeStories = [
         "url": "https://technav.ieee.org/topic/fractals/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-fractal-geometry-era-1.svg",
+      "alt": "Period scene with a fern, 1970s.",
+      "caption": "1970s · Yorktown Heights, New York, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-fractal-geometry-era-1.svg",
+        "alt": "Period scene with a fern, 1970s.",
+        "caption": "1970s · Yorktown Heights, New York, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-fractal-geometry-era-2.svg",
+        "alt": "Period scene with a recursively folded paper border, 1970s.",
+        "caption": "1970s · Yorktown Heights, New York, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-fractal-geometry-era-3.svg",
+        "alt": "Period scene with a rough stone and measuring tools, 1970s.",
+        "caption": "1970s · Yorktown Heights, New York, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -2228,6 +2660,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-computational-complexity-an-introduction-era-1.svg",
+          "alt": "Period scene with an early computer console and paper tape, 1960s.",
+          "caption": "1960s · Schenectady, New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2254,6 +2691,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-computational-complexity-an-introduction-era-2.svg",
+          "alt": "Period scene with paper cards, 1960s.",
+          "caption": "1960s · Schenectady, New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2280,6 +2722,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-computational-complexity-an-introduction-era-3.svg",
+          "alt": "Period scene with punched cards and a mechanical counter, 1960s.",
+          "caption": "1960s · Schenectady, New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2335,7 +2782,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/computational-complexity/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-computational-complexity-an-introduction-era-1.svg",
+      "alt": "Period scene with an early computer console and paper tape, 1960s.",
+      "caption": "1960s · Schenectady, New York, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-computational-complexity-an-introduction-era-1.svg",
+        "alt": "Period scene with an early computer console and paper tape, 1960s.",
+        "caption": "1960s · Schenectady, New York, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-computational-complexity-an-introduction-era-2.svg",
+        "alt": "Period scene with paper cards, 1960s.",
+        "caption": "1960s · Schenectady, New York, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-computational-complexity-an-introduction-era-3.svg",
+        "alt": "Period scene with punched cards and a mechanical counter, 1960s.",
+        "caption": "1960s · Schenectady, New York, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -2407,6 +2875,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-automata-and-formal-languages-era-1.svg",
+          "alt": "Period scene with an electromechanical stepping switch, 1950s.",
+          "caption": "1950s · North American research laboratory · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2433,6 +2906,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-automata-and-formal-languages-era-2.svg",
+          "alt": "Period scene with small unmarked tokens, 1950s.",
+          "caption": "1950s · North American research laboratory · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2459,6 +2937,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-automata-and-formal-languages-era-3.svg",
+          "alt": "Period scene with an electromechanical stepping switch, 1950s.",
+          "caption": "1950s · North American research laboratory · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2514,7 +2997,28 @@ export const knowledgeStories = [
         "url": "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/b4d9bf1573dccea21bee82cfba4224d4_MIT18_404f20_lec1.pdf"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-automata-and-formal-languages-era-1.svg",
+      "alt": "Period scene with an electromechanical stepping switch, 1950s.",
+      "caption": "1950s · North American research laboratory · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-automata-and-formal-languages-era-1.svg",
+        "alt": "Period scene with an electromechanical stepping switch, 1950s.",
+        "caption": "1950s · North American research laboratory · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-automata-and-formal-languages-era-2.svg",
+        "alt": "Period scene with small unmarked tokens, 1950s.",
+        "caption": "1950s · North American research laboratory · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-automata-and-formal-languages-era-3.svg",
+        "alt": "Period scene with an electromechanical stepping switch, 1950s.",
+        "caption": "1950s · North American research laboratory · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -2586,6 +3090,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-descriptive-complexity-an-introduction-era-1.svg",
+          "alt": "Period scene with paper cards, 1970s.",
+          "caption": "1970s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2612,6 +3121,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-descriptive-complexity-an-introduction-era-2.svg",
+          "alt": "Period scene with workshop tools, 1970s.",
+          "caption": "1970s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2638,6 +3152,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-descriptive-complexity-an-introduction-era-3.svg",
+          "alt": "Period scene with sorting trays and paper cards, 1970s.",
+          "caption": "1970s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2693,7 +3212,28 @@ export const knowledgeStories = [
         "url": "https://people.cs.umass.edu/~immerman/descriptiveComplexity.html"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-descriptive-complexity-an-introduction-era-1.svg",
+      "alt": "Period scene with paper cards, 1970s.",
+      "caption": "1970s · United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-descriptive-complexity-an-introduction-era-1.svg",
+        "alt": "Period scene with paper cards, 1970s.",
+        "caption": "1970s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-descriptive-complexity-an-introduction-era-2.svg",
+        "alt": "Period scene with workshop tools, 1970s.",
+        "caption": "1970s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-descriptive-complexity-an-introduction-era-3.svg",
+        "alt": "Period scene with sorting trays and paper cards, 1970s.",
+        "caption": "1970s · United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -2766,6 +3306,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-organisational-complexity-era-1.svg",
+          "alt": "Period scene with an equipment crate, cable and stage light, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2792,6 +3337,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-organisational-complexity-era-2.svg",
+          "alt": "Period scene with a sculpture plinth, crate and lamp, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2818,6 +3368,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-organisational-complexity-era-3.svg",
+          "alt": "Period scene with cords joining several bundles, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2877,7 +3432,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/models-science/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-organisational-complexity-era-1.svg",
+      "alt": "Period scene with an equipment crate, cable and stage light, 1960s.",
+      "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-organisational-complexity-era-1.svg",
+        "alt": "Period scene with an equipment crate, cable and stage light, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-organisational-complexity-era-2.svg",
+        "alt": "Period scene with a sculpture plinth, crate and lamp, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-organisational-complexity-era-3.svg",
+        "alt": "Period scene with cords joining several bundles, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -2947,6 +3523,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-ecosystems-and-the-balance-of-nature-metaphor-era-1.svg",
+          "alt": "Period scene with plants and exposed soil, 1930s.",
+          "caption": "1930s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2973,6 +3554,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-ecosystems-and-the-balance-of-nature-metaphor-era-2.svg",
+          "alt": "Period scene with a small wall shading plants, 1930s.",
+          "caption": "1930s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -2999,6 +3585,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-ecosystems-and-the-balance-of-nature-metaphor-era-3.svg",
+          "alt": "Period scene with a leaf, beetle and clod of soil, 1930s.",
+          "caption": "1930s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3058,7 +3649,28 @@ export const knowledgeStories = [
         "url": "https://journals.sagepub.com/doi/10.1177/0963662505063022"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-ecosystems-and-the-balance-of-nature-metaphor-era-1.svg",
+      "alt": "Period scene with plants and exposed soil, 1930s.",
+      "caption": "1930s · Britain · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-ecosystems-and-the-balance-of-nature-metaphor-era-1.svg",
+        "alt": "Period scene with plants and exposed soil, 1930s.",
+        "caption": "1930s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-ecosystems-and-the-balance-of-nature-metaphor-era-2.svg",
+        "alt": "Period scene with a small wall shading plants, 1930s.",
+        "caption": "1930s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-ecosystems-and-the-balance-of-nature-metaphor-era-3.svg",
+        "alt": "Period scene with a leaf, beetle and clod of soil, 1930s.",
+        "caption": "1930s · Britain · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -3130,6 +3742,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-spaceship-earth-era-1.svg",
+          "alt": "Period scene with a globe, reusable cups and washing bowl, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3156,6 +3773,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-spaceship-earth-era-2.svg",
+          "alt": "Period scene with reusable cups and a washing tub, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3182,6 +3804,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-spaceship-earth-era-3.svg",
+          "alt": "Period scene with a repaired cup and reusable utensils, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3241,7 +3868,28 @@ export const knowledgeStories = [
         "url": "https://mynasadata.larc.nasa.gov/basic-page/systems-thinking-about-earth-system"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-spaceship-earth-era-1.svg",
+      "alt": "Period scene with a globe, reusable cups and washing bowl, 1960s.",
+      "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-spaceship-earth-era-1.svg",
+        "alt": "Period scene with a globe, reusable cups and washing bowl, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-spaceship-earth-era-2.svg",
+        "alt": "Period scene with reusable cups and a washing tub, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-spaceship-earth-era-3.svg",
+        "alt": "Period scene with a repaired cup and reusable utensils, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -3313,6 +3961,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-evolutionary-biology-era-1.svg",
+          "alt": "Period scene with seed pods, 1850s.",
+          "caption": "1850s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3339,6 +3992,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-evolutionary-biology-era-2.svg",
+          "alt": "Period scene with seedlings in clay pots, 1850s.",
+          "caption": "1850s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3365,6 +4023,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-evolutionary-biology-era-3.svg",
+          "alt": "Period scene with a feather, seed pod and twig, 1850s.",
+          "caption": "1850s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3420,7 +4083,28 @@ export const knowledgeStories = [
         "url": "https://evolution.berkeley.edu/evolution-101/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-evolutionary-biology-era-1.svg",
+      "alt": "Period scene with seed pods, 1850s.",
+      "caption": "1850s · Britain · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-evolutionary-biology-era-1.svg",
+        "alt": "Period scene with seed pods, 1850s.",
+        "caption": "1850s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-evolutionary-biology-era-2.svg",
+        "alt": "Period scene with seedlings in clay pots, 1850s.",
+        "caption": "1850s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-evolutionary-biology-era-3.svg",
+        "alt": "Period scene with a feather, seed pod and twig, 1850s.",
+        "caption": "1850s · Britain · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -3493,6 +4177,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-selfish-gene-perspective-era-1.svg",
+          "alt": "Period scene with birds tending a nest, 1960s.",
+          "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3519,6 +4208,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-selfish-gene-perspective-era-2.svg",
+          "alt": "Period scene with two birds’ nests on branches, 1960s.",
+          "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3545,6 +4239,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-selfish-gene-perspective-era-3.svg",
+          "alt": "Period scene with seed pods, 1960s.",
+          "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3604,7 +4303,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/altruism-biological/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-the-selfish-gene-perspective-era-1.svg",
+      "alt": "Period scene with birds tending a nest, 1960s.",
+      "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-the-selfish-gene-perspective-era-1.svg",
+        "alt": "Period scene with birds tending a nest, 1960s.",
+        "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-the-selfish-gene-perspective-era-2.svg",
+        "alt": "Period scene with two birds’ nests on branches, 1960s.",
+        "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-the-selfish-gene-perspective-era-3.svg",
+        "alt": "Period scene with seed pods, 1960s.",
+        "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -3677,6 +4397,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-kin-selection-and-cooperation-era-1.svg",
+          "alt": "Period scene with birds, 1960s.",
+          "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3703,6 +4428,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-kin-selection-and-cooperation-era-2.svg",
+          "alt": "Period scene with birds tending a nest, 1960s.",
+          "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3729,6 +4459,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-kin-selection-and-cooperation-era-3.svg",
+          "alt": "Period scene with birds, 1960s.",
+          "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3788,7 +4523,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/selection-units/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-kin-selection-and-cooperation-era-1.svg",
+      "alt": "Period scene with birds, 1960s.",
+      "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-kin-selection-and-cooperation-era-1.svg",
+        "alt": "Period scene with birds, 1960s.",
+        "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-kin-selection-and-cooperation-era-2.svg",
+        "alt": "Period scene with birds tending a nest, 1960s.",
+        "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-kin-selection-and-cooperation-era-3.svg",
+        "alt": "Period scene with birds, 1960s.",
+        "caption": "1960s · Britain · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Systems, complexity & nature",
       "domainId": "systems-and-complexity",
@@ -3860,6 +4616,11 @@ export const knowledgeStories = [
     "category": "Strategy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-game-theory-era-1.svg",
+          "alt": "Period scene with game counters on a small table, 1940s.",
+          "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3886,6 +4647,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-game-theory-era-2.svg",
+          "alt": "Period scene with a small printing press and paper, 1940s.",
+          "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3912,6 +4678,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-game-theory-era-3.svg",
+          "alt": "Period scene with game counters on a small table, 1940s.",
+          "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -3971,7 +4742,28 @@ export const knowledgeStories = [
         "url": "https://cowles.yale.edu/sites/default/files/2022-09/d2118-r.pdf"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-game-theory-era-1.svg",
+      "alt": "Period scene with game counters on a small table, 1940s.",
+      "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-game-theory-era-1.svg",
+        "alt": "Period scene with game counters on a small table, 1940s.",
+        "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-game-theory-era-2.svg",
+        "alt": "Period scene with a small printing press and paper, 1940s.",
+        "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-game-theory-era-3.svg",
+        "alt": "Period scene with game counters on a small table, 1940s.",
+        "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Strategy, cooperation & collective action",
       "domainId": "strategy-and-cooperation",
@@ -4044,6 +4836,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-nash-equilibrium-era-1.svg",
+          "alt": "Period scene with game counters on a small table, 1950s.",
+          "caption": "1950s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4070,6 +4867,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-nash-equilibrium-era-2.svg",
+          "alt": "Period scene with wide and narrow exhibition stands, 1950s.",
+          "caption": "1950s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4096,6 +4898,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-nash-equilibrium-era-3.svg",
+          "alt": "Period scene with game counters on a small table, 1950s.",
+          "caption": "1950s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4155,7 +4962,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/game-theory/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-nash-equilibrium-era-1.svg",
+      "alt": "Period scene with game counters on a small table, 1950s.",
+      "caption": "1950s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-nash-equilibrium-era-1.svg",
+        "alt": "Period scene with game counters on a small table, 1950s.",
+        "caption": "1950s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-nash-equilibrium-era-2.svg",
+        "alt": "Period scene with wide and narrow exhibition stands, 1950s.",
+        "caption": "1950s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-nash-equilibrium-era-3.svg",
+        "alt": "Period scene with game counters on a small table, 1950s.",
+        "caption": "1950s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Strategy, cooperation & collective action",
       "domainId": "strategy-and-cooperation",
@@ -4227,6 +5055,11 @@ export const knowledgeStories = [
     "category": "Strategy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-prisoner-s-dilemma-era-1.svg",
+          "alt": "Period scene with workshop tools, 1950s.",
+          "caption": "1950s · Santa Monica, California, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4253,6 +5086,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-prisoner-s-dilemma-era-2.svg",
+          "alt": "Period scene with small workshop machines, 1950s.",
+          "caption": "1950s · Santa Monica, California, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4279,6 +5117,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-prisoner-s-dilemma-era-3.svg",
+          "alt": "Period scene with workshop tools, 1950s.",
+          "caption": "1950s · Santa Monica, California, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4334,7 +5177,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/prisoner-dilemma/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-prisoner-s-dilemma-era-1.svg",
+      "alt": "Period scene with workshop tools, 1950s.",
+      "caption": "1950s · Santa Monica, California, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-prisoner-s-dilemma-era-1.svg",
+        "alt": "Period scene with workshop tools, 1950s.",
+        "caption": "1950s · Santa Monica, California, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-prisoner-s-dilemma-era-2.svg",
+        "alt": "Period scene with small workshop machines, 1950s.",
+        "caption": "1950s · Santa Monica, California, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-prisoner-s-dilemma-era-3.svg",
+        "alt": "Period scene with workshop tools, 1950s.",
+        "caption": "1950s · Santa Monica, California, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Strategy, cooperation & collective action",
       "domainId": "strategy-and-cooperation",
@@ -4408,6 +5272,11 @@ export const knowledgeStories = [
     "category": "Strategy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-repeated-games-and-trust-era-1.svg",
+          "alt": "Period scene with a portable lamp, 1950s.",
+          "caption": "1950s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4434,6 +5303,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-repeated-games-and-trust-era-2.svg",
+          "alt": "Period scene with a portable lamp, 1950s.",
+          "caption": "1950s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4460,6 +5334,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-repeated-games-and-trust-era-3.svg",
+          "alt": "Period scene with a cable being repaired, 1950s.",
+          "caption": "1950s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4515,7 +5394,28 @@ export const knowledgeStories = [
         "url": "https://oyc.yale.edu/economics/econ-159/lecture-21"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-repeated-games-and-trust-era-1.svg",
+      "alt": "Period scene with a portable lamp, 1950s.",
+      "caption": "1950s · United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-repeated-games-and-trust-era-1.svg",
+        "alt": "Period scene with a portable lamp, 1950s.",
+        "caption": "1950s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-repeated-games-and-trust-era-2.svg",
+        "alt": "Period scene with a portable lamp, 1950s.",
+        "caption": "1950s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-repeated-games-and-trust-era-3.svg",
+        "alt": "Period scene with a cable being repaired, 1950s.",
+        "caption": "1950s · United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Strategy, cooperation & collective action",
       "domainId": "strategy-and-cooperation",
@@ -4588,6 +5488,11 @@ export const knowledgeStories = [
     "category": "Strategy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-evolutionary-game-theory-era-1.svg",
+          "alt": "Period scene with birds, 1970s.",
+          "caption": "1970s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4614,6 +5519,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-evolutionary-game-theory-era-2.svg",
+          "alt": "Period scene with small unmarked tokens, 1970s.",
+          "caption": "1970s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4640,6 +5550,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-evolutionary-game-theory-era-3.svg",
+          "alt": "Period scene with birds, 1970s.",
+          "caption": "1970s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4695,7 +5610,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/game-evolutionary/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-evolutionary-game-theory-era-1.svg",
+      "alt": "Period scene with birds, 1970s.",
+      "caption": "1970s · Britain · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-evolutionary-game-theory-era-1.svg",
+        "alt": "Period scene with birds, 1970s.",
+        "caption": "1970s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-evolutionary-game-theory-era-2.svg",
+        "alt": "Period scene with small unmarked tokens, 1970s.",
+        "caption": "1970s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-evolutionary-game-theory-era-3.svg",
+        "alt": "Period scene with birds, 1970s.",
+        "caption": "1970s · Britain · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Strategy, cooperation & collective action",
       "domainId": "strategy-and-cooperation",
@@ -4768,6 +5704,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-public-goods-and-free-riding-era-1.svg",
+          "alt": "Period scene with coins and a rolled public leaflet, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4794,6 +5735,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-public-goods-and-free-riding-era-2.svg",
+          "alt": "Period scene with free leaflets and a hand press, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4820,6 +5766,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-public-goods-and-free-riding-era-3.svg",
+          "alt": "Period scene with a coin purse and leaflets, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4875,7 +5826,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/free-rider/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-public-goods-and-free-riding-era-1.svg",
+      "alt": "Period scene with coins and a rolled public leaflet, 1960s.",
+      "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-public-goods-and-free-riding-era-1.svg",
+        "alt": "Period scene with coins and a rolled public leaflet, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-public-goods-and-free-riding-era-2.svg",
+        "alt": "Period scene with free leaflets and a hand press, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-public-goods-and-free-riding-era-3.svg",
+        "alt": "Period scene with a coin purse and leaflets, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Strategy, cooperation & collective action",
       "domainId": "strategy-and-cooperation",
@@ -4947,6 +5919,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-commons-and-collective-stewardship-era-1.svg",
+          "alt": "Period scene with a shared dye vat and cloth samples, 1980s.",
+          "caption": "1980s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4973,6 +5950,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-commons-and-collective-stewardship-era-2.svg",
+          "alt": "Period scene with a shared dye vat and cloth samples, 1980s.",
+          "caption": "1980s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -4999,6 +5981,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-commons-and-collective-stewardship-era-3.svg",
+          "alt": "Period scene with a shared dye vat and cloth samples, 1980s.",
+          "caption": "1980s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5054,7 +6041,28 @@ export const knowledgeStories = [
         "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2009.pdf"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-the-commons-and-collective-stewardship-era-1.svg",
+      "alt": "Period scene with a shared dye vat and cloth samples, 1980s.",
+      "caption": "1980s · United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-the-commons-and-collective-stewardship-era-1.svg",
+        "alt": "Period scene with a shared dye vat and cloth samples, 1980s.",
+        "caption": "1980s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-the-commons-and-collective-stewardship-era-2.svg",
+        "alt": "Period scene with a shared dye vat and cloth samples, 1980s.",
+        "caption": "1980s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-the-commons-and-collective-stewardship-era-3.svg",
+        "alt": "Period scene with a shared dye vat and cloth samples, 1980s.",
+        "caption": "1980s · United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Strategy, cooperation & collective action",
       "domainId": "strategy-and-cooperation",
@@ -5126,6 +6134,11 @@ export const knowledgeStories = [
     "category": "Strategy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-coordination-failures-era-1.svg",
+          "alt": "Period scene with paper cards, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5152,6 +6165,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-coordination-failures-era-2.svg",
+          "alt": "Period scene with an open catalogue drawer and cards, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5178,6 +6196,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-coordination-failures-era-3.svg",
+          "alt": "Period scene with paper cards, 1960s.",
+          "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5237,7 +6260,28 @@ export const knowledgeStories = [
         "url": "https://iep.utm.edu/game-th/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-coordination-failures-era-1.svg",
+      "alt": "Period scene with paper cards, 1960s.",
+      "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-coordination-failures-era-1.svg",
+        "alt": "Period scene with paper cards, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-coordination-failures-era-2.svg",
+        "alt": "Period scene with an open catalogue drawer and cards, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-coordination-failures-era-3.svg",
+        "alt": "Period scene with paper cards, 1960s.",
+        "caption": "1960s · United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Strategy, cooperation & collective action",
       "domainId": "strategy-and-cooperation",
@@ -5307,6 +6351,11 @@ export const knowledgeStories = [
     "category": "Strategy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-zero-sum-and-positive-sum-thinking-era-1.svg",
+          "alt": "Period scene with portable gallery lights and handcarts, 1940s.",
+          "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5333,6 +6382,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-zero-sum-and-positive-sum-thinking-era-2.svg",
+          "alt": "Period scene with a shared handcart carrying lamps, 1940s.",
+          "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5359,6 +6413,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-zero-sum-and-positive-sum-thinking-era-3.svg",
+          "alt": "Two 1940s figures compare wooden game counters at a small round table.",
+          "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5414,7 +6473,28 @@ export const knowledgeStories = [
         "url": "https://cowles.yale.edu/sites/default/files/2022-09/d2118-r.pdf"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-zero-sum-and-positive-sum-thinking-era-1.svg",
+      "alt": "Period scene with portable gallery lights and handcarts, 1940s.",
+      "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-zero-sum-and-positive-sum-thinking-era-1.svg",
+        "alt": "Period scene with portable gallery lights and handcarts, 1940s.",
+        "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-zero-sum-and-positive-sum-thinking-era-2.svg",
+        "alt": "Period scene with a shared handcart carrying lamps, 1940s.",
+        "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-zero-sum-and-positive-sum-thinking-era-3.svg",
+        "alt": "Two 1940s figures compare wooden game counters at a small round table.",
+        "caption": "1940s · Princeton, New Jersey, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Strategy, cooperation & collective action",
       "domainId": "strategy-and-cooperation",
@@ -5487,6 +6567,11 @@ export const knowledgeStories = [
     "category": "Strategy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-occam-s-razor-era-1.svg",
+          "alt": "Period scene with parchment bundles and a balance, 1320s.",
+          "caption": "1320s · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5513,6 +6598,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-occam-s-razor-era-2.svg",
+          "alt": "Two medieval English figures compare a simple parchment account with extra scrolls.",
+          "caption": "1320s · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5539,6 +6629,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-occam-s-razor-era-3.svg",
+          "alt": "Period scene with simple and ornate wooden keys, 1320s.",
+          "caption": "1320s · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5594,7 +6689,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/simplicity/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-occam-s-razor-era-1.svg",
+      "alt": "Period scene with parchment bundles and a balance, 1320s.",
+      "caption": "1320s · England · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-occam-s-razor-era-1.svg",
+        "alt": "Period scene with parchment bundles and a balance, 1320s.",
+        "caption": "1320s · England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-occam-s-razor-era-2.svg",
+        "alt": "Two medieval English figures compare a simple parchment account with extra scrolls.",
+        "caption": "1320s · England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-occam-s-razor-era-3.svg",
+        "alt": "Period scene with simple and ornate wooden keys, 1320s.",
+        "caption": "1320s · England · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Reasoning, evidence & critical thinking",
       "domainId": "critical-thinking",
@@ -5666,6 +6782,11 @@ export const knowledgeStories = [
     "category": "Strategy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-burden-of-proof-era-1.svg",
+          "alt": "Period scene with a clay storage jar, fourth century BCE.",
+          "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5692,6 +6813,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-burden-of-proof-era-2.svg",
+          "alt": "Period scene with an intact vessel and broken sherds, fourth century BCE.",
+          "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5718,6 +6844,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-burden-of-proof-era-3.svg",
+          "alt": "Period scene with an unmarked wax tablet, fourth century BCE.",
+          "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5777,7 +6908,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/fallacies/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-burden-of-proof-era-1.svg",
+      "alt": "Period scene with a clay storage jar, fourth century BCE.",
+      "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-burden-of-proof-era-1.svg",
+        "alt": "Period scene with a clay storage jar, fourth century BCE.",
+        "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-burden-of-proof-era-2.svg",
+        "alt": "Period scene with an intact vessel and broken sherds, fourth century BCE.",
+        "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-burden-of-proof-era-3.svg",
+        "alt": "Period scene with an unmarked wax tablet, fourth century BCE.",
+        "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Reasoning, evidence & critical thinking",
       "domainId": "critical-thinking",
@@ -5847,6 +6999,11 @@ export const knowledgeStories = [
     "category": "Strategy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-correlation-and-causation-era-1.svg",
+          "alt": "Period scene with a coffee pot and tally records, 1890s.",
+          "caption": "1890s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5873,6 +7030,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-correlation-and-causation-era-2.svg",
+          "alt": "Period scene with workshop tools, 1890s.",
+          "caption": "1890s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5899,6 +7061,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-correlation-and-causation-era-3.svg",
+          "alt": "Period scene with a coffee cup and workshop tools, 1890s.",
+          "caption": "1890s · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -5954,7 +7121,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/causation-probabilistic/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-correlation-and-causation-era-1.svg",
+      "alt": "Period scene with a coffee pot and tally records, 1890s.",
+      "caption": "1890s · Britain · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-correlation-and-causation-era-1.svg",
+        "alt": "Period scene with a coffee pot and tally records, 1890s.",
+        "caption": "1890s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-correlation-and-causation-era-2.svg",
+        "alt": "Period scene with workshop tools, 1890s.",
+        "caption": "1890s · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-correlation-and-causation-era-3.svg",
+        "alt": "Period scene with a coffee cup and workshop tools, 1890s.",
+        "caption": "1890s · Britain · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Reasoning, evidence & critical thinking",
       "domainId": "critical-thinking",
@@ -6026,6 +7214,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-falsifiability-and-the-limits-of-testing-era-1.svg",
+          "alt": "Period scene with a wrapped test parcel, 1930s.",
+          "caption": "1930s · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6052,6 +7245,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-falsifiability-and-the-limits-of-testing-era-2.svg",
+          "alt": "Period scene with a clay vessel inside an opened parcel, 1930s.",
+          "caption": "1930s · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6078,6 +7276,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-falsifiability-and-the-limits-of-testing-era-3.svg",
+          "alt": "Period scene with a measuring rod and packing insert, 1930s.",
+          "caption": "1930s · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6137,7 +7340,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/models-science/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-falsifiability-and-the-limits-of-testing-era-1.svg",
+      "alt": "Period scene with a wrapped test parcel, 1930s.",
+      "caption": "1930s · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-falsifiability-and-the-limits-of-testing-era-1.svg",
+        "alt": "Period scene with a wrapped test parcel, 1930s.",
+        "caption": "1930s · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-falsifiability-and-the-limits-of-testing-era-2.svg",
+        "alt": "Period scene with a clay vessel inside an opened parcel, 1930s.",
+        "caption": "1930s · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-falsifiability-and-the-limits-of-testing-era-3.svg",
+        "alt": "Period scene with a measuring rod and packing insert, 1930s.",
+        "caption": "1930s · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Reasoning, evidence & critical thinking",
       "domainId": "critical-thinking",
@@ -6209,6 +7433,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-models-and-their-assumptions-era-1.svg",
+          "alt": "Period scene with an inclined plane and wooden sphere, seventeenth century.",
+          "caption": "seventeenth century · Northern Italy · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6235,6 +7464,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-models-and-their-assumptions-era-2.svg",
+          "alt": "Seventeenth-century Italian investigators examine a simple wooden bridge model.",
+          "caption": "seventeenth century · Northern Italy · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6261,6 +7495,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-models-and-their-assumptions-era-3.svg",
+          "alt": "Period scene with a rough stone and measuring tools, seventeenth century.",
+          "caption": "seventeenth century · Northern Italy · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6316,7 +7555,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/models-science/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-models-and-their-assumptions-era-1.svg",
+      "alt": "Period scene with an inclined plane and wooden sphere, seventeenth century.",
+      "caption": "seventeenth century · Northern Italy · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-models-and-their-assumptions-era-1.svg",
+        "alt": "Period scene with an inclined plane and wooden sphere, seventeenth century.",
+        "caption": "seventeenth century · Northern Italy · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-models-and-their-assumptions-era-2.svg",
+        "alt": "Seventeenth-century Italian investigators examine a simple wooden bridge model.",
+        "caption": "seventeenth century · Northern Italy · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-models-and-their-assumptions-era-3.svg",
+        "alt": "Period scene with a rough stone and measuring tools, seventeenth century.",
+        "caption": "seventeenth century · Northern Italy · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Reasoning, evidence & critical thinking",
       "domainId": "critical-thinking",
@@ -6386,6 +7646,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-uncertainty-and-intellectual-humility-era-1.svg",
+          "alt": "Period scene with a clay object under examination, fifth century BCE.",
+          "caption": "fifth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6412,6 +7677,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-uncertainty-and-intellectual-humility-era-2.svg",
+          "alt": "Period scene with an intact vessel and broken sherds, fifth century BCE.",
+          "caption": "fifth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6438,6 +7708,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-uncertainty-and-intellectual-humility-era-3.svg",
+          "alt": "Period scene with workshop tools, fifth century BCE.",
+          "caption": "fifth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6493,7 +7768,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/modesty-humility/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-uncertainty-and-intellectual-humility-era-1.svg",
+      "alt": "Period scene with a clay object under examination, fifth century BCE.",
+      "caption": "fifth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-uncertainty-and-intellectual-humility-era-1.svg",
+        "alt": "Period scene with a clay object under examination, fifth century BCE.",
+        "caption": "fifth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-uncertainty-and-intellectual-humility-era-2.svg",
+        "alt": "Period scene with an intact vessel and broken sherds, fifth century BCE.",
+        "caption": "fifth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-uncertainty-and-intellectual-humility-era-3.svg",
+        "alt": "Period scene with workshop tools, fifth century BCE.",
+        "caption": "fifth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Reasoning, evidence & critical thinking",
       "domainId": "critical-thinking",
@@ -6563,6 +7859,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-confirmation-bias-era-1.svg",
+          "alt": "Period scene with paper cards, 1960s.",
+          "caption": "1960s · London, Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6589,6 +7890,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-confirmation-bias-era-2.svg",
+          "alt": "Period scene with a portable lamp, 1960s.",
+          "caption": "1960s · London, Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6615,6 +7921,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-confirmation-bias-era-3.svg",
+          "alt": "Period scene with paper cards, 1960s.",
+          "caption": "1960s · London, Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6670,7 +7981,28 @@ export const knowledgeStories = [
         "url": "https://dictionary.apa.org/confirmation-bias?campaignid=70161000001Msst&vid=1000013"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-confirmation-bias-era-1.svg",
+      "alt": "Period scene with paper cards, 1960s.",
+      "caption": "1960s · London, Britain · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-confirmation-bias-era-1.svg",
+        "alt": "Period scene with paper cards, 1960s.",
+        "caption": "1960s · London, Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-confirmation-bias-era-2.svg",
+        "alt": "Period scene with a portable lamp, 1960s.",
+        "caption": "1960s · London, Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-confirmation-bias-era-3.svg",
+        "alt": "Period scene with paper cards, 1960s.",
+        "caption": "1960s · London, Britain · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Reasoning, evidence & critical thinking",
       "domainId": "critical-thinking",
@@ -6742,6 +8074,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-fallacies-and-charitable-interpretation-era-1.svg",
+          "alt": "Period scene with a small sculpture and low plinth, fourth century BCE.",
+          "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6768,6 +8105,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-fallacies-and-charitable-interpretation-era-2.svg",
+          "alt": "Period scene with workshop tools, fourth century BCE.",
+          "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6794,6 +8136,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-fallacies-and-charitable-interpretation-era-3.svg",
+          "alt": "Period scene with a portable lamp, fourth century BCE.",
+          "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6853,7 +8200,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/logic-informal/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-fallacies-and-charitable-interpretation-era-1.svg",
+      "alt": "Period scene with a small sculpture and low plinth, fourth century BCE.",
+      "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-fallacies-and-charitable-interpretation-era-1.svg",
+        "alt": "Period scene with a small sculpture and low plinth, fourth century BCE.",
+        "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-fallacies-and-charitable-interpretation-era-2.svg",
+        "alt": "Period scene with workshop tools, fourth century BCE.",
+        "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-fallacies-and-charitable-interpretation-era-3.svg",
+        "alt": "Period scene with a portable lamp, fourth century BCE.",
+        "caption": "fourth century BCE · Athens, ancient Greece · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Reasoning, evidence & critical thinking",
       "domainId": "critical-thinking",
@@ -6925,6 +8293,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-formal-proof-and-empirical-evidence-era-1.svg",
+          "alt": "Mathematicians compare a papyrus diagram and counting stones.",
+          "caption": "c. 300 BCE · Alexandria, Hellenistic Egypt · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6951,6 +8324,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-formal-proof-and-empirical-evidence-era-2.svg",
+          "alt": "Learners count the contents of four wicker baskets.",
+          "caption": "c. 300 BCE · Alexandria, Hellenistic Egypt · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -6977,6 +8355,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-formal-proof-and-empirical-evidence-era-3.svg",
+          "alt": "A Greek artisan measures a wooden crate with a ruler.",
+          "caption": "c. 300 BCE · Alexandria, Hellenistic Egypt · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7036,7 +8419,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/causation-probabilistic/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-formal-proof-and-empirical-evidence-era-1.svg",
+      "alt": "Mathematicians compare a papyrus diagram and counting stones.",
+      "caption": "c. 300 BCE · Alexandria, Hellenistic Egypt · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-formal-proof-and-empirical-evidence-era-1.svg",
+        "alt": "Mathematicians compare a papyrus diagram and counting stones.",
+        "caption": "c. 300 BCE · Alexandria, Hellenistic Egypt · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-formal-proof-and-empirical-evidence-era-2.svg",
+        "alt": "Learners count the contents of four wicker baskets.",
+        "caption": "c. 300 BCE · Alexandria, Hellenistic Egypt · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-formal-proof-and-empirical-evidence-era-3.svg",
+        "alt": "A Greek artisan measures a wooden crate with a ruler.",
+        "caption": "c. 300 BCE · Alexandria, Hellenistic Egypt · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Reasoning, evidence & critical thinking",
       "domainId": "critical-thinking",
@@ -7106,6 +8510,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-g-del-s-ontological-argument-era-1.svg",
+          "alt": "A logician compares two open notebooks.",
+          "caption": "c. 1970 · Princeton, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7132,6 +8541,11 @@ export const knowledgeStories = [
         "notes": "Original illustrative example, not a reported study. Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-g-del-s-ontological-argument-era-2.svg",
+          "alt": "Two scholars examine a chain of wooden blocks.",
+          "caption": "c. 1970 · Princeton, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7158,6 +8572,11 @@ export const knowledgeStories = [
         "notes": "Reference support is listed in the final slide notes. Explanations and examples are independently written."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-g-del-s-ontological-argument-era-3.svg",
+          "alt": "A reader considers two notebooks beside a desk lamp.",
+          "caption": "c. 1970 · Princeton, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7213,7 +8632,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/ontological-arguments/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-g-del-s-ontological-argument-era-1.svg",
+      "alt": "A logician compares two open notebooks.",
+      "caption": "c. 1970 · Princeton, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-g-del-s-ontological-argument-era-1.svg",
+        "alt": "A logician compares two open notebooks.",
+        "caption": "c. 1970 · Princeton, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-g-del-s-ontological-argument-era-2.svg",
+        "alt": "Two scholars examine a chain of wooden blocks.",
+        "caption": "c. 1970 · Princeton, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-g-del-s-ontological-argument-era-3.svg",
+        "alt": "A reader considers two notebooks beside a desk lamp.",
+        "caption": "c. 1970 · Princeton, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Reasoning, evidence & critical thinking",
       "domainId": "critical-thinking",
@@ -7285,6 +8725,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-psychoanalysis-and-the-unconscious-era-1.svg",
+          "alt": "Two adults in Viennese period clothing converse in chairs.",
+          "caption": "c. 1900 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7311,6 +8756,11 @@ export const knowledgeStories = [
         "notes": "Keep these concepts distinct."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-psychoanalysis-and-the-unconscious-era-2.svg",
+          "alt": "A woman considers an unopened letter beside a travel bag.",
+          "caption": "c. 1900 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7337,6 +8787,11 @@ export const knowledgeStories = [
         "notes": "Ask what evidence could discriminate."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-psychoanalysis-and-the-unconscious-era-3.svg",
+          "alt": "A reader compares a diary and a household account book.",
+          "caption": "c. 1900 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7396,7 +8851,28 @@ export const knowledgeStories = [
         "url": "https://openstax.org/books/psychology/pages/1-2-history-of-psychology"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-psychoanalysis-and-the-unconscious-era-1.svg",
+      "alt": "Two adults in Viennese period clothing converse in chairs.",
+      "caption": "c. 1900 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-psychoanalysis-and-the-unconscious-era-1.svg",
+        "alt": "Two adults in Viennese period clothing converse in chairs.",
+        "caption": "c. 1900 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-psychoanalysis-and-the-unconscious-era-2.svg",
+        "alt": "A woman considers an unopened letter beside a travel bag.",
+        "caption": "c. 1900 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-psychoanalysis-and-the-unconscious-era-3.svg",
+        "alt": "A reader compares a diary and a household account book.",
+        "caption": "c. 1900 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Mind, behaviour & human agency",
       "domainId": "mind-and-behaviour",
@@ -7468,6 +8944,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-freud-claims-influence-and-criticism-era-1.svg",
+          "alt": "A 1920s reader stands with a notebook beside a complete small table.",
+          "caption": "c. 1920 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7494,6 +8975,11 @@ export const knowledgeStories = [
         "notes": "Treat the model historically."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-freud-claims-influence-and-criticism-era-2.svg",
+          "alt": "Theatre performers discuss a script during rehearsal.",
+          "caption": "c. 1920 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7520,6 +9006,11 @@ export const knowledgeStories = [
         "notes": "Name the particular claim under discussion."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-freud-claims-influence-and-criticism-era-3.svg",
+          "alt": "Two scholars compare notes in open books.",
+          "caption": "c. 1920 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7579,7 +9070,28 @@ export const knowledgeStories = [
         "url": "https://openstax.org/books/psychology/pages/1-2-history-of-psychology"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-freud-claims-influence-and-criticism-era-1.svg",
+      "alt": "A 1920s reader stands with a notebook beside a complete small table.",
+      "caption": "c. 1920 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-freud-claims-influence-and-criticism-era-1.svg",
+        "alt": "A 1920s reader stands with a notebook beside a complete small table.",
+        "caption": "c. 1920 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-freud-claims-influence-and-criticism-era-2.svg",
+        "alt": "Theatre performers discuss a script during rehearsal.",
+        "caption": "c. 1920 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-freud-claims-influence-and-criticism-era-3.svg",
+        "alt": "Two scholars compare notes in open books.",
+        "caption": "c. 1920 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Mind, behaviour & human agency",
       "domainId": "mind-and-behaviour",
@@ -7651,6 +9163,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-anna-freud-and-psychoanalytic-development-era-1.svg",
+          "alt": "A nursery caregiver observes children playing with blocks.",
+          "caption": "c. 1927 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7677,6 +9194,11 @@ export const knowledgeStories = [
         "notes": "A label is not an explanation."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-anna-freud-and-psychoanalytic-development-era-2.svg",
+          "alt": "A caregiver records a child's changing participation in play.",
+          "caption": "c. 1927 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7703,6 +9225,11 @@ export const knowledgeStories = [
         "notes": "Keep alternative explanations available."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-anna-freud-and-psychoanalytic-development-era-3.svg",
+          "alt": "Two caregivers compare observation books beside wooden toys.",
+          "caption": "c. 1927 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7762,7 +9289,28 @@ export const knowledgeStories = [
         "url": "https://www.freud.org.uk/schools/resources/anna-freud-life-and-work/later-work/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-anna-freud-and-psychoanalytic-development-era-1.svg",
+      "alt": "A nursery caregiver observes children playing with blocks.",
+      "caption": "c. 1927 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-anna-freud-and-psychoanalytic-development-era-1.svg",
+        "alt": "A nursery caregiver observes children playing with blocks.",
+        "caption": "c. 1927 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-anna-freud-and-psychoanalytic-development-era-2.svg",
+        "alt": "A caregiver records a child's changing participation in play.",
+        "caption": "c. 1927 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-anna-freud-and-psychoanalytic-development-era-3.svg",
+        "alt": "Two caregivers compare observation books beside wooden toys.",
+        "caption": "c. 1927 · Vienna, Austria · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Mind, behaviour & human agency",
       "domainId": "mind-and-behaviour",
@@ -7835,6 +9383,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-edward-bernays-and-public-relations-era-1.svg",
+          "alt": "A 1920s editor examines a news sheet at a typewriter.",
+          "caption": "c. 1928 · New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7861,6 +9414,11 @@ export const knowledgeStories = [
         "notes": "Examine institutions, not imagined mind control."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-edward-bernays-and-public-relations-era-2.svg",
+          "alt": "A reader compares a furniture report and sponsorship letter.",
+          "caption": "c. 1928 · New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7887,6 +9445,11 @@ export const knowledgeStories = [
         "notes": "Avoid claims of omnipotent persuasion."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-edward-bernays-and-public-relations-era-3.svg",
+          "alt": "Three readers exchange different newspapers.",
+          "caption": "c. 1928 · New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -7950,7 +9513,28 @@ export const knowledgeStories = [
         "url": "https://blogs.loc.gov/preservation/2022/11/housing-bernays-scrapbooks/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-edward-bernays-and-public-relations-era-1.svg",
+      "alt": "A 1920s editor examines a news sheet at a typewriter.",
+      "caption": "c. 1928 · New York, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-edward-bernays-and-public-relations-era-1.svg",
+        "alt": "A 1920s editor examines a news sheet at a typewriter.",
+        "caption": "c. 1928 · New York, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-edward-bernays-and-public-relations-era-2.svg",
+        "alt": "A reader compares a furniture report and sponsorship letter.",
+        "caption": "c. 1928 · New York, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-edward-bernays-and-public-relations-era-3.svg",
+        "alt": "Three readers exchange different newspapers.",
+        "caption": "c. 1928 · New York, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Mind, behaviour & human agency",
       "domainId": "mind-and-behaviour",
@@ -8023,6 +9607,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-behaviourism-and-operant-conditioning-era-1.svg",
+          "alt": "A researcher studies a mechanical counter and paper record.",
+          "caption": "c. 1938 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8049,6 +9638,11 @@ export const knowledgeStories = [
         "notes": "Identify the observed effect."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-behaviourism-and-operant-conditioning-era-2.svg",
+          "alt": "Volunteers solve wooden puzzles while attempts are recorded.",
+          "caption": "c. 1938 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8075,6 +9669,11 @@ export const knowledgeStories = [
         "notes": "Correlation alone cannot isolate the cause."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-behaviourism-and-operant-conditioning-era-3.svg",
+          "alt": "Researchers compare paper records and matching puzzle sets.",
+          "caption": "c. 1938 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8134,7 +9733,28 @@ export const knowledgeStories = [
         "url": "https://openstax.org/books/psychology/pages/1-2-history-of-psychology"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-behaviourism-and-operant-conditioning-era-1.svg",
+      "alt": "A researcher studies a mechanical counter and paper record.",
+      "caption": "c. 1938 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-behaviourism-and-operant-conditioning-era-1.svg",
+        "alt": "A researcher studies a mechanical counter and paper record.",
+        "caption": "c. 1938 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-behaviourism-and-operant-conditioning-era-2.svg",
+        "alt": "Volunteers solve wooden puzzles while attempts are recorded.",
+        "caption": "c. 1938 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-behaviourism-and-operant-conditioning-era-3.svg",
+        "alt": "Researchers compare paper records and matching puzzle sets.",
+        "caption": "c. 1938 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Mind, behaviour & human agency",
       "domainId": "mind-and-behaviour",
@@ -8207,6 +9827,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-b-f-skinner-and-behavioural-design-era-1.svg",
+          "alt": "A 1950s librarian with a notebook stands beside a complete book trolley.",
+          "caption": "c. 1950 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8233,6 +9858,11 @@ export const knowledgeStories = [
         "notes": "It is one explanatory perspective."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-b-f-skinner-and-behavioural-design-era-2.svg",
+          "alt": "Library workers move a returns table nearer a visitor.",
+          "caption": "c. 1950 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8259,6 +9889,11 @@ export const knowledgeStories = [
         "notes": "One number cannot settle fairness."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-b-f-skinner-and-behavioural-design-era-3.svg",
+          "alt": "A librarian listens to readers while checking a ledger.",
+          "caption": "c. 1950 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8318,7 +9953,28 @@ export const knowledgeStories = [
         "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-b-f-skinner-and-behavioural-design-era-1.svg",
+      "alt": "A 1950s librarian with a notebook stands beside a complete book trolley.",
+      "caption": "c. 1950 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-b-f-skinner-and-behavioural-design-era-1.svg",
+        "alt": "A 1950s librarian with a notebook stands beside a complete book trolley.",
+        "caption": "c. 1950 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-b-f-skinner-and-behavioural-design-era-2.svg",
+        "alt": "Library workers move a returns table nearer a visitor.",
+        "caption": "c. 1950 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-b-f-skinner-and-behavioural-design-era-3.svg",
+        "alt": "A librarian listens to readers while checking a ledger.",
+        "caption": "c. 1950 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Mind, behaviour & human agency",
       "domainId": "mind-and-behaviour",
@@ -8390,6 +10046,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-r-d-laing-and-the-divided-self-era-1.svg",
+          "alt": "Two adults sit at equal height in attentive conversation.",
+          "caption": "c. 1960 · London, United Kingdom · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8416,6 +10077,11 @@ export const knowledgeStories = [
         "notes": "Respect and causal proof are distinct."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-r-d-laing-and-the-divided-self-era-2.svg",
+          "alt": "Students compare a personal diary and an institutional log.",
+          "caption": "c. 1960 · London, United Kingdom · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8442,6 +10108,11 @@ export const knowledgeStories = [
         "notes": "Avoid romantic accounts of severe distress."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-r-d-laing-and-the-divided-self-era-3.svg",
+          "alt": "A 1960s reader pauses beside books and papers on a small table.",
+          "caption": "c. 1960 · London, United Kingdom · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8501,7 +10172,28 @@ export const knowledgeStories = [
         "url": "https://worldchanging.glasgow.ac.uk/notable-people/?id=53"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-r-d-laing-and-the-divided-self-era-1.svg",
+      "alt": "Two adults sit at equal height in attentive conversation.",
+      "caption": "c. 1960 · London, United Kingdom · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-r-d-laing-and-the-divided-self-era-1.svg",
+        "alt": "Two adults sit at equal height in attentive conversation.",
+        "caption": "c. 1960 · London, United Kingdom · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-r-d-laing-and-the-divided-self-era-2.svg",
+        "alt": "Students compare a personal diary and an institutional log.",
+        "caption": "c. 1960 · London, United Kingdom · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-r-d-laing-and-the-divided-self-era-3.svg",
+        "alt": "A 1960s reader pauses beside books and papers on a small table.",
+        "caption": "c. 1960 · London, United Kingdom · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Mind, behaviour & human agency",
       "domainId": "mind-and-behaviour",
@@ -8573,6 +10265,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-eliza-and-the-projection-of-understanding-era-1.svg",
+          "alt": "A 1960s user types at a paper-output terminal.",
+          "caption": "1964–1966 · MIT, Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8599,6 +10296,11 @@ export const knowledgeStories = [
         "notes": "Interpretation is partly the user’s contribution."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-eliza-and-the-projection-of-understanding-era-2.svg",
+          "alt": "Two visitors react differently to the same terminal response.",
+          "caption": "1964–1966 · MIT, Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8625,6 +10327,11 @@ export const knowledgeStories = [
         "notes": "A single test is rarely decisive."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-eliza-and-the-projection-of-understanding-era-3.svg",
+          "alt": "A researcher checks a paper response against a separate checklist.",
+          "caption": "1964–1966 · MIT, Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8684,7 +10391,28 @@ export const knowledgeStories = [
         "url": "https://www.weizenbaum-institut.de/w-100/exhibition-eliza/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-eliza-and-the-projection-of-understanding-era-1.svg",
+      "alt": "A 1960s user types at a paper-output terminal.",
+      "caption": "1964–1966 · MIT, Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-eliza-and-the-projection-of-understanding-era-1.svg",
+        "alt": "A 1960s user types at a paper-output terminal.",
+        "caption": "1964–1966 · MIT, Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-eliza-and-the-projection-of-understanding-era-2.svg",
+        "alt": "Two visitors react differently to the same terminal response.",
+        "caption": "1964–1966 · MIT, Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-eliza-and-the-projection-of-understanding-era-3.svg",
+        "alt": "A researcher checks a paper response against a separate checklist.",
+        "caption": "1964–1966 · MIT, Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Mind, behaviour & human agency",
       "domainId": "mind-and-behaviour",
@@ -8756,6 +10484,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-joseph-weizenbaum-and-responsibility-era-1.svg",
+          "alt": "A scholar pauses between a computer terminal and a visitor's file.",
+          "caption": "c. 1976 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8782,6 +10515,11 @@ export const knowledgeStories = [
         "notes": "Naming a system does not explain a decision."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-joseph-weizenbaum-and-responsibility-era-2.svg",
+          "alt": "Two 1970s readers compare paper documents at a small round table.",
+          "caption": "c. 1976 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8808,6 +10546,11 @@ export const knowledgeStories = [
         "notes": "Responsibility spans the whole institution."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-joseph-weizenbaum-and-responsibility-era-3.svg",
+          "alt": "Adults examine applications, procedures and a computer printout.",
+          "caption": "c. 1976 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8867,7 +10610,28 @@ export const knowledgeStories = [
         "url": "https://logic.stanford.edu/complaw/readings/eliza.pdf"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-joseph-weizenbaum-and-responsibility-era-1.svg",
+      "alt": "A scholar pauses between a computer terminal and a visitor's file.",
+      "caption": "c. 1976 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-joseph-weizenbaum-and-responsibility-era-1.svg",
+        "alt": "A scholar pauses between a computer terminal and a visitor's file.",
+        "caption": "c. 1976 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-joseph-weizenbaum-and-responsibility-era-2.svg",
+        "alt": "Two 1970s readers compare paper documents at a small round table.",
+        "caption": "c. 1976 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-joseph-weizenbaum-and-responsibility-era-3.svg",
+        "alt": "Adults examine applications, procedures and a computer printout.",
+        "caption": "c. 1976 · Cambridge, Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Mind, behaviour & human agency",
       "domainId": "mind-and-behaviour",
@@ -8940,6 +10704,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-marshall-mcluhan-and-media-environments-era-1.svg",
+          "alt": "People compare a newspaper, radio and rounded-cabinet television.",
+          "caption": "c. 1964 · Toronto, Canada · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8966,6 +10735,11 @@ export const knowledgeStories = [
         "notes": "Institutions and audiences also shape outcomes."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-marshall-mcluhan-and-media-environments-era-2.svg",
+          "alt": "Cooperative members compare a paper notice and a radio.",
+          "caption": "c. 1964 · Toronto, Canada · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -8992,6 +10766,11 @@ export const knowledgeStories = [
         "notes": "Avoid simple technological determinism."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-marshall-mcluhan-and-media-environments-era-3.svg",
+          "alt": "Three readers attend to different media around one table.",
+          "caption": "c. 1964 · Toronto, Canada · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9051,7 +10830,28 @@ export const knowledgeStories = [
         "url": "https://marshallmcluhan.com/common-questions/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-marshall-mcluhan-and-media-environments-era-1.svg",
+      "alt": "People compare a newspaper, radio and rounded-cabinet television.",
+      "caption": "c. 1964 · Toronto, Canada · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-marshall-mcluhan-and-media-environments-era-1.svg",
+        "alt": "People compare a newspaper, radio and rounded-cabinet television.",
+        "caption": "c. 1964 · Toronto, Canada · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-marshall-mcluhan-and-media-environments-era-2.svg",
+        "alt": "Cooperative members compare a paper notice and a radio.",
+        "caption": "c. 1964 · Toronto, Canada · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-marshall-mcluhan-and-media-environments-era-3.svg",
+        "alt": "Three readers attend to different media around one table.",
+        "caption": "c. 1964 · Toronto, Canada · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Media, culture & interpretation",
       "domainId": "media-and-culture",
@@ -9123,6 +10923,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jean-fran-ois-lyotard-and-narratives-of-knowledge-era-1.svg",
+          "alt": "Scholars compare notebooks, books and a typed report.",
+          "caption": "c. 1979 · France and Quebec · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9149,6 +10954,11 @@ export const knowledgeStories = [
         "notes": "Plurality does not make every claim equal."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jean-fran-ois-lyotard-and-narratives-of-knowledge-era-2.svg",
+          "alt": "A librarian presents handwritten language records to administrators.",
+          "caption": "c. 1979 · France and Quebec · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9175,6 +10985,11 @@ export const knowledgeStories = [
         "notes": "Criteria embody choices about value."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jean-fran-ois-lyotard-and-narratives-of-knowledge-era-3.svg",
+          "alt": "Researchers make room for different bundles of evidence.",
+          "caption": "c. 1979 · France and Quebec · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9234,7 +11049,28 @@ export const knowledgeStories = [
         "url": "https://www.cambridge.org/core/elements/abs/technoutopia-and-technoapocalypse-in-global-capitalism/F89E6C3AED596CEB50DD3C2E5B21CE46"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-jean-fran-ois-lyotard-and-narratives-of-knowledge-era-1.svg",
+      "alt": "Scholars compare notebooks, books and a typed report.",
+      "caption": "c. 1979 · France and Quebec · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-jean-fran-ois-lyotard-and-narratives-of-knowledge-era-1.svg",
+        "alt": "Scholars compare notebooks, books and a typed report.",
+        "caption": "c. 1979 · France and Quebec · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-jean-fran-ois-lyotard-and-narratives-of-knowledge-era-2.svg",
+        "alt": "A librarian presents handwritten language records to administrators.",
+        "caption": "c. 1979 · France and Quebec · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-jean-fran-ois-lyotard-and-narratives-of-knowledge-era-3.svg",
+        "alt": "Researchers make room for different bundles of evidence.",
+        "caption": "c. 1979 · France and Quebec · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Media, culture & interpretation",
       "domainId": "media-and-culture",
@@ -9306,6 +11142,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-michel-foucault-and-power-knowledge-era-1.svg",
+          "alt": "A researcher examines an index and paper files.",
+          "caption": "c. 1975 · Paris, France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9332,6 +11173,11 @@ export const knowledgeStories = [
         "notes": "Institutions vary across place and time."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-michel-foucault-and-power-knowledge-era-2.svg",
+          "alt": "An administrator times learners choosing wooden tasks.",
+          "caption": "c. 1975 · Paris, France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9358,6 +11204,11 @@ export const knowledgeStories = [
         "notes": "Contingency is not proof of worthlessness."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-michel-foucault-and-power-knowledge-era-3.svg",
+          "alt": "Researchers inspect older papers beneath a chart.",
+          "caption": "c. 1975 · Paris, France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9417,7 +11268,28 @@ export const knowledgeStories = [
         "url": "https://dictionary.cambridge.org/dictionary/english/technocracy"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-michel-foucault-and-power-knowledge-era-1.svg",
+      "alt": "A researcher examines an index and paper files.",
+      "caption": "c. 1975 · Paris, France · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-michel-foucault-and-power-knowledge-era-1.svg",
+        "alt": "A researcher examines an index and paper files.",
+        "caption": "c. 1975 · Paris, France · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-michel-foucault-and-power-knowledge-era-2.svg",
+        "alt": "An administrator times learners choosing wooden tasks.",
+        "caption": "c. 1975 · Paris, France · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-michel-foucault-and-power-knowledge-era-3.svg",
+        "alt": "Researchers inspect older papers beneath a chart.",
+        "caption": "c. 1975 · Paris, France · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Media, culture & interpretation",
       "domainId": "media-and-culture",
@@ -9489,6 +11361,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-normalising-a-failing-system-era-1.svg",
+          "alt": "Three association members read an agenda and exchange a book.",
+          "caption": "c. 1970 · Late Soviet Union · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9515,6 +11392,11 @@ export const knowledgeStories = [
         "notes": "Avoid a population-wide claim about deception."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-normalising-a-failing-system-era-2.svg",
+          "alt": "Members exchange borrowed books beside a ceremonial lectern.",
+          "caption": "c. 1970 · Late Soviet Union · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9541,6 +11423,11 @@ export const knowledgeStories = [
         "notes": "The analogy is limited, not evidential."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-normalising-a-failing-system-era-3.svg",
+          "alt": "Readers reorganise books while retaining a familiar agenda.",
+          "caption": "c. 1970 · Late Soviet Union · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9596,7 +11483,28 @@ export const knowledgeStories = [
         "url": "https://press.princeton.edu/books/paperback/9780691284484/everything-was-forever-until-it-was-no-more"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-normalising-a-failing-system-era-1.svg",
+      "alt": "Three association members read an agenda and exchange a book.",
+      "caption": "c. 1970 · Late Soviet Union · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-normalising-a-failing-system-era-1.svg",
+        "alt": "Three association members read an agenda and exchange a book.",
+        "caption": "c. 1970 · Late Soviet Union · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-normalising-a-failing-system-era-2.svg",
+        "alt": "Members exchange borrowed books beside a ceremonial lectern.",
+        "caption": "c. 1970 · Late Soviet Union · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-normalising-a-failing-system-era-3.svg",
+        "alt": "Readers reorganise books while retaining a familiar agenda.",
+        "caption": "c. 1970 · Late Soviet Union · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Media, culture & interpretation",
       "domainId": "media-and-culture",
@@ -9668,6 +11576,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-karl-marx-and-historical-materialism-era-1.svg",
+          "alt": "A Victorian scholar and worker examine a ledger and hand tools.",
+          "caption": "c. 1848 · Western Europe · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9694,6 +11607,11 @@ export const knowledgeStories = [
         "notes": "Ideas and collective action also matter."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-karl-marx-and-historical-materialism-era-2.svg",
+          "alt": "Workers consider shared tools and an ownership ledger.",
+          "caption": "c. 1848 · Western Europe · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9720,6 +11638,11 @@ export const knowledgeStories = [
         "notes": "Similarity does not establish historical necessity."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-karl-marx-and-historical-materialism-era-3.svg",
+          "alt": "A worker and reader compare a petition with a workshop ledger.",
+          "caption": "c. 1848 · Western Europe · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9779,7 +11702,28 @@ export const knowledgeStories = [
         "url": "https://www.cambridge.org/core/books/abs/karl-marx/historical-materialism/450709ADA1EB1B70FFBD0058CBDC15C0"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-karl-marx-and-historical-materialism-era-1.svg",
+      "alt": "A Victorian scholar and worker examine a ledger and hand tools.",
+      "caption": "c. 1848 · Western Europe · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-karl-marx-and-historical-materialism-era-1.svg",
+        "alt": "A Victorian scholar and worker examine a ledger and hand tools.",
+        "caption": "c. 1848 · Western Europe · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-karl-marx-and-historical-materialism-era-2.svg",
+        "alt": "Workers consider shared tools and an ownership ledger.",
+        "caption": "c. 1848 · Western Europe · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-karl-marx-and-historical-materialism-era-3.svg",
+        "alt": "A worker and reader compare a petition with a workshop ledger.",
+        "caption": "c. 1848 · Western Europe · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Political economy, institutions & power",
       "domainId": "political-economy",
@@ -9852,6 +11796,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-public-choice-theory-era-1.svg",
+          "alt": "Economists compare voting rules and a budget ledger.",
+          "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9878,6 +11827,11 @@ export const knowledgeStories = [
         "notes": "Public service and norms remain possible."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-public-choice-theory-era-2.svg",
+          "alt": "Two committee members compare a water-basin model, old pipe and budget ledger.",
+          "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9904,6 +11858,11 @@ export const knowledgeStories = [
         "notes": "Markets also have institutional failures."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-public-choice-theory-era-3.svg",
+          "alt": "Residents weigh maintenance plans and future costs.",
+          "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -9963,7 +11922,28 @@ export const knowledgeStories = [
         "url": "https://www.neh.gov/about/awards/national-humanities-medals/james-m-buchanan"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-public-choice-theory-era-1.svg",
+      "alt": "Economists compare voting rules and a budget ledger.",
+      "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-public-choice-theory-era-1.svg",
+        "alt": "Economists compare voting rules and a budget ledger.",
+        "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-public-choice-theory-era-2.svg",
+        "alt": "Two committee members compare a water-basin model, old pipe and budget ledger.",
+        "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-public-choice-theory-era-3.svg",
+        "alt": "Residents weigh maintenance plans and future costs.",
+        "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Political economy, institutions & power",
       "domainId": "political-economy",
@@ -10036,6 +12016,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-james-m-buchanan-and-institutional-incentives-era-1.svg",
+          "alt": "Cooperative members discuss voting rules around a garden table.",
+          "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10062,6 +12047,11 @@ export const knowledgeStories = [
         "notes": "No threshold eliminates every trade-off."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-james-m-buchanan-and-institutional-incentives-era-2.svg",
+          "alt": "Gardeners consider voting rules before a greenhouse proposal.",
+          "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10088,6 +12078,11 @@ export const knowledgeStories = [
         "notes": "The comparison depends on actual circumstances."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-james-m-buchanan-and-institutional-incentives-era-3.svg",
+          "alt": "Members listen to a dissenter before casting votes.",
+          "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10147,7 +12142,28 @@ export const knowledgeStories = [
         "url": "https://www.ubs.com/global/en/our-firm/what-we-do/our-brand/nobel-perspectives/laureates/political-economy/what-is-public-choice-theory.html"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-james-m-buchanan-and-institutional-incentives-era-1.svg",
+      "alt": "Cooperative members discuss voting rules around a garden table.",
+      "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-james-m-buchanan-and-institutional-incentives-era-1.svg",
+        "alt": "Cooperative members discuss voting rules around a garden table.",
+        "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-james-m-buchanan-and-institutional-incentives-era-2.svg",
+        "alt": "Gardeners consider voting rules before a greenhouse proposal.",
+        "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-james-m-buchanan-and-institutional-incentives-era-3.svg",
+        "alt": "Members listen to a dissenter before casting votes.",
+        "caption": "c. 1962 · Virginia, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Political economy, institutions & power",
       "domainId": "political-economy",
@@ -10220,6 +12236,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-objectivism-and-ayn-rand-era-1.svg",
+          "alt": "A 1950s woman designer considers a contract beside her drafting easel.",
+          "caption": "c. 1957 · New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10246,6 +12267,11 @@ export const knowledgeStories = [
         "notes": "Avoid reducing the view to whim."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-objectivism-and-ayn-rand-era-2.svg",
+          "alt": "A 1950s designer and colleague consider a workshop model and paper contract.",
+          "caption": "c. 1957 · New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10272,6 +12298,11 @@ export const knowledgeStories = [
         "notes": "Distinguish moral argument from market evidence."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-objectivism-and-ayn-rand-era-3.svg",
+          "alt": "Two adults discuss constraints at a drafting table.",
+          "caption": "c. 1957 · New York, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10331,7 +12362,28 @@ export const knowledgeStories = [
         "url": "https://www.ubs.com/global/en/our-firm/what-we-do/our-brand/nobel-perspectives/laureates/political-economy/what-is-public-choice-theory.html"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-objectivism-and-ayn-rand-era-1.svg",
+      "alt": "A 1950s woman designer considers a contract beside her drafting easel.",
+      "caption": "c. 1957 · New York, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-objectivism-and-ayn-rand-era-1.svg",
+        "alt": "A 1950s woman designer considers a contract beside her drafting easel.",
+        "caption": "c. 1957 · New York, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-objectivism-and-ayn-rand-era-2.svg",
+        "alt": "A 1950s designer and colleague consider a workshop model and paper contract.",
+        "caption": "c. 1957 · New York, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-objectivism-and-ayn-rand-era-3.svg",
+        "alt": "Two adults discuss constraints at a drafting table.",
+        "caption": "c. 1957 · New York, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Political economy, institutions & power",
       "domainId": "political-economy",
@@ -10403,6 +12455,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-techno-utopianism-era-1.svg",
+          "alt": "Early-modern inquirers examine a waterwheel and glass vessel.",
+          "caption": "c. 1620s · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10429,6 +12486,11 @@ export const knowledgeStories = [
         "notes": "Possibility differs from a guaranteed future."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-techno-utopianism-era-2.svg",
+          "alt": "An inventor's model meets a resident's practical concern.",
+          "caption": "c. 1620s · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10455,6 +12517,11 @@ export const knowledgeStories = [
         "notes": "Benefits and burdens may be uneven."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-techno-utopianism-era-3.svg",
+          "alt": "Townspeople compare an ideal town model with maintenance tools.",
+          "caption": "c. 1620s · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10514,7 +12581,28 @@ export const knowledgeStories = [
         "url": "https://rpo.library.utoronto.ca/content/herbert-marshall-mcluhan-1911-1980"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-techno-utopianism-era-1.svg",
+      "alt": "Early-modern inquirers examine a waterwheel and glass vessel.",
+      "caption": "c. 1620s · England · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-techno-utopianism-era-1.svg",
+        "alt": "Early-modern inquirers examine a waterwheel and glass vessel.",
+        "caption": "c. 1620s · England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-techno-utopianism-era-2.svg",
+        "alt": "An inventor's model meets a resident's practical concern.",
+        "caption": "c. 1620s · England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-techno-utopianism-era-3.svg",
+        "alt": "Townspeople compare an ideal town model with maintenance tools.",
+        "caption": "c. 1620s · England · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Political economy, institutions & power",
       "domainId": "political-economy",
@@ -10584,6 +12672,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-technocracy-era-1.svg",
+          "alt": "A 1910s engineer studies a flood-barrier plan and sluice model.",
+          "caption": "c. 1919 · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10610,6 +12703,11 @@ export const knowledgeStories = [
         "notes": "Uncertainty should remain visible."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-technocracy-era-2.svg",
+          "alt": "Engineers explain a barrier model to concerned residents.",
+          "caption": "c. 1919 · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10636,6 +12734,11 @@ export const knowledgeStories = [
         "notes": "Participation requires accessible information."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-technocracy-era-3.svg",
+          "alt": "A resident and engineer compare plans and household concerns.",
+          "caption": "c. 1919 · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10695,7 +12798,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/foucault/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-technocracy-era-1.svg",
+      "alt": "A 1910s engineer studies a flood-barrier plan and sluice model.",
+      "caption": "c. 1919 · United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-technocracy-era-1.svg",
+        "alt": "A 1910s engineer studies a flood-barrier plan and sluice model.",
+        "caption": "c. 1919 · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-technocracy-era-2.svg",
+        "alt": "Engineers explain a barrier model to concerned residents.",
+        "caption": "c. 1919 · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-technocracy-era-3.svg",
+        "alt": "A resident and engineer compare plans and household concerns.",
+        "caption": "c. 1919 · United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Political economy, institutions & power",
       "domainId": "political-economy",
@@ -10765,6 +12889,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-managerialism-and-the-rule-of-metrics-era-1.svg",
+          "alt": "A manager holds a stopwatch beside a repair worker.",
+          "caption": "c. 1911 · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10791,6 +12920,11 @@ export const knowledgeStories = [
         "notes": "Consequences depend on context and design."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-managerialism-and-the-rule-of-metrics-era-2.svg",
+          "alt": "Repairers choose between quick jobs and a difficult clock.",
+          "caption": "c. 1911 · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10817,6 +12951,11 @@ export const knowledgeStories = [
         "notes": "More numbers can introduce new burdens."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-managerialism-and-the-rule-of-metrics-era-3.svg",
+          "alt": "A returning customer presents a faulty object beside a repair ledger.",
+          "caption": "c. 1911 · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10876,7 +13015,28 @@ export const knowledgeStories = [
         "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-managerialism-and-the-rule-of-metrics-era-1.svg",
+      "alt": "A manager holds a stopwatch beside a repair worker.",
+      "caption": "c. 1911 · United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-managerialism-and-the-rule-of-metrics-era-1.svg",
+        "alt": "A manager holds a stopwatch beside a repair worker.",
+        "caption": "c. 1911 · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-managerialism-and-the-rule-of-metrics-era-2.svg",
+        "alt": "Repairers choose between quick jobs and a difficult clock.",
+        "caption": "c. 1911 · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-managerialism-and-the-rule-of-metrics-era-3.svg",
+        "alt": "A returning customer presents a faulty object beside a repair ledger.",
+        "caption": "c. 1911 · United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Political economy, institutions & power",
       "domainId": "political-economy",
@@ -10948,6 +13108,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-leo-strauss-philosophy-interpretation-and-dispute-era-1.svg",
+          "alt": "Three mid-century readers discuss a book around a small round table.",
+          "caption": "c. 1950 · Chicago, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -10974,6 +13139,11 @@ export const knowledgeStories = [
         "notes": "Interpretations can and should be challenged."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-leo-strauss-philosophy-interpretation-and-dispute-era-2.svg",
+          "alt": "Readers point to different passages while a third listens.",
+          "caption": "c. 1950 · Chicago, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11000,6 +13170,11 @@ export const knowledgeStories = [
         "notes": "State what could count against it."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-leo-strauss-philosophy-interpretation-and-dispute-era-3.svg",
+          "alt": "A mid-century reader compares an ancient-style clay lamp and a modern book.",
+          "caption": "c. 1950 · Chicago, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11059,7 +13234,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/lyotard/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-leo-strauss-philosophy-interpretation-and-dispute-era-1.svg",
+      "alt": "Three mid-century readers discuss a book around a small round table.",
+      "caption": "c. 1950 · Chicago, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-leo-strauss-philosophy-interpretation-and-dispute-era-1.svg",
+        "alt": "Three mid-century readers discuss a book around a small round table.",
+        "caption": "c. 1950 · Chicago, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-leo-strauss-philosophy-interpretation-and-dispute-era-2.svg",
+        "alt": "Readers point to different passages while a third listens.",
+        "caption": "c. 1950 · Chicago, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-leo-strauss-philosophy-interpretation-and-dispute-era-3.svg",
+        "alt": "A mid-century reader compares an ancient-style clay lamp and a modern book.",
+        "caption": "c. 1950 · Chicago, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Political economy, institutions & power",
       "domainId": "political-economy",
@@ -11132,6 +13328,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-politics-of-fear-era-1.svg",
+          "alt": "Early-modern townspeople compare conflicting flood reports.",
+          "caption": "c. 1651 · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11158,6 +13359,11 @@ export const knowledgeStories = [
         "notes": "No universal law follows from one study."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-politics-of-fear-era-2.svg",
+          "alt": "Townspeople respond differently to a flood-barrier model.",
+          "caption": "c. 1651 · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11184,6 +13390,11 @@ export const knowledgeStories = [
         "notes": "Assess the underlying threat independently."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-politics-of-fear-era-3.svg",
+          "alt": "A reader sets aside alarming news to hear a neighbour.",
+          "caption": "c. 1651 · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11243,7 +13454,28 @@ export const knowledgeStories = [
         "url": "https://www.cambridge.org/core/books/abs/for-against-together/fear-of-fear-in-political-theory/C46C6FD0798DBDEB20B1CD78B49183D0"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-the-politics-of-fear-era-1.svg",
+      "alt": "Early-modern townspeople compare conflicting flood reports.",
+      "caption": "c. 1651 · England · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-the-politics-of-fear-era-1.svg",
+        "alt": "Early-modern townspeople compare conflicting flood reports.",
+        "caption": "c. 1651 · England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-the-politics-of-fear-era-2.svg",
+        "alt": "Townspeople respond differently to a flood-barrier model.",
+        "caption": "c. 1651 · England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-the-politics-of-fear-era-3.svg",
+        "alt": "A reader sets aside alarming news to hear a neighbour.",
+        "caption": "c. 1651 · England · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Political economy, institutions & power",
       "domainId": "political-economy",
@@ -11317,6 +13549,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-markets-regulation-and-social-trust-era-1.svg",
+          "alt": "An eighteenth-century merchant and customer inspect a kettle and scales.",
+          "caption": "c. 1776 · Scotland · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11343,6 +13580,11 @@ export const knowledgeStories = [
         "notes": "A rule on paper may be insufficient."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-markets-regulation-and-social-trust-era-2.svg",
+          "alt": "A customer returns a damaged kettle to its maker.",
+          "caption": "c. 1776 · Scotland · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11369,6 +13611,11 @@ export const knowledgeStories = [
         "notes": "Distinguish trustworthiness from reputation."
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-markets-regulation-and-social-trust-era-3.svg",
+          "alt": "Three adults agree a repair beside a ledger and scales.",
+          "caption": "c. 1776 · Scotland · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11428,7 +13675,28 @@ export const knowledgeStories = [
         "url": "https://www.oecd.org/en/publications/going-digital-shaping-policies-improving-lives_9789264312012-en/full-report/component-12.html"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-markets-regulation-and-social-trust-era-1.svg",
+      "alt": "An eighteenth-century merchant and customer inspect a kettle and scales.",
+      "caption": "c. 1776 · Scotland · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-markets-regulation-and-social-trust-era-1.svg",
+        "alt": "An eighteenth-century merchant and customer inspect a kettle and scales.",
+        "caption": "c. 1776 · Scotland · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-markets-regulation-and-social-trust-era-2.svg",
+        "alt": "A customer returns a damaged kettle to its maker.",
+        "caption": "c. 1776 · Scotland · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-markets-regulation-and-social-trust-era-3.svg",
+        "alt": "Three adults agree a repair beside a ledger and scales.",
+        "caption": "c. 1776 · Scotland · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Political economy, institutions & power",
       "domainId": "political-economy",
@@ -11498,6 +13766,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-pre-socratic-approaches-to-nature-era-1.svg",
+          "alt": "Greek inquirers compare clear and muddy water.",
+          "caption": "c. fifth century BCE · Greek-speaking eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11524,6 +13797,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-pre-socratic-approaches-to-nature-era-2.svg",
+          "alt": "Villagers offer competing explanations for a muddy stream.",
+          "caption": "c. fifth century BCE · Greek-speaking eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11550,6 +13828,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-pre-socratic-approaches-to-nature-era-3.svg",
+          "alt": "A Greek reader compares papyrus rolls beside a water vessel.",
+          "caption": "c. fifth century BCE · Greek-speaking eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11605,7 +13888,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/presocratics/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-pre-socratic-approaches-to-nature-era-1.svg",
+      "alt": "Greek inquirers compare clear and muddy water.",
+      "caption": "c. fifth century BCE · Greek-speaking eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-pre-socratic-approaches-to-nature-era-1.svg",
+        "alt": "Greek inquirers compare clear and muddy water.",
+        "caption": "c. fifth century BCE · Greek-speaking eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-pre-socratic-approaches-to-nature-era-2.svg",
+        "alt": "Villagers offer competing explanations for a muddy stream.",
+        "caption": "c. fifth century BCE · Greek-speaking eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-pre-socratic-approaches-to-nature-era-3.svg",
+        "alt": "A Greek reader compares papyrus rolls beside a water vessel.",
+        "caption": "c. fifth century BCE · Greek-speaking eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -11679,6 +13983,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-socrates-and-the-examined-life-era-1.svg",
+          "alt": "Athenians question a claim in a conversational circle.",
+          "caption": "c. 420 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11705,6 +14014,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-socrates-and-the-examined-life-era-2.svg",
+          "alt": "Greek interlocutors consider access across uneven stepping stones.",
+          "caption": "c. 420 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11731,6 +14045,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-socrates-and-the-examined-life-era-3.svg",
+          "alt": "An Athenian revises a wax tablet after a companion's objection.",
+          "caption": "c. 420 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11786,7 +14105,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/socrates/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-socrates-and-the-examined-life-era-1.svg",
+      "alt": "Athenians question a claim in a conversational circle.",
+      "caption": "c. 420 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-socrates-and-the-examined-life-era-1.svg",
+        "alt": "Athenians question a claim in a conversational circle.",
+        "caption": "c. 420 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-socrates-and-the-examined-life-era-2.svg",
+        "alt": "Greek interlocutors consider access across uneven stepping stones.",
+        "caption": "c. 420 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-socrates-and-the-examined-life-era-3.svg",
+        "alt": "An Athenian revises a wax tablet after a companion's objection.",
+        "caption": "c. 420 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -11860,6 +14200,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-plato-and-philosophical-dialogue-era-1.svg",
+          "alt": "Greek readers debate around a papyrus roll.",
+          "caption": "c. 370 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11886,6 +14231,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-plato-and-philosophical-dialogue-era-2.svg",
+          "alt": "A Greek speaker's house model receives a listener's challenge.",
+          "caption": "c. 370 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11912,6 +14262,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-plato-and-philosophical-dialogue-era-3.svg",
+          "alt": "An objection turns a discussion among Greek interlocutors.",
+          "caption": "c. 370 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -11967,7 +14322,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/plato/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-plato-and-philosophical-dialogue-era-1.svg",
+      "alt": "Greek readers debate around a papyrus roll.",
+      "caption": "c. 370 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-plato-and-philosophical-dialogue-era-1.svg",
+        "alt": "Greek readers debate around a papyrus roll.",
+        "caption": "c. 370 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-plato-and-philosophical-dialogue-era-2.svg",
+        "alt": "A Greek speaker's house model receives a listener's challenge.",
+        "caption": "c. 370 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-plato-and-philosophical-dialogue-era-3.svg",
+        "alt": "An objection turns a discussion among Greek interlocutors.",
+        "caption": "c. 370 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -12040,6 +14416,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-aristotle-and-practical-wisdom-era-1.svg",
+          "alt": "A Greek teacher sits beside a learner holding a lyre.",
+          "caption": "c. 340 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12066,6 +14447,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-aristotle-and-practical-wisdom-era-2.svg",
+          "alt": "A teacher offers a calm correction during a lyre lesson.",
+          "caption": "c. 340 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12092,6 +14478,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-aristotle-and-practical-wisdom-era-3.svg",
+          "alt": "Greek adults compare an abstract plan with a learner's lyre.",
+          "caption": "c. 340 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12147,7 +14538,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-aristotle-and-practical-wisdom-era-1.svg",
+      "alt": "A Greek teacher sits beside a learner holding a lyre.",
+      "caption": "c. 340 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-aristotle-and-practical-wisdom-era-1.svg",
+        "alt": "A Greek teacher sits beside a learner holding a lyre.",
+        "caption": "c. 340 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-aristotle-and-practical-wisdom-era-2.svg",
+        "alt": "A teacher offers a calm correction during a lyre lesson.",
+        "caption": "c. 340 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-aristotle-and-practical-wisdom-era-3.svg",
+        "alt": "Greek adults compare an abstract plan with a learner's lyre.",
+        "caption": "c. 340 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -12219,6 +14631,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-epicurean-accounts-of-a-good-life-era-1.svg",
+          "alt": "Greek friends share bread, olives and water.",
+          "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12245,6 +14662,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-epicurean-accounts-of-a-good-life-era-2.svg",
+          "alt": "A Greek host compares a simple meal with costly display.",
+          "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12271,6 +14693,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-epicurean-accounts-of-a-good-life-era-3.svg",
+          "alt": "Friends listen to a concern beside a simple meal.",
+          "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12326,7 +14753,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/epicurus/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-epicurean-accounts-of-a-good-life-era-1.svg",
+      "alt": "Greek friends share bread, olives and water.",
+      "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-epicurean-accounts-of-a-good-life-era-1.svg",
+        "alt": "Greek friends share bread, olives and water.",
+        "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-epicurean-accounts-of-a-good-life-era-2.svg",
+        "alt": "A Greek host compares a simple meal with costly display.",
+        "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-epicurean-accounts-of-a-good-life-era-3.svg",
+        "alt": "Friends listen to a concern beside a simple meal.",
+        "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -12398,6 +14846,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-stoic-ethics-and-responsibility-era-1.svg",
+          "alt": "Stoic learners discuss beside a plain clay cup.",
+          "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12424,6 +14877,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-stoic-ethics-and-responsibility-era-2.svg",
+          "alt": "A Greek traveller helps gather another person's dropped goods.",
+          "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12450,6 +14908,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-stoic-ethics-and-responsibility-era-3.svg",
+          "alt": "Greek neighbours share work and help an older person.",
+          "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12505,7 +14968,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/stoicism/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-stoic-ethics-and-responsibility-era-1.svg",
+      "alt": "Stoic learners discuss beside a plain clay cup.",
+      "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-stoic-ethics-and-responsibility-era-1.svg",
+        "alt": "Stoic learners discuss beside a plain clay cup.",
+        "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-stoic-ethics-and-responsibility-era-2.svg",
+        "alt": "A Greek traveller helps gather another person's dropped goods.",
+        "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-stoic-ethics-and-responsibility-era-3.svg",
+        "alt": "Greek neighbours share work and help an older person.",
+        "caption": "c. 300 BCE · Athens, Greece · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -12579,6 +15063,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-ancient-scepticism-era-1.svg",
+          "alt": "Ancient inquirers examine one wooden object from different sides.",
+          "caption": "c. third century BCE · Hellenistic Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12605,6 +15094,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-ancient-scepticism-era-2.svg",
+          "alt": "Reviewers debate a bridge model while another records their standards.",
+          "caption": "c. third century BCE · Hellenistic Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12631,6 +15125,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-ancient-scepticism-era-3.svg",
+          "alt": "A Hellenistic reader compares two papyrus rolls beside a small table.",
+          "caption": "c. third century BCE · Hellenistic Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12686,7 +15185,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-ancient-scepticism-era-1.svg",
+      "alt": "Ancient inquirers examine one wooden object from different sides.",
+      "caption": "c. third century BCE · Hellenistic Greece · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-ancient-scepticism-era-1.svg",
+        "alt": "Ancient inquirers examine one wooden object from different sides.",
+        "caption": "c. third century BCE · Hellenistic Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-ancient-scepticism-era-2.svg",
+        "alt": "Reviewers debate a bridge model while another records their standards.",
+        "caption": "c. third century BCE · Hellenistic Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-ancient-scepticism-era-3.svg",
+        "alt": "A Hellenistic reader compares two papyrus rolls beside a small table.",
+        "caption": "c. third century BCE · Hellenistic Greece · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -12759,6 +15279,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-cynicism-and-conventions-era-1.svg",
+          "alt": "A woman philosopher in a rough Greek cloak challenges conventions.",
+          "caption": "c. 330 BCE · Athens and Corinth, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12785,6 +15310,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-cynicism-and-conventions-era-2.svg",
+          "alt": "A guest brings a repaired cup to a Greek feast.",
+          "caption": "c. 330 BCE · Athens and Corinth, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12811,6 +15341,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-cynicism-and-conventions-era-3.svg",
+          "alt": "Greek interlocutors compare a small bag and a basket of ornaments.",
+          "caption": "c. 330 BCE · Athens and Corinth, Greece · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12866,7 +15401,28 @@ export const knowledgeStories = [
         "url": "https://iep.utm.edu/cynics/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-cynicism-and-conventions-era-1.svg",
+      "alt": "A woman philosopher in a rough Greek cloak challenges conventions.",
+      "caption": "c. 330 BCE · Athens and Corinth, Greece · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-cynicism-and-conventions-era-1.svg",
+        "alt": "A woman philosopher in a rough Greek cloak challenges conventions.",
+        "caption": "c. 330 BCE · Athens and Corinth, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-cynicism-and-conventions-era-2.svg",
+        "alt": "A guest brings a repaired cup to a Greek feast.",
+        "caption": "c. 330 BCE · Athens and Corinth, Greece · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-cynicism-and-conventions-era-3.svg",
+        "alt": "Greek interlocutors compare a small bag and a basket of ornaments.",
+        "caption": "c. 330 BCE · Athens and Corinth, Greece · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -12940,6 +15496,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-greek-philosophy-in-medieval-transmission-era-1.svg",
+          "alt": "Abbasid-era scholars compare manuscripts on low bookstands.",
+          "caption": "c. ninth century CE · Baghdad, Abbasid world · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12966,6 +15527,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-greek-philosophy-in-medieval-transmission-era-2.svg",
+          "alt": "Translators discuss a word choice while a scribe prepares paper.",
+          "caption": "c. ninth century CE · Baghdad, Abbasid world · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -12992,6 +15558,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-greek-philosophy-in-medieval-transmission-era-3.svg",
+          "alt": "An Abbasid-era scholar arranges manuscripts on a small table.",
+          "caption": "c. ninth century CE · Baghdad, Abbasid world · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13047,7 +15618,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/arabic-islamic-greek/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-greek-philosophy-in-medieval-transmission-era-1.svg",
+      "alt": "Abbasid-era scholars compare manuscripts on low bookstands.",
+      "caption": "c. ninth century CE · Baghdad, Abbasid world · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-greek-philosophy-in-medieval-transmission-era-1.svg",
+        "alt": "Abbasid-era scholars compare manuscripts on low bookstands.",
+        "caption": "c. ninth century CE · Baghdad, Abbasid world · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-greek-philosophy-in-medieval-transmission-era-2.svg",
+        "alt": "Translators discuss a word choice while a scribe prepares paper.",
+        "caption": "c. ninth century CE · Baghdad, Abbasid world · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-greek-philosophy-in-medieval-transmission-era-3.svg",
+        "alt": "An Abbasid-era scholar arranges manuscripts on a small table.",
+        "caption": "c. ninth century CE · Baghdad, Abbasid world · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -13121,6 +15713,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-humanism-and-the-renaissance-era-1.svg",
+          "alt": "Florentine humanists compare a codex at a writing desk.",
+          "caption": "c. 1400–1430 · Florence, Italy · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13147,6 +15744,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-humanism-and-the-renaissance-era-2.svg",
+          "alt": "Renaissance students connect classical reading with a civic fountain model.",
+          "caption": "c. 1400–1430 · Florence, Italy · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13173,6 +15775,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-humanism-and-the-renaissance-era-3.svg",
+          "alt": "A Florentine reader and craft worker examine an older repaired fountain.",
+          "caption": "c. 1400–1430 · Florence, Italy · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13228,7 +15835,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/humanism-civic/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-humanism-and-the-renaissance-era-1.svg",
+      "alt": "Florentine humanists compare a codex at a writing desk.",
+      "caption": "c. 1400–1430 · Florence, Italy · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-humanism-and-the-renaissance-era-1.svg",
+        "alt": "Florentine humanists compare a codex at a writing desk.",
+        "caption": "c. 1400–1430 · Florence, Italy · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-humanism-and-the-renaissance-era-2.svg",
+        "alt": "Renaissance students connect classical reading with a civic fountain model.",
+        "caption": "c. 1400–1430 · Florence, Italy · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-humanism-and-the-renaissance-era-3.svg",
+        "alt": "A Florentine reader and craft worker examine an older repaired fountain.",
+        "caption": "c. 1400–1430 · Florence, Italy · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -13302,6 +15930,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-enlightenment-and-public-reason-era-1.svg",
+          "alt": "An eighteenth-century reading society discusses printed pamphlets.",
+          "caption": "c. 1780 · European Enlightenment reading society · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13328,6 +15961,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-enlightenment-and-public-reason-era-2.svg",
+          "alt": "A woman reader brings an objection to a reading group.",
+          "caption": "c. 1780 · European Enlightenment reading society · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13354,6 +15992,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-enlightenment-and-public-reason-era-3.svg",
+          "alt": "Readers exchange a pamphlet and make room for an empty chair.",
+          "caption": "c. 1780 · European Enlightenment reading society · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13409,7 +16052,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/enlightenment/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-enlightenment-and-public-reason-era-1.svg",
+      "alt": "An eighteenth-century reading society discusses printed pamphlets.",
+      "caption": "c. 1780 · European Enlightenment reading society · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-enlightenment-and-public-reason-era-1.svg",
+        "alt": "An eighteenth-century reading society discusses printed pamphlets.",
+        "caption": "c. 1780 · European Enlightenment reading society · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-enlightenment-and-public-reason-era-2.svg",
+        "alt": "A woman reader brings an objection to a reading group.",
+        "caption": "c. 1780 · European Enlightenment reading society · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-enlightenment-and-public-reason-era-3.svg",
+        "alt": "Readers exchange a pamphlet and make room for an empty chair.",
+        "caption": "c. 1780 · European Enlightenment reading society · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -13483,6 +16147,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-existentialism-and-responsibility-era-1.svg",
+          "alt": "Postwar Parisian thinkers discuss a choice at a café table.",
+          "caption": "c. 1945 · Paris, France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13509,6 +16178,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-existentialism-and-responsibility-era-2.svg",
+          "alt": "A 1940s administrator pauses over a neighbour's application.",
+          "caption": "c. 1945 · Paris, France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13535,6 +16209,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-existentialism-and-responsibility-era-3.svg",
+          "alt": "Adults compare a rules folder with a handwritten proposal.",
+          "caption": "c. 1945 · Paris, France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13590,7 +16269,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/existentialism/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-existentialism-and-responsibility-era-1.svg",
+      "alt": "Postwar Parisian thinkers discuss a choice at a café table.",
+      "caption": "c. 1945 · Paris, France · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-existentialism-and-responsibility-era-1.svg",
+        "alt": "Postwar Parisian thinkers discuss a choice at a café table.",
+        "caption": "c. 1945 · Paris, France · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-existentialism-and-responsibility-era-2.svg",
+        "alt": "A 1940s administrator pauses over a neighbour's application.",
+        "caption": "c. 1945 · Paris, France · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-existentialism-and-responsibility-era-3.svg",
+        "alt": "Adults compare a rules folder with a handwritten proposal.",
+        "caption": "c. 1945 · Paris, France · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -13663,6 +16363,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-phenomenology-and-experience-era-1.svg",
+          "alt": "An early-twentieth-century observer describes a bench and sapling.",
+          "caption": "c. 1910 · Germany · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13689,6 +16394,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-phenomenology-and-experience-era-2.svg",
+          "alt": "Travellers see different possibilities in one railway model.",
+          "caption": "c. 1910 · Germany · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13715,6 +16425,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-phenomenology-and-experience-era-3.svg",
+          "alt": "Two period readers compare notebooks and viewpoints.",
+          "caption": "c. 1910 · Germany · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13770,7 +16485,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/phenomenology/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-phenomenology-and-experience-era-1.svg",
+      "alt": "An early-twentieth-century observer describes a bench and sapling.",
+      "caption": "c. 1910 · Germany · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-phenomenology-and-experience-era-1.svg",
+        "alt": "An early-twentieth-century observer describes a bench and sapling.",
+        "caption": "c. 1910 · Germany · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-phenomenology-and-experience-era-2.svg",
+        "alt": "Travellers see different possibilities in one railway model.",
+        "caption": "c. 1910 · Germany · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-phenomenology-and-experience-era-3.svg",
+        "alt": "Two period readers compare notebooks and viewpoints.",
+        "caption": "c. 1910 · Germany · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -13843,6 +16579,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-modern-and-contemporary-ethics-era-1.svg",
+          "alt": "A mid-century philosopher reading a book.",
+          "caption": "c. 1958–1965 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13869,6 +16610,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-modern-and-contemporary-ethics-era-2.svg",
+          "alt": "Two philosophers discussing books at a table.",
+          "caption": "c. 1958–1965 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13895,6 +16641,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-modern-and-contemporary-ethics-era-3.svg",
+          "alt": "A courier returning a parcel to a neighbour.",
+          "caption": "c. 1958–1965 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -13950,7 +16701,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/ethics-virtue/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-modern-and-contemporary-ethics-era-1.svg",
+      "alt": "A mid-century philosopher reading a book.",
+      "caption": "c. 1958–1965 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-modern-and-contemporary-ethics-era-1.svg",
+        "alt": "A mid-century philosopher reading a book.",
+        "caption": "c. 1958–1965 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-modern-and-contemporary-ethics-era-2.svg",
+        "alt": "Two philosophers discussing books at a table.",
+        "caption": "c. 1958–1965 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-modern-and-contemporary-ethics-era-3.svg",
+        "alt": "A courier returning a parcel to a neighbour.",
+        "caption": "c. 1958–1965 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Greek philosophy and later philosophical traditions",
       "domainId": "greek-and-western-philosophy",
@@ -14023,6 +16795,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-galileo-and-evidence-era-1.svg",
+          "alt": "An early astronomer observing through a spyglass.",
+          "caption": "1609–1610 · Padua and Venice, Italian peninsula · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14049,6 +16826,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-galileo-and-evidence-era-2.svg",
+          "alt": "Two observers comparing a pendulum and their notes.",
+          "caption": "1609–1610 · Padua and Venice, Italian peninsula · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14075,6 +16857,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-galileo-and-evidence-era-3.svg",
+          "alt": "A scholar comparing celestial sketches and a spyglass.",
+          "caption": "1609–1610 · Padua and Venice, Italian peninsula · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14130,7 +16917,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/galileo/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-galileo-and-evidence-era-1.svg",
+      "alt": "An early astronomer observing through a spyglass.",
+      "caption": "1609–1610 · Padua and Venice, Italian peninsula · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-galileo-and-evidence-era-1.svg",
+        "alt": "An early astronomer observing through a spyglass.",
+        "caption": "1609–1610 · Padua and Venice, Italian peninsula · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-galileo-and-evidence-era-2.svg",
+        "alt": "Two observers comparing a pendulum and their notes.",
+        "caption": "1609–1610 · Padua and Venice, Italian peninsula · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-galileo-and-evidence-era-3.svg",
+        "alt": "A scholar comparing celestial sketches and a spyglass.",
+        "caption": "1609–1610 · Padua and Venice, Italian peninsula · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -14202,6 +17010,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-richard-feynman-and-scientific-integrity-era-1.svg",
+          "alt": "A researcher comparing two potted seedlings.",
+          "caption": "1974 · California, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14228,6 +17041,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-richard-feynman-and-scientific-integrity-era-2.svg",
+          "alt": "Two researchers noticing unequal light on their plants.",
+          "caption": "1974 · California, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14254,6 +17072,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-richard-feynman-and-scientific-integrity-era-3.svg",
+          "alt": "A scientist checking results against a notebook.",
+          "caption": "1974 · California, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14309,7 +17132,28 @@ export const knowledgeStories = [
         "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-richard-feynman-and-scientific-integrity-era-1.svg",
+      "alt": "A researcher comparing two potted seedlings.",
+      "caption": "1974 · California, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-richard-feynman-and-scientific-integrity-era-1.svg",
+        "alt": "A researcher comparing two potted seedlings.",
+        "caption": "1974 · California, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-richard-feynman-and-scientific-integrity-era-2.svg",
+        "alt": "Two researchers noticing unequal light on their plants.",
+        "caption": "1974 · California, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-richard-feynman-and-scientific-integrity-era-3.svg",
+        "alt": "A scientist checking results against a notebook.",
+        "caption": "1974 · California, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -14381,6 +17225,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-stephen-hawking-and-explaining-cosmology-era-1.svg",
+          "alt": "A physicist considering a symbolic black-hole model.",
+          "caption": "c. 1970–1975 · Cambridge, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14407,6 +17256,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-stephen-hawking-and-explaining-cosmology-era-2.svg",
+          "alt": "Two physicists comparing a model with research notes.",
+          "caption": "c. 1970–1975 · Cambridge, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14433,6 +17287,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-stephen-hawking-and-explaining-cosmology-era-3.svg",
+          "alt": "A researcher comparing two physical models.",
+          "caption": "c. 1970–1975 · Cambridge, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14492,7 +17351,28 @@ export const knowledgeStories = [
         "url": "https://www.ctc.cam.ac.uk/outreach/origins/black_holes_four.php"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-stephen-hawking-and-explaining-cosmology-era-1.svg",
+      "alt": "A physicist considering a symbolic black-hole model.",
+      "caption": "c. 1970–1975 · Cambridge, England · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-stephen-hawking-and-explaining-cosmology-era-1.svg",
+        "alt": "A physicist considering a symbolic black-hole model.",
+        "caption": "c. 1970–1975 · Cambridge, England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-stephen-hawking-and-explaining-cosmology-era-2.svg",
+        "alt": "Two physicists comparing a model with research notes.",
+        "caption": "c. 1970–1975 · Cambridge, England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-stephen-hawking-and-explaining-cosmology-era-3.svg",
+        "alt": "A researcher comparing two physical models.",
+        "caption": "c. 1970–1975 · Cambridge, England · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -14565,6 +17445,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-carl-sagan-and-critical-wonder-era-1.svg",
+          "alt": "An astronomer adjusting a small telescope.",
+          "caption": "c. 1960–1980 · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14591,6 +17476,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-carl-sagan-and-critical-wonder-era-2.svg",
+          "alt": "Two observers recording the time of an unfamiliar light.",
+          "caption": "c. 1960–1980 · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14617,6 +17507,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-carl-sagan-and-critical-wonder-era-3.svg",
+          "alt": "A science communicator discussing a planet model.",
+          "caption": "c. 1960–1980 · United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14672,7 +17567,28 @@ export const knowledgeStories = [
         "url": "https://www.amnh.org/learn-teach/curriculum-collections/cosmic-horizons-book/carl-sagan-quest-for-life"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-carl-sagan-and-critical-wonder-era-1.svg",
+      "alt": "An astronomer adjusting a small telescope.",
+      "caption": "c. 1960–1980 · United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-carl-sagan-and-critical-wonder-era-1.svg",
+        "alt": "An astronomer adjusting a small telescope.",
+        "caption": "c. 1960–1980 · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-carl-sagan-and-critical-wonder-era-2.svg",
+        "alt": "Two observers recording the time of an unfamiliar light.",
+        "caption": "c. 1960–1980 · United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-carl-sagan-and-critical-wonder-era-3.svg",
+        "alt": "A science communicator discussing a planet model.",
+        "caption": "c. 1960–1980 · United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -14744,6 +17660,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-norbert-wiener-and-the-responsibilities-of-control-era-1.svg",
+          "alt": "An engineer examining a mechanical controller.",
+          "caption": "c. 1948–1962 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14770,6 +17691,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-norbert-wiener-and-the-responsibilities-of-control-era-2.svg",
+          "alt": "A librarian and student considering a cold reading space.",
+          "caption": "c. 1948–1962 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14796,6 +17722,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-norbert-wiener-and-the-responsibilities-of-control-era-3.svg",
+          "alt": "Engineers considering the people affected by a controller.",
+          "caption": "c. 1948–1962 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14855,7 +17786,28 @@ export const knowledgeStories = [
         "url": "https://cdn.libraries.mit.edu/dissemination/diponline/AC0069_NewReleases/NewsRelease_1960/AC0069_1962/AC0069_196203_007.pdf"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-norbert-wiener-and-the-responsibilities-of-control-era-1.svg",
+      "alt": "An engineer examining a mechanical controller.",
+      "caption": "c. 1948–1962 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-norbert-wiener-and-the-responsibilities-of-control-era-1.svg",
+        "alt": "An engineer examining a mechanical controller.",
+        "caption": "c. 1948–1962 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-norbert-wiener-and-the-responsibilities-of-control-era-2.svg",
+        "alt": "A librarian and student considering a cold reading space.",
+        "caption": "c. 1948–1962 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-norbert-wiener-and-the-responsibilities-of-control-era-3.svg",
+        "alt": "Engineers considering the people affected by a controller.",
+        "caption": "c. 1948–1962 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -14927,6 +17879,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jay-forrester-and-system-dynamics-era-1.svg",
+          "alt": "A researcher studying an accumulation-and-flow model.",
+          "caption": "c. 1956–1961 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14953,6 +17910,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jay-forrester-and-system-dynamics-era-2.svg",
+          "alt": "A storekeeper discovering too many delayed deliveries.",
+          "caption": "c. 1956–1961 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -14979,6 +17941,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jay-forrester-and-system-dynamics-era-3.svg",
+          "alt": "Two colleagues comparing stock and outstanding orders.",
+          "caption": "c. 1956–1961 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15038,7 +18005,28 @@ export const knowledgeStories = [
         "url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/resources/modeling/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-jay-forrester-and-system-dynamics-era-1.svg",
+      "alt": "A researcher studying an accumulation-and-flow model.",
+      "caption": "c. 1956–1961 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-jay-forrester-and-system-dynamics-era-1.svg",
+        "alt": "A researcher studying an accumulation-and-flow model.",
+        "caption": "c. 1956–1961 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-jay-forrester-and-system-dynamics-era-2.svg",
+        "alt": "A storekeeper discovering too many delayed deliveries.",
+        "caption": "c. 1956–1961 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-jay-forrester-and-system-dynamics-era-3.svg",
+        "alt": "Two colleagues comparing stock and outstanding orders.",
+        "caption": "c. 1956–1961 · Massachusetts, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -15110,6 +18098,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-murray-gell-mann-and-complexity-era-1.svg",
+          "alt": "Researchers comparing arrangements of wooden pieces.",
+          "caption": "c. 1984–1995 · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15136,6 +18129,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-murray-gell-mann-and-complexity-era-2.svg",
+          "alt": "A market steward helping shoppers around a bottleneck.",
+          "caption": "c. 1984–1995 · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15162,6 +18160,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-murray-gell-mann-and-complexity-era-3.svg",
+          "alt": "Two researchers studying a sapling at different scales.",
+          "caption": "c. 1984–1995 · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15217,7 +18220,28 @@ export const knowledgeStories = [
         "url": "https://www.santafe.edu/news-center/news/murray-gell-mann-passes-away-89"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-murray-gell-mann-and-complexity-era-1.svg",
+      "alt": "Researchers comparing arrangements of wooden pieces.",
+      "caption": "c. 1984–1995 · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-murray-gell-mann-and-complexity-era-1.svg",
+        "alt": "Researchers comparing arrangements of wooden pieces.",
+        "caption": "c. 1984–1995 · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-murray-gell-mann-and-complexity-era-2.svg",
+        "alt": "A market steward helping shoppers around a bottleneck.",
+        "caption": "c. 1984–1995 · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-murray-gell-mann-and-complexity-era-3.svg",
+        "alt": "Two researchers studying a sapling at different scales.",
+        "caption": "c. 1984–1995 · Santa Fe, New Mexico, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -15289,6 +18313,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-arthur-tansley-and-the-ecosystem-concept-era-1.svg",
+          "alt": "An ecologist studying water and pond plants.",
+          "caption": "1935 · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15315,6 +18344,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-arthur-tansley-and-the-ecosystem-concept-era-2.svg",
+          "alt": "Two fieldworkers examining reeds, soil and water.",
+          "caption": "1935 · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15341,6 +18375,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-arthur-tansley-and-the-ecosystem-concept-era-3.svg",
+          "alt": "A researcher comparing a seedling and its surroundings.",
+          "caption": "1935 · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15396,7 +18435,28 @@ export const knowledgeStories = [
         "url": "https://wildlife.onlinelibrary.wiley.com/doi/10.1002/bes2.1337"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-arthur-tansley-and-the-ecosystem-concept-era-1.svg",
+      "alt": "An ecologist studying water and pond plants.",
+      "caption": "1935 · Britain · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-arthur-tansley-and-the-ecosystem-concept-era-1.svg",
+        "alt": "An ecologist studying water and pond plants.",
+        "caption": "1935 · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-arthur-tansley-and-the-ecosystem-concept-era-2.svg",
+        "alt": "Two fieldworkers examining reeds, soil and water.",
+        "caption": "1935 · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-arthur-tansley-and-the-ecosystem-concept-era-3.svg",
+        "alt": "A researcher comparing a seedling and its surroundings.",
+        "caption": "1935 · Britain · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -15468,6 +18528,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-howard-odum-and-ecological-systems-era-1.svg",
+          "alt": "A field ecologist recording a spring-water sample.",
+          "caption": "c. 1950–1957 · Florida, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15494,6 +18559,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-howard-odum-and-ecological-systems-era-2.svg",
+          "alt": "Two ecologists comparing inputs that support a plant.",
+          "caption": "c. 1950–1957 · Florida, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15520,6 +18590,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-howard-odum-and-ecological-systems-era-3.svg",
+          "alt": "A researcher considering connected aquatic life.",
+          "caption": "c. 1950–1957 · Florida, United States · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15575,7 +18650,28 @@ export const knowledgeStories = [
         "url": "https://findingaids.uflib.ufl.edu/repositories/2/resources/1304"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-howard-odum-and-ecological-systems-era-1.svg",
+      "alt": "A field ecologist recording a spring-water sample.",
+      "caption": "c. 1950–1957 · Florida, United States · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-howard-odum-and-ecological-systems-era-1.svg",
+        "alt": "A field ecologist recording a spring-water sample.",
+        "caption": "c. 1950–1957 · Florida, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-howard-odum-and-ecological-systems-era-2.svg",
+        "alt": "Two ecologists comparing inputs that support a plant.",
+        "caption": "c. 1950–1957 · Florida, United States · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-howard-odum-and-ecological-systems-era-3.svg",
+        "alt": "A researcher considering connected aquatic life.",
+        "caption": "c. 1950–1957 · Florida, United States · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -15647,6 +18743,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-w-d-hamilton-and-evolutionary-explanations-era-1.svg",
+          "alt": "A biologist observing birds around a nest.",
+          "caption": "c. 1964–1970 · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15673,6 +18774,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-w-d-hamilton-and-evolutionary-explanations-era-2.svg",
+          "alt": "A fieldworker recording birds caring for nestlings.",
+          "caption": "c. 1964–1970 · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15699,6 +18805,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-w-d-hamilton-and-evolutionary-explanations-era-3.svg",
+          "alt": "Two biologists questioning their field observations.",
+          "caption": "c. 1964–1970 · Britain · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15754,7 +18865,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/altruism-biological/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-w-d-hamilton-and-evolutionary-explanations-era-1.svg",
+      "alt": "A biologist observing birds around a nest.",
+      "caption": "c. 1964–1970 · Britain · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-w-d-hamilton-and-evolutionary-explanations-era-1.svg",
+        "alt": "A biologist observing birds around a nest.",
+        "caption": "c. 1964–1970 · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-w-d-hamilton-and-evolutionary-explanations-era-2.svg",
+        "alt": "A fieldworker recording birds caring for nestlings.",
+        "caption": "c. 1964–1970 · Britain · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-w-d-hamilton-and-evolutionary-explanations-era-3.svg",
+        "alt": "Two biologists questioning their field observations.",
+        "caption": "c. 1964–1970 · Britain · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -15826,6 +18958,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-richard-dawkins-and-evolutionary-metaphors-era-1.svg",
+          "alt": "A biologist studying a seed head with a lens.",
+          "caption": "c. 1976–1982 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15852,6 +18989,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-richard-dawkins-and-evolutionary-metaphors-era-2.svg",
+          "alt": "A botanist observing seeds and young plants.",
+          "caption": "c. 1976–1982 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15878,6 +19020,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-richard-dawkins-and-evolutionary-metaphors-era-3.svg",
+          "alt": "Two researchers comparing inherited plant traits.",
+          "caption": "c. 1976–1982 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -15933,7 +19080,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/selection-units/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-richard-dawkins-and-evolutionary-metaphors-era-1.svg",
+      "alt": "A biologist studying a seed head with a lens.",
+      "caption": "c. 1976–1982 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-richard-dawkins-and-evolutionary-metaphors-era-1.svg",
+        "alt": "A biologist studying a seed head with a lens.",
+        "caption": "c. 1976–1982 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-richard-dawkins-and-evolutionary-metaphors-era-2.svg",
+        "alt": "A botanist observing seeds and young plants.",
+        "caption": "c. 1976–1982 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-richard-dawkins-and-evolutionary-metaphors-era-3.svg",
+        "alt": "Two researchers comparing inherited plant traits.",
+        "caption": "c. 1976–1982 · Oxford, England · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -16006,6 +19174,11 @@ export const knowledgeStories = [
     "category": "Science",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-neutrinos-scientific-speculation-and-reactor-safeguards-era-1.svg",
+          "alt": "Researchers discussing a closed measuring instrument.",
+          "caption": "c. 1987–1990 · Eastern Europe · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16032,6 +19205,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-neutrinos-scientific-speculation-and-reactor-safeguards-era-2.svg",
+          "alt": "A researcher comparing observations and background records.",
+          "caption": "c. 1987–1990 · Eastern Europe · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16058,6 +19236,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-neutrinos-scientific-speculation-and-reactor-safeguards-era-3.svg",
+          "alt": "Two researchers checking a measurement log.",
+          "caption": "c. 1987–1990 · Eastern Europe · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16117,7 +19300,28 @@ export const knowledgeStories = [
         "url": "https://conferences.iaea.org/event/292/contributions/24372/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-neutrinos-scientific-speculation-and-reactor-safeguards-era-1.svg",
+      "alt": "Researchers discussing a closed measuring instrument.",
+      "caption": "c. 1987–1990 · Eastern Europe · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-neutrinos-scientific-speculation-and-reactor-safeguards-era-1.svg",
+        "alt": "Researchers discussing a closed measuring instrument.",
+        "caption": "c. 1987–1990 · Eastern Europe · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-neutrinos-scientific-speculation-and-reactor-safeguards-era-2.svg",
+        "alt": "A researcher comparing observations and background records.",
+        "caption": "c. 1987–1990 · Eastern Europe · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-neutrinos-scientific-speculation-and-reactor-safeguards-era-3.svg",
+        "alt": "Two researchers checking a measurement log.",
+        "caption": "c. 1987–1990 · Eastern Europe · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Scientific worldviews & public understanding",
       "domainId": "scientific-worldviews",
@@ -16187,6 +19391,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-william-blake-imagination-and-social-criticism-era-1.svg",
+          "alt": "A Georgian engraver pausing over a copperplate.",
+          "caption": "c. 1789–1794 · London, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16213,6 +19422,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-william-blake-imagination-and-social-criticism-era-2.svg",
+          "alt": "A shopkeeper and cleaner seeing the same place differently.",
+          "caption": "c. 1789–1794 · London, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16239,6 +19453,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-william-blake-imagination-and-social-criticism-era-3.svg",
+          "alt": "Two Georgian readers considering different perspectives.",
+          "caption": "c. 1789–1794 · London, England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16298,7 +19517,28 @@ export const knowledgeStories = [
         "url": "https://blakesociety.org/blake/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-william-blake-imagination-and-social-criticism-era-1.svg",
+      "alt": "A Georgian engraver pausing over a copperplate.",
+      "caption": "c. 1789–1794 · London, England · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-william-blake-imagination-and-social-criticism-era-1.svg",
+        "alt": "A Georgian engraver pausing over a copperplate.",
+        "caption": "c. 1789–1794 · London, England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-william-blake-imagination-and-social-criticism-era-2.svg",
+        "alt": "A shopkeeper and cleaner seeing the same place differently.",
+        "caption": "c. 1789–1794 · London, England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-william-blake-imagination-and-social-criticism-era-3.svg",
+        "alt": "Two Georgian readers considering different perspectives.",
+        "caption": "c. 1789–1794 · London, England · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Poetry, imagination & moral attention",
       "domainId": "poetry-and-imagination",
@@ -16370,6 +19610,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-wilfred-owen-witness-and-the-human-costs-of-war-era-1.svg",
+          "alt": "A First World War soldier reflecting with a notebook.",
+          "caption": "1917–1918 · Britain and the Western Front · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16396,6 +19641,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-wilfred-owen-witness-and-the-human-costs-of-war-era-2.svg",
+          "alt": "Neighbours discussing access with a returning veteran.",
+          "caption": "1917–1918 · Britain and the Western Front · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16422,6 +19672,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-wilfred-owen-witness-and-the-human-costs-of-war-era-3.svg",
+          "alt": "A civilian listening to a veteran’s experience.",
+          "caption": "1917–1918 · Britain and the Western Front · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16477,7 +19732,28 @@ export const knowledgeStories = [
         "url": "https://war.site.ox.ac.uk/fwwpda/tutorials/intro-ww1-poetry/intro-ww1-poetry-wilfred-owen"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-wilfred-owen-witness-and-the-human-costs-of-war-era-1.svg",
+      "alt": "A First World War soldier reflecting with a notebook.",
+      "caption": "1917–1918 · Britain and the Western Front · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-wilfred-owen-witness-and-the-human-costs-of-war-era-1.svg",
+        "alt": "A First World War soldier reflecting with a notebook.",
+        "caption": "1917–1918 · Britain and the Western Front · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-wilfred-owen-witness-and-the-human-costs-of-war-era-2.svg",
+        "alt": "Neighbours discussing access with a returning veteran.",
+        "caption": "1917–1918 · Britain and the Western Front · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-wilfred-owen-witness-and-the-human-costs-of-war-era-3.svg",
+        "alt": "A civilian listening to a veteran’s experience.",
+        "caption": "1917–1918 · Britain and the Western Front · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Poetry, imagination & moral attention",
       "domainId": "poetry-and-imagination",
@@ -16549,6 +19825,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-poetry-as-a-lens-for-ethical-attention-era-1.svg",
+          "alt": "An ancient reader noticing a waiting visitor.",
+          "caption": "fourth century BCE · Classical Athens · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16575,6 +19856,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-poetry-as-a-lens-for-ethical-attention-era-2.svg",
+          "alt": "Two listeners attending to ordinary overlooked objects.",
+          "caption": "fourth century BCE · Classical Athens · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16601,6 +19887,11 @@ export const knowledgeStories = [
         "notes": ""
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-poetry-as-a-lens-for-ethical-attention-era-3.svg",
+          "alt": "Two ancient readers weighing emotion and judgment.",
+          "caption": "fourth century BCE · Classical Athens · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16660,7 +19951,28 @@ export const knowledgeStories = [
         "url": "https://iep.utm.edu/ethical-criticism-of-art/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-poetry-as-a-lens-for-ethical-attention-era-1.svg",
+      "alt": "An ancient reader noticing a waiting visitor.",
+      "caption": "fourth century BCE · Classical Athens · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-poetry-as-a-lens-for-ethical-attention-era-1.svg",
+        "alt": "An ancient reader noticing a waiting visitor.",
+        "caption": "fourth century BCE · Classical Athens · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-poetry-as-a-lens-for-ethical-attention-era-2.svg",
+        "alt": "Two listeners attending to ordinary overlooked objects.",
+        "caption": "fourth century BCE · Classical Athens · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-poetry-as-a-lens-for-ethical-attention-era-3.svg",
+        "alt": "Two ancient readers weighing emotion and judgment.",
+        "caption": "fourth century BCE · Classical Athens · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Poetry, imagination & moral attention",
       "domainId": "poetry-and-imagination",
@@ -16730,6 +20042,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-sumerian-ethical-and-social-ideas-era-1.svg",
+          "alt": "A Sumerian scribe teaching a younger learner.",
+          "caption": "c. 2600–2000 BCE · Southern Mesopotamia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16756,6 +20073,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nThe instructions of Šuruppag — ETCSL, University of Oxford — https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.5.6.1"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-sumerian-ethical-and-social-ideas-era-2.svg",
+          "alt": "A Sumerian craftsperson discussing a repair with an apprentice.",
+          "caption": "c. 2600–2000 BCE · Southern Mesopotamia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16782,6 +20104,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nThe instructions of Šuruppag — ETCSL, University of Oxford — https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.5.6.1"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-sumerian-ethical-and-social-ideas-era-3.svg",
+          "alt": "Two Sumerian learners questioning written advice.",
+          "caption": "c. 2600–2000 BCE · Southern Mesopotamia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16836,7 +20163,28 @@ export const knowledgeStories = [
         "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.5.6.1"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-sumerian-ethical-and-social-ideas-era-1.svg",
+      "alt": "A Sumerian scribe teaching a younger learner.",
+      "caption": "c. 2600–2000 BCE · Southern Mesopotamia · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-sumerian-ethical-and-social-ideas-era-1.svg",
+        "alt": "A Sumerian scribe teaching a younger learner.",
+        "caption": "c. 2600–2000 BCE · Southern Mesopotamia · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-sumerian-ethical-and-social-ideas-era-2.svg",
+        "alt": "A Sumerian craftsperson discussing a repair with an apprentice.",
+        "caption": "c. 2600–2000 BCE · Southern Mesopotamia · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-sumerian-ethical-and-social-ideas-era-3.svg",
+        "alt": "Two Sumerian learners questioning written advice.",
+        "caption": "c. 2600–2000 BCE · Southern Mesopotamia · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Ancient civilisations & historical ideas",
       "domainId": "ancient-civilisations",
@@ -16906,6 +20254,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-mesopotamian-accounts-of-order-and-obligation-era-1.svg",
+          "alt": "A Babylonian scribe recording a workshop dispute.",
+          "caption": "c. 1750 BCE · Old Babylonian Mesopotamia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16932,6 +20285,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nBabylonian Law — Yale Avalon Project — https://avalon.law.yale.edu/ancient/hammpre.asp"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-mesopotamian-accounts-of-order-and-obligation-era-2.svg",
+          "alt": "An owner and apprentice examining a damaged tool.",
+          "caption": "c. 1750 BCE · Old Babylonian Mesopotamia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -16958,6 +20316,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nBabylonian Law — Yale Avalon Project — https://avalon.law.yale.edu/ancient/hammpre.asp"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-mesopotamian-accounts-of-order-and-obligation-era-3.svg",
+          "alt": "Babylonian neighbours comparing goods before a scribe.",
+          "caption": "c. 1750 BCE · Old Babylonian Mesopotamia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17012,7 +20375,28 @@ export const knowledgeStories = [
         "url": "https://avalon.law.yale.edu/ancient/hammpre.asp"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-mesopotamian-accounts-of-order-and-obligation-era-1.svg",
+      "alt": "A Babylonian scribe recording a workshop dispute.",
+      "caption": "c. 1750 BCE · Old Babylonian Mesopotamia · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-mesopotamian-accounts-of-order-and-obligation-era-1.svg",
+        "alt": "A Babylonian scribe recording a workshop dispute.",
+        "caption": "c. 1750 BCE · Old Babylonian Mesopotamia · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-mesopotamian-accounts-of-order-and-obligation-era-2.svg",
+        "alt": "An owner and apprentice examining a damaged tool.",
+        "caption": "c. 1750 BCE · Old Babylonian Mesopotamia · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-mesopotamian-accounts-of-order-and-obligation-era-3.svg",
+        "alt": "Babylonian neighbours comparing goods before a scribe.",
+        "caption": "c. 1750 BCE · Old Babylonian Mesopotamia · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Ancient civilisations & historical ideas",
       "domainId": "ancient-civilisations",
@@ -17082,6 +20466,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-ancient-egyptian-ethical-and-cosmological-ideas-era-1.svg",
+          "alt": "An Egyptian scribe considering a balance and grain baskets.",
+          "caption": "c. 2500–2200 BCE · Old Kingdom Egypt · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17108,6 +20497,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nMaat — Metropolitan Museum of Art — https://www.metmuseum.org/art/collection/search/545360"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-ancient-egyptian-ethical-and-cosmological-ideas-era-2.svg",
+          "alt": "Old Kingdom clerks listening beside a rolled papyrus and reed pens.",
+          "caption": "c. 2500–2200 BCE · Old Kingdom Egypt · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17134,6 +20528,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nMaat — Metropolitan Museum of Art — https://www.metmuseum.org/art/collection/search/545360"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-ancient-egyptian-ethical-and-cosmological-ideas-era-3.svg",
+          "alt": "An Egyptian steward and worker discussing a grain allocation.",
+          "caption": "c. 2500–2200 BCE · Old Kingdom Egypt · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17188,7 +20587,28 @@ export const knowledgeStories = [
         "url": "https://www.metmuseum.org/art/collection/search/545360"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-ancient-egyptian-ethical-and-cosmological-ideas-era-1.svg",
+      "alt": "An Egyptian scribe considering a balance and grain baskets.",
+      "caption": "c. 2500–2200 BCE · Old Kingdom Egypt · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-ancient-egyptian-ethical-and-cosmological-ideas-era-1.svg",
+        "alt": "An Egyptian scribe considering a balance and grain baskets.",
+        "caption": "c. 2500–2200 BCE · Old Kingdom Egypt · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-ancient-egyptian-ethical-and-cosmological-ideas-era-2.svg",
+        "alt": "Old Kingdom clerks listening beside a rolled papyrus and reed pens.",
+        "caption": "c. 2500–2200 BCE · Old Kingdom Egypt · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-ancient-egyptian-ethical-and-cosmological-ideas-era-3.svg",
+        "alt": "An Egyptian steward and worker discussing a grain allocation.",
+        "caption": "c. 2500–2200 BCE · Old Kingdom Egypt · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Ancient civilisations & historical ideas",
       "domainId": "ancient-civilisations",
@@ -17258,6 +20678,11 @@ export const knowledgeStories = [
     "category": "Society",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-minoan-evidence-and-the-limits-of-reconstruction-era-1.svg",
+          "alt": "A Cretan record-keeper examining a clay sealing.",
+          "caption": "c. 1700–1450 BCE · Bronze Age Crete · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17284,6 +20709,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nWriting in Bronze Age Crete: Minoan Linear A — Cambridge — https://www.cambridge.org/core/elements/abs/writing-in-bronze-age-crete/5D5094CF9E6B118C94AD0554E3D9762A"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-minoan-evidence-and-the-limits-of-reconstruction-era-2.svg",
+          "alt": "Two Cretan craftspeople comparing a tablet and storage jar.",
+          "caption": "c. 1700–1450 BCE · Bronze Age Crete · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17310,6 +20740,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nWriting in Bronze Age Crete: Minoan Linear A — Cambridge — https://www.cambridge.org/core/elements/abs/writing-in-bronze-age-crete/5D5094CF9E6B118C94AD0554E3D9762A"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-minoan-evidence-and-the-limits-of-reconstruction-era-3.svg",
+          "alt": "A Cretan learner comparing objects with an older colleague.",
+          "caption": "c. 1700–1450 BCE · Bronze Age Crete · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17364,7 +20799,28 @@ export const knowledgeStories = [
         "url": "https://www.cambridge.org/core/elements/abs/writing-in-bronze-age-crete/5D5094CF9E6B118C94AD0554E3D9762A"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-minoan-evidence-and-the-limits-of-reconstruction-era-1.svg",
+      "alt": "A Cretan record-keeper examining a clay sealing.",
+      "caption": "c. 1700–1450 BCE · Bronze Age Crete · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-minoan-evidence-and-the-limits-of-reconstruction-era-1.svg",
+        "alt": "A Cretan record-keeper examining a clay sealing.",
+        "caption": "c. 1700–1450 BCE · Bronze Age Crete · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-minoan-evidence-and-the-limits-of-reconstruction-era-2.svg",
+        "alt": "Two Cretan craftspeople comparing a tablet and storage jar.",
+        "caption": "c. 1700–1450 BCE · Bronze Age Crete · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-minoan-evidence-and-the-limits-of-reconstruction-era-3.svg",
+        "alt": "A Cretan learner comparing objects with an older colleague.",
+        "caption": "c. 1700–1450 BCE · Bronze Age Crete · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Ancient civilisations & historical ideas",
       "domainId": "ancient-civilisations",
@@ -17434,6 +20890,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-buddhist-approaches-to-compassion-and-suffering-era-1.svg",
+          "alt": "An early Indian traveller offering water to a tired visitor.",
+          "caption": "c. fifth–fourth centuries BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17460,6 +20921,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nEthics in Indian Buddhism — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/ethics-indian-buddhism/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-buddhist-approaches-to-compassion-and-suffering-era-2.svg",
+          "alt": "Two early Indian travellers clarifying a route with twigs.",
+          "caption": "c. fifth–fourth centuries BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17486,6 +20952,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nEthics in Indian Buddhism — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/ethics-indian-buddhism/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-buddhist-approaches-to-compassion-and-suffering-era-3.svg",
+          "alt": "A traveller noticing and easing another person’s discomfort.",
+          "caption": "c. fifth–fourth centuries BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17540,7 +21011,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/ethics-indian-buddhism/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-buddhist-approaches-to-compassion-and-suffering-era-1.svg",
+      "alt": "An early Indian traveller offering water to a tired visitor.",
+      "caption": "c. fifth–fourth centuries BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-buddhist-approaches-to-compassion-and-suffering-era-1.svg",
+        "alt": "An early Indian traveller offering water to a tired visitor.",
+        "caption": "c. fifth–fourth centuries BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-buddhist-approaches-to-compassion-and-suffering-era-2.svg",
+        "alt": "Two early Indian travellers clarifying a route with twigs.",
+        "caption": "c. fifth–fourth centuries BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-buddhist-approaches-to-compassion-and-suffering-era-3.svg",
+        "alt": "A traveller noticing and easing another person’s discomfort.",
+        "caption": "c. fifth–fourth centuries BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Indian, Chinese & Japanese philosophical traditions",
       "domainId": "asian-philosophies",
@@ -17610,6 +21102,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jain-approaches-to-nonviolence-era-1.svg",
+          "alt": "An early Indian grain seller noticing a small beetle.",
+          "caption": "c. sixth–fifth centuries BCE · Northern India · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17636,6 +21133,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nJain Philosophy — Internet Encyclopedia of Philosophy — https://iep.utm.edu/jain/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jain-approaches-to-nonviolence-era-2.svg",
+          "alt": "Two early Indian merchants considering their supplies.",
+          "caption": "c. sixth–fifth centuries BCE · Northern India · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17662,6 +21164,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nJain Philosophy — Internet Encyclopedia of Philosophy — https://iep.utm.edu/jain/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jain-approaches-to-nonviolence-era-3.svg",
+          "alt": "A craftsperson moving an insect-bearing leaf out of harm.",
+          "caption": "c. sixth–fifth centuries BCE · Northern India · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17716,7 +21223,28 @@ export const knowledgeStories = [
         "url": "https://iep.utm.edu/jain/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-jain-approaches-to-nonviolence-era-1.svg",
+      "alt": "An early Indian grain seller noticing a small beetle.",
+      "caption": "c. sixth–fifth centuries BCE · Northern India · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-jain-approaches-to-nonviolence-era-1.svg",
+        "alt": "An early Indian grain seller noticing a small beetle.",
+        "caption": "c. sixth–fifth centuries BCE · Northern India · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-jain-approaches-to-nonviolence-era-2.svg",
+        "alt": "Two early Indian merchants considering their supplies.",
+        "caption": "c. sixth–fifth centuries BCE · Northern India · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-jain-approaches-to-nonviolence-era-3.svg",
+        "alt": "A craftsperson moving an insect-bearing leaf out of harm.",
+        "caption": "c. sixth–fifth centuries BCE · Northern India · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Indian, Chinese & Japanese philosophical traditions",
       "domainId": "asian-philosophies",
@@ -17786,6 +21314,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-hindu-traditions-of-duty-care-and-inquiry-era-1.svg",
+          "alt": "An early Indian teacher discussing responsibilities with learners.",
+          "caption": "c. 700–400 BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17812,6 +21345,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nHindu Philosophy — Internet Encyclopedia of Philosophy — https://iep.utm.edu/hindu-ph/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-hindu-traditions-of-duty-care-and-inquiry-era-2.svg",
+          "alt": "A household discussing shared work and care.",
+          "caption": "c. 700–400 BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17838,6 +21376,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nHindu Philosophy — Internet Encyclopedia of Philosophy — https://iep.utm.edu/hindu-ph/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-hindu-traditions-of-duty-care-and-inquiry-era-3.svg",
+          "alt": "Neighbours sharing practical responsibilities.",
+          "caption": "c. 700–400 BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17892,7 +21435,28 @@ export const knowledgeStories = [
         "url": "https://iep.utm.edu/hindu-ph/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-hindu-traditions-of-duty-care-and-inquiry-era-1.svg",
+      "alt": "An early Indian teacher discussing responsibilities with learners.",
+      "caption": "c. 700–400 BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-hindu-traditions-of-duty-care-and-inquiry-era-1.svg",
+        "alt": "An early Indian teacher discussing responsibilities with learners.",
+        "caption": "c. 700–400 BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-hindu-traditions-of-duty-care-and-inquiry-era-2.svg",
+        "alt": "A household discussing shared work and care.",
+        "caption": "c. 700–400 BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-hindu-traditions-of-duty-care-and-inquiry-era-3.svg",
+        "alt": "Neighbours sharing practical responsibilities.",
+        "caption": "c. 700–400 BCE · Northern Indian subcontinent · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Indian, Chinese & Japanese philosophical traditions",
       "domainId": "asian-philosophies",
@@ -17962,6 +21526,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-sikh-traditions-of-service-and-equality-era-1.svg",
+          "alt": "Early Punjabi volunteers preparing a communal meal.",
+          "caption": "c. 1520–1550 · Punjab, South Asia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -17988,6 +21557,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nBeliefs — Sikh Coalition — https://www.sikhcoalition.org/about-sikhs/beliefs/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-sikh-traditions-of-service-and-equality-era-2.svg",
+          "alt": "Punjabi diners sharing a meal at the same level.",
+          "caption": "c. 1520–1550 · Punjab, South Asia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18014,6 +21588,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nBeliefs — Sikh Coalition — https://www.sikhcoalition.org/about-sikhs/beliefs/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-sikh-traditions-of-service-and-equality-era-3.svg",
+          "alt": "Punjabi volunteers sharing the work of washing bowls.",
+          "caption": "c. 1520–1550 · Punjab, South Asia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18068,7 +21647,28 @@ export const knowledgeStories = [
         "url": "https://www.sikhcoalition.org/about-sikhs/beliefs/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-sikh-traditions-of-service-and-equality-era-1.svg",
+      "alt": "Early Punjabi volunteers preparing a communal meal.",
+      "caption": "c. 1520–1550 · Punjab, South Asia · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-sikh-traditions-of-service-and-equality-era-1.svg",
+        "alt": "Early Punjabi volunteers preparing a communal meal.",
+        "caption": "c. 1520–1550 · Punjab, South Asia · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-sikh-traditions-of-service-and-equality-era-2.svg",
+        "alt": "Punjabi diners sharing a meal at the same level.",
+        "caption": "c. 1520–1550 · Punjab, South Asia · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-sikh-traditions-of-service-and-equality-era-3.svg",
+        "alt": "Punjabi volunteers sharing the work of washing bowls.",
+        "caption": "c. 1520–1550 · Punjab, South Asia · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Indian, Chinese & Japanese philosophical traditions",
       "domainId": "asian-philosophies",
@@ -18138,6 +21738,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-confucian-approaches-to-reciprocity-and-cultivation-era-1.svg",
+          "alt": "An early Chinese teacher listening to a learner.",
+          "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18164,6 +21769,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nConfucius — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/confucius/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-confucian-approaches-to-reciprocity-and-cultivation-era-2.svg",
+          "alt": "Early Chinese learners making room for a quieter voice.",
+          "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18190,6 +21800,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nConfucius — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/confucius/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-confucian-approaches-to-reciprocity-and-cultivation-era-3.svg",
+          "alt": "Two early Chinese learners practicing attentive conduct.",
+          "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18244,7 +21859,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/confucius/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-confucian-approaches-to-reciprocity-and-cultivation-era-1.svg",
+      "alt": "An early Chinese teacher listening to a learner.",
+      "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-confucian-approaches-to-reciprocity-and-cultivation-era-1.svg",
+        "alt": "An early Chinese teacher listening to a learner.",
+        "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-confucian-approaches-to-reciprocity-and-cultivation-era-2.svg",
+        "alt": "Early Chinese learners making room for a quieter voice.",
+        "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-confucian-approaches-to-reciprocity-and-cultivation-era-3.svg",
+        "alt": "Two early Chinese learners practicing attentive conduct.",
+        "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Indian, Chinese & Japanese philosophical traditions",
       "domainId": "asian-philosophies",
@@ -18314,6 +21950,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-daoist-approaches-to-action-and-nature-era-1.svg",
+          "alt": "An early Chinese wayfarer observing a winding path.",
+          "caption": "c. fourth–third centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18340,6 +21981,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nDaoism — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/daoism/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-daoist-approaches-to-action-and-nature-era-2.svg",
+          "alt": "Workers adapting a route around a tree.",
+          "caption": "c. fourth–third centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18366,6 +22012,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nDaoism — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/daoism/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-daoist-approaches-to-action-and-nature-era-3.svg",
+          "alt": "A gardener working with the shape of bamboo.",
+          "caption": "c. fourth–third centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18420,7 +22071,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/daoism/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-daoist-approaches-to-action-and-nature-era-1.svg",
+      "alt": "An early Chinese wayfarer observing a winding path.",
+      "caption": "c. fourth–third centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-daoist-approaches-to-action-and-nature-era-1.svg",
+        "alt": "An early Chinese wayfarer observing a winding path.",
+        "caption": "c. fourth–third centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-daoist-approaches-to-action-and-nature-era-2.svg",
+        "alt": "Workers adapting a route around a tree.",
+        "caption": "c. fourth–third centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-daoist-approaches-to-action-and-nature-era-3.svg",
+        "alt": "A gardener working with the shape of bamboo.",
+        "caption": "c. fourth–third centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Indian, Chinese & Japanese philosophical traditions",
       "domainId": "asian-philosophies",
@@ -18490,6 +22162,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-mohist-accounts-of-concern-and-collective-life-era-1.svg",
+          "alt": "Early Chinese artisans considering a shared repair.",
+          "caption": "c. fifth–fourth centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18516,6 +22193,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nMohism — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/mohism/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-mohist-accounts-of-concern-and-collective-life-era-2.svg",
+          "alt": "Neighbours comparing who benefits from two repairs.",
+          "caption": "c. fifth–fourth centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18542,6 +22224,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nMohism — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/mohism/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-mohist-accounts-of-concern-and-collective-life-era-3.svg",
+          "alt": "Neighbours discussing a repaired communal bench.",
+          "caption": "c. fifth–fourth centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18596,7 +22283,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/mohism/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-mohist-accounts-of-concern-and-collective-life-era-1.svg",
+      "alt": "Early Chinese artisans considering a shared repair.",
+      "caption": "c. fifth–fourth centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-mohist-accounts-of-concern-and-collective-life-era-1.svg",
+        "alt": "Early Chinese artisans considering a shared repair.",
+        "caption": "c. fifth–fourth centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-mohist-accounts-of-concern-and-collective-life-era-2.svg",
+        "alt": "Neighbours comparing who benefits from two repairs.",
+        "caption": "c. fifth–fourth centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-mohist-accounts-of-concern-and-collective-life-era-3.svg",
+        "alt": "Neighbours discussing a repaired communal bench.",
+        "caption": "c. fifth–fourth centuries BCE · Warring States China · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Indian, Chinese & Japanese philosophical traditions",
       "domainId": "asian-philosophies",
@@ -18666,6 +22374,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-zen-traditions-and-attention-era-1.svg",
+          "alt": "A medieval Chinese apprentice inspecting a wooden bowl.",
+          "caption": "c. seventh–eighth centuries CE · Tang-period China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18692,6 +22405,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nJapanese Zen Buddhist Philosophy — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/japanese-zen/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-zen-traditions-and-attention-era-2.svg",
+          "alt": "Two Chinese craftspeople checking a rough wooden edge.",
+          "caption": "c. seventh–eighth centuries CE · Tang-period China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18718,6 +22436,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nJapanese Zen Buddhist Philosophy — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/japanese-zen/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-zen-traditions-and-attention-era-3.svg",
+          "alt": "A Chinese practitioner comparing finished and unfinished bowls.",
+          "caption": "c. seventh–eighth centuries CE · Tang-period China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18772,7 +22495,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/japanese-zen/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-zen-traditions-and-attention-era-1.svg",
+      "alt": "A medieval Chinese apprentice inspecting a wooden bowl.",
+      "caption": "c. seventh–eighth centuries CE · Tang-period China · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-zen-traditions-and-attention-era-1.svg",
+        "alt": "A medieval Chinese apprentice inspecting a wooden bowl.",
+        "caption": "c. seventh–eighth centuries CE · Tang-period China · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-zen-traditions-and-attention-era-2.svg",
+        "alt": "Two Chinese craftspeople checking a rough wooden edge.",
+        "caption": "c. seventh–eighth centuries CE · Tang-period China · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-zen-traditions-and-attention-era-3.svg",
+        "alt": "A Chinese practitioner comparing finished and unfinished bowls.",
+        "caption": "c. seventh–eighth centuries CE · Tang-period China · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Indian, Chinese & Japanese philosophical traditions",
       "domainId": "asian-philosophies",
@@ -18842,6 +22586,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-shinto-traditions-and-relationships-with-place-era-1.svg",
+          "alt": "Early Japanese residents considering an old tree and its place.",
+          "caption": "c. eighth century CE · Nara-period Japan · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18868,6 +22617,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nWhat is Shinto? — Jinja Honcho — https://www.jinjahoncho.or.jp/en/shinto/\nAbout Shinto — Meiji Jingu — https://www.meijijingu.or.jp/en/about/aboutshinto/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-shinto-traditions-and-relationships-with-place-era-2.svg",
+          "alt": "Japanese neighbours listening to knowledge about a place.",
+          "caption": "c. eighth century CE · Nara-period Japan · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18894,6 +22648,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nWhat is Shinto? — Jinja Honcho — https://www.jinjahoncho.or.jp/en/shinto/\nAbout Shinto — Meiji Jingu — https://www.meijijingu.or.jp/en/about/aboutshinto/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-shinto-traditions-and-relationships-with-place-era-3.svg",
+          "alt": "Two Japanese residents tending a shared place.",
+          "caption": "c. eighth century CE · Nara-period Japan · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -18952,7 +22711,28 @@ export const knowledgeStories = [
         "url": "https://www.meijijingu.or.jp/en/about/aboutshinto/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-shinto-traditions-and-relationships-with-place-era-1.svg",
+      "alt": "Early Japanese residents considering an old tree and its place.",
+      "caption": "c. eighth century CE · Nara-period Japan · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-shinto-traditions-and-relationships-with-place-era-1.svg",
+        "alt": "Early Japanese residents considering an old tree and its place.",
+        "caption": "c. eighth century CE · Nara-period Japan · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-shinto-traditions-and-relationships-with-place-era-2.svg",
+        "alt": "Japanese neighbours listening to knowledge about a place.",
+        "caption": "c. eighth century CE · Nara-period Japan · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-shinto-traditions-and-relationships-with-place-era-3.svg",
+        "alt": "Two Japanese residents tending a shared place.",
+        "caption": "c. eighth century CE · Nara-period Japan · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Indian, Chinese & Japanese philosophical traditions",
       "domainId": "asian-philosophies",
@@ -19022,6 +22802,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jewish-traditions-of-justice-and-responsibility-era-1.svg",
+          "alt": "Ancient Judean neighbours discussing shared provisions.",
+          "caption": "c. 200 BCE–200 CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19048,6 +22833,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nGiving is Justice in Action — My Jewish Learning — https://www.myjewishlearning.com/article/giving-is-justice-in-action/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jewish-traditions-of-justice-and-responsibility-era-2.svg",
+          "alt": "Community members jointly deciding how to share supplies.",
+          "caption": "c. 200 BCE–200 CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19074,6 +22864,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nGiving is Justice in Action — My Jewish Learning — https://www.myjewishlearning.com/article/giving-is-justice-in-action/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-jewish-traditions-of-justice-and-responsibility-era-3.svg",
+          "alt": "Neighbours maintaining a reliable shared basket of provisions.",
+          "caption": "c. 200 BCE–200 CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19128,7 +22923,28 @@ export const knowledgeStories = [
         "url": "https://www.myjewishlearning.com/article/giving-is-justice-in-action/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-jewish-traditions-of-justice-and-responsibility-era-1.svg",
+      "alt": "Ancient Judean neighbours discussing shared provisions.",
+      "caption": "c. 200 BCE–200 CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-jewish-traditions-of-justice-and-responsibility-era-1.svg",
+        "alt": "Ancient Judean neighbours discussing shared provisions.",
+        "caption": "c. 200 BCE–200 CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-jewish-traditions-of-justice-and-responsibility-era-2.svg",
+        "alt": "Community members jointly deciding how to share supplies.",
+        "caption": "c. 200 BCE–200 CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-jewish-traditions-of-justice-and-responsibility-era-3.svg",
+        "alt": "Neighbours maintaining a reliable shared basket of provisions.",
+        "caption": "c. 200 BCE–200 CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Faith, spirituality & ethical life",
       "domainId": "faith-and-ethical-life",
@@ -19198,6 +23014,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-christian-traditions-of-compassion-and-neighbourliness-era-1.svg",
+          "alt": "Early Mediterranean neighbours welcoming a traveller.",
+          "caption": "c. first century CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19224,6 +23045,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nTheological Virtues — Catechism of the Catholic Church — https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.index.html"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-christian-traditions-of-compassion-and-neighbourliness-era-2.svg",
+          "alt": "Early neighbours sharing bread and listening to a newcomer.",
+          "caption": "c. first century CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19250,6 +23076,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nTheological Virtues — Catechism of the Catholic Church — https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.index.html"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-christian-traditions-of-compassion-and-neighbourliness-era-3.svg",
+          "alt": "Neighbours making practical room for another person.",
+          "caption": "c. first century CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19304,7 +23135,28 @@ export const knowledgeStories = [
         "url": "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.index.html"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-christian-traditions-of-compassion-and-neighbourliness-era-1.svg",
+      "alt": "Early Mediterranean neighbours welcoming a traveller.",
+      "caption": "c. first century CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-christian-traditions-of-compassion-and-neighbourliness-era-1.svg",
+        "alt": "Early Mediterranean neighbours welcoming a traveller.",
+        "caption": "c. first century CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-christian-traditions-of-compassion-and-neighbourliness-era-2.svg",
+        "alt": "Early neighbours sharing bread and listening to a newcomer.",
+        "caption": "c. first century CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-christian-traditions-of-compassion-and-neighbourliness-era-3.svg",
+        "alt": "Neighbours making practical room for another person.",
+        "caption": "c. first century CE · Judea and the eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Faith, spirituality & ethical life",
       "domainId": "faith-and-ethical-life",
@@ -19374,6 +23226,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-islamic-traditions-of-mercy-and-charitable-obligation-era-1.svg",
+          "alt": "Early Arabian neighbours discussing reliable shared support.",
+          "caption": "c. 630–700 CE · Western Arabia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19400,6 +23257,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nZakat policy — Islamic Relief Worldwide — https://islamic-relief.org/zakat-policy/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-islamic-traditions-of-mercy-and-charitable-obligation-era-2.svg",
+          "alt": "Community volunteers discussing the distribution of dates.",
+          "caption": "c. 630–700 CE · Western Arabia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19426,6 +23288,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nZakat policy — Islamic Relief Worldwide — https://islamic-relief.org/zakat-policy/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-islamic-traditions-of-mercy-and-charitable-obligation-era-3.svg",
+          "alt": "A record-keeper listening while checking provision records.",
+          "caption": "c. 630–700 CE · Western Arabia · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19480,7 +23347,28 @@ export const knowledgeStories = [
         "url": "https://islamic-relief.org/zakat-policy/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-islamic-traditions-of-mercy-and-charitable-obligation-era-1.svg",
+      "alt": "Early Arabian neighbours discussing reliable shared support.",
+      "caption": "c. 630–700 CE · Western Arabia · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-islamic-traditions-of-mercy-and-charitable-obligation-era-1.svg",
+        "alt": "Early Arabian neighbours discussing reliable shared support.",
+        "caption": "c. 630–700 CE · Western Arabia · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-islamic-traditions-of-mercy-and-charitable-obligation-era-2.svg",
+        "alt": "Community volunteers discussing the distribution of dates.",
+        "caption": "c. 630–700 CE · Western Arabia · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-islamic-traditions-of-mercy-and-charitable-obligation-era-3.svg",
+        "alt": "A record-keeper listening while checking provision records.",
+        "caption": "c. 630–700 CE · Western Arabia · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Faith, spirituality & ethical life",
       "domainId": "faith-and-ethical-life",
@@ -19550,6 +23438,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-abrahamic-traditions-shared-concerns-and-real-differences-era-1.svg",
+          "alt": "Three late-antique neighbours discussing a shared food project.",
+          "caption": "c. seventh–eighth centuries CE · The Levant and eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19576,6 +23469,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nGiving is Justice in Action — My Jewish Learning — https://www.myjewishlearning.com/article/giving-is-justice-in-action/\nTheological Virtues — Catechism of the Catholic Church — https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.index.html\nZakat policy — Islamic Relief Worldwide — https://islamic-relief.org/zakat-policy/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-abrahamic-traditions-shared-concerns-and-real-differences-era-2.svg",
+          "alt": "Neighbours sharing practical tasks without identical gestures.",
+          "caption": "c. seventh–eighth centuries CE · The Levant and eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19602,6 +23500,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nGiving is Justice in Action — My Jewish Learning — https://www.myjewishlearning.com/article/giving-is-justice-in-action/\nTheological Virtues — Catechism of the Catholic Church — https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.index.html\nZakat policy — Islamic Relief Worldwide — https://islamic-relief.org/zakat-policy/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-abrahamic-traditions-shared-concerns-and-real-differences-era-3.svg",
+          "alt": "Neighbours listening to a question about shared provisions.",
+          "caption": "c. seventh–eighth centuries CE · The Levant and eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19664,7 +23567,28 @@ export const knowledgeStories = [
         "url": "https://islamic-relief.org/zakat-policy/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-abrahamic-traditions-shared-concerns-and-real-differences-era-1.svg",
+      "alt": "Three late-antique neighbours discussing a shared food project.",
+      "caption": "c. seventh–eighth centuries CE · The Levant and eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-abrahamic-traditions-shared-concerns-and-real-differences-era-1.svg",
+        "alt": "Three late-antique neighbours discussing a shared food project.",
+        "caption": "c. seventh–eighth centuries CE · The Levant and eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-abrahamic-traditions-shared-concerns-and-real-differences-era-2.svg",
+        "alt": "Neighbours sharing practical tasks without identical gestures.",
+        "caption": "c. seventh–eighth centuries CE · The Levant and eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-abrahamic-traditions-shared-concerns-and-real-differences-era-3.svg",
+        "alt": "Neighbours listening to a question about shared provisions.",
+        "caption": "c. seventh–eighth centuries CE · The Levant and eastern Mediterranean · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Faith, spirituality & ethical life",
       "domainId": "faith-and-ethical-life",
@@ -19734,6 +23658,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-religious-and-secular-accounts-of-altruism-era-1.svg",
+          "alt": "Two nineteenth-century neighbours delivering groceries together.",
+          "caption": "c. 1850–1860 · France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19760,6 +23689,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nAltruism — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/altruism/\nThe Principle of Beneficence in Applied Ethics — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/principle-beneficence/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-religious-and-secular-accounts-of-altruism-era-2.svg",
+          "alt": "Neighbours checking whether their offered help is useful.",
+          "caption": "c. 1850–1860 · France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19786,6 +23720,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nAltruism — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/altruism/\nThe Principle of Beneficence in Applied Ethics — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/principle-beneficence/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-religious-and-secular-accounts-of-altruism-era-3.svg",
+          "alt": "Neighbours listening to the person receiving their help.",
+          "caption": "c. 1850–1860 · France · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19844,7 +23783,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/principle-beneficence/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-religious-and-secular-accounts-of-altruism-era-1.svg",
+      "alt": "Two nineteenth-century neighbours delivering groceries together.",
+      "caption": "c. 1850–1860 · France · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-religious-and-secular-accounts-of-altruism-era-1.svg",
+        "alt": "Two nineteenth-century neighbours delivering groceries together.",
+        "caption": "c. 1850–1860 · France · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-religious-and-secular-accounts-of-altruism-era-2.svg",
+        "alt": "Neighbours checking whether their offered help is useful.",
+        "caption": "c. 1850–1860 · France · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-religious-and-secular-accounts-of-altruism-era-3.svg",
+        "alt": "Neighbours listening to the person receiving their help.",
+        "caption": "c. 1850–1860 · France · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Faith, spirituality & ethical life",
       "domainId": "faith-and-ethical-life",
@@ -19914,6 +23874,11 @@ export const knowledgeStories = [
     "category": "Strategy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-golden-rule-and-its-variations-era-1.svg",
+          "alt": "Early Chinese neighbours discussing a welcome gift.",
+          "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19940,6 +23905,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nThe Golden Rule — Internet Encyclopedia of Philosophy — https://iep.utm.edu/goldrule/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-golden-rule-and-its-variations-era-2.svg",
+          "alt": "Companions listening to a recipient’s different preference.",
+          "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -19966,6 +23936,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nThe Golden Rule — Internet Encyclopedia of Philosophy — https://iep.utm.edu/goldrule/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-the-golden-rule-and-its-variations-era-3.svg",
+          "alt": "Two learners considering another person’s circumstances.",
+          "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -20020,7 +23995,28 @@ export const knowledgeStories = [
         "url": "https://iep.utm.edu/goldrule/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-the-golden-rule-and-its-variations-era-1.svg",
+      "alt": "Early Chinese neighbours discussing a welcome gift.",
+      "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-the-golden-rule-and-its-variations-era-1.svg",
+        "alt": "Early Chinese neighbours discussing a welcome gift.",
+        "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-the-golden-rule-and-its-variations-era-2.svg",
+        "alt": "Companions listening to a recipient’s different preference.",
+        "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-the-golden-rule-and-its-variations-era-3.svg",
+        "alt": "Two learners considering another person’s circumstances.",
+        "caption": "c. fifth century BCE · Eastern Zhou China · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Faith, spirituality & ethical life",
       "domainId": "faith-and-ethical-life",
@@ -20090,6 +24086,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-care-for-strangers-era-1.svg",
+          "alt": "An ancient resident offering water to a traveller.",
+          "caption": "c. fourth–third centuries BCE · The Greek-speaking Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -20116,6 +24117,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nThe Principle of Beneficence in Applied Ethics — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/principle-beneficence/\nCosmopolitanism — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/cosmopolitanism/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-care-for-strangers-era-2.svg",
+          "alt": "Ancient neighbours making room for a newcomer.",
+          "caption": "c. fourth–third centuries BCE · The Greek-speaking Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -20142,6 +24148,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nThe Principle of Beneficence in Applied Ethics — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/principle-beneficence/\nCosmopolitanism — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/cosmopolitanism/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-care-for-strangers-era-3.svg",
+          "alt": "Residents and a traveller discussing shared resources.",
+          "caption": "c. fourth–third centuries BCE · The Greek-speaking Mediterranean · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -20200,7 +24211,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-care-for-strangers-era-1.svg",
+      "alt": "An ancient resident offering water to a traveller.",
+      "caption": "c. fourth–third centuries BCE · The Greek-speaking Mediterranean · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-care-for-strangers-era-1.svg",
+        "alt": "An ancient resident offering water to a traveller.",
+        "caption": "c. fourth–third centuries BCE · The Greek-speaking Mediterranean · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-care-for-strangers-era-2.svg",
+        "alt": "Ancient neighbours making room for a newcomer.",
+        "caption": "c. fourth–third centuries BCE · The Greek-speaking Mediterranean · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-care-for-strangers-era-3.svg",
+        "alt": "Residents and a traveller discussing shared resources.",
+        "caption": "c. fourth–third centuries BCE · The Greek-speaking Mediterranean · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Faith, spirituality & ethical life",
       "domainId": "faith-and-ethical-life",
@@ -20270,6 +24302,11 @@ export const knowledgeStories = [
     "category": "Ethics",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-forgiveness-accountability-and-repair-era-1.svg",
+          "alt": "Georgian neighbours discussing a broken borrowed jug.",
+          "caption": "c. 1726–1740 · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -20296,6 +24333,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nForgiveness — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/forgiveness/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-forgiveness-accountability-and-repair-era-2.svg",
+          "alt": "A neighbour offering practical repair without demanding reconciliation.",
+          "caption": "c. 1726–1740 · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -20322,6 +24364,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nForgiveness — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/forgiveness/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-forgiveness-accountability-and-repair-era-3.svg",
+          "alt": "Club members improving a borrowing process after a mistake.",
+          "caption": "c. 1726–1740 · England · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -20376,7 +24423,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/forgiveness/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-forgiveness-accountability-and-repair-era-1.svg",
+      "alt": "Georgian neighbours discussing a broken borrowed jug.",
+      "caption": "c. 1726–1740 · England · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-forgiveness-accountability-and-repair-era-1.svg",
+        "alt": "Georgian neighbours discussing a broken borrowed jug.",
+        "caption": "c. 1726–1740 · England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-forgiveness-accountability-and-repair-era-2.svg",
+        "alt": "A neighbour offering practical repair without demanding reconciliation.",
+        "caption": "c. 1726–1740 · England · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-forgiveness-accountability-and-repair-era-3.svg",
+        "alt": "Club members improving a borrowing process after a mistake.",
+        "caption": "c. 1726–1740 · England · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Faith, spirituality & ethical life",
       "domainId": "faith-and-ethical-life",
@@ -20446,6 +24514,11 @@ export const knowledgeStories = [
     "category": "Philosophy",
     "slides": [
       {
+        "illustration": {
+          "src": "/story-art/knowledge-african-philosophical-traditions-community-specific-research-era-1.svg",
+          "alt": "Ghanaian neighbours listening to a questioning community member.",
+          "caption": "c. 1990–1997 · Ghana · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -20472,6 +24545,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nAfrican Ethics — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/african-ethics/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-african-philosophical-traditions-community-specific-research-era-2.svg",
+          "alt": "Ghanaian volunteers including a quieter participant.",
+          "caption": "c. 1990–1997 · Ghana · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -20498,6 +24576,11 @@ export const knowledgeStories = [
         "notes": "Original POLYGRAPHIC explanation. The illustrative scene is invented and is not a traditional narrative.\nSources:\nAfrican Ethics — Stanford Encyclopedia of Philosophy — https://plato.stanford.edu/entries/african-ethics/"
       },
       {
+        "illustration": {
+          "src": "/story-art/knowledge-african-philosophical-traditions-community-specific-research-era-3.svg",
+          "alt": "Ghanaian neighbours cooperating while discussing a change.",
+          "caption": "c. 1990–1997 · Ghana · Original pen-and-ink illustration · emgrafica"
+        },
         "settings": {
           "format": "text",
           "vertical": false,
@@ -20552,7 +24635,28 @@ export const knowledgeStories = [
         "url": "https://plato.stanford.edu/entries/african-ethics/"
       }
     ],
-    "illustrations": [],
+    "cover": {
+      "src": "/story-art/knowledge-african-philosophical-traditions-community-specific-research-era-1.svg",
+      "alt": "Ghanaian neighbours listening to a questioning community member.",
+      "caption": "c. 1990–1997 · Ghana · Original pen-and-ink illustration · emgrafica"
+    },
+    "illustrations": [
+      {
+        "src": "/story-art/knowledge-african-philosophical-traditions-community-specific-research-era-1.svg",
+        "alt": "Ghanaian neighbours listening to a questioning community member.",
+        "caption": "c. 1990–1997 · Ghana · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-african-philosophical-traditions-community-specific-research-era-2.svg",
+        "alt": "Ghanaian volunteers including a quieter participant.",
+        "caption": "c. 1990–1997 · Ghana · Original pen-and-ink illustration · emgrafica"
+      },
+      {
+        "src": "/story-art/knowledge-african-philosophical-traditions-community-specific-research-era-3.svg",
+        "alt": "Ghanaian neighbours cooperating while discussing a change.",
+        "caption": "c. 1990–1997 · Ghana · Original pen-and-ink illustration · emgrafica"
+      }
+    ],
     "knowledge": {
       "domain": "Living traditions, place & reciprocal responsibility",
       "domainId": "living-traditions-and-place",

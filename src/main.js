@@ -480,7 +480,16 @@ function libraryCard(s) {
 }
 function knowledgeContext(story) {
   const k = story.knowledge;
-  return `<div class="knowledge-context"><h3>${t("A question to carry forward")}</h3><p>${esc(story.question)}</p><div class="knowledge-meta"><span>${esc(t(facetLabel(k.knowledgeForm)))}</span><span>${esc(t(facetLabel(k.evidenceStatus)))}</span></div><p>${esc(t(k.domain))}${k.thinkers.length ? " · " + esc(k.thinkers.join(", ")) : ""}</p><h3>${t("Sources & perspective")}</h3><ul>${story.sources.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.title)}</a></li>`).join("")}</ul><p>${t("An original explanation with an invented example. Linked sources retain their own rights.")}</p><p>${t("This is a focused introduction. Follow the sources for assumptions, context and alternative interpretations.")}</p></div>`;
+  const illustrations = story.illustrations?.length
+    ? `<div class="story-scene-strip" aria-label="${t("Story illustrations")}">${story.illustrations
+        .slice(1)
+        .map(
+          (art) =>
+            `<img src="${esc(art.src)}" alt="${esc(art.alt)}" width="512" height="512" loading="lazy" decoding="async">`,
+        )
+        .join("")}</div>`
+    : "";
+  return `<div class="knowledge-context"><h3>${t("A question to carry forward")}</h3><p>${esc(story.question)}</p><div class="knowledge-meta"><span>${esc(t(facetLabel(k.knowledgeForm)))}</span><span>${esc(t(facetLabel(k.evidenceStatus)))}</span></div><p>${esc(t(k.domain))}${k.thinkers.length ? " · " + esc(k.thinkers.join(", ")) : ""}</p>${illustrations}<h3>${t("Sources & perspective")}</h3><ul>${story.sources.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.title)}</a></li>`).join("")}</ul><p>${t("An original explanation with an invented example. Linked sources retain their own rights.")}</p><p>${t("This is a focused introduction. Follow the sources for assumptions, context and alternative interpretations.")}</p></div>`;
 }
 function inlineStory(story, index, filtered) {
   const theme = TYPES[story.type],

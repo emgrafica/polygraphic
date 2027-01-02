@@ -114,7 +114,7 @@ const server = http.createServer(async (req, res) => {
     // Deliberately omit production secrets: local tests do not send real emails.
     const response = await worker.fetch(
       request,
-      { DB, STORY_ART, STORY_ART_READY: "1" },
+      { DB, STORY_ART, STORY_ART_READY: "1", KNOWLEDGE_ART_READY: "1" },
       context,
     );
     res.writeHead(response.status, Object.fromEntries(response.headers));

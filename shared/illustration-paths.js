@@ -1,7 +1,9 @@
 import { worldStories } from "../src/world-stories.js";
-const canonicalPaths = worldStories.flatMap((s) =>
-  s.illustrations.map((a) => a.src),
-);
+import { knowledgeArtAlts } from "../src/knowledge-art-locales.js";
+const canonicalPaths = [
+  ...worldStories.flatMap((s) => s.illustrations.map((a) => a.src)),
+  ...Object.keys(knowledgeArtAlts),
+];
 const aliases = new Map(
   canonicalPaths.flatMap((src) => [
     [src, src],

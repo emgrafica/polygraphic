@@ -6,6 +6,22 @@ import {
 export { illustrationPaths };
 export const catalogueReady = (env) =>
   !env.STORY_ART || env.STORY_ART_READY === "1";
+export function availableKnowledgeArtwork(story, env) {
+  // Staged bucket rollout must never hide the public stories or request
+  // artwork before all new objects have been uploaded and verified.
+  if (
+    story.sampleKind !== "knowledge-story" ||
+    !env.STORY_ART ||
+    env.KNOWLEDGE_ART_READY === "1"
+  )
+    return story;
+  const { cover, illustrations, ...text } = story;
+  return {
+    ...text,
+    illustrations: [],
+    slides: story.slides.map(({ illustration, ...slide }) => slide),
+  };
+}
 export function isVectorSVG(svg) {
   return (
     typeof svg === "string" &&
